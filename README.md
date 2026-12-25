@@ -14,7 +14,7 @@ The directory names follow the paper titles. The original Lean module names are 
 | Aperture Thresholds for Gaussian Heat Square Functions | [Source](Papers/aperture-thresholds-for-gaussian-heat-square-functions/) |
 | Riesz Transforms in Ball and Cube BMO | [Source](Papers/riesz-transforms-in-ball-and-cube-bmo/) |
 | Sharp Growth and the Orlicz Endpoint in L\'epingle's Inequality | [Source](Papers/sharp-growth-and-the-orlicz-endpoint-in-l-epingle-s-inequality/) |
-| The Critical Aperture for Poisson Maximal Functions | [Source](Papers/the-critical-aperture-for-poisson-maximal-functions/) |
+| The Critical Aperture for Poisson Maximal Functions | [Verified source and audit](Papers/the-critical-aperture-for-poisson-maximal-functions/) |
 | Sharp Exponential Concentration on the Boolean Cube | [Source](Papers/sharp-exponential-concentration-on-the-boolean-cube/) |
 | Dimension-Free Variation and Jumps for Rough Singular Integrals | [Source](Papers/dimension-free-variation-and-jumps-for-rough-singular-integrals/) |
 | Universal Projection Directions of Upper Box Dimension Zero | [Source](Papers/universal-projection-directions-of-upper-box-dimension-zero/) |

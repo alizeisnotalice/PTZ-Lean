@@ -9,9 +9,8 @@ Maximal Functions* (Peng, Tang, Zheng):
 * Discriminant `discriminant a c α = a' - (a' - 1) c² - a' (a' - 1) α²`.
 * Existence of `c > 0` with `discriminant a c α > 0` whenever `1 + α² < a < p`.
 * Exact time-factor identity and joint moment bound `∫_{s > 0} ... ds = c^{1 - a'} / √D`.
-* Dimension-free upper bound theorem:
-  `‖N_α f‖_p ≤ (c^{1 - a'} / √D)^{1/a'} · (2b / (b - 1))^{1/a} · ‖f‖_p`,
-  with `b = p / a > 1`.
+* Scalar parameters for dimension-free bounds; the actual analytic theorem is
+  proved independently in ActualNorm, using the genuine HeatHopf proof.
 * Cone comparison inequality for fixed dimension:
   `t² + |x - z|² ≤ (2 + 2 α²) (t² + |y - z|²)` when `|y - x| ≤ α t`.
 -/
@@ -237,31 +236,6 @@ lemma upperBoundConst_pos {p a c α : ℝ}
     have : 0 < p / a - 1 := by linarith
     positivity
   exact mul_pos (rpow_pos_of_pos h1 _) (rpow_pos_of_pos h2 _)
-
-/-- Bundled external analytic inputs (Hölder on joint space + vertical maximal ergodic theorem)
-for the dimension-free upper bound of Section 2.2 of R263. -/
-structure SubordinationUpperHyp (p : ℝ) where
-  /-- Operator norm `‖N_α‖_{p→p}` in dimension `d`. -/
-  normN : ℕ → ℝ → ℝ
-  /-- `normN` is nonnegative. -/
-  normN_nonneg : ∀ d α, 0 ≤ normN d α
-  /-- Combining joint Hölder with vertical bound (`∫ s |k_t'(s)| ds ≤ 2`) and
-  Stein's maximal ergodic theorem (`‖A* g‖_b ≤ (b / (b - 1)) ‖g‖_b`). -/
-  subordination_bound : ∀ d a c α, 1 + α ^ 2 < a → a < p → 0 < c →
-    0 < discriminant a c α →
-    normN d α ≤ (c ^ (1 - conjExp a) / √(discriminant a c α)) ^ (1 / conjExp a) *
-      (2 * (p / a) / (p / a - 1)) ^ (1 / a)
-
-/-- Dimension-free upper bound (Section 2.2 of R263):
-For fixed `1 < p` and `α ≥ 0` with `α² < p - 1`, there exists a constant `M > 0`
-independent of `d` such that `‖N_α‖_{p→p} ≤ M` for all `d`. -/
-theorem dimension_free_upper_bound {p α : ℝ} (h : SubordinationUpperHyp p)
-    (hα : α ^ 2 < p - 1) :
-    ∃ M : ℝ, 0 < M ∧ ∀ d : ℕ, h.normN d α ≤ M := by
-  obtain ⟨a, c, ha_lo, ha_hi, hc, hD⟩ := exists_params_upper_bound hα
-  have ha1 : 1 < a := by nlinarith [sq_nonneg α]
-  refine ⟨upperBoundConst p a c α, upperBoundConst_pos ha1 ha_hi hc hD, fun d => ?_⟩
-  exact h.subordination_bound d a c α ha_lo ha_hi hc hD
 
 /-- Elementary cone comparison inequality (end of Section 2.2 of R263):
 For `|y - x| ≤ α t`, we have `t² + |x - z|² ≤ (2 + 2 α²) (t² + |y - z|²)`. -/

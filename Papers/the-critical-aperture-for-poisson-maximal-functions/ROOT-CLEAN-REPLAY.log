@@ -1,0 +1,171 @@
+R245/Subcaloric.lean:66:22: warning: unused variable `hQ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/Subcaloric.lean:133:37: warning: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/Subcaloric.lean:146:19: warning: unused variable `hq1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/GaussianLower.lean:33:30: warning: unused variable `p`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualHeatGaussian.lean:14:24: warning: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualHeatGaussian.lean:45:25: warning: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualHeatGaussian.lean:89:48: warning: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualHeatGaussian.lean:143:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R263/UpperBound.lean:106:42: warning: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R263/UpperBound.lean:197:5: warning: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R263/ActualKernel.lean:81:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R263/ActualKernel.lean:118:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R263/HeatHopf.lean:20:23: warning: unused variable `hf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R263/HeatHopf.lean:150:22: warning: unused variable `n`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R263/HeatTimeAverage.lean:101:42: warning: `Set.Ioc_disjoint_Ioc_same` has been deprecated: use `Set.Ioc_disjoint_Ioc_of_le` instead
+R263/HeatGridMax.lean:46:56: warning: unused variable `n`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R263/HeatContinuousMax.lean:16:22: warning: unused variable `m`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R263/ActualNorm.lean:37:25: warning: unused variable `t`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R263/ActualNormFinite.lean:82:12: warning: 'change _ ≤ C * heatContinuousMax g x' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Try this: ring_nf
+R263/ActualShell.lean:19:38: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+Try this: ring_nf
+R263/RadialRotation.lean:46:28: warning: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R263/AnnulusTest.lean:40:60: warning: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R263/CriticalRectangle.lean:18:39: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R263/CriticalRectangle.lean:18:39: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R263/CriticalRectangle.lean:81:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R263/CriticalRectangle.lean:81:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R263/CriticalRectangle.lean:85:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R263/CriticalRectangle.lean:85:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R263/ShellGeometry.lean:7:63: warning: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R263/ShellGeometry.lean:14:78: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R263/ShellGeometry.lean:14:78: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R263/ShellGeometry.lean:88:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Try this: ring_nf
+Try this: ring_nf
+R263/AnnulusOutput.lean:9:52: warning: unused variable `hp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R263/AnnulusOutput.lean:66:6: warning: 'change ENNReal.ofReal L ≤ ENNReal.ofReal C * shellIntegrand n t b G ρ u' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R263/CriticalLowerActual.lean:73:98: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R263/CriticalLowerActual.lean:73:98: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R263/CriticalLowerActual.lean:187:74: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R263/CriticalLowerActual.lean:187:74: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R263/PaperTheorem.lean:52:10: warning: unused variable `α`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+def R263.poissonKernel : (d : ℕ) → ℝ → R263.Space d → R263.Space d → ℝ :=
+fun d t x z =>
+  Real.Gamma ((↑d + 1) / 2) / Real.pi ^ ((↑d + 1) / 2) * t / (t ^ 2 + R245.radiusSq (x - z)) ^ ((↑d + 1) / 2)
+def R263.radius : {d : ℕ} → R263.Space d → ℝ :=
+fun {d} x => √(R245.radiusSq x)
+def R263.poissonP : {d : ℕ} → ℝ → (R263.Space d → ℂ) → R263.Space d → ℂ :=
+fun {d} t f x => ∫ (z : R263.Space d), ↑(R263.poissonKernel d t x z) * f z
+def R263.coneMax : {d : ℕ} → ℝ → (R263.Space d → ℂ) → R263.Space d → ENNReal :=
+fun {d} α f x => ⨆ t, ⨆ y, if 0 < t ∧ R263.radius (y - x) ≤ α * t then ‖R263.poissonP t f y‖ₑ else 0
+def R263.poissonNorm : ℕ → ℝ → ℝ → ENNReal :=
+fun d p α => sInf {C | R263.admissible d p α C}
+def R263.criticalT : ℕ → ℝ → ℝ → ℝ :=
+fun d p α => if α ^ 2 = p - 1 then √↑d else min √↑d |p - 1 - α ^ 2|⁻¹
+def R263.apertureLimsup : (ℕ → ℝ) → ENNReal :=
+fun α => Filter.limsup (fun d => ENNReal.ofReal (α d)) Filter.atTop
+R263.paper_main_theorem {p : ℝ} (hp : 1 < p) (α : ℕ → ℝ) (hα : ∀ (d : ℕ), 0 ≤ α d) :
+  (∃ C, C ≠ ⊤ ∧ ∀ (d : ℕ), R263.poissonNorm d p (α d) ≤ C) ↔ R263.apertureLimsup α < ENNReal.ofReal √(p - 1)
+R263.paper_quantitative_critical {p : ℝ} (hp : 1 < p) :
+  ∃ T0 cp,
+    1 ≤ T0 ∧
+      0 < cp ∧
+        ∀ (d : ℕ) (α : ℝ),
+          0 ≤ α →
+            T0 ≤ R263.criticalT d p α →
+              ENNReal.ofReal (cp * R263.criticalT d p α ^ (1 / (2 * p))) ≤ R263.poissonNorm d p α
+R263.paper_supercritical {p α : ℝ} (hp : 1 < p) (hα : 0 ≤ α) (hgap : p - 1 < α ^ 2) :
+  ∃ c, 0 < c ∧ ∀ᶠ (d : ℕ) in Filter.atTop, ENNReal.ofReal (Real.exp (c * ↑d)) ≤ R263.poissonNorm d p α
+R263.actual_fixed_aperture_iff {p α : ℝ} (hp : 1 < p) (hα : 0 ≤ α) :
+  BddAbove (Set.range fun d => R263.realPoissonNorm d p α) ↔ α ^ 2 < p - 1
+R263.actual_critical_aperture_bound {p : ℝ} (hp : 1 < p) (d : ℕ) {α : ℝ} (hα : 0 ≤ α) (heq : α ^ 2 = p - 1)
+  (hd : R263.criticalT0 p ≤ √↑d) : R263.criticalC p * ↑d ^ (1 / (4 * p)) ≤ R263.realPoissonNorm d p α
+R263.poissonNorm_eq_strongNorm {d : ℕ} {p α : ℝ} (hp : 1 < p) :
+  R263.poissonNorm d p α =
+    sInf
+      {C |
+        ∀ (f : R263.Space d → ℂ),
+          MeasureTheory.MemLp f (ENNReal.ofReal p) MeasureTheory.volume →
+            MeasureTheory.eLpNorm (R263.coneMax α f) (ENNReal.ofReal p) MeasureTheory.volume ≤
+              C * MeasureTheory.eLpNorm f (ENNReal.ofReal p) MeasureTheory.volume}
+R263.coneMax_real_Lp_norm {d : ℕ} {p α : ℝ} (hp : 1 < p) (hα : 0 ≤ α) {f : R263.Space d → ℂ}
+  (hf : MeasureTheory.MemLp f (ENNReal.ofReal p) MeasureTheory.volume) :
+  MeasureTheory.eLpNorm (fun x => (R263.coneMax α f x).toReal) (ENNReal.ofReal p) MeasureTheory.volume =
+    MeasureTheory.eLpNorm (R263.coneMax α f) (ENNReal.ofReal p) MeasureTheory.volume
+'R263.paper_main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.paper_quantitative_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.paper_supercritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.actual_subcritical_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.subcritical_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.finite_dim_bound_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.actual_fixed_aperture_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.critical_lower_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.critical_lower_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.actual_critical_aperture_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.supercritical_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.kernel_subordination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.integral_inverse_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.poissonDensity_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.poissonPos_subordination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.poissonP_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.actual_joint_holder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.joint_moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.hopf_weak_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.discreteHeatMax_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.heatContinuousMax_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.heatAverage_le_continuousMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.poisson_vertical_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.cone_density_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.radial_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.angular_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.actual_shell_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.basisRotation_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.exists_radial_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.critical_rectangle_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.shellAmplitude_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.critical_prefactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.annulus_cone_local_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.radial_annulus_norm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.radial_output_energy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.critical_rectangle_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.supercritical_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.poissonP_continuousAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.coneMax_open_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.coneMax_lowerSemicontinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.coneMax_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.admissible_iff_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.poissonNorm_eq_strongNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.coneMax_congr_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.coneMax_ae_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.coneMax_finiteEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R263.coneMax_real_Lp_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
