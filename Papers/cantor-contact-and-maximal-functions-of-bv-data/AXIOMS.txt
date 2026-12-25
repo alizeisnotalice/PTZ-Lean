@@ -1,0 +1,6 @@
+'R17.actual_smooth_symmetric_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R17.actual_positive_aperture_BV_after_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R136.actual_R136_positive_aperture_global_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R136.actual_R136_theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R136.actual_R136_theorem_1_2_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R136.actual_R136_theorem_1_2_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

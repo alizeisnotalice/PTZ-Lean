@@ -1,0 +1,1693 @@
+✔ [6782/6954] Built R136.SignedCcPositive
+✔ [6784/6954] Built R136.DensityEndpoint
+✔ [6785/6954] Built R136.Basic
+✔ [6786/6954] Built R136.Blowup
+⚠ [6787/6954] Built R136.ActualMaximal
+warning: ./R136/ActualMaximal.lean:67:5: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6788/6954] Built R136.ActualBV
+✔ [6789/6954] Built R136.ActualWeakType
+✔ [6790/6954] Built R136.BVRestriction
+⚠ [6791/6954] Built R136.BVCoordinateFubini
+warning: ./R136/BVCoordinateFubini.lean:42:5: unused variable `hS`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6792/6954] Built R136.BVDensityPolar
+⚠ [6793/6954] Built R136.BVZeroDistribution
+warning: ./R136/BVZeroDistribution.lean:25:67: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R136/BVZeroDistribution.lean:25:67: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R136/BVZeroDistribution.lean:41:6: `ext` did not consume the patterns: [a, b]
+note: this linter can be disabled with `set_option linter.unusedRCasesPattern false`
+⚠ [6794/6954] Built R136.ActualDifferentiation
+warning: ./R136/ActualDifferentiation.lean:10:33: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6795/6954] Built R136.BVUpperDensityHausdorff
+✔ [6796/6954] Built R136.StepGeometry
+✔ [6797/6954] Built R136.BVCoordinateLine
+✔ [6798/6954] Built R136.BVLipschitzPolar
+✔ [6799/6954] Built R136.BVDistributionLimit
+✔ [6800/6957] Built R136.BVMollificationGradient
+⚠ [6801/6957] Built R136.BVVanishingDensityBudget
+warning: ./R136/BVVanishingDensityBudget.lean:7:86: unused variable `hε`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6802/6957] Built R136.AffineVolume
+⚠ [6803/6957] Built R136.BVOrientedFubini
+warning: ./R136/BVOrientedFubini.lean:107:0: automatically included section variable(s) unused in theorem 'R136.basis_with_unit_direction':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6804/6957] Built R136.BVTranslation
+✔ [6805/6957] Built R136.BVUpperDensityReverse
+✔ [6806/6957] Built R136.StepVolume
+✔ [6807/6968] Built R136.BVTranslationLimit
+✔ [6808/6968] Built R136.ActualStep
+⚠ [6809/6968] Built R136.BVApproximation
+warning: ./R136/BVApproximation.lean:24:56: `ext` did not consume the patterns: [a, b]
+note: this linter can be disabled with `set_option linter.unusedRCasesPattern false`
+✔ [6810/6968] Built R136.ActualMaximalComparison
+✔ [6811/6968] Built R136.SmoothTestIBP
+⚠ [6812/6968] Built R136.SoftTruncation
+warning: ./R136/SoftTruncation.lean:77:39: unused variable `hδ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R136/SoftTruncation.lean:77:62: unused variable `ht2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6813/6968] Built R136.BVStrongApproximation
+✔ [6814/6968] Built R136.ActualWeakAperture
+⚠ [6815/6968] Built R136.StepTraceCore
+warning: ./R136/StepTraceCore.lean:19:40: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6816/6968] Built R136.BVDifferencePolar
+⚠ [6817/6968] Built R136.SmoothTestL2
+warning: ./R136/SmoothTestL2.lean:64:73: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6818/6968] Built R136.BVLayerRamp
+✔ [6819/6968] Built R136.TruncationKernel
+✔ [6820/6968] Built R17.Foundations
+⚠ [6821/6968] Built R136.StepTraceFinite
+warning: ./R136/StepTraceFinite.lean:18:15: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6822/6968] Built R136.BVGradientRepresentation
+✔ [6823/6968] Built R136.BVSupTestExtension
+✔ [6824/6968] Built R136.TruncationApproximation
+✔ [6825/6968] Built R136.BVLocalTranslation
+⚠ [6826/6968] Built R17.MovingBall
+warning: ./R17/MovingBall.lean:16:19: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/MovingBall.lean:54:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R17/MovingBall.lean:76:5: unused variable `hη`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/MovingBall.lean:90:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6827/6968] Built R17.RefinementDefect
+warning: ./R17/RefinementDefect.lean:74:0: automatically included section variable(s) unused in theorem 'R17.direction_pair_charge':
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6828/6968] Built R136.StepTraceUpper
+✔ [6829/6968] Built R136.TruncationAction
+⚠ [6830/6971] Built R136.BVPoincarePair
+warning: ./R136/BVPoincarePair.lean:9:52: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6831/6971] Built R17.LayercakeStrong
+warning: ./R17/LayercakeStrong.lean:14:0: automatically included section variable(s) unused in theorem 'R17.power_layercake':
+  [SFinite μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SFinite μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ./R17/LayercakeStrong.lean:135:2: Try this: ring_nf
+⚠ [6832/6971] Built R17.BallBands
+warning: ./R17/BallBands.lean:67:0: automatically included section variable(s) unused in theorem 'R17.unitAvg_lipschitz_center':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/BallBands.lean:108:0: automatically included section variable(s) unused in theorem 'R17.bandParam_compact':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/BallBands.lean:112:0: automatically included section variable(s) unused in theorem 'R17.bandParam_nonempty':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6833/6971] Built R17.MarkovRows
+✔ [6834/6971] Built R136.ActualStepTraces
+✔ [6835/6971] Built R136.BVMollificationEnergy
+✔ [6836/6971] Built R136.ActualTruncation
+✔ [6837/6971] Built R136.BVPoincare
+✔ [6838/6971] Built R17.RadialPower
+⚠ [6839/6971] Built R17.BallBandGradient
+warning: ./R17/BallBandGradient.lean:78:0: automatically included section variable(s) unused in theorem 'R17.equal_gradient_of_touching':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6840/6971] Built R17.DirectionTransition
+warning: ./R17/DirectionTransition.lean:26:37: unused variable `hτ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/DirectionTransition.lean:68:0: automatically included section variable(s) unused in theorem 'R17.pointMass_nonneg':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionTransition.lean:95:0: automatically included section variable(s) unused in theorem 'R17.replacementRate_nonneg':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionTransition.lean:99:0: automatically included section variable(s) unused in theorem 'R17.replacementRate_le_one':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionTransition.lean:109:0: automatically included section variable(s) unused in theorem 'R17.replacement_not_same':
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype Z] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionTransition.lean:118:0: automatically included section variable(s) unused in theorem 'R17.replacementRow_diagonal':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6841/6971] Built R136.BVLayerEnergy
+⚠ [6842/6971] Built R136.BVWeightedTruncation
+warning: ./R136/BVWeightedTruncation.lean:47:6: `ext` did not consume the patterns: [a, b]
+note: this linter can be disabled with `set_option linter.unusedRCasesPattern false`
+⚠ [6843/6971] Built R136.TruncationSequence
+warning: ./R136/TruncationSequence.lean:35:46: unused variable `hDt`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6844/6981] Built R136.BVLocalApproximation
+⚠ [6845/6981] Built R17.PotentialNorm
+warning: ./R17/PotentialNorm.lean:12:0: automatically included section variable(s) unused in theorem 'R17.potentialExponent_gt_one':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialNorm.lean:15:55: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R17/PotentialNorm.lean:15:55: 'linarith' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R17/PotentialNorm.lean:17:0: automatically included section variable(s) unused in theorem 'R17.potentialExponent_identities':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialNorm.lean:23:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6846/6981] Built R17.LipschitzIBP
+warning: ./R17/LipschitzIBP.lean:99:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [6847/6981] Built R136.BVSmoothedCompact
+warning: ./R136/BVSmoothedCompact.lean:10:53: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6848/6981] Built R17.AverageDerivative
+warning: ./R17/AverageDerivative.lean:17:0: automatically included section variable(s) unused in theorem 'R17.contDiff_derivative_bounded':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/AverageDerivative.lean:23:0: automatically included section variable(s) unused in theorem 'R17.derivative_avg_integrable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6849/6981] Built R17.ProductIBP
+warning: ./R17/ProductIBP.lean:32:11: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6850/6981] Built R136.BVFiniteSmoothedNet
+✔ [6851/6985] Built R17.CenterAveraging
+⚠ [6852/6985] Built R17.MaximumAssembly
+warning: ./R17/MaximumAssembly.lean:16:0: automatically included section variable(s) unused in theorem 'R17.max_bddAbove':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/MaximumAssembly.lean:56:55: unused variable `hγ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6853/6989] Built R17.MarkovGradient
+✔ [6854/6989] Built R136.BVCompactness
+✔ [6855/6989] Built R17.ScalarCancellation
+⚠ [6856/6989] Built R17.KernelTranslation
+info: ./R17/KernelTranslation.lean:91:4: Try this: abel_nf
+warning: ./R17/KernelTranslation.lean:97:51: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6857/6989] Built R17.RunStartMarginals
+warning: ./R17/RunStartMarginals.lean:20:0: automatically included section variable(s) unused in theorem 'R17.runStartRow_column':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/RunStartMarginals.lean:47:0: automatically included section variable(s) unused in theorem 'R17.runStartRow_differentiable':
+  [Fintype I]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype J] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6858/6989] Built R136.BVPolarLimit
+warning: ./R136/BVPolarLimit.lean:64:46: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6859/6993] Built R136.BVAffine
+⚠ [6860/6993] Built R17.CancellationPairing
+warning: ./R17/CancellationPairing.lean:14:13: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/CancellationPairing.lean:57:34: unused variable `hD`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6861/6993] Built R17.SweptKernel
+⚠ [6862/6993] Built R17.RunCompletion
+warning: ./R17/RunCompletion.lean:118:0: automatically included section variable(s) unused in theorem 'R17.completionMass_tail':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6863/6993] Built R17.ConeDirections
+warning: ./R17/ConeDirections.lean:39:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R17/ConeDirections.lean:54:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6864/6993] Built R136.BVPolarLimitStructure
+warning: ./R136/BVPolarLimitStructure.lean:22:19: unused variable `he`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6865/6993] Built R136.BVRescale
+✔ [6866/6993] Built R17.DropBudget
+⚠ [6867/6993] Built R17.SweepPairing
+warning: ./R17/SweepPairing.lean:13:23: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6868/6993] Built R17.KernelExplicit
+⚠ [6869/6993] Built R17.RunCompletionReceiver
+warning: ./R17/RunCompletionReceiver.lean:50:0: automatically included section variable(s) unused in theorem 'R17.blockMaximum_self':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/RunCompletionReceiver.lean:56:0: automatically included section variable(s) unused in theorem 'R17.blockMaximum_ge':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/RunCompletionReceiver.lean:59:0: automatically included section variable(s) unused in theorem 'R17.blockMaximum_le_full':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6870/6993] Built R17.CenterBump
+✔ [6871/6993] Built R136.BVAxialSmooth
+⚠ [6872/6993] Built R136.BVAffineBall
+warning: ./R136/BVAffineBall.lean:70:66: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R136/BVAffineBall.lean:76:69: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R136/BVAffineBall.lean:84:50: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6873/6993] Built R17.BandScaling
+warning: ./R17/BandScaling.lean:16:0: automatically included section variable(s) unused in theorem 'R17.unitAvg_dilate':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/BandScaling.lean:49:0: automatically included section variable(s) unused in theorem 'R17.fderiv_dilate_at':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/BandScaling.lean:59:0: automatically included section variable(s) unused in theorem 'R17.unit_band_differentiable_dilation':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/BandScaling.lean:82:0: automatically included section variable(s) unused in theorem 'R17.integral_dilateDensity':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6874/6996] Built R17.PotentialKernel
+warning: ./R17/PotentialKernel.lean:20:0: automatically included section variable(s) unused in theorem 'R17.potentialIntegral_measurable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialKernel.lean:66:0: automatically included section variable(s) unused in theorem 'R17.potential_bump_zero':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6875/6996] Built R17.CenterBumpLaw
+✔ [6876/6996] Built R136.BVAxialProfile
+✔ [6877/6998] Built R136.BVAffineStrongApprox
+✔ [6878/6998] Built R17.PotentialKernelBounds
+⚠ [6879/6998] Built R17.DyadicHats
+info: ./R17/DyadicHats.lean:110:36: Try this: ring_nf
+warning: ./R17/DyadicHats.lean:110:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R17/DyadicHats.lean:110:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6880/6998] Built R136.BVAxialLeftProfile
+⚠ [6881/6999] Built R17.PotentialMoment
+warning: ./R17/PotentialMoment.lean:17:0: automatically included section variable(s) unused in theorem 'R17.nearRadial_measurable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialMoment.lean:22:0: automatically included section variable(s) unused in theorem 'R17.farRadial_measurable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialMoment.lean:43:0: automatically included section variable(s) unused in theorem 'R17.potentialKernel_self':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialMoment.lean:105:0: automatically included section variable(s) unused in theorem 'R17.power_norm_sub_le':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6882/7005] Built R17.TensorHats
+warning: ./R17/TensorHats.lean:24:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6883/7005] Built R17.MeasurableCancellation
+⚠ [6884/7005] Built R136.ShiftedWitness
+warning: ./R136/ShiftedWitness.lean:86:47: unused variable `hR`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6885/7005] Built R17.PotentialModulus
+⚠ [6886/7005] Built R17.GridPartition
+warning: ./R17/GridPartition.lean:29:60: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R17/GridPartition.lean:29:60: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6887/7005] Built R17.CancellationTree
+warning: ./R17/CancellationTree.lean:15:0: automatically included section variable(s) unused in theorem 'R17.incoming_integrable':
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/CancellationTree.lean:60:5: unused variable `hR`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/CancellationTree.lean:60:21: unused variable `hE`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6888/7005] Built R136.ActualBlowupContradiction
+warning: ./R136/ActualBlowupContradiction.lean:19:25: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R136/ActualBlowupContradiction.lean:39:13: unused variable `hF`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6889/7005] Built R17.PotentialRepresentation
+warning: ./R17/PotentialRepresentation.lean:14:0: automatically included section variable(s) unused in theorem 'R17.affineScale_inverse':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialRepresentation.lean:18:0: automatically included section variable(s) unused in theorem 'R17.affineScale_integral':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialRepresentation.lean:33:0: automatically included section variable(s) unused in theorem 'R17.affineScale_integrable_iff':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialRepresentation.lean:130:0: automatically included section variable(s) unused in theorem 'R17.segment_FTC':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6890/7005] Built R17.MomentReceiver
+warning: ./R17/MomentReceiver.lean:27:70: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R17/MomentReceiver.lean:27:70: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R17/MomentReceiver.lean:38:52: `Measurable.prod_mk` has been deprecated: use `Measurable.prodMk` instead
+✔ [6891/7005] Built R17.HatLipschitz
+⚠ [6892/7013] Built R17.MultiscaleCancellation
+warning: ./R17/MultiscaleCancellation.lean:111:17: unused variable `p`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6893/7013] Built R136.BlowupNormalize
+✔ [6894/7013] Built R17.LineOrdering
+⚠ [6895/7013] Built R17.WeightedPotential
+warning: ./R17/WeightedPotential.lean:13:0: automatically included section variable(s) unused in theorem 'R17.densityAbs_finite':
+  [SFinite ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SFinite ν] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/WeightedPotential.lean:18:0: automatically included section variable(s) unused in theorem 'R17.densityAbs_mass':
+  [SFinite ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SFinite ν] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/WeightedPotential.lean:23:0: automatically included section variable(s) unused in theorem 'R17.densityAbs_ae_support':
+  [SFinite ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SFinite ν] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/WeightedPotential.lean:64:69: `Measurable.prod_mk` has been deprecated: use `Measurable.prodMk` instead
+warning: ./R17/WeightedPotential.lean:82:41: `Measurable.prod_mk` has been deprecated: use `Measurable.prodMk` instead
+✔ [6896/7013] Built R17.GridRefinement
+✔ [6897/7013] Built R17.CancellationExpansion
+✔ [6898/7013] Built R136.BVLevelLocalityAction
+✔ [6899/7013] Built R136.DyadicMeasureSelection
+✔ [6900/7013] Built R17.LineLocality
+⚠ [6901/7013] Built R17.DensityL1Receiver
+warning: ./R17/DensityL1Receiver.lean:31:71: `Measurable.prod_mk` has been deprecated: use `Measurable.prodMk` instead
+warning: ./R17/DensityL1Receiver.lean:57:41: `Measurable.prod_mk` has been deprecated: use `Measurable.prodMk` instead
+⚠ [6902/7013] Built R17.FiniteGridBox
+warning: ./R17/FiniteGridBox.lean:42:34: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6903/7013] Built R136.BVAbsoluteValue
+✔ [6904/7013] Built R136.BVRescaleLocalMass
+✔ [6905/7013] Built R136.ActualGoodBlowupSelection
+⚠ [6906/7013] Built R17.LineEnergy
+warning: ./R17/LineEnergy.lean:48:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6907/7013] Built R17.ScaledBumpCancellation
+warning: ./R17/ScaledBumpCancellation.lean:17:0: automatically included section variable(s) unused in theorem 'R17.dilatedKernel_measurable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ScaledBumpCancellation.lean:22:0: automatically included section variable(s) unused in theorem 'R17.scaled_translate_integral':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ScaledBumpCancellation.lean:34:0: automatically included section variable(s) unused in theorem 'R17.scaled_translate_integrable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ScaledBumpCancellation.lean:94:56: `Measurable.prod_mk` has been deprecated: use `Measurable.prodMk` instead
+warning: ./R17/ScaledBumpCancellation.lean:109:34: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6908/7013] Built R17.ActualGridMeasure
+warning: ./R17/ActualGridMeasure.lean:21:0: automatically included section variable(s) unused in theorem 'R17.gridDirection_unit':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGridMeasure.lean:29:0: automatically included section variable(s) unused in theorem 'R17.gridDirection_vector':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGridMeasure.lean:37:0: automatically included section variable(s) unused in theorem 'R17.gridMass_nonneg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGridMeasure.lean:40:0: automatically included section variable(s) unused in theorem 'R17.tensorHat_smul_integrable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6909/7013] Built R136.ActualUniformDetachment
+⚠ [6910/7013] Built R136.BVLevelLocality
+warning: ./R136/BVLevelLocality.lean:37:69: unused variable `hKD`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6911/7013] Built R17.BandLineEnergy
+warning: ./R17/BandLineEnergy.lean:11:0: automatically included section variable(s) unused in theorem 'R17.gradient_norm_eq':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/BandLineEnergy.lean:16:0: automatically included section variable(s) unused in theorem 'R17.line_hasDerivAt_gradient':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/BandLineEnergy.lean:24:0: automatically included section variable(s) unused in theorem 'R17.line_lipschitz':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6912/7013] Built R17.GridCancellation
+warning: ./R17/GridCancellation.lean:26:0: automatically included section variable(s) unused in theorem 'R17.gridScalar_raw_identity':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridCancellation.lean:56:0: automatically included section variable(s) unused in theorem 'R17.actualGrid_support_nesting':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridCancellation.lean:103:0: automatically included section variable(s) unused in theorem 'R17.actualGrid_total_cancellation':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6913/7013] Built R136.ActualApertureContinuity
+✔ [6914/7013] Built R136.BVProjectionNull
+⚠ [6915/7013] Built R136.SignedCcMeasure
+warning: ./R136/SignedCcMeasure.lean:25:11: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6916/7013] Built R136.BVFullLocality
+warning: ./R136/BVFullLocality.lean:9:85: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6917/7015] Built R17.ActualGradientGrid
+warning: ./R17/ActualGradientGrid.lean:12:0: automatically included section variable(s) unused in theorem 'R17.actualGradient_continuous':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGradientGrid.lean:17:0: automatically included section variable(s) unused in theorem 'R17.actualGradient_compact':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGradientGrid.lean:31:0: automatically included section variable(s) unused in theorem 'R17.gradient_directional_inner':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGradientGrid.lean:54:0: automatically included section variable(s) unused in theorem 'R17.scalar_directional_integrable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6918/7019] Built R17.SpatialCharge
+✔ [6919/7019] Built R136.ActualDetachmentAE
+✔ [6920/7019] Built R136.BVBallRadiusContinuity
+✔ [6921/7019] Built R136.BVHausdorffAC
+✔ [6922/7019] Built R136.BVGradientFromSup
+✔ [6923/7019] Built R17.ActualBumpGradient
+⚠ [6924/7022] Built R17.TotalErrorCharge
+warning: ./R17/TotalErrorCharge.lean:56:50: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/TotalErrorCharge.lean:58:5: unused variable `hW`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6925/7022] Built R17.GridSpatialGeometry
+✔ [6926/7022] Built R136.StrongApproxRepresentative
+✔ [6927/7022] Built R136.BVAbsoluteValueBudget
+✔ [6928/7024] Built R136.BVLevelSets
+⚠ [6929/7024] Built R17.RunIncrementAssembly
+warning: ./R17/RunIncrementAssembly.lean:15:0: automatically included section variable(s) unused in theorem 'R17.blockIncrementGradient_sum':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/RunIncrementAssembly.lean:83:0: automatically included section variable(s) unused in theorem 'R17.blockIncrement_hasGradient':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6930/7027] Built R17.StoppedForest
+⚠ [6931/7027] Built R17.GridErrorPackets
+warning: ./R17/GridErrorPackets.lean:12:0: automatically included section variable(s) unused in theorem 'R17.tensorHat_radius_bound':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridErrorPackets.lean:59:0: automatically included section variable(s) unused in theorem 'R17.localPositive_integrable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridErrorPackets.lean:65:0: automatically included section variable(s) unused in theorem 'R17.localPositive_nonneg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridErrorPackets.lean:76:0: automatically included section variable(s) unused in theorem 'R17.localError_integrable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6932/7027] Built R136.ActualStrongContact
+✔ [6933/7027] Built R136.BVIndicatorMean
+✔ [6934/7027] Built R136.BVLevelSetsQuantitative
+✔ [6935/7030] Built R17.RunStartBudget
+⚠ [6936/7032] Built R17.BirthFlow
+warning: ./R17/BirthFlow.lean:90:5: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6937/7032] Built R17.GridNeighborhood
+✔ [6938/7032] Built R136.ActualAbsoluteContact
+⚠ [6939/7032] Built R17.DirectionSpatialRows
+warning: ./R17/DirectionSpatialRows.lean:13:0: automatically included section variable(s) unused in theorem 'R17.replacementRow_linear':
+  [Fintype I]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq Z] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionSpatialRows.lean:58:0: automatically included section variable(s) unused in theorem 'R17.active_replace_compare':
+  [Fintype I]
+  [DecidableEq I]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [DecidableEq Z] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionSpatialRows.lean:60:32: unused variable `he`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/DirectionSpatialRows.lean:98:13: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6940/7032] Built R136.BVIndicatorApprox
+✔ [6941/7032] Built R136.BVHighLevelSmallPerimeter
+⚠ [6942/7033] Built R17.TerminalBirthOccupation
+warning: ./R17/TerminalBirthOccupation.lean:103:0: automatically included section variable(s) unused in theorem 'R17.ancestralPullback_parent':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6943/7033] Built R17.GridMassDefect
+warning: ./R17/GridMassDefect.lean:56:46: unused variable `p`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/GridMassDefect.lean:72:0: automatically included section variable(s) unused in theorem 'R17.worstAngularChoice_mem':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridMassDefect.lean:77:0: automatically included section variable(s) unused in theorem 'R17.spatialDefect_dominates':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridMassDefect.lean:83:0: automatically included section variable(s) unused in theorem 'R17.spatialDefect_nonneg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridMassDefect.lean:86:0: automatically included section variable(s) unused in theorem 'R17.spatialDefect_le_four':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6944/7033] Built R17.DirectionBadLabels
+warning: ./R17/DirectionBadLabels.lean:27:0: automatically included section variable(s) unused in theorem 'R17.forcedRow_far_zero':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionBadLabels.lean:48:0: automatically included section variable(s) unused in theorem 'R17.replacementRow_far_zero':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionBadLabels.lean:72:0: automatically included section variable(s) unused in theorem 'R17.marginal_far_zero_after_row':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionBadLabels.lean:78:0: automatically included section variable(s) unused in theorem 'R17.badLabel_sup_charge':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6945/7033] Built R17.DirectionRowDerivative
+warning: ./R17/DirectionRowDerivative.lean:73:46: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6946/7033] Built R136.BVMeanOscillationDiffuse
+✔ [6947/7033] Built R136.BVApproxValueOrder
+✔ [6948/7033] Built R136.BVDenseSuperlevels
+⚠ [6949/7042] Built R17.GeometricHistoryBudget
+warning: ./R17/GeometricHistoryBudget.lean:46:34: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6950/7042] Built R17.DirectionAbsorption
+warning: ./R17/DirectionAbsorption.lean:11:0: automatically included section variable(s) unused in theorem 'R17.pointMass_sum_in':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionAbsorption.lean:51:0: automatically included section variable(s) unused in theorem 'R17.subsetMass_nonneg':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionAbsorption.lean:53:0: automatically included section variable(s) unused in theorem 'R17.subsetMass_le_total':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DirectionAbsorption.lean:74:0: automatically included section variable(s) unused in theorem 'R17.good_geometry_absorption':
+  [DecidableEq I]
+  [Fintype Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [Fintype Z] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6951/7042] Built R17.RefinementPaths
+warning: ./R17/RefinementPaths.lean:17:6: unused variable `p`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/RefinementPaths.lean:20:0: automatically included section variable(s) unused in theorem 'R17.prefixCoeff_snoc':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/RefinementPaths.lean:24:0: automatically included section variable(s) unused in theorem 'R17.prefixCoeff_nonneg':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6952/7042] Built R136.BVBadOscillationDensity
+✔ [6953/7046] Built R136.BVBoundedApproxReconstruct
+✔ [6954/7046] Built R17.DirectionPathBudget
+⚠ [6955/7046] Built R17.ActualMaxTail
+warning: ./R17/ActualMaxTail.lean:17:0: automatically included section variable(s) unused in theorem 'R17.posBallAvg_const':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualMaxTail.lean:27:5: unused variable `hα`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6956/7046] Built R17.PrefixMarkBudget
+warning: ./R17/PrefixMarkBudget.lean:23:0: automatically included section variable(s) unused in theorem 'R17.prefixMarked_snoc':
+  [Fintype I]
+  [DecidableEq I]
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PrefixMarkBudget.lean:27:0: automatically included section variable(s) unused in theorem 'R17.prefixMarkDirection_snoc':
+  [Fintype I]
+  [DecidableEq I]
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PrefixMarkBudget.lean:32:0: automatically included section variable(s) unused in theorem 'R17.prefixMarkDirection_unit':
+  [Fintype I]
+  [DecidableEq I]
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PrefixMarkBudget.lean:44:0: automatically included section variable(s) unused in theorem 'R17.prefixMarkDirection_close':
+  [Fintype I]
+  [DecidableEq I]
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PrefixMarkBudget.lean:112:0: automatically included section variable(s) unused in theorem 'R17.sum_prefix_children':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6957/7046] Built R17.PrefixForest
+warning: ./R17/PrefixForest.lean:29:0: automatically included section variable(s) unused in theorem 'R17.prefixLevel_child':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PrefixForest.lean:32:0: automatically included section variable(s) unused in theorem 'R17.prefixLabel_child':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PrefixForest.lean:37:0: automatically included section variable(s) unused in theorem 'R17.prefixNode_ext':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PrefixForest.lean:58:0: automatically included section variable(s) unused in theorem 'R17.prefixParent_level':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PrefixForest.lean:66:0: automatically included section variable(s) unused in theorem 'R17.prefixChild_parent':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6958/7048] Built R136.BVInfiniteApproxNull
+⚠ [6959/7048] Built R17.MarginalHistoryTransfer
+warning: ./R17/MarginalHistoryTransfer.lean:14:0: automatically included section variable(s) unused in theorem 'R17.weighted_rowCost_compare':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6960/7048] Built R17.CompactBands
+warning: ./R17/CompactBands.lean:12:0: automatically included section variable(s) unused in theorem 'R17.unitAvg_eq_zero_of_far':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/CompactBands.lean:29:45: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/CompactBands.lean:31:14: unused variable `hRmax`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6961/7048] Built R17.ActualStrongMax
+⚠ [6962/7048] Built R17.PrefixBirth
+warning: ./R17/PrefixBirth.lean:21:0: automatically included section variable(s) unused in theorem 'R17.actualPrefixMass_child':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PrefixBirth.lean:37:0: automatically included section variable(s) unused in theorem 'R17.prefixAt_level':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PrefixBirth.lean:39:0: automatically included section variable(s) unused in theorem 'R17.prefixAt_mass':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6963/7048] Built R136.BVFiniteApproxReconstruct
+⚠ [6964/7048] Built R17.ActualBandLimitGeometry
+warning: ./R17/ActualBandLimitGeometry.lean:121:0: automatically included section variable(s) unused in theorem 'R17.actual_ballAvg_ofReal':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6965/7048] Built R17.PrefixGeometry
+warning: ./R17/PrefixGeometry.lean:12:0: automatically included section variable(s) unused in theorem 'R17.prefixCoeff_nonzero_init':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6966/7048] Built R136.BVActualDiffuse
+warning: ./R136/BVActualDiffuse.lean:55:2: 'change ENNReal.ofReal |w y - L| = ENNReal.ofReal |u y - L|' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6967/7048] Built R17.PaddedHats
+✔ [6968/7048] Built R136.ActualDiffuseDetachment
+✔ [6969/7048] Built R136.CanonicalHausdorffDiffuse
+⚠ [6970/7048] Built R17.ActualGridRows
+warning: ./R17/ActualGridRows.lean:19:0: automatically included section variable(s) unused in theorem 'R17.gridReplacementRow_stochastic':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGridRows.lean:24:0: automatically included section variable(s) unused in theorem 'R17.gridReplacementRate_nonneg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGridRows.lean:29:0: automatically included section variable(s) unused in theorem 'R17.gridReplacementRow_lipschitz':
+  [Nonempty (Fin d)]
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6971/7048] Built R136.ActualCantorMass
+⚠ [6972/7048] Built R17.ForcedGridRow
+warning: ./R17/ForcedGridRow.lean:14:0: automatically included section variable(s) unused in theorem 'R17.forcedRow_difference':
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Z] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ForcedGridRow.lean:23:0: automatically included section variable(s) unused in theorem 'R17.forcedRow_derivative':
+  [Nonempty (Fin d)]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] [DecidableEq Z] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ForcedGridRow.lean:64:0: automatically included section variable(s) unused in theorem 'R17.forcedGridRow_difference_cap':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ForcedGridRow.lean:91:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R17/ForcedGridRow.lean:95:0: automatically included section variable(s) unused in theorem 'R17.gridReplacementRow_cap':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6973/7048] Built R136.ActualApproxUpper
+⚠ [6974/7048] Built R17.GridMarkovLaw
+warning: ./R17/GridMarkovLaw.lean:32:0: automatically included section variable(s) unused in theorem 'R17.gridMixedRate_le_one':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridMarkovLaw.lean:163:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6975/7053] Built R136.ActualR136TheoremOne
+⚠ [6976/7053] Built R17.FiniteHistoryRegularity
+warning: ./R17/FiniteHistoryRegularity.lean:11:0: automatically included section variable(s) unused in theorem 'R17.actualRow_entry_bounds':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/FiniteHistoryRegularity.lean:14:0: automatically included section variable(s) unused in theorem 'R17.actualMarginal_bounds':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/FiniteHistoryRegularity.lean:23:0: automatically included section variable(s) unused in theorem 'R17.actualMarginal_lipschitz':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/FiniteHistoryRegularity.lean:66:0: automatically included section variable(s) unused in theorem 'R17.blockMaximum_lipschitz':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/FiniteHistoryRegularity.lean:75:0: automatically included section variable(s) unused in theorem 'R17.blockMaximum_compact':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6977/7056] Built R136.BVCutoffPolar
+warning: ./R136/BVCutoffPolar.lean:24:31: unused variable `H`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R136/BVCutoffPolar.lean:111:4: 'change φ y * u y = u y' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6978/7060] Built R17.TerminalSuffixOccupation
+warning: ./R17/TerminalSuffixOccupation.lean:13:0: automatically included section variable(s) unused in theorem 'R17.suffix_prefix_exchange':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6979/7060] Built R17.HistoryAssemblyPointwise
+warning: ./R17/HistoryAssemblyPointwise.lean:16:0: automatically included section variable(s) unused in theorem 'R17.spatialRunMass_bounds':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/HistoryAssemblyPointwise.lean:21:0: automatically included section variable(s) unused in theorem 'R17.spatialRunMass_future_zero':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6980/7060] Built R17.GlobalAngularCharge
+✔ [6981/7060] Built R136.ActualLargeRadiusLipschitz
+✔ [6982/7060] Built R136.BVLocalStrongLocus
+⚠ [6983/7060] Built R17.PathNeighborhoodTransfer
+warning: ./R17/PathNeighborhoodTransfer.lean:12:0: automatically included section variable(s) unused in theorem 'R17.euclidean_norm_le_coord_sum':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PathNeighborhoodTransfer.lean:59:0: automatically included section variable(s) unused in theorem 'R17.path_active_neighborhood':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6984/7060] Built R17.HistoryIBPReceiver
+warning: ./R17/HistoryIBPReceiver.lean:10:0: automatically included section variable(s) unused in theorem 'R17.lipschitz_compact_derivative_norm_integrable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/HistoryIBPReceiver.lean:24:0: automatically included section variable(s) unused in theorem 'R17.lipschitz_compact_direction_integrable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6985/7060] Built R136.ActualContinuousContact
+warning: ./R136/ActualContinuousContact.lean:16:54: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6986/7060] Built R17.TerminalPathRates
+warning: ./R17/TerminalPathRates.lean:27:0: automatically included section variable(s) unused in theorem 'R17.prefixMarkDirection_congr':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/TerminalPathRates.lean:35:0: automatically included section variable(s) unused in theorem 'R17.prefixMarked_congr':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/TerminalPathRates.lean:43:0: automatically included section variable(s) unused in theorem 'R17.terminalMark_close':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/TerminalPathRates.lean:94:0: automatically included section variable(s) unused in theorem 'R17.pathMarkCost_nonneg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/TerminalPathRates.lean:99:0: automatically included section variable(s) unused in theorem 'R17.pathMarkCost_after_end':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6987/7060] Built R136.ActualStrictRadius
+warning: ./R136/ActualStrictRadius.lean:40:21: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6988/7060] Built R17.PrefixGlobalReceiver
+warning: ./R17/PrefixGlobalReceiver.lean:75:0: automatically included section variable(s) unused in theorem 'R17.prefixBirthLaw_suffix_mark':
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6989/7060] Built R136.ActualOutputContact
+⚠ [6990/7064] Built R17.GridReceiverSup
+warning: ./R17/GridReceiverSup.lean:17:0: automatically included section variable(s) unused in theorem 'R17.gridGoodPoint_ae':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridReceiverSup.lean:61:0: automatically included section variable(s) unused in theorem 'R17.gridReceiverSup_bound':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridReceiverSup.lean:74:0: automatically included section variable(s) unused in theorem 'R17.gridReceiverSup_ge':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridReceiverSup.lean:151:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6991/7064] Built R136.BVLipschitzCutoff
+⚠ [6992/7064] Built R17.GlobalGridReceiver
+warning: ./R17/GlobalGridReceiver.lean:21:0: automatically included section variable(s) unused in theorem 'R17.terminal_ancestor_label':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6993/7064] Built R17.PotentialSupport
+warning: ./R17/PotentialSupport.lean:13:0: automatically included section variable(s) unused in theorem 'R17.potentialKernel_support':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialSupport.lean:83:49: `Measurable.prod_mk` has been deprecated: use `Measurable.prodMk` instead
+✔ [6994/7064] Built R136.ActualNoCantorOutput
+⚠ [6995/7064] Built R17.GridBadSup
+warning: ./R17/GridBadSup.lean:20:0: automatically included section variable(s) unused in theorem 'R17.receiverCube_nonempty':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridBadSup.lean:45:0: automatically included section variable(s) unused in theorem 'R17.grid_active_own_near':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6996/7064] Built R17.ActualForwardGrid
+warning: ./R17/ActualForwardGrid.lean:39:0: automatically included section variable(s) unused in theorem 'R17.forwardWeight_nonneg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualForwardGrid.lean:47:0: automatically included section variable(s) unused in theorem 'R17.forwardWeight_column':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualForwardGrid.lean:75:0: automatically included section variable(s) unused in theorem 'R17.gridMass_positive_support':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6997/7064] Built R17.PotentialCancellation
+warning: ./R17/PotentialCancellation.lean:18:0: automatically included section variable(s) unused in theorem 'R17.potentialCoord_abs_le':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialCancellation.lean:22:0: automatically included section variable(s) unused in theorem 'R17.potentialCoord_sub_abs_le':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialCancellation.lean:58:7: `Measurable.prod_mk` has been deprecated: use `Measurable.prodMk` instead
+warning: ./R17/PotentialCancellation.lean:52:5: unused variable `hT`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PotentialCancellation.lean:81:31: unused variable `hD`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6998/7065] Built R136.ActualBoxBV
+warning: ./R136/ActualBoxBV.lean:94:47: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6999/7065] Built R17.ActualForwardWeights
+⚠ [7000/7065] Built R17.PotentialLp
+warning: ./R17/PotentialLp.lean:77:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7001/7065] Built R17.GridPacketWitness
+warning: ./R17/GridPacketWitness.lean:20:0: automatically included section variable(s) unused in theorem 'R17.packetScale_pos':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridPacketWitness.lean:27:0: automatically included section variable(s) unused in theorem 'R17.packetScale_le_one':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridPacketWitness.lean:86:0: automatically included section variable(s) unused in theorem 'R17.packetScale_sqrt_le':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7002/7065] Built R136.ActualBVSobolev
+✔ [7003/7065] Built R136.StepSubball
+⚠ [7004/7065] Built R17.SmallMeshCover
+warning: ./R17/SmallMeshCover.lean:15:0: automatically included section variable(s) unused in theorem 'R17.subcellCenter_near':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/SmallMeshCover.lean:86:130: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R17/SmallMeshCover.lean:86:130: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R17/SmallMeshCover.lean:93:0: automatically included section variable(s) unused in theorem 'R17.gridNeighborhood_partition_coord':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7005/7065] Built R17.PotentialAssembly
+warning: ./R17/PotentialAssembly.lean:10:0: automatically included section variable(s) unused in theorem 'R17.derivative_coordinate_sum':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PotentialAssembly.lean:33:35: unused variable `hUm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7006/7065] Built R136.SmoothAnnularCutoff
+✔ [7007/7065] Built R136.StepOscillation
+✔ [7008/7065] Built R136.BoxStepFace
+⚠ [7009/7065] Built R17.PaddedMeshReceiver
+warning: ./R17/PaddedMeshReceiver.lean:19:0: automatically included section variable(s) unused in theorem 'R17.coordinateBox_bound_gradient':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/PaddedMeshReceiver.lean:75:0: automatically included section variable(s) unused in theorem 'R17.bumpAverage_coordinate_support':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7010/7065] Built R17.BVCompactSmoothApprox
+warning: ./R17/BVCompactSmoothApprox.lean:16:0: automatically included section variable(s) unused in theorem 'R17.actual_mollification_energy_and_integrable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7011/7065] Built R136.BVLocalCutoffMass
+✔ [7012/7068] Built R136.ActualApertureNecessity
+⚠ [7013/7068] Built R17.BallDensity
+warning: ./R17/BallDensity.lean:27:0: automatically included section variable(s) unused in theorem 'R17.ballDensity_equal_ballAvg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/BallDensity.lean:27:57: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7014/7068] Built R17.BVActualSobolevMax
+warning: ./R17/BVActualSobolevMax.lean:11:0: automatically included section variable(s) unused in theorem 'R17.bvSobolevExponent_gt_one':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7015/7071] Built R136.PerimeterVolume
+warning: ./R136/PerimeterVolume.lean:19:48: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ./R136/PerimeterVolume.lean:102:6: Try this: ring_nf
+✔ [7016/7074] Built R17.WeightedBump
+⚠ [7017/7074] Built R17.MovingTerm
+warning: ./R17/MovingTerm.lean:12:11: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7018/7074] Built R17.ActualEndpointBVLimit
+warning: ./R17/ActualEndpointBVLimit.lean:177:73: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7019/7074] Built R136.PerimeterIsoperimetric
+⚠ [7020/7074] Built R17.ConeFamily
+warning: ./R17/ConeFamily.lean:149:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [7021/7074] Built R17.BandSweepDecomposition
+⚠ [7022/7074] Built R17.MovingTermBounds
+warning: ./R17/MovingTermBounds.lean:12:0: automatically included section variable(s) unused in theorem 'R17.ballDensity_bound_radius_one':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/MovingTermBounds.lean:20:0: automatically included section variable(s) unused in theorem 'R17.actualMovingTerm_nonneg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/MovingTermBounds.lean:71:0: automatically included section variable(s) unused in theorem 'R17.actualMovingTerm_support':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/MovingTermBounds.lean:72:38: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/MovingTermBounds.lean:72:47: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7023/7074] Built R17.SweepMeasurability
+warning: ./R17/SweepMeasurability.lean:26:0: automatically included section variable(s) unused in theorem 'R17.actualMovingTerm_measurable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7024/7074] Built R136.PerimeterPolarFlux
+✔ [7025/7078] Built R136.PerimeterDiniGrowth
+⚠ [7026/7078] Built R17.PointwiseDrop
+warning: ./R17/PointwiseDrop.lean:25:17: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PointwiseDrop.lean:25:37: unused variable `hgS`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PointwiseDrop.lean:26:17: unused variable `hJ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PointwiseDrop.lean:26:34: unused variable `hJn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PointwiseDrop.lean:26:51: unused variable `hJsub`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PointwiseDrop.lean:28:17: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PointwiseDrop.lean:28:28: unused variable `hwclose`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PointwiseDrop.lean:29:13: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PointwiseDrop.lean:29:22: unused variable `ht1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PointwiseDrop.lean:32:7: unused variable `hσn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PointwiseDrop.lean:32:26: unused variable `hσI`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/PointwiseDrop.lean:33:7: unused variable `hdecomp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7027/7078] Built R136.PerimeterSupport
+warning: ./R136/PerimeterSupport.lean:31:25: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7028/7081] Built R17.OrientedFubini
+⚠ [7029/7081] Built R17.UniformDrop
+warning: ./R17/UniformDrop.lean:16:13: unused variable `hαl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:16:23: unused variable `hαA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:16:43: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:16:63: unused variable `hgS`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:17:17: unused variable `hJ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:17:34: unused variable `hJn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:17:51: unused variable `hJsub`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:19:17: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:19:28: unused variable `hwclose`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:20:13: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:20:22: unused variable `ht1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:23:7: unused variable `hσn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:23:26: unused variable `hσI`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/UniformDrop.lean:24:7: unused variable `hdecomp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7030/7081] Built R136.PerimeterDensityBounds
+warning: ./R136/PerimeterDensityBounds.lean:54:38: unused variable `hρ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7031/7082] Built R136.AxialIndicatorLimit
+warning: ./R136/AxialIndicatorLimit.lean:12:25: unused variable `hD`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R136/AxialIndicatorLimit.lean:12:46: unused variable `hDf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7032/7082] Built R17.SectionEnergy
+info: ./R17/SectionEnergy.lean:72:12: Try this: abel_nf
+warning: ./R17/SectionEnergy.lean:18:22: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/SectionEnergy.lean:72:4: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [7033/7093] Built R17.ConeDetection
+warning: ./R17/ConeDetection.lean:40:63: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R17/ConeDetection.lean:40:63: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R17/ConeDetection.lean:97:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7034/7093] Built R136.PerimeterRescaling
+warning: ./R136/PerimeterRescaling.lean:57:76: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7035/7093] Built R17.DirectionalBallEnergy
+⚠ [7036/7093] Built R17.DensityErrorScaling
+warning: ./R17/DensityErrorScaling.lean:12:0: automatically included section variable(s) unused in theorem 'R17.dilateDensity_integrable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7037/7093] Built R17.PacketCost
+⚠ [7038/7093] Built R136.PerimeterTangentCompact
+warning: ./R136/PerimeterTangentCompact.lean:21:44: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R136/PerimeterTangentCompact.lean:22:36: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7039/7093] Built R17.SingleScaleReverse
+warning: ./R17/SingleScaleReverse.lean:38:8: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ./R17/SingleScaleReverse.lean:31:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R17/SingleScaleReverse.lean:97:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [7040/7097] Built R17.UniformDirectionEnergy
+✔ [7041/7097] Built R136.PerimeterTangentFull
+⚠ [7042/7097] Built R17.MaximalOscillation
+warning: ./R17/MaximalOscillation.lean:13:38: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/MaximalOscillation.lean:30:19: unused variable `hUm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7043/7097] Built R17.ReverseScaling
+⚠ [7044/7100] Built R17.UniformSingleScale
+warning: ./R17/UniformSingleScale.lean:46:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7045/7100] Built R17.OscillationMoment
+warning: ./R17/OscillationMoment.lean:26:0: automatically included section variable(s) unused in theorem 'R17.localHolder_norm':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/OscillationMoment.lean:64:0: automatically included section variable(s) unused in theorem 'R17.indicator_abs_norm_eq':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7046/7100] Built R136.PerimeterTraceHausdorff
+✔ [7047/7101] Built R17.SingleScaleAllRadii
+⚠ [7048/7103] Built R17.OscillationSamples
+warning: ./R17/OscillationSamples.lean:17:19: unused variable `hUm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/OscillationSamples.lean:90:0: automatically included section variable(s) unused in theorem 'R17.finiteSampleDiameter_le':
+  [Nonempty (Fin d)]
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7049/7103] Built R136.BVUpperFiniteDensity
+⚠ [7050/7106] Built R17.ActualGridReverse
+warning: ./R17/ActualGridReverse.lean:11:0: automatically included section variable(s) unused in theorem 'R17.near_direction_inner_nonneg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGridReverse.lean:45:50: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R17/ActualGridReverse.lean:45:50: 'norm_num' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [7051/7106] Built R136.BVDenseLevelTraces
+⚠ [7052/7106] Built R17.ActualSpatialWeights
+warning: ./R17/ActualSpatialWeights.lean:11:0: automatically included section variable(s) unused in theorem 'R17.spatialMarginals_measurable':
+  [Nonempty (Fin d)]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualSpatialWeights.lean:29:0: automatically included section variable(s) unused in theorem 'R17.gridMixedRate_measurable':
+  [Nonempty (Fin d)]
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualSpatialWeights.lean:76:0: automatically included section variable(s) unused in theorem 'R17.gridReceiverSup_nonneg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7053/7106] Built R17.ActualGridMeshReverse
+⚠ [7054/7106] Built R17.DirectionalPacketCost
+warning: ./R17/DirectionalPacketCost.lean:67:0: automatically included section variable(s) unused in theorem 'R17.coneVec_norm_le_two':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7055/7106] Built R136.BVLevelModels
+✔ [7056/7106] Built R17.ActualTotalErrorCharge
+⚠ [7057/7112] Built R17.BumpPacketReceiver
+warning: ./R17/BumpPacketReceiver.lean:70:5: unused variable `hf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/BumpPacketReceiver.lean:70:23: unused variable `hI`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7058/7112] Built R17.WeightedLocalReceiver
+warning: ./R17/WeightedLocalReceiver.lean:16:64: unused variable `hQ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7059/7112] Built R136.BVLevelLimit
+warning: ./R136/BVLevelLimit.lean:31:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ./R136/BVLevelLimit.lean:37:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [7060/7120] Built R17.ActualGridBumpBound
+warning: ./R17/ActualGridBumpBound.lean:11:0: automatically included section variable(s) unused in theorem 'R17.localErrorPacket_measurable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGridBumpBound.lean:34:0: automatically included section variable(s) unused in theorem 'R17.localPositive_false':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7061/7120] Built R17.ActualMeshWeightedCover
+✔ [7062/7120] Built R136.BVTraceCompact
+✔ [7063/7120] Built R17.HistoryVariation
+⚠ [7064/7120] Built R17.GridPacketPointwise
+warning: ./R17/GridPacketPointwise.lean:95:48: unused variable `hL`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7066/7123] Built R17.FiniteDirectionNet
+warning: ./R17/FiniteDirectionNet.lean:36:0: automatically included section variable(s) unused in theorem 'R17.basis_with_unit_direction':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7067/7123] Built R17.ActualWeightedLevelSum
+✔ [7068/7123] Built R136.BVTraceSubsequence
+⚠ [7069/7123] Built R17.GridHistoryReceiver
+warning: ./R17/GridHistoryReceiver.lean:15:0: automatically included section variable(s) unused in theorem 'R17.labelProjection_mass':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridHistoryReceiver.lean:51:0: automatically included section variable(s) unused in theorem 'R17.grid_history_label_eq_marginal':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/GridHistoryReceiver.lean:121:28: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [7070/7123] Built R17.PotentialPacketReceiver
+⚠ [7071/7123] Built R17.RealWeightedLevelSum
+warning: ./R17/RealWeightedLevelSum.lean:16:5: unused variable `hFn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7072/7123] Built R136.BVLevelShapeOrder
+⚠ [7073/7123] Built R17.ActualHistoryCombine
+warning: ./R17/ActualHistoryCombine.lean:11:0: automatically included section variable(s) unused in theorem 'R17.ofReal_integral_le_lintegral_nonneg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7074/7123] Built R17.AffineNormalize
+warning: ./R17/AffineNormalize.lean:13:0: automatically included section variable(s) unused in theorem 'R17.shiftedInput_contDiff':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/AffineNormalize.lean:16:0: automatically included section variable(s) unused in theorem 'R17.shiftedInput_compact':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/AffineNormalize.lean:23:0: automatically included section variable(s) unused in theorem 'R17.shiftedInput_lipschitz':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/AffineNormalize.lean:30:0: automatically included section variable(s) unused in theorem 'R17.shiftedInput_fderiv':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/AffineNormalize.lean:77:0: automatically included section variable(s) unused in theorem 'R17.shiftedDensityError_cost':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/AffineNormalize.lean:95:0: automatically included section variable(s) unused in theorem 'R17.affineDensity_measurable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7075/7123] Built R136.BVTraceClassification
+⚠ [7076/7123] Built R17.ActualOscillationSamples
+warning: ./R17/ActualOscillationSamples.lean:12:0: automatically included section variable(s) unused in theorem 'R17.unitAvg_shiftedInput':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualOscillationSamples.lean:45:0: automatically included section variable(s) unused in theorem 'R17.bumpAverage_normalizedInput':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualOscillationSamples.lean:104:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R17/ActualOscillationSamples.lean:116:0: automatically included section variable(s) unused in theorem 'R17.normalized_sample_ball':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualOscillationSamples.lean:131:0: automatically included section variable(s) unused in theorem 'R17.normalized_bump_ball':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7077/7123] Built R17.AffineLIntegral
+warning: ./R17/AffineLIntegral.lean:11:0: automatically included section variable(s) unused in theorem 'R17.affineMap_volume':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/AffineLIntegral.lean:21:0: automatically included section variable(s) unused in theorem 'R17.affine_closedBall_preimage':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7078/7123] Built R17.ActualGridPotential
+✔ [7079/7123] Built R136.BVTraceReceiver
+⚠ [7080/7123] Built R17.ActualGridOscillation
+warning: ./R17/ActualGridOscillation.lean:51:0: automatically included section variable(s) unused in theorem 'R17.sampleDiameter_measurable':
+  [Nonempty (Fin d)]
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] [Nonempty I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGridOscillation.lean:56:0: automatically included section variable(s) unused in theorem 'R17.finiteSampleDiameter_nonneg':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualGridOscillation.lean:63:0: automatically included section variable(s) unused in theorem 'R17.sampleDiameter_pair_le':
+  [Nonempty (Fin d)]
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] [Nonempty I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7081/7123] Built R136.BVActualStepStructure
+⚠ [7082/7123] Built R17.ActualLocalCosts
+warning: ./R17/ActualLocalCosts.lean:19:17: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7083/7123] Built R17.DyadicSamples
+warning: ./R17/DyadicSamples.lean:14:0: automatically included section variable(s) unused in theorem 'R17.bumpAverage_lipschitz':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/DyadicSamples.lean:34:0: automatically included section variable(s) unused in theorem 'R17.bumpAverage_compact':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7084/7123] Built R136.BVNormalizedPolar
+warning: ./R136/BVNormalizedPolar.lean:42:11: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7085/7123] Built R17.ActualDyadicLocalOscillation
+warning: ./R17/ActualDyadicLocalOscillation.lean:12:0: automatically included section variable(s) unused in theorem 'R17.finerSample_measurable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualDyadicLocalOscillation.lean:19:0: automatically included section variable(s) unused in theorem 'R17.finerSample_integrable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualDyadicLocalOscillation.lean:26:0: automatically included section variable(s) unused in theorem 'R17.finerDiameter_empty':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7086/7123] Built R136.BVStepScaling
+✔ [7087/7123] Built R17.ActualDyadicSpatialBudget
+⚠ [7088/7123] Built R17.ActualBadLocalCost
+warning: ./R17/ActualBadLocalCost.lean:11:0: automatically included section variable(s) unused in theorem 'R17.reverseConeError_measurable':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R17/ActualBadLocalCost.lean:36:17: unused variable `j`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/ActualBadLocalCost.lean:49:0: automatically included section variable(s) unused in theorem 'R17.goodLabel_badMass_eq':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7089/7123] Built R136.BVStepTraceTail
+warning: ./R136/BVStepTraceTail.lean:12:21: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R136/BVStepTraceTail.lean:46:13: unused variable `hab`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7090/7123] Built R136.BVContinuityDensity
+⚠ [7091/7123] Built R17.ActualDyadicBadBudget
+warning: ./R17/ActualDyadicBadBudget.lean:17:21: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/ActualDyadicBadBudget.lean:17:41: unused variable `hgc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R17/ActualDyadicBadBudget.lean:18:14: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7092/7123] Built R136.ActualApproxUpperStep
+✔ [7093/7123] Built R136.BVZeroDensityNull
+⚠ [7094/7123] Built R17.ActualSmoothVariation
+warning: ./R17/ActualSmoothVariation.lean:60:36: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ./R17/ActualSmoothVariation.lean:188:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R17/ActualSmoothVariation.lean:192:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [7095/7123] Built R136.ActualApertureSufficiency
+✔ [7096/7123] Built R17.ActualEndpoint
+✔ [7097/7123] Built R136.BVActualW11
+✔ [7098/7123] Built R17
+✔ [7100/7123] Built R136.BVHalfspaceFlux
+✔ [7101/7123] Built R136.BVStepDensityUpgrade
+✔ [7102/7123] Built R136.BVHalfspaceFluxVector
+✔ [7103/7123] Built R136.BVSurfaceNormalization
+✔ [7104/7123] Built R136.BVJumpMeasureSupport
+⚠ [7105/7123] Built R136.BVStepPolarFlux
+warning: ./R136/BVStepPolarFlux.lean:73:5: unused variable `hν`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R136/BVStepPolarFlux.lean:75:22: unused variable `hρ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7106/7123] Built R136.BVJumpGraphSlope
+✔ [7107/7123] Built R136.BVStepPolarAlign
+✔ [7108/7123] Built R136.BVJumpGraphChart
+✔ [7109/7123] Built R136.BVStepDensityFull
+⚠ [7110/7123] Built R136.BVJumpGraphs
+warning: ./R136/BVJumpGraphs.lean:24:29: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [7111/7123] Built R136.BVGraphSurfaceMeasure
+warning: ./R136/BVGraphSurfaceMeasure.lean:90:38: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7112/7123] Built R136.BVJumpHeight
+warning: ./R136/BVJumpHeight.lean:32:31: unused variable `hL`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R136/BVJumpHeight.lean:68:29: unused variable `hh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7113/7123] Built R136.BVGraphRN
+✔ [7114/7123] Built R136.BVGraphRNBounds
+✔ [7115/7123] Built R136.BVJumpExactMeasure
+✔ [7116/7123] Built R136.BVJumpSingular
+✔ [7117/7123] Built R136.ActualMaxStepDensity
+⚠ [7118/7123] Built R136.ActualMaxJumpAE
+warning: ./R136/ActualMaxJumpAE.lean:81:8: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+warning: ./R136/ActualMaxJumpAE.lean:84:10: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+⚠ [7119/7123] Built R136.ActualMaxJumpFormula
+warning: ./R136/ActualMaxJumpFormula.lean:23:8: unused variable `U`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7120/7123] Built R136.ActualR136TheoremTwo
+warning: ./R136/ActualR136TheoremTwo.lean:44:5: unused variable `G`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7121/7123] Built R136.EndpointBridge
+warning: ./R136/EndpointBridge.lean:32:5: unused variable `G`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7122/7123] Built R136
+Build completed successfully.
+      955.96 real       869.09 user       218.40 sys
+          5424758784  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+           113030447  page reclaims
+               24562  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               26844  voluntary context switches
+             3352071  involuntary context switches
+         33773143137  instructions retired
+         14670637398  cycles elapsed
+           143504496  peak memory footprint
+BUILD_EXIT=0

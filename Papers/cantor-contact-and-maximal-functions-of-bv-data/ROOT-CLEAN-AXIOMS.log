@@ -1,0 +1,55 @@
+'R17.actual_smooth_symmetric_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R17.actual_positive_aperture_BV_after_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R136.actual_R136_positive_aperture_global_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R136.actual_R136_theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R136.actual_R136_theorem_1_2_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R136.actual_R136_theorem_1_2_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+R136.actual_R136_theorem_1_2_jump {n : ℕ} (hn : 1 ≤ n) (α : ℝ) (hα : 0 < α) (u : R136.BVSpace (n + 1) → ℝ) :
+  MeasureTheory.Integrable u MeasureTheory.volume →
+    ∀ (G : R136.PolarGradient Set.univ u),
+      let g := fun y => |u y|;
+      let U := R136.actualMaxReal α g;
+      MeasureTheory.LocallyIntegrable U MeasureTheory.volume ∧
+        ∃ H K,
+          let ν := ((R136.surfaceMeasure n).restrict (R136.actualJumpSet g)).withDensity (R136.maximalJumpWeight α g);
+          K.mass.singularPart MeasureTheory.volume = ν ∧
+            ∀ (v : R136.BVSpace (n + 1)) (S : Set (R136.BVSpace (n + 1))),
+              ∫ (x : R136.BVSpace (n + 1)) in S, inner ℝ (K.polar x) v ∂K.mass.singularPart MeasureTheory.volume =
+                ∫ (x : R136.BVSpace (n + 1)) in S, inner ℝ (H.polar x) v ∂ν
+R136.actual_R136_theorem_1_2_threshold {n : ℕ} (hn : 1 ≤ n) (α : ℝ) (hα : 0 < α) :
+  (∃ C,
+      0 < C ∧
+        ∀ (u : R136.BVSpace (n + 1) → ℝ),
+          MeasureTheory.Integrable u MeasureTheory.volume →
+            ∀ (G : R136.PolarGradient Set.univ u),
+              let U := R136.actualMaxReal α fun y => |u y|;
+              MeasureTheory.LocallyIntegrable U MeasureTheory.volume ∧
+                ∃ F,
+                  MeasureTheory.Integrable F MeasureTheory.volume ∧
+                    ∫ (x : R136.BVSpace (n + 1)), ‖F x‖ ≤ C * (G.mass Set.univ).toReal ∧
+                      ∀ (φ : R136.BVSpace (n + 1) → ℝ),
+                        ContDiff ℝ (↑⊤) φ →
+                          HasCompactSupport φ →
+                            ∀ (v : R136.BVSpace (n + 1)),
+                              -∫ (x : R136.BVSpace (n + 1)), U x * (fderiv ℝ φ x) v =
+                                ∫ (x : R136.BVSpace (n + 1)), φ x * inner ℝ (F x) v) ↔
+    1 ≤ α
+       10.53 real         8.31 user         0.98 sys
+          4615667712  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              373979  page reclaims
+               12941  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  42  voluntary context switches
+               13063  involuntary context switches
+          2402385560  instructions retired
+           893285020  cycles elapsed
+            98169632  peak memory footprint
+AUDIT_EXIT=0

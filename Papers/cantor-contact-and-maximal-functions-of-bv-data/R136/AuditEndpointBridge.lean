@@ -1,0 +1,9 @@
+import R136.EndpointBridge
+#print axioms R17.actual_smooth_symmetric_variation
+#print axioms R17.actual_positive_aperture_BV_after_smooth
+#print axioms R136.actual_R136_positive_aperture_global_BV
+#print axioms R136.actual_R136_theorem_1_1
+#print axioms R136.actual_R136_theorem_1_2_jump
+#print axioms R136.actual_R136_theorem_1_2_threshold
+#check R136.actual_R136_theorem_1_2_jump
+#check R136.actual_R136_theorem_1_2_threshold

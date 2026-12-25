@@ -1,0 +1,25 @@
+# Statement correspondence and discharged dependency
+
+Paper: Yibo Peng, Haotian Tang, Zhihao Zheng, *Cantor Contact and Maximal Functions of BV Data*, Hexagon 2612.07292v2. Numbered main statements are Theorems 1.1 and 1.2.
+
+## Actual objects
+- d=n+1; BV input is real Lebesgue-integrable u with actual `PolarGradient univ u`. Its measure is unique (`polarGradient_mass_unique`), equal to genuine distributional total variation by the unit polar identity. Finite output derivative similarly uses locally integrable U and actual finite gradient. All vector components use every v and actual compact smooth tests.
+- g=|u|, `actualMaxReal α g` is actual all-radii, all-allowed-centers supremum of normalized Lebesgue ball integrals; `posMax` ENNReal, toReal is its actual a.e.-finite representative (proved), finite also at each genuine input step point.
+- `apertureAvg` is the fixed-radius supremum A_sg. `dyadicRadius k=2^{-k}`. The dyadic denominator is s/s^d times actual variation on B(x,4s), exactly s^{1−d} μ(B(x,4s)). `actualPreciseRep` equals actual strong trace at strong approximate points.
+- `actualApproxUpperRep` is sInf of extended real superlevel thresholds having vanishing normalized indicator density, the true approximate upper limit. Its equality with the high trace is proved at every genuine step input. No user-supplied trace.
+- `actualACMass` is μ's genuine Radon–Nikodym absolutely continuous part; `actualCantorMass` uses the largest singular submeasure annihilating each finite H^n set. Actual nonnegative jump representation and diffuse-continuity arguments identify these as the standard diffuse components. Signed absolute Cantor variation equality is proved.
+- `actualJumpSet` is the actual nontrivial L¹ two-value halfspace tangent set, not a proposed jump set. `actualJumpCore` its H^n-a.e. equal measurable strong-continuity complement (for actual nonnegative locally BV). `surfaceMeasure n` is normalized Hausdorff measure, verified equal Lebesgue on n-planes; Mathlib diameter-power measure normalization is not silently ignored.
+- At a.e. H^n true jump, the actual polar points toward the higher trace; exact jump variation density and measure are established. `maximalJumpWeight` is ofReal(max(g^vee−U,0)), with toReal representative on the null exceptional infinite traces.
+
+## Theorem 1.1
+`R136.actual_R136_theorem_1_1`: every n≥0, every α>0, there exists η>0 uniform in u. For every actual real BV input, actual |u| gradient exists, and the EReal limsup over k on its actual AC+Cantor variation is ≥η with the stated numerator and denominator; strict ENNReal maximal upper-limit comparison at original input Cantor variation a.e. This result has no external endpoint hypothesis. It establishes the true full d≥1 positive-aperture quantifiers, not just smooth inputs or fixed aperture.
+
+## Theorem 1.2
+`R136.actual_maximal_jump_formula`: for every n≥1, α>0, every nonnegative real integrable g with actual G, if the maximal output is locally integrable with actual finite K, then exact positive singular-part weight and every scalar component on every Borel (indeed arbitrary restricted) set agree with input polar and normalized Hausdorff jump weight. This proves the actual vector-measure equality of the paper whenever the separately cited endpoint BV theorem supplies existence. No assumed jump structure, coarea result, traces, or comparison lemma.
+`R136.actual_R136_theorem_1_2_jump_after_endpoint`: applies this to arbitrary signed BV u. Exact separate input `PositiveApertureGlobalBV n α` is the α-specialization of the cited Hexagon 2612.07139v2, Theorem 1.1: actual global finite maximal output variation ≤C times input variation, uniform for all input data. It is a proposition parameter; **not an axiom**, and not an equivalent rephrasing of R136's jump theorem.
+`R136.actual_R136_theorem_1_2_threshold_after_endpoint`: exact iff α≥1 for the paper's property: constant uniform over all real BV u, true locally integrable maximal output, actual globally integrable weak gradient F, actual IBP, and ∫‖F‖≤C μ(univ). Necessity independently proved without endpoint assumption by actual compact BV box; sufficiency uses the same separately cited endpoint theorem then real trace/Cantor/AC structure and RN weak gradient.
+`R136.actualW11_of_ac_polar`: actual finite AC gradient → actual L¹ weak gradient, exact total variation norm. Thus no semantic weakening of the Sobolev conclusion.
+
+## Discharged endpoint dependency
+
+The imported R17 chain proves actual smooth symmetric dyadic variation and the true arbitrary-BV limit receiver. `R136.actual_R136_positive_aperture_global_BV` then supplies the cited positive-aperture global variation theorem at the chosen aperture, with no theorem parameter. In `R136/EndpointBridge.lean`, `R136.actual_R136_theorem_1_2_jump` and `R136.actual_R136_theorem_1_2_threshold` are the actual unconditional final statements. The clean build and direct axiom audit include this chain. This package does not claim the other R17 paper statements (joint endpoint continuity, general convex-body/kernel theorem).
