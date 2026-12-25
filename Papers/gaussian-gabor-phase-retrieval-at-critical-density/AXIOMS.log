@@ -1,0 +1,67 @@
+'R366.paper_main_lattice_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.paper_main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.gaussian_gabor_phase_retrieval_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.frame_generic_unique_Gdelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.gaussianZakC_comparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.toroidal_abel_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.critical_actual_lattice_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.supercritical_actual_lattice_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.actualPlanarLatticeEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.complexLattice_subcritical_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.actualBargmann_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.actualBargmann_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.bargmann_sample_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.bargmann_sample_magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.bargmann_growth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.gaussianMoment_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.gaussianMoment_all_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.gaussianMonomial_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.gaussianMonomial_Bargmann_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.normalizedCoherent_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.normalizedCoherent_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.coherent_span_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.complexLatticeSamples_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.complexLattice_monomial_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.complexLattice_unique_dense_Gdelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.coherent_span_ambiguous_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.complexLattice_ambiguous_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.injective_atom_unique_Gdelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.crossAmbiguity_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.lattice_growth_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.entire_normal_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.weighted_lattice_sampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.weighted_sampling_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.polynomial_entire_lattice_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.entire_polynomial_of_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.lattice_polynomial_moduli_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.entire_global_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.actualZak_of_summable_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.actualZak_gaborAtom_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.actual_critical_torus_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.criticalRange_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.covariance_sl2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.nullGaussianSignal_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.actual_supercritical_square_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.frame_ambiguity_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R366.frame_unique_Gdelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+R366.paper_main_lattice_points {a b c d : ℝ} (hdet : a * d - b * c ≠ 0) :
+  let v := |a * d - b * c|;
+  let S := R366.planarGaborSamples (↑(2 ^ (1 / 4))) a b c d;
+  let U := R366.uniquenessSet S;
+  (v < 1 → Dense U ∧ IsGδ U ∧ Dense Uᶜ ∧ IsMeagre Uᶜ) ∧
+    (v = 1 →
+        IsClosed U ∧
+          IsNowhereDense U ∧
+            0 ∈ U ∧ (∃ f, f ≠ 0 ∧ f ∈ U) ∧ ∀ (f : ↥R366.SignalL2), f ∈ U ↔ ∃ k, R366.DominantAt (S f) k) ∧
+      (1 < v → U = ∅)
+R366.frame_generic_unique_Gdelta.{u_1, u_2} {H : Type u_1} {J : Type u_2} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [Countable J] (T : H →L[ℂ] ↥(R366.genericSampleLp J)) {B : ℝ} (hB : 0 < B)
+  (hLower : ∀ (f : H), ‖f‖ ≤ B * ‖T f‖) : IsGδ (R366.uniquenessSet fun f j => ↑(T f) j)
+R366.gaussianZakC_comparable {C γ : ℂ} (hC : C ≠ 0) (hγ : 0 < γ.re) :
+  ∃ a b,
+    0 < a ∧
+      0 < b ∧
+        ∀ z ∈ R366.zakSquare,
+          a * ‖z - R366.zakStar‖ ≤ ‖R366.gaussianZakC C γ z‖ ∧ ‖R366.gaussianZakC C γ z‖ ≤ b * ‖z - R366.zakStar‖
+R366.toroidal_abel_boundary (f : ↥R366.TorusL2) (hf : R366.ToroidalWeightedRange f) :
+  R366.SatisfiesBoundaryIdentity fun k => ↑(R366.torusFourier f) k

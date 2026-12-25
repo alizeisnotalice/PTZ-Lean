@@ -20,7 +20,7 @@ The directory names follow the paper titles. The original Lean module names are 
 | Universal Projection Directions of Upper Box Dimension Zero | [Source](Papers/universal-projection-directions-of-upper-box-dimension-zero/) |
 | Weak Endpoint Lower Bounds for Higher Riesz Vectors | [Source](Papers/weak-endpoint-lower-bounds-for-higher-riesz-vectors/) |
 | Centered Maximal Averages of a Box | [Source](Papers/centered-maximal-averages-of-a-box/) |
-| Gaussian Gabor Phase Retrieval at Critical Density | [Source](Papers/gaussian-gabor-phase-retrieval-at-critical-density/) |
+| Gaussian Gabor Phase Retrieval at Critical Density | [Verified source and audit](Papers/gaussian-gabor-phase-retrieval-at-critical-density/) |
 | Critical Growth in Orthonormal Strichartz Estimates on the Line | [Verified source and audit](Papers/critical-growth-in-orthonormal-strichartz-estimates-on-the-line/) |
 | Supremum Bounds for Weighted Complete Sequences | [Source](Papers/supremum-bounds-for-weighted-complete-sequences/) |
 | Sharp Rescaling Constants for Rank-One Operators | [Source](Papers/sharp-rescaling-constants-for-rank-one-operators/) |
