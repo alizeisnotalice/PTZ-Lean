@@ -1,0 +1,80 @@
+name = "ptz-lean"
+version = "0.1.0"
+defaultTargets = ["R163", "R245", "R136", "R144", "R363", "R367", "R324", "R210", "R366", "R248", "R193", "R274", "R256", "R369", "R368", "R263", "R339", "R356"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.20.0"
+
+[[lean_lib]]
+name = "R163"
+srcDir = "Papers/additive-energy-on-varieties-without-real-lines"
+
+[[lean_lib]]
+name = "R245"
+srcDir = "Papers/aperture-thresholds-for-gaussian-heat-square-functions"
+
+[[lean_lib]]
+name = "R136"
+srcDir = "Papers/cantor-contact-and-maximal-functions-of-bv-data"
+
+[[lean_lib]]
+name = "R144"
+srcDir = "Papers/capacity-in-drury-arveson-space"
+
+[[lean_lib]]
+name = "R363"
+srcDir = "Papers/centered-maximal-averages-of-a-box"
+
+[[lean_lib]]
+name = "R367"
+srcDir = "Papers/critical-growth-in-orthonormal-strichartz-estimates-on-the-line"
+
+[[lean_lib]]
+name = "R324"
+srcDir = "Papers/dimension-free-variation-and-jumps-for-rough-singular-integrals"
+
+[[lean_lib]]
+name = "R210"
+srcDir = "Papers/endpoint-bounds-for-regular-polygon-multipliers"
+
+[[lean_lib]]
+name = "R366"
+srcDir = "Papers/gaussian-gabor-phase-retrieval-at-critical-density"
+
+[[lean_lib]]
+name = "R248"
+srcDir = "Papers/riesz-transforms-in-ball-and-cube-bmo"
+
+[[lean_lib]]
+name = "R193"
+srcDir = "Papers/sharp-constants-in-the-carbery-wright-inequality"
+
+[[lean_lib]]
+name = "R274"
+srcDir = "Papers/sharp-exponential-concentration-on-the-boolean-cube"
+
+[[lean_lib]]
+name = "R256"
+srcDir = "Papers/sharp-growth-and-the-orlicz-endpoint-in-l-epingle-s-inequality"
+
+[[lean_lib]]
+name = "R369"
+srcDir = "Papers/sharp-rescaling-constants-for-rank-one-operators"
+
+[[lean_lib]]
+name = "R368"
+srcDir = "Papers/supremum-bounds-for-weighted-complete-sequences"
+
+[[lean_lib]]
+name = "R263"
+srcDir = "Papers/the-critical-aperture-for-poisson-maximal-functions"
+
+[[lean_lib]]
+name = "R339"
+srcDir = "Papers/universal-projection-directions-of-upper-box-dimension-zero"
+
+[[lean_lib]]
+name = "R356"
+srcDir = "Papers/weak-endpoint-lower-bounds-for-higher-riesz-vectors"
