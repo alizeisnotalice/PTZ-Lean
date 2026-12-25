@@ -13,7 +13,7 @@ The directory names follow the paper titles. The original Lean module names are 
 | Sharp Constants in the Carbery--Wright Inequality | [Source](Papers/sharp-constants-in-the-carbery-wright-inequality/) |
 | Endpoint Bounds for Regular Polygon Multipliers | [Source](Papers/endpoint-bounds-for-regular-polygon-multipliers/) |
 | Aperture Thresholds for Gaussian Heat Square Functions | [Verified source and audit](Papers/aperture-thresholds-for-gaussian-heat-square-functions/) |
-| Riesz Transforms in Ball and Cube BMO | [Source](Papers/riesz-transforms-in-ball-and-cube-bmo/) |
+| Riesz Transforms in Ball and Cube BMO | [Verified source and audit](Papers/riesz-transforms-in-ball-and-cube-bmo/) |
 | Sharp Growth and the Orlicz Endpoint in L\'epingle's Inequality | [Source](Papers/sharp-growth-and-the-orlicz-endpoint-in-l-epingle-s-inequality/) |
 | The Critical Aperture for Poisson Maximal Functions | [Verified source and audit](Papers/the-critical-aperture-for-poisson-maximal-functions/) |
 | Sharp Exponential Concentration on the Boolean Cube | [Source](Papers/sharp-exponential-concentration-on-the-boolean-cube/) |
