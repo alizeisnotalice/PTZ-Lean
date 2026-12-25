@@ -1,0 +1,194 @@
+✔ [6784/6809] Built R367.FourierCore
+✔ [6785/6809] Built R367.ActualQuantile
+⚠ [6786/6809] Built R367.Schatten
+warning: R367/Schatten.lean:44:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [6787/6809] Built R367.ActualGram
+warning: R367/ActualGram.lean:81:8: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6788/6809] Built R367.FourierInverse
+✔ [6789/6809] Built R367.ActualDyadic
+⚠ [6790/6809] Built R367.DualTesting
+warning: R367/DualTesting.lean:284:18: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: R367/DualTesting.lean:284:31: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: R367/DualTesting.lean:308:69: unused variable `heps`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6791/6809] Built R367.EnergyIntervals
+⚠ [6792/6809] Built R367.ActualCrossCut
+warning: R367/ActualCrossCut.lean:30:5: unused variable `hF0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: R367/ActualCrossCut.lean:30:26: unused variable `hG0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6793/6809] Built R367.ActualMasks
+warning: R367/ActualMasks.lean:20:0: automatically included section variable(s) unused in theorem 'R367.region_pairwise':
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualMasks.lean:24:0: automatically included section variable(s) unused in theorem 'R367.region_cover':
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualMasks.lean:29:0: automatically included section variable(s) unused in theorem 'R367.same_zero':
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualMasks.lean:31:0: automatically included section variable(s) unused in theorem 'R367.same_antitone':
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualMasks.lean:37:0: automatically included section variable(s) unused in theorem 'R367.same_eq_union':
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualMasks.lean:67:0: automatically included section variable(s) unused in theorem 'R367.split_union':
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualMasks.lean:97:0: automatically included section variable(s) unused in theorem 'R367.split_blocks_pairwise':
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6794/6809] Built R367.Main
+✔ [6795/6809] Built R367.ActualTimeCut
+⚠ [6796/6809] Built R367.ActualWeightedCut
+warning: R367/ActualWeightedCut.lean:17:28: unused variable `hT`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6797/6809] Built R367.ActualNever
+✔ [6798/6809] Built R367.ActualWeightedTest
+⚠ [6799/6809] Built R367.ActualKernelBlock
+warning: R367/ActualKernelBlock.lean:30:0: automatically included section variable(s) unused in theorem 'R367.timeCell_preserving':
+  [SFinite σ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SFinite σ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6800/6809] Built R367.ActualKernelHS
+✔ [6801/6809] Built R367.ActualPairingBound
+✔ [6802/6809] Built R367.ActualTail
+✔ [6803/6809] Built R367.ActualTensor
+⚠ [6804/6809] Built R367.ActualSchroedingerFeature
+warning: R367/ActualSchroedingerFeature.lean:139:4: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6805/6809] Built R367.ActualKernelPrefix
+warning: R367/ActualKernelPrefix.lean:61:0: automatically included section variable(s) unused in theorem 'R367.unit_lp_energy':
+  [SFinite σ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SFinite σ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualKernelPrefix.lean:101:0: automatically included section variable(s) unused in theorem 'R367.kernel_pair_split':
+  [SFinite σ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SFinite σ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualKernelPrefix.lean:141:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6806/6809] Built R367.ActualFull
+warning: R367/ActualFull.lean:48:39: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: R367/ActualFull.lean:48:62: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: R367/ActualFull.lean:80:32: unused variable `hN`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: R367/ActualFull.lean:724:13: Try this: ring_nf
+warning: R367/ActualFull.lean:719:4: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: R367/ActualFull.lean:932:49: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: R367/ActualFull.lean:1219:6: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: R367/ActualFull.lean:1366:6: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: R367/ActualFull.lean:1500:8: unused variable `N`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: R367/ActualFull.lean:1500:13: unused variable `β`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: R367/ActualFull.lean:1542:2: 'change frequencyTime δ t hδ (f - g) ξ = _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: R367/ActualFull.lean:1775:0: 'R367.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1776:0: 'R367.main_crossover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1777:0: 'R367.theorem_1_1_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1778:0: 'R367.all_subcritical_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1779:0: 'R367.Cβ_endpoint_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1780:0: 'R367.least_CβN_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1781:0: 'R367.physical_CβN_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1782:0: 'R367.physicalEvolution_ae_fixed_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1783:0: 'R367.actual_density_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1784:0: 'R367.actual_packet_mixed_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1785:0: 'R367.actual_regular_weighted_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1786:0: 'R367.mixedNorm_of_dual_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1787:0: 'R367.actualEvolution_ae_fixed_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1788:0: 'R367.actual_eval_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1789:0: 'R367.eval_adjoint_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1790:0: 'R367.packet_orthonormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualFull.lean:1791:0: 'R367.energy_coeff_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6807/6809] Built R367.ActualCompleteAux
+warning: R367/ActualCompleteAux.lean:25:0: automatically included section variable(s) unused in theorem 'R367.approximationSet_nonempty':
+  [CompleteSpace E]
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [CompleteSpace F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualCompleteAux.lean:31:0: automatically included section variable(s) unused in theorem 'R367.approximationSet_bddBelow':
+  [CompleteSpace E]
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [CompleteSpace F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualCompleteAux.lean:53:0: automatically included section variable(s) unused in theorem 'R367.rankAtMost_comp_project':
+  [CompleteSpace E]
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [CompleteSpace F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualCompleteAux.lean:109:0: automatically included section variable(s) unused in theorem 'R367.orthonormal_insert_span':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R367/ActualCompleteAux.lean:213:0: automatically included section variable(s) unused in theorem 'R367.finite_rank_compact':
+  [CompleteSpace E]
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [CompleteSpace F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: R367/ActualCompleteAux.lean:253:6: Try this: ring_nf
+warning: R367/ActualCompleteAux.lean:230:56: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: R367/ActualCompleteAux.lean:252:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: R367/ActualCompleteAux.lean:467:33: unused variable `t`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: R367/ActualCompleteAux.lean:636:24: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: R367/ActualCompleteAux.lean:636:36: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: R367/ActualCompleteAux.lean:636:24: 'ring_nf' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: R367/ActualCompleteAux.lean:636:36: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: R367/ActualCompleteAux.lean:716:60: unused variable `hf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: R367/ActualCompleteAux.lean:1181:0: 'R367.lemma_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1182:0: 'R367.corollary_2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1183:0: 'R367.manuscript_lemma_2_1_corollary_2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1184:0: 'R367.DispersiveKernel.operator_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1185:0: 'R367.DispersiveKernel.ON_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1186:0: 'R367.DispersiveKernel.early_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1187:0: 'R367.DispersiveKernel.late_abs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1188:0: 'R367.GeneralKernelWeight.w_ae_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1189:0: 'R367.GeneralKernelWeight.w_L2_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1190:0: 'R367.actual_cross_kernel_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1191:0: 'R367.rankAtMost_iff_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1192:0: 'R367.approximation_prefix_of_ON' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1193:0: 'R367.compact_of_approximation_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: R367/ActualCompleteAux.lean:1194:0: 'R367.actual_schatten_q_of_approximation_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6808/6809] Built R367
+Build completed successfully.

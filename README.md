@@ -21,7 +21,7 @@ The directory names follow the paper titles. The original Lean module names are 
 | Weak Endpoint Lower Bounds for Higher Riesz Vectors | [Source](Papers/weak-endpoint-lower-bounds-for-higher-riesz-vectors/) |
 | Centered Maximal Averages of a Box | [Source](Papers/centered-maximal-averages-of-a-box/) |
 | Gaussian Gabor Phase Retrieval at Critical Density | [Source](Papers/gaussian-gabor-phase-retrieval-at-critical-density/) |
-| Critical Growth in Orthonormal Strichartz Estimates on the Line | [Source](Papers/critical-growth-in-orthonormal-strichartz-estimates-on-the-line/) |
+| Critical Growth in Orthonormal Strichartz Estimates on the Line | [Verified source and audit](Papers/critical-growth-in-orthonormal-strichartz-estimates-on-the-line/) |
 | Supremum Bounds for Weighted Complete Sequences | [Source](Papers/supremum-bounds-for-weighted-complete-sequences/) |
 | Sharp Rescaling Constants for Rank-One Operators | [Source](Papers/sharp-rescaling-constants-for-rank-one-operators/) |
 | A sharp density threshold for fractal uncertainty on nonconsecutive porous scales | [Verified source and audit](Papers/a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales/) |
@@ -33,4 +33,4 @@ The directory names follow the paper titles. The original Lean module names are 
 
 ## Verified release — 2026-12-25
 
-The four entries marked Verified source and audit each have pinned Lean 4.20.0/mathlib dependencies, per-file SHA-256 manifests, and independent build and axiom-audit records. Follow the reproduction command in the paper directory. Verification covers the actual original mathematical claims described in each audit, not external peer review.
+The entries marked Verified source and audit each have pinned Lean 4.20.0/mathlib dependencies, per-file SHA-256 manifests, and independent build and axiom-audit records. Follow the reproduction command in the paper directory. Verification covers the actual original mathematical claims described in each audit, not external peer review.
