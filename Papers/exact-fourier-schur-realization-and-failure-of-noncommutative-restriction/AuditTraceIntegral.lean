@@ -1,0 +1,6 @@
+import R407.ActualIntegratedTrace
+#print axioms R407.actual_local_diagonal_integrable
+#print axioms R407.actual_local_diagonal_inner
+#print axioms R407.actual_local_diagonal_nonnegative
+#print axioms R407.actualPositiveDiagonal_local
+#print axioms R407.actual_integrated_diagonal_trace

@@ -1,0 +1,603 @@
+⚠ [6787/6860] Replayed R407.ActualNoncommutativeCore
+warning: ./R407/ActualNoncommutativeCore.lean:172:28: `Finsupp.not_mem_support_iff` has been deprecated: use `Finsupp.notMem_support_iff` instead
+warning: ./R407/ActualNoncommutativeCore.lean:254:8: `Finsupp.not_mem_support_iff` has been deprecated: use `Finsupp.notMem_support_iff` instead
+⚠ [6792/6860] Replayed R407.ActualSelector
+warning: ./R407/ActualSelector.lean:23:0: automatically included section variable(s) unused in theorem 'R407.countableBasis_seq':
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [BorelSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualSelector.lean:44:0: automatically included section variable(s) unused in theorem 'R407.mem_isolatingCell':
+  [Countable Γ]
+  [TopologicalSpace X]
+  [SecondCountableTopology X]
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable Γ] [TopologicalSpace X] [SecondCountableTopology X] [MeasurableSpace X] [BorelSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualSelector.lean:58:0: automatically included section variable(s) unused in theorem 'R407.measurable_isolatingCell':
+  [SecondCountableTopology X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualSelector.lean:73:0: automatically included section variable(s) unused in theorem 'R407.mem_chosenCell':
+  [Countable Γ]
+  [TopologicalSpace X]
+  [SecondCountableTopology X]
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable Γ] [TopologicalSpace X] [SecondCountableTopology X] [MeasurableSpace X] [BorelSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6796/6860] Replayed R407.ActualOrbitIso
+warning: ./R407/ActualOrbitIso.lean:19:0: automatically included section variable(s) unused in theorem 'R407.orbitMap_mem':
+  [Countable Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6801/6860] Replayed R407.ActualOverlapUpper
+warning: ./R407/ActualOverlapUpper.lean:18:0: automatically included section variable(s) unused in theorem 'R407.geomInter_measurable':
+  [DecidableEq Γ]
+  [Countable Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Γ] [Countable Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualOverlapUpper.lean:23:0: automatically included section variable(s) unused in theorem 'R407.orbitFiber_mass':
+  [DecidableEq Γ]
+  [Countable Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Γ] [Countable Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualOverlapUpper.lean:30:0: automatically included section variable(s) unused in theorem 'R407.orbitFiber_inter_iff':
+  [DecidableEq Γ]
+  [Countable Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Γ] [Countable Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6802/6860] Replayed R407.ActualFreeMinus
+warning: ./R407/ActualFreeMinus.lean:13:83: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R407/ActualFreeMinus.lean:13:69: 'unfold even4' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R407/ActualFreeMinus.lean:13:83: 'decide' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R407/ActualFreeMinus.lean:16:93: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R407/ActualFreeMinus.lean:16:93: 'decide' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6803/6860] Replayed R407.ActualOverlapPieces
+warning: ./R407/ActualOverlapPieces.lean:67:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [6804/6860] Replayed R407.ActualOverlapLower
+warning: ./R407/ActualOverlapLower.lean:101:76: unused variable `hU`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6805/6860] Replayed R407.ActualFiniteRatios
+warning: ./R407/ActualFiniteRatios.lean:66:43: unused variable `hF`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6806/6860] Replayed R407.ActualNeighborhood
+warning: ./R407/ActualNeighborhood.lean:99:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6809/6860] Replayed R407.ActualGroup
+warning: ./R407/ActualGroup.lean:92:0: automatically included section variable(s) unused in theorem 'R407.action_continuous_joint':
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Γ] [MeasurableSingletonClass Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualGroup.lean:124:0: automatically included section variable(s) unused in theorem 'R407.actualHaar_coords':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [MeasurableSingletonClass Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] [MeasurableSingletonClass Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualGroup.lean:129:0: automatically included section variable(s) unused in theorem 'R407.leftCoords_preserving':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualGroup.lean:141:0: automatically included section variable(s) unused in theorem 'R407.rightCoords_preserving':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6810/6860] Replayed R407.ActualRegular
+warning: ./R407/ActualRegular.lean:90:51: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R407/ActualRegular.lean:90:108: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6814/6860] Replayed R407.ActualPartialFourier
+warning: ./R407/ActualPartialFourier.lean:37:0: automatically included section variable(s) unused in theorem 'R407.familyFun_measurable':
+  [SigmaFinite μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SigmaFinite μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6815/6860] Replayed R407.ActualFieldEnergy
+warning: ./R407/ActualFieldEnergy.lean:36:0: automatically included section variable(s) unused in theorem 'R407.fourierFiberIso_surjective':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group Γ] [Countable Γ] [MeasurableSpace Γ] [MeasurableSingletonClass Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualFieldEnergy.lean:56:0: automatically included section variable(s) unused in theorem 'R407.assemble_fiberFamily':
+  [Group Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualFieldEnergy.lean:69:0: automatically included section variable(s) unused in theorem 'R407.partialFourier_energy':
+  [Group Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualFieldEnergy.lean:93:0: automatically included section variable(s) unused in theorem 'R407.realDualAct_measurable':
+  [Countable Γ]
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable Γ] [MeasurableSpace Γ] [MeasurableSingletonClass Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6816/6860] Replayed R407.ActualMeasuredField
+warning: ./R407/ActualMeasuredField.lean:20:0: automatically included section variable(s) unused in theorem 'R407.actualGroupPartialFourier_ae':
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualMeasuredField.lean:29:0: automatically included section variable(s) unused in theorem 'R407.actual_Haar_Plancherel_field':
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6818/6860] Replayed R407.ActualCoefficientRecovery
+warning: ./R407/ActualCoefficientRecovery.lean:29:0: automatically included section variable(s) unused in theorem 'R407.recoveredCoeff_exact':
+  [Countable Γ]
+  [MeasurableSingletonClass Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable Γ] [MeasurableSingletonClass Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6819/6860] Replayed R407.ActualBoundedMul
+warning: ./R407/ActualBoundedMul.lean:67:4: 'change ‖boundedMulOp b hb hC f x‖ₑ ^ 2 = _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6822/6860] Replayed R407.ActualRegularFourier
+warning: ./R407/ActualRegularFourier.lean:13:51: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R407/ActualRegularFourier.lean:13:106: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R407/ActualRegularFourier.lean:15:0: automatically included section variable(s) unused in theorem 'R407.actualHaarToProduct_ae':
+  [Countable Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualRegularFourier.lean:28:0: automatically included section variable(s) unused in theorem 'R407.physRegCoords_measurePreserving':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6823/6860] Replayed R407.ActualOrbitHilbert
+warning: ./R407/ActualOrbitHilbert.lean:49:51: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R407/ActualOrbitHilbert.lean:49:106: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R407/ActualOrbitHilbert.lean:52:0: automatically included section variable(s) unused in theorem 'R407.realDualAct_mul':
+  [Countable Γ]
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable
+  Γ] [MeasurableSpace
+  Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualOrbitHilbert.lean:66:0: automatically included section variable(s) unused in theorem 'R407.fullOrbitCoords_measurePreserving':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6824/6860] Replayed R407.ActualOrbitRegular
+warning: ./R407/ActualOrbitRegular.lean:13:51: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R407/ActualOrbitRegular.lean:13:106: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R407/ActualOrbitRegular.lean:31:0: automatically included section variable(s) unused in theorem 'R407.orbitShiftMap_preserving':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualOrbitRegular.lean:62:0: automatically included section variable(s) unused in theorem 'R407.orbitDualCoord_measurable':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualOrbitRegular.lean:73:9: unused variable `p`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6826/6860] Replayed R407.ActualDiagonalGeneration
+warning: ./R407/ActualDiagonalGeneration.lean:18:0: automatically included section variable(s) unused in theorem 'R407.freqDiagonal_ae':
+  [Countable Γ]
+  [MeasurableSingletonClass Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable Γ] [MeasurableSingletonClass Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualDiagonalGeneration.lean:26:0: automatically included section variable(s) unused in theorem 'R407.freqPairing_integrable':
+  [Countable Γ]
+  [MeasurableSingletonClass Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable Γ] [MeasurableSingletonClass Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualDiagonalGeneration.lean:105:63: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [6827/6860] Replayed R407.ActualOrbitDiagonals
+warning: ./R407/ActualOrbitDiagonals.lean:43:0: automatically included section variable(s) unused in theorem 'R407.orbitDiagonal_ae':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [Countable Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualOrbitDiagonals.lean:50:0: automatically included section variable(s) unused in theorem 'R407.orbitBase_measurable':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualOrbitDiagonals.lean:75:82: unused variable `p`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6828/6860] Replayed R407.ActualMatrixUnits
+warning: ./R407/ActualMatrixUnits.lean:15:0: automatically included section variable(s) unused in theorem 'R407.weightedCorner_measurable':
+  [Group Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualMatrixUnits.lean:22:0: automatically included section variable(s) unused in theorem 'R407.weightedCorner_bound':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [Countable
+  Γ] [MeasurableSpace
+  Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6829/6860] Replayed R407.ActualBicommutant
+warning: ./R407/ActualBicommutant.lean:43:51: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R407/ActualBicommutant.lean:43:106: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6830/6860] Replayed R407.ActualCornerWitness
+warning: ./R407/ActualCornerWitness.lean:15:0: automatically included section variable(s) unused in theorem 'R407.cornerField_measurable':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [Countable
+  Γ] [MeasurableSpace
+  Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualCornerWitness.lean:21:0: automatically included section variable(s) unused in theorem 'R407.cornerField_countable_energy':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [Countable
+  Γ] [MeasurableSpace
+  Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6831/6860] Replayed R407.ActualLocalizedTrace
+warning: ./R407/ActualLocalizedTrace.lean:15:0: automatically included section variable(s) unused in theorem 'R407.localizedBasisSet_measurable':
+  [Countable Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualLocalizedTrace.lean:20:0: automatically included section variable(s) unused in theorem 'R407.localizedBasisSet_measure':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6832/6860] Replayed R407.ActualTraceSquare
+warning: ./R407/ActualTraceSquare.lean:17:50: unused variable `p`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R407/ActualTraceSquare.lean:81:0: automatically included section variable(s) unused in theorem 'R407.localBasis_field_energy':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6833/6860] Replayed R407.ActualWeakConvolution
+warning: ./R407/ActualWeakConvolution.lean:127:51: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R407/ActualWeakConvolution.lean:127:106: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6834/6860] Replayed R407.ActualTraceCommutants
+warning: ./R407/ActualTraceCommutants.lean:17:62: unused variable `p`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R407/ActualTraceCommutants.lean:19:0: automatically included section variable(s) unused in theorem 'R407.orbitFixedMultiplier_ae':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [Countable Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6835/6860] Replayed R407.ActualTraceSlices
+warning: ./R407/ActualTraceSlices.lean:40:0: automatically included section variable(s) unused in theorem 'R407.localBasis_restrict_measure':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6836/6860] Replayed R407.ActualTraceTracial
+warning: ./R407/ActualTraceTracial.lean:17:0: automatically included section variable(s) unused in theorem 'R407.orbitSlice_measurable':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [Countable Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6838/6860] Replayed R407.ActualTraceExhaustion
+warning: ./R407/ActualTraceExhaustion.lean:16:0: automatically included section variable(s) unused in theorem 'R407.finitePsymbol_measurable':
+  [Group Γ]
+  [Countable Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group Γ] [Countable Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualTraceExhaustion.lean:32:2: 'change finiteOrbitProjection D E hE F f p = _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R407/ActualTraceExhaustion.lean:134:0: automatically included section variable(s) unused in theorem 'R407.eventually_mem_orbitExhaustionLabels':
+  [Group Γ]
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [MeasurableSpace
+  Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6839/6860] Replayed R407.ActualTraceFaithful
+warning: ./R407/ActualTraceFaithful.lean:16:0: automatically included section variable(s) unused in theorem 'R407.orbitRMap_preserving':
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6842/6860] Replayed R407.ActualOperatorJensen
+warning: ./R407/ActualOperatorJensen.lean:31:14: 'change |(_ : ℝ)| = _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6846/6860] Replayed R407.ActualSimpleSchur
+warning: ./R407/ActualSimpleSchur.lean:36:0: automatically included section variable(s) unused in theorem 'R407.simpleMatrix_on':
+  [MeasurableSpace X]
+  [Fintype I]
+  [DecidableEq I]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [Fintype I] [DecidableEq I] [DecidableEq K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualSimpleSchur.lean:45:0: automatically included section variable(s) unused in theorem 'R407.simpleMatrix_off':
+  [MeasurableSpace X]
+  [Fintype I]
+  [DecidableEq I]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [Fintype I] [DecidableEq I] [DecidableEq K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6847/6860] Replayed R407.ActualSchattenTriangle
+warning: ./R407/ActualSchattenTriangle.lean:144:0: automatically included section variable(s) unused in theorem 'R407.hermitianDilation_self':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualSchattenTriangle.lean:150:0: automatically included section variable(s) unused in theorem 'R407.hermitianDilation_add':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6848/6860] Replayed R407.ActualSchattenNorm
+info: ./R407/ActualSchattenNorm.lean:93:19: Try this: ring_nf
+warning: ./R407/ActualSchattenNorm.lean:93:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6849/6860] Replayed R407.ActualHermitianCompression
+warning: ./R407/ActualHermitianCompression.lean:17:0: automatically included section variable(s) unused in theorem 'R407.matrixCompression_hermitian':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualHermitianCompression.lean:31:0: automatically included section variable(s) unused in theorem 'R407.matrixCompression_mix':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6851/6860] Replayed R407.ActualOperatorDilation
+warning: ./R407/ActualOperatorDilation.lean:18:8: automatically included section variable(s) unused in theorem 'R407.hilbertPairBlock_fst':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualOperatorDilation.lean:20:8: automatically included section variable(s) unused in theorem 'R407.hilbertPairBlock_snd':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualOperatorDilation.lean:23:0: automatically included section variable(s) unused in theorem 'R407.hilbertPair_ext':
+  [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualOperatorDilation.lean:118:13: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6852/6860] Replayed R407.ActualGeneralCompression
+warning: ./R407/ActualGeneralCompression.lean:17:0: automatically included section variable(s) unused in theorem 'R407.pairedVectors_orthonormal':
+  [CompleteSpace H]
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualGeneralCompression.lean:23:0: automatically included section variable(s) unused in theorem 'R407.matrixCompression_star':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6857/6860] Replayed R407.ActualL2Intertwine
+warning: ./R407/ActualL2Intertwine.lean:17:0: automatically included section variable(s) unused in theorem 'R407.productLabelMul_ae':
+  [Group Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualL2Intertwine.lean:31:2: 'change fiberLp volume (productLabelMul m hm f) g x = (m g • fiberLp volume f g) x' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R407/ActualL2Intertwine.lean:53:0: automatically included section variable(s) unused in theorem 'R407.haarLabelMul_coords':
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualL2Intertwine.lean:59:0: automatically included section variable(s) unused in theorem 'R407.haarLabelMul_ae':
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6858/6860] Replayed R407.ActualBlockCoefficient
+warning: ./R407/ActualBlockCoefficient.lean:22:0: automatically included section variable(s) unused in theorem 'R407.finiteBlockField_measurable':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [Countable
+  Γ] [MeasurableSpace
+  Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualBlockCoefficient.lean:33:0: automatically included section variable(s) unused in theorem 'R407.finiteBlockField_inside':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [Countable
+  Γ] [MeasurableSpace
+  Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualBlockCoefficient.lean:44:0: automatically included section variable(s) unused in theorem 'R407.finiteBlockField_outside':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [Countable
+  Γ] [MeasurableSpace
+  Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualBlockCoefficient.lean:58:0: automatically included section variable(s) unused in theorem 'R407.finiteBlockField_norm':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSpace Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [Countable
+  Γ] [MeasurableSpace
+  Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualBlockCoefficient.lean:89:0: automatically included section variable(s) unused in theorem 'R407.orbitOp_sum_ae':
+  [Group Γ]
+  [Countable Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group
+  Γ] [Countable Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R407/ActualBlockCoefficient.lean:194:0: automatically included section variable(s) unused in theorem 'R407.finiteBlock_recovered_support':
+  [Countable Γ]
+  [MeasurableSingletonClass Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable
+  Γ] [MeasurableSingletonClass Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6859/6860] Replayed R407.ActualLocalFieldExtraction
+warning: ./R407/ActualLocalFieldExtraction.lean:23:0: automatically included section variable(s) unused in theorem 'R407.orbitSlice_ae_eq':
+  [Group Γ]
+  [TopologicalSpace Γ]
+  [DiscreteTopology Γ]
+  [BorelSpace Γ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group Γ] [TopologicalSpace Γ] [DiscreteTopology Γ] [BorelSpace Γ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6860/6860] Built R407.ActualIntegratedTrace
+Build completed successfully.
