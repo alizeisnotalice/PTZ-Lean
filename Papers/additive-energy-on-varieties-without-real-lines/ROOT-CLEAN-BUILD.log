@@ -1,0 +1,173 @@
+✔ [6783/6889] Built R163.ActualRootLabels
+✔ [6785/6889] Built R163.ActualCommonPerturbation
+✔ [6786/6889] Built R163.Energy
+✔ [6787/6889] Built R163.Geometry
+✔ [6788/6889] Built R163.ActualPolyInduction
+✔ [6789/6889] Built R163.Induction
+⚠ [6790/6889] Built R163.ActualAlgebraic
+warning: R163/ActualAlgebraic.lean:46:107: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6791/6889] Built R163.ActualRealLineParam
+✔ [6792/6889] Built R163.ActualCells
+✔ [6793/6889] Built R163.ActualEquations
+⚠ [6794/6889] Built R163.ActualDegree
+warning: R163/ActualDegree.lean:25:5: unused variable `hV`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6795/6889] Built R163.ActualPartition
+✔ [6796/6889] Built R163.ActualLinearNormalization
+⚠ [6797/6889] Built R163.ActualMain
+warning: R163/ActualMain.lean:266:53: unused variable `hB0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6798/6889] Built R163.ActualPairPartition
+✔ [6799/6889] Built R163.ActualDimension
+✔ [6800/6889] Built R163.ActualLinearNoether
+⚠ [6801/6889] Built R163.ActualProjection
+warning: R163/ActualProjection.lean:49:51: unused variable `p`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6802/6889] Built R163.ActualHypersurface
+⚠ [6803/6889] Built R163.ActualGenericFiber
+warning: R163/ActualGenericFiber.lean:122:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6804/6889] Built R163.ActualGenericFiberOpen
+✔ [6805/6889] Built R163.ActualRealLinePoly
+✔ [6806/6889] Built R163.ActualLowDegree
+✔ [6807/6889] Built R163.ActualRealLineFamily
+✔ [6808/6889] Built R163.ActualPlaneBezout
+✔ [6809/6889] Built R163.ActualPlaneBezoutBound
+⚠ [6810/6889] Built R163.ActualCurveBezout
+warning: R163/ActualCurveBezout.lean:67:19: `Set.Finite.exists_not_mem` has been deprecated: use `Set.Finite.exists_notMem` instead
+✔ [6811/6889] Built R163.ActualWallDimension
+✔ [6812/6889] Built R163.ActualRealDimension
+✔ [6813/6889] Built R163.ActualHamSandwich
+✔ [6814/6889] Built R163.ActualPartitionSigns
+✔ [6815/6889] Built R163.ActualTuckerChains
+✔ [6816/6889] Built R163.ActualGKFromOddZero
+✔ [6817/6889] Built R163.ActualTuckerSubdivision
+✔ [6818/6889] Built R163.ActualBBReceiver
+⚠ [6819/6889] Built R163.ActualTuckerHemisphere
+warning: R163/ActualTuckerHemisphere.lean:69:4: 'change eval f C + eval f (mirror g C) = 0' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: R163/ActualTuckerHemisphere.lean:102:6: 'change subdivide b ((v :: s).map g) = mirror g (subdivide b (v :: s))' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6820/6889] Built R163.ActualTuckerLabels
+warning: R163/ActualTuckerLabels.lean:48:8: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: R163/ActualTuckerLabels.lean:48:8: 'rw [← add_assoc, parity_twice, zero_add]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6821/6889] Built R163.ActualTuckerParity
+⚠ [6822/6889] Built R163.ActualTuckerBarycenter
+warning: R163/ActualTuckerBarycenter.lean:24:0: automatically included section variable(s) unused in theorem 'R163.Actual.Tucker.bary_weights':
+  [NormedAddCommGroup E]
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup E] [NormedSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: R163/ActualTuckerBarycenter.lean:84:19: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: R163/ActualTuckerBarycenter.lean:86:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: R163/ActualTuckerBarycenter.lean:84:19: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: R163/ActualTuckerBarycenter.lean:105:24: `List.length_pos` has been deprecated: use `List.length_pos_iff` instead
+✔ [6823/6889] Built R163.ActualTuckerSphere
+✔ [6824/6889] Built R163.ActualBorsukUlam
+✔ [6825/6889] Built R163.ActualBorsukTransfer
+✔ [6826/6889] Built R163.ActualSylvester
+✔ [6827/6889] Built R163.ActualSylvesterDegree
+✔ [6828/6889] Built R163.ActualProjectionElimination
+⚠ [6829/6889] Built R163.ActualFiniteSystemBound
+warning: R163/ActualFiniteSystemBound.lean:108:15: unused variable `hPi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: R163/ActualFiniteSystemBound.lean:194:34: unused variable `hT`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6830/6889] Built R163.ActualGoingDown
+✔ [6831/6889] Built R163.ActualPureWall
+⚠ [6832/6889] Built R163.ActualConeAvoidance
+warning: R163/ActualConeAvoidance.lean:99:40: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: R163/ActualConeAvoidance.lean:99:40: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6833/6889] Built R163.ActualWallPurityGeometry
+warning: R163/ActualWallPurityGeometry.lean:26:5: unused variable `hP`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6834/6889] Built R163.ActualMonicProjectionGeometry
+✔ [6835/6889] Built R163.ActualComponentEquationBound
+✔ [6836/6889] Built R163.ActualCriticalPoints
+⚠ [6837/6889] Built R163.ActualPowerZeroBound
+warning: R163/ActualPowerZeroBound.lean:31:45: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6838/6889] Built R163.ActualComplementComponents
+✔ [6839/6889] Built R163.ActualControlledProjection
+✔ [6840/6889] Built R163.ActualGoodRootCrossings
+✔ [6841/6889] Built R163.ActualCrossingResultant
+✔ [6842/6889] Built R163.ActualWallBudgetCoarse
+✔ [6843/6889] Built R163.ActualBadLevelGate
+⚠ [6844/6889] Built R163.ActualFinalPartition
+warning: R163/ActualFinalPartition.lean:30:5: unused variable `hV`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: R163/ActualFinalPartition.lean:50:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6845/6889] Built R163.ActualHypersurfaceCrossing
+✔ [6846/6889] Built R163.ActualFullMain
+✔ [6847/6889] Built R163.ActualHypersurfaceSharpDegree
+✔ [6848/6889] Built R163.ActualProjectiveDegree
+⚠ [6849/6889] Built R163.ActualNormalizationDensity
+warning: R163/ActualNormalizationDensity.lean:60:57: unused variable `hei`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6850/6889] Built R163.ActualConstructibleGate
+✔ [6851/6889] Built R163.ActualProjectiveBridge
+✔ [6852/6889] Built R163.ActualProjectiveSectionConstructible
+✔ [6853/6889] Built R163.ActualProjectiveMain
+✔ [6854/6889] Built R163.ActualQuadraticApplications
+✔ [6855/6889] Built R163.ActualExactProjectiveProjection
+✔ [6856/6889] Built R163.ActualProjectiveCenter
+✔ [6857/6889] Built R163.ActualQuadraticProjectiveDegree
+✔ [6858/6889] Built R163.ActualArbitraryCutPurity
+✔ [6859/6889] Built R163.ActualQuadraticIrreducibility
+✔ [6860/6889] Built R163.ActualAlgebraicProduct
+⚠ [6861/6889] Built R163.ActualProjectiveTranslation
+warning: R163/ActualProjectiveTranslation.lean:21:6: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: R163/ActualProjectiveTranslation.lean:21:6: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6862/6889] Built R163.ActualTuplePower
+⚠ [6863/6889] Built R163.ActualProjectiveCurveBezout
+warning: R163/ActualProjectiveCurveBezout.lean:26:19: `Set.Finite.exists_not_mem` has been deprecated: use `Set.Finite.exists_notMem` instead
+warning: R163/ActualProjectiveCurveBezout.lean:11:55: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6864/6889] Built R163.ActualSpecialSectionBudget
+✔ [6865/6889] Built R163.ActualQuadraticExactDegree
+✔ [6866/6889] Built R163.ActualGenericSectionCount
+⚠ [6867/6889] Built R163.ActualProjectiveFiniteSets
+warning: R163/ActualProjectiveFiniteSets.lean:100:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6868/6889] Built R163.ActualLinearCutIteration
+✔ [6869/6889] Built R163.ActualPlaneBezoutGeneral
+✔ [6870/6889] Built R163.ActualRegularProjection
+✔ [6871/6889] Built R163.ActualAffinePlaneSections
+✔ [6872/6889] Built R163.ActualSectionCompactness
+✔ [6873/6889] Built R163.ActualSylvesterUnequalWeights
+✔ [6874/6889] Built R163.ActualRegularSectionDegree
+✔ [6875/6889] Built R163.ActualProjectedIntersectionB2
+✔ [6876/6889] Built R163.ActualProductDegree
+⚠ [6877/6889] Built R163.ActualAffineBezoutFull
+warning: R163/ActualAffineBezoutFull.lean:115:73: unused variable `hZ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6878/6889] Built R163.ActualHypersurfaceDegreeFull
+warning: R163/ActualHypersurfaceDegreeFull.lean:143:10: 'change x ∈ S (Fin.natAdd m i)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6879/6889] Built R163.ActualPolynomialGenericFibers
+warning: R163/ActualPolynomialGenericFibers.lean:76:4: 'change x ∈ Set.univ.pi S' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6880/6889] Built R163.ActualMixedDegreeGate
+✔ [6881/6889] Built R163.ActualPolynomialLagrange
+✔ [6882/6889] Built R163.ActualCriticalIncidence
+⚠ [6883/6889] Built R163.ActualCoerciveLinearPerturb
+warning: R163/ActualCoerciveLinearPerturb.lean:55:11: unused variable `hδ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6884/6889] Built R163.ActualPolynomialLevelReceiver
+✔ [6885/6889] Built R163.ActualHypersurfaceMixedCrossing
+✔ [6886/6889] Built R163.ActualProjectiveCrossingFull
+✔ [6887/6889] Built R163.ActualV10Full
+✔ [6888/6889] Built R163
+Build completed successfully.

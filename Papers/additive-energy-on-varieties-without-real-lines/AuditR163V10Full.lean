@@ -1,0 +1,59 @@
+import R163.ActualV10Full
+#check R163.Actual.R163_V10_theorem_1_1_eps
+#print axioms R163.Actual.R163_V10_theorem_1_1_eps
+#check R163.Actual.R163_V10_theorem_1_1_log
+#print axioms R163.Actual.R163_V10_theorem_1_1_log
+#check R163.Actual.paper_R163_translation_intersection
+#print axioms R163.Actual.paper_R163_translation_intersection
+#check R163.addEnergy_union_rpow_le
+#print axioms R163.addEnergy_union_rpow_le
+#check R163.Actual.paper_R163_crossing_proposition
+#print axioms R163.Actual.paper_R163_crossing_proposition
+#check R163.Actual.actual_projective_crossing_full
+#print axioms R163.Actual.actual_projective_crossing_full
+#check R163.Actual.actual_affine_Bezout_full
+#print axioms R163.Actual.actual_affine_Bezout_full
+#check R163.Actual.actual_projective_partition_wall_degree_full
+#print axioms R163.Actual.actual_projective_partition_wall_degree_full
+#check R163.Actual.actual_projective_exact_projection
+#print axioms R163.Actual.actual_projective_exact_projection
+#check R163.Actual.actual_projected_translation_annihilator
+#print axioms R163.Actual.actual_projected_translation_annihilator
+#check R163.Actual.actual_projective_lowDegree_equations
+#print axioms R163.Actual.actual_projective_lowDegree_equations
+#print axioms R163.Actual.actual_projective_degree_translation
+#print axioms R163.Actual.normalized_projective_exists
+#print axioms R163.Actual.normalized_projective_unique
+#check R163.Actual.complexUnitSphere_projective_degree_exact_two
+#print axioms R163.Actual.complexUnitSphere_projective_degree_exact_two
+#check R163.Actual.complexEllipticParaboloid_projective_degree_exact_two
+#print axioms R163.Actual.complexEllipticParaboloid_projective_degree_exact_two
+#print axioms R163.Actual.complexUnitSphere_projective_budget
+#print axioms R163.Actual.complexEllipticParaboloid_projective_budget
+#print axioms R163.Actual.actual_unitSphere_energy_eps
+#print axioms R163.Actual.actual_ellipticParaboloid_energy_eps
+#print axioms R163.Actual.actual_sphere_projective_log
+#print axioms R163.Actual.actual_paraboloid_projective_log
+#print axioms R163.Actual.actual_normalization_dense
+#print axioms R163.Actual.actual_regular_section_calculates_degree_upper
+#print axioms R163.Actual.actual_special_affine_section_le
+#print axioms R163.Actual.actual_product_degree_le
+#print axioms R163.Actual.actual_projective_variety_linear_cuts
+#print axioms R163.Actual.actual_polynomial_cut_degree_full
+#print axioms R163.Actual.actual_prime_hypersurface_projective_budget
+#print axioms R163.Actual.actual_generic_polynomial_fibers
+#print axioms R163.Actual.polynomial_map_relation
+#print axioms R163.Actual.actual_projective_variety_poly_cuts
+#print axioms R163.Actual.actual_finite_nonzero_gate_degree_le
+#print axioms R163.Actual.actual_poly_lagrange
+#print axioms R163.Actual.component_positive_local_max_on_closed
+#print axioms R163.Actual.actual_stationary_parameter_gate
+#print axioms R163.Actual.actual_stationary_count
+#print axioms R163.Actual.actual_coercive_linear_sandwich
+#print axioms R163.Actual.actual_polynomial_level_receiver
+#check R163.Actual.actual_hypersurface_crossing_mixed
+#print axioms R163.Actual.actual_hypersurface_crossing_mixed
+#print axioms R163.Actual.actual_all_cross_labels_bound
+#print axioms R163.Actual.actual_labelled_partition_cross_energy
+#print axioms R163.addEnergy_partition_cross_bound
+#print axioms R163.Actual.actual_full_geometric_partition

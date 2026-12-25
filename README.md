@@ -8,7 +8,7 @@ The directory names follow the paper titles. The original Lean module names are 
 |---|---|
 | Cantor Contact and Maximal Functions of BV Data | [Source](Papers/cantor-contact-and-maximal-functions-of-bv-data/) |
 | Capacity in Drury--Arveson Space | [Source](Papers/capacity-in-drury-arveson-space/) |
-| Additive Energy on Varieties Without Real Lines | [Source](Papers/additive-energy-on-varieties-without-real-lines/) |
+| Additive Energy on Varieties Without Real Lines | [Verified source and audit](Papers/additive-energy-on-varieties-without-real-lines/) |
 | Sharp Constants in the Carbery--Wright Inequality | [Source](Papers/sharp-constants-in-the-carbery-wright-inequality/) |
 | Endpoint Bounds for Regular Polygon Multipliers | [Source](Papers/endpoint-bounds-for-regular-polygon-multipliers/) |
 | Aperture Thresholds for Gaussian Heat Square Functions | [Source](Papers/aperture-thresholds-for-gaussian-heat-square-functions/) |

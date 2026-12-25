@@ -111,10 +111,12 @@ structure PartitioningInput (G : Type*) [AddCommGroup G] [DecidableEq G] where
   /-- Base case `k = 0`: finite variety of degree `≤ B` has at most `B` points. -/
   dim_zero_card_le : ∀ {B : ℕ} {V : Set G}, IsVariety 0 B V →
     ∀ (A : Finset G), (A : Set G) ⊆ V → A.card ≤ B
-  /-- Base case `k = 1`: curve of degree `≤ B` satisfies `E(A) ≤ (1 + B²) |A|²`. -/
+  /-- Base case k=1: a reducible union of at most B irreducible curves/points.
+  Each irreducible curve has bound (1+B²)N²; the finite union
+  argument adds at most B⁴. This is sufficient for the polynomial degree loss. -/
   dim_one_energy_le : ∀ {B : ℕ} {V : Set G}, IsVariety 1 B V →
     ∀ (A : Finset G), (A : Set G) ⊆ V →
-      (addEnergy A : ℝ) ≤ (1 + (B : ℝ) ^ 2) * (A.card : ℝ) ^ 2
+      (addEnergy A : ℝ) ≤ 2 * (B : ℝ) ^ 6 * (A.card : ℝ) ^ 2
   /-- Decomposition of a variety of dimension `≤ k` and degree `≤ B` into at most `B`
   components, each either of dimension `≤ k - 1` or irreducible of dimension `k`. -/
   decompose_irred : ∀ {k B : ℕ} {V : Set G}, 2 ≤ k → 1 ≤ B → IsVariety k B V →
@@ -212,16 +214,11 @@ theorem thm_1_1_eps (P : PartitioningInput G) :
   | succ k ih =>
     cases k with
     | zero =>
-      -- k = 1: curve bound E(A) ≤ (1 + B²) N² ≤ 2 B² N^(2 + ε)
+      -- k = 1: allow B⁴ from reducible unions in addition to the curve bound.
       intro ε hε
-      refine ⟨2, 2, by norm_num, by norm_num, ?_⟩
+      refine ⟨2, 6, by norm_num, by norm_num, ?_⟩
       intro B hB V hV A hAV
       have hE := P.dim_one_energy_le hV A hAV
-      have hB1 : (1 : ℝ) ≤ B := by exact_mod_cast hB
-      have hcoeff : 1 + (B : ℝ) ^ 2 ≤ 2 * (B : ℝ) ^ (2 : ℝ) := by
-        rw [show (2 : ℝ) = ((2 : ℕ) : ℝ) by norm_num, Real.rpow_natCast]
-        push_cast
-        nlinarith
       have hNpow : (A.card : ℝ) ^ 2 ≤ (A.card : ℝ) ^ (exponent 1 + ε) := by
         rw [exponent_one]
         by_cases h0 : A.card = 0
@@ -230,9 +227,10 @@ theorem thm_1_1_eps (P : PartitioningInput G) :
           calc (A.card : ℝ) ^ 2 = (A.card : ℝ) ^ (2 : ℝ) := (Real.rpow_natCast _ 2).symm
             _ ≤ (A.card : ℝ) ^ ((2 : ℝ) + ε) := Real.rpow_le_rpow_of_exponent_le h1 (by linarith)
       calc (addEnergy A : ℝ)
-          ≤ (1 + (B : ℝ) ^ 2) * (A.card : ℝ) ^ 2 := hE
-        _ ≤ (2 * (B : ℝ) ^ (2 : ℝ)) * (A.card : ℝ) ^ (exponent 1 + ε) :=
-            mul_le_mul hcoeff hNpow (sq_nonneg _) (by positivity)
+          ≤ 2 * (B : ℝ) ^ 6 * (A.card : ℝ) ^ 2 := hE
+        _ ≤ (2 * (B : ℝ) ^ (6 : ℝ)) * (A.card : ℝ) ^ (exponent 1 + ε) := by
+          rw [show (6:ℝ)=((6:ℕ):ℝ) by norm_num,Real.rpow_natCast]
+          exact mul_le_mul_of_nonneg_left hNpow (by positivity)
     | succ k' =>
       -- k = k' + 2 ≥ 2
       set k := k' + 2 with hk_def

@@ -1,0 +1,163 @@
+R163.Actual.R163_V10_theorem_1_1_eps (n k : ℕ) (ε : ℝ) (hε : 0 < ε) :
+  ∃ C L,
+    0 < C ∧
+      0 ≤ L ∧
+        ∀ (B : ℕ),
+          1 ≤ B →
+            ∀ (V : Set (R163.Actual.ComplexCoords n)),
+              R163.Actual.ProjectiveVarietyBudget k B V →
+                ¬R163.ContainsRealLine (R163.Actual.realPart V) →
+                  ∀ (A : Finset (R163.Actual.RealCoords n)),
+                    ↑A ⊆ R163.Actual.realPart V →
+                      ↑(R163.addEnergy A) ≤ C * ↑B ^ L * ↑A.card ^ (R163.PolyWall.exponent k + ε)
+'R163.Actual.R163_V10_theorem_1_1_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.R163_V10_theorem_1_1_log (n k B : ℕ) (hk : 3 ≤ k) (hB : 1 ≤ B) :
+  ∃ C L,
+    0 < C ∧
+      0 ≤ L ∧
+        ∀ (V : Set (R163.Actual.ComplexCoords n)),
+          R163.Actual.ProjectiveVarietyBudget k B V →
+            ¬R163.ContainsRealLine (R163.Actual.realPart V) →
+              ∀ (A : Finset (R163.Actual.RealCoords n)),
+                ↑A ⊆ R163.Actual.realPart V →
+                  ↑(R163.addEnergy A) ≤ C * ↑A.card ^ R163.PolyWall.exponent k * Real.log (2 + ↑A.card) ^ L
+'R163.Actual.R163_V10_theorem_1_1_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.paper_R163_translation_intersection {n k B : ℕ} {V : Set (R163.Actual.ComplexCoords n)}
+  (hV : R163.Actual.ProjectiveIrredBudget (k + 1) B V) (hp : (R163.Actual.realPart V).Nonempty)
+  (hl : ¬R163.ContainsRealLine (R163.Actual.realPart V)) {t : R163.Actual.RealCoords n} (ht : t ≠ 0) :
+  R163.Actual.complexDimension (V ∩ R163.Actual.translated V (R163.Actual.realEmbed t)) + 1 ≤ ↑(k + 1) ∧
+    R163.Actual.ProjectiveVarietyBudget k (B ^ 2) (V ∩ R163.Actual.translated V (R163.Actual.realEmbed t))
+'R163.Actual.paper_R163_translation_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.addEnergy_union_rpow_le.{u_1} {G : Type u_1} [AddCommGroup G] [DecidableEq G] (X Y : Finset G) :
+  ↑(R163.addEnergy (X ∪ Y)) ^ (1 / 4) ≤ ↑(R163.addEnergy X) ^ (1 / 4) + ↑(R163.addEnergy Y) ^ (1 / 4)
+'R163.addEnergy_union_rpow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.paper_R163_crossing_proposition {n k B : ℕ} {V : Set (R163.Actual.ComplexCoords n)}
+  (hV : R163.Actual.ProjectiveIrredBudget k B V) (hp : (R163.Actual.realPart V).Nonempty)
+  (hl : ¬R163.ContainsRealLine (R163.Actual.realPart V)) (hk : 2 ≤ k) :
+  ∃ M,
+    ⇑(R163.Actual.complexMatrixProjection M) '' V = Set.univ ∧
+      (∀ (y : R163.Actual.ComplexCoords k),
+          (V ∩ ⇑(R163.Actual.complexMatrixProjection M) ⁻¹' {y}).Finite ∧
+            (V ∩ ⇑(R163.Actual.complexMatrixProjection M) ⁻¹' {y}).ncard ≤ B) ∧
+        ∀ (D : ℕ) (q : MvPolynomial (Fin k) ℝ),
+          1 ≤ D →
+            q.totalDegree ≤ D →
+              ∀ (I : Finset ℕ) (cell : ℕ → Finset (R163.Actual.RealCoords n))
+                (label : ℕ → Set (R163.Actual.RealCoords k)),
+                Set.InjOn label ↑I →
+                  (↑I).PairwiseDisjoint cell →
+                    (∀ i ∈ I,
+                        ∀ x ∈ cell i,
+                          x ∈ R163.Actual.realPart V ∧
+                            (R163.Actual.realMatrixProjection M) x ∈ R163.Actual.polynomialComplement q ∧
+                              connectedComponentIn (R163.Actual.polynomialComplement q)
+                                  ((R163.Actual.realMatrixProjection M) x) =
+                                label i) →
+                      let K := ↑(R163.Actual.sharpCrossingConstant n) * ↑B ^ n * ↑D ^ (k - 1);
+                      ↑(R163.addEnergy (I.biUnion cell)) ≤
+                        (1 + K) * ↑(I.biUnion cell).card ^ 2 + K ^ 2 * ∑ i ∈ I, ↑(R163.addEnergy (cell i))
+'R163.Actual.paper_R163_crossing_proposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.actual_projective_crossing_full {n k B : ℕ} {V : Set (R163.Actual.ComplexCoords n)}
+  (hV : R163.Actual.ProjectiveIrredBudget k B V) (hp : (R163.Actual.realPart V).Nonempty)
+  (hl : ¬R163.ContainsRealLine (R163.Actual.realPart V)) (hk : 2 ≤ k) :
+  ∃ M,
+    ⇑(R163.Actual.complexMatrixProjection M) '' V = Set.univ ∧
+      (∀ (y : R163.Actual.ComplexCoords k),
+          (V ∩ ⇑(R163.Actual.complexMatrixProjection M) ⁻¹' {y}).Finite ∧
+            (V ∩ ⇑(R163.Actual.complexMatrixProjection M) ⁻¹' {y}).ncard ≤ B) ∧
+        ∀ (D : ℕ) (q : MvPolynomial (Fin k) ℝ),
+          1 ≤ D →
+            q.totalDegree ≤ D →
+              ∀ (t : R163.Actual.RealCoords n),
+                t ≠ 0 →
+                  let S :=
+                    R163.Actual.projectedCrossLabels
+                      (⇑(R163.Actual.realMatrixProjection M) ''
+                        (R163.Actual.realPart V ∩ {x | x - t ∈ R163.Actual.realPart V}))
+                      (R163.Actual.polynomialComplement q) ((R163.Actual.realMatrixProjection M) t);
+                  S.Finite ∧ S.ncard ≤ R163.Actual.sharpCrossingConstant n * B ^ n * D ^ (k - 1)
+'R163.Actual.actual_projective_crossing_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.actual_affine_Bezout_full {n d e B1 B2 : ℕ} {V W : Set (R163.Actual.ComplexCoords n)}
+  (hV : R163.Actual.ProjectiveIrredBudget d B1 V) (hW : R163.Actual.ProjectiveIrredBudget e B2 W) :
+  R163.Actual.ProjectiveVarietyBudget (d + e) (B1 * B2) (V ∩ W)
+'R163.Actual.actual_affine_Bezout_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.actual_projective_partition_wall_degree_full {n k B D : ℕ} {V : Set (R163.Actual.ComplexCoords n)}
+  (hV : R163.Actual.ProjectiveIrredBudget (k + 1) B V)
+  (π : R163.Actual.ComplexCoords n →ₗ[ℂ] R163.Actual.ComplexCoords (k + 1)) (hπ : ⇑π '' V = Set.univ)
+  (q : MvPolynomial (Fin (k + 1)) ℝ) (hq : q ≠ 0) (hD : q.totalDegree ≤ D) :
+  R163.Actual.ProjectiveVarietyBudget k (B * D) (R163.Actual.actualWall V π q)
+'R163.Actual.actual_projective_partition_wall_degree_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.actual_projective_exact_projection {n k B : ℕ} {V : Set (R163.Actual.ComplexCoords n)}
+  (hV : R163.Actual.ProjectiveIrredBudget k B V) :
+  ∃ M,
+    ⇑(R163.Actual.complexMatrixProjection M) '' V = Set.univ ∧
+      ∀ (y : R163.Actual.ComplexCoords k),
+        (V ∩ ⇑(R163.Actual.complexMatrixProjection M) ⁻¹' {y}).Finite ∧
+          (V ∩ ⇑(R163.Actual.complexMatrixProjection M) ⁻¹' {y}).ncard ≤ B
+'R163.Actual.actual_projective_exact_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.actual_projected_translation_annihilator {n k B : ℕ} {V : Set (R163.Actual.ComplexCoords n)}
+  (hV : R163.Actual.ProjectiveIrredBudget k B V) (hp : (R163.Actual.realPart V).Nonempty)
+  (hl : ¬R163.ContainsRealLine (R163.Actual.realPart V)) :
+  ∃ M,
+    ⇑(R163.Actual.complexMatrixProjection M) '' V = Set.univ ∧
+      (∀ (y : R163.Actual.ComplexCoords k),
+          (V ∩ ⇑(R163.Actual.complexMatrixProjection M) ⁻¹' {y}).Finite ∧
+            (V ∩ ⇑(R163.Actual.complexMatrixProjection M) ⁻¹' {y}).ncard ≤ B) ∧
+        ∀ (t : R163.Actual.RealCoords n),
+          t ≠ 0 →
+            ∃ F,
+              F ≠ 0 ∧
+                F.totalDegree ≤ B ^ 2 ∧
+                  ∀ x ∈ R163.Actual.realPart V ∩ {x | x - t ∈ R163.Actual.realPart V},
+                    (MvPolynomial.eval ((R163.Actual.realMatrixProjection M) x)) F = 0
+'R163.Actual.actual_projected_translation_annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.actual_projective_lowDegree_equations {n k B : ℕ} {V : Set (R163.Actual.ComplexCoords n)}
+  (hV : R163.Actual.IsIrreducibleAlgebraic V) (hd : R163.Actual.complexDimension V = ↑k)
+  (hB : R163.Actual.ProjectiveDegreeLE V k B) :
+  ∃ m P, R163.Actual.systemZeros P = V ∧ ∀ (i : Fin m), MvPolynomial.totalDegree (P i) ≤ B
+'R163.Actual.actual_projective_lowDegree_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_projective_degree_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.normalized_projective_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.normalized_projective_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.complexUnitSphere_projective_degree_exact_two (n : ℕ) (hn : 0 < n) :
+  R163.Actual.ProjectiveDegreeLE (R163.Actual.complexUnitSphere (n + 1)) n 2 ∧
+    ¬R163.Actual.ProjectiveDegreeLE (R163.Actual.complexUnitSphere (n + 1)) n 1
+'R163.Actual.complexUnitSphere_projective_degree_exact_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.complexEllipticParaboloid_projective_degree_exact_two (n : ℕ) (hn : 0 < n) :
+  R163.Actual.ProjectiveDegreeLE (R163.Actual.complexEllipticParaboloid n) n 2 ∧
+    ¬R163.Actual.ProjectiveDegreeLE (R163.Actual.complexEllipticParaboloid n) n 1
+'R163.Actual.complexEllipticParaboloid_projective_degree_exact_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R163.Actual.complexUnitSphere_projective_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.complexEllipticParaboloid_projective_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_unitSphere_energy_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_ellipticParaboloid_energy_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_sphere_projective_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_paraboloid_projective_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_normalization_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_regular_section_calculates_degree_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_special_affine_section_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_product_degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_projective_variety_linear_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_polynomial_cut_degree_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_prime_hypersurface_projective_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_generic_polynomial_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.polynomial_map_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_projective_variety_poly_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_finite_nonzero_gate_degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_poly_lagrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.component_positive_local_max_on_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_stationary_parameter_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_stationary_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_coercive_linear_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_polynomial_level_receiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+R163.Actual.actual_hypersurface_crossing_mixed {n : ℕ} (F q : MvPolynomial (Fin (n + 1)) ℝ) (hF : F ≠ 0)
+  (v : R163.Actual.RealCoords (n + 1)) (D : ℕ) (hD : 1 ≤ D) (hFD : F.totalDegree ≤ D) (hq : q.totalDegree ≤ D) :
+  let S := R163.Actual.projectedCrossLabels {x | (MvPolynomial.eval x) F = 0} (R163.Actual.polynomialComplement q) v;
+  S.Finite ∧ S.ncard ≤ (n + 1) * (2 * F.totalDegree) * (8 * D) ^ n
+'R163.Actual.actual_hypersurface_crossing_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_all_cross_labels_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_labelled_partition_cross_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.addEnergy_partition_cross_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R163.Actual.actual_full_geometric_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
