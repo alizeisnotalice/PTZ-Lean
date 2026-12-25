@@ -1,0 +1,54 @@
+'R210.Actual.paper_R210_theorem_full_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.paper_R210_theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.paper_R210_lemma_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.paper_R210_proposition_3_1_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_rotating_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_rotating_convolution_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_centered_halfspace_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_halfspace_square_common_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_smooth_patch_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_smooth_disk_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_fine_mixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_boundary_patch_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_boundary_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_regular_polygon_spectral_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_polygon_endpoint_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_polygon_endpoint_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_endpoint_dual_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_polygon_lower_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_polygon_all_bounds_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_disk_polygon_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_edge_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.polygon_eq_convexHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.endpointCore_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.endpointNorm_eq_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actualEndpointOperator_on_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_mixed_Schwartz_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.mixedSpectrum_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.squareEnergy_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.spectrum_T_L2L4_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_edge_kernel_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_strip_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_linear_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_kernel_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.actual_pair_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R210.Actual.smoothRectangleSpectrum_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+       39.40 real        37.60 user         0.99 sys
+          4555374592  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              375591  page reclaims
+                6694  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  42  voluntary context switches
+               34802  involuntary context switches
+          2426913922  instructions retired
+           806413301  cycles elapsed
+            98185992  peak memory footprint
+AUDIT_EXIT=0

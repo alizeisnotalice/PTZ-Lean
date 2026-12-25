@@ -1,0 +1,3 @@
+# Independent source replay
+
+The frozen ZIP and SHA256 manifest were independently checked. Only the actual dependency-closed local Lean sources, pinned dependencies, public paper hash, statement map and normalized verification records are released. All nine upstream commits matched the manifest; no project oleans existed before build. Fresh local serial Lake build and all 35 direct axiom checks succeeded. Comment- and string-stripped scan of all 123 sources found no sorry, admit, sorryAx, implemented_by or custom axioms/constants. No private manuscripts or internal iteration records included.

@@ -1,0 +1,340 @@
+⚠ [6784/6906] Built R210.RadialBesselODE
+warning: ./R210/RadialBesselODE.lean:39:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselODE.lean:40:28: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselODE.lean:67:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselODE.lean:68:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselODE.lean:99:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselODE.lean:99:74: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselODE.lean:116:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6785/6906] Built R210.ActualLayerInterpolation
+warning: ./R210/ActualLayerInterpolation.lean:39:13: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6786/6906] Built R210.Basic
+✔ [6787/6906] Built R493.FourierCore
+⚠ [6788/6906] Built R210.RadialBesselEnergy
+warning: ./R210/RadialBesselEnergy.lean:41:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselEnergy.lean:68:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselEnergy.lean:72:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselEnergy.lean:98:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselEnergy.lean:98:83: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselEnergy.lean:101:71: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselEnergy.lean:101:105: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6789/6906] Built R210.ActualSublinearInterpolation
+⚠ [6790/6906] Built R210.DyadicMax
+warning: ./R210/DyadicMax.lean:31:62: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6791/6906] Built R210.BoundaryLayer
+⚠ [6792/6906] Built R210.HalfSpace
+warning: ./R210/HalfSpace.lean:28:72: unused variable `hsum`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/HalfSpace.lean:112:5: unused variable `hF`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/HalfSpace.lean:112:18: unused variable `hE`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/HalfSpace.lean:112:31: unused variable `hLM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/HalfSpace.lean:112:47: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6793/6906] Built R248.ActualRieszCore
+✔ [6794/6906] Built R493.FourierInverse
+⚠ [6795/6906] Built R210.RadialBesselMoments
+warning: ./R210/RadialBesselMoments.lean:26:31: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/RadialBesselMoments.lean:99:31: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6796/6906] Built R210.StrongCurvature
+warning: ./R210/StrongCurvature.lean:10:33: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/StrongCurvature.lean:10:46: unused variable `hδ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6797/6906] Built R248.ActualFourierCompat
+⚠ [6798/6906] Built R210.ActualMultiplier
+warning: ./R210/ActualMultiplier.lean:77:13: 'change a.fn ξ * _ = b.fn ξ * _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6799/6906] Built R210.RadialBesselLogBounds
+info: ./R210/RadialBesselLogBounds.lean:57:0: Error in Linarith.normalizeDenominatorsLHS: Expr.rewrite may not produce subgoals.
+Error in Linarith.normalizeDenominatorsLHS: Expr.rewrite may not produce subgoals.
+warning: ./R210/RadialBesselLogBounds.lean:105:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialBesselLogBounds.lean:105:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [6800/6906] Built R248.ActualConvolution
+info: ./R248/ActualConvolution.lean:64:2: Try this: ring_nf
+⚠ [6801/6906] Built R210.ActualArcOverlap
+info: ./R210/ActualArcOverlap.lean:123:61: Try this: ring_nf
+warning: ./R210/ActualArcOverlap.lean:123:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6802/6906] Built R210.ActualDyadicMax
+warning: ./R210/ActualDyadicMax.lean:105:5: unused variable `hV`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6803/6906] Built R210.ActualSpectralSupport
+warning: ./R210/ActualSpectralSupport.lean:56:107: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6804/6906] Built R210.ActualArcCount
+✔ [6805/6906] Built R210.ActualVariation
+✔ [6806/6906] Built R210.ActualLpTools
+⚠ [6807/6906] Built R210.ActualArcPackets
+warning: ./R210/ActualArcPackets.lean:13:7: unused variable `t0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/ActualArcPackets.lean:39:38: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R210/ActualArcPackets.lean:63:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualArcPackets.lean:39:38: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6808/6906] Built R210.ActualRefinedPairs
+warning: ./R210/ActualRefinedPairs.lean:48:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualRefinedPairs.lean:49:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualRefinedPairs.lean:49:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualRefinedPairs.lean:85:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualRefinedPairs.lean:85:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6809/6906] Built R210.ActualRotatingSymbols
+✔ [6810/6906] Built R210.ActualMixedCS
+⚠ [6811/6906] Built R210.ActualRawArcPairs
+warning: ./R210/ActualRawArcPairs.lean:48:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualRawArcPairs.lean:49:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualRawArcPairs.lean:49:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualRawArcPairs.lean:52:5: unused variable `hW`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6812/6906] Built R210.ActualBand
+⚠ [6813/6906] Built R210.ActualRotatingVariation
+warning: ./R210/ActualRotatingVariation.lean:145:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6814/6906] Built R210.ActualMultiscaleCount
+warning: ./R210/ActualMultiscaleCount.lean:57:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualMultiscaleCount.lean:57:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6815/6906] Built R210.ActualSumSpectrum
+✔ [6816/6906] Built R210.ActualAdjoint
+⚠ [6817/6906] Built R210.ActualCotlar
+warning: ./R210/ActualCotlar.lean:11:9: unused variable `ξ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6818/6906] Built R210.ActualSpectrumConvolution
+✔ [6819/6906] Built R210.ActualFourierDerivative
+✔ [6820/6906] Built R210.ActualRotatingMax
+⚠ [6821/6906] Built R210.ActualMultiscaleAll
+warning: ./R210/ActualMultiscaleAll.lean:10:5: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6822/6906] Built R210.ActualLocalization
+⚠ [6823/6906] Built R210.ActualKernelWeight
+warning: ./R210/ActualKernelWeight.lean:56:34: unused variable `hlam`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/ActualKernelWeight.lean:56:49: unused variable `hmu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6824/6906] Built R210.ActualPolygonGeometry
+⚠ [6825/6906] Built R210.ActualHalfspacePair
+warning: ./R210/ActualHalfspacePair.lean:63:72: unused variable `hh0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6826/6906] Built R210.ActualKernelDecay
+warning: ./R210/ActualKernelDecay.lean:11:50: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6827/6906] Built R210.ActualWeightedMax
+warning: ./R210/ActualWeightedMax.lean:55:5: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6828/6906] Built R210.ActualPolygonEdges
+info: ./R210/ActualPolygonEdges.lean:62:2: Try this: ring_nf
+warning: ./R210/ActualPolygonEdges.lean:60:2: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R210/ActualPolygonEdges.lean:142:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6829/6906] Built R210.ActualKernelSobolev
+✔ [6830/6906] Built R210.ActualRotatingConvolution
+✔ [6831/6906] Built R210.ActualPolygonHull
+✔ [6832/6906] Built R210.ActualDiskDifference
+✔ [6833/6906] Built R210.ActualKernelBessel
+⚠ [6834/6906] Built R210.ActualKernelCS
+warning: ./R210/ActualKernelCS.lean:40:32: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6835/6906] Built R210.ActualDiskError
+⚠ [6836/6906] Built R210.ActualL2Convolution
+warning: ./R210/ActualL2Convolution.lean:56:129: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R210/ActualL2Convolution.lean:56:129: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6837/6906] Built R210.ActualPositivePairing
+✔ [6838/6906] Built R210.RadialPolar
+⚠ [6839/6906] Built R210.ActualKernelSquare
+warning: ./R210/ActualKernelSquare.lean:57:8: 'change ∑ j, a j ^ 2 + ∑ j, b j ^ 2 + 2 * ∑ j, a j * b j ≤ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R210/ActualKernelSquare.lean:60:8: 'change _ ≤ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6840/6906] Built R210.ActualHalfspaceWeights
+⚠ [6841/6906] Built R210.RadialFourier
+warning: ./R210/RadialFourier.lean:72:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialFourier.lean:72:77: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialFourier.lean:75:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialFourier.lean:75:77: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6842/6906] Built R210.ActualMixedSquareInterpolation
+⚠ [6843/6906] Built R210.ActualHalfspaceFinish
+warning: ./R210/ActualHalfspaceFinish.lean:102:21: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6844/6906] Built R210.RadialTestInput
+✔ [6845/6906] Built R210.ActualDependentInterpolation
+✔ [6846/6906] Built R210.ActualAffineKernels
+⚠ [6847/6906] Built R210.ActualHalfspaceProposition
+warning: ./R210/ActualHalfspaceProposition.lean:71:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6848/6906] Built R210.RadialDiskKernel
+✔ [6849/6906] Built R210.ActualSmoothParameter
+✔ [6850/6906] Built R210.ActualCenteredHalfspace
+⚠ [6851/6906] Built R210.RadialLowerEstimates
+warning: ./R210/RadialLowerEstimates.lean:9:26: unused variable `hL`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/RadialLowerEstimates.lean:85:82: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialLowerEstimates.lean:141:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/RadialLowerEstimates.lean:141:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6852/6906] Built R210.ActualSmoothParameterEnergy
+✔ [6853/6906] Built R210.ActualCommonHilbert
+⚠ [6854/6906] Built R210.RadialPolygonLarge
+warning: ./R210/RadialPolygonLarge.lean:29:34: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/RadialPolygonLarge.lean:29:42: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/RadialPolygonLarge.lean:40:64: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R210/RadialPolygonLarge.lean:68:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6855/6906] Built R210.ActualTranslateSchwartz
+⚠ [6856/6906] Built R210.ActualIntervalProjections
+warning: ./R210/ActualIntervalProjections.lean:115:20: 'change _ ≤ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6857/6906] Built R210.RadialPolygonIdentityTest
+✔ [6858/6906] Built R210.ActualNormalizedPackets
+✔ [6859/6906] Built R210.ActualSharpGrid
+✔ [6860/6906] Built R210.ActualRadialPolygonLower
+⚠ [6861/6906] Built R210.ActualShearNormalize
+warning: ./R210/ActualShearNormalize.lean:31:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualShearNormalize.lean:50:94: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualShearNormalize.lean:74:5: unused variable `hD`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6862/6906] Built R210.ActualBlockPairSum
+✔ [6863/6906] Built R210.ActualPairExpansion
+⚠ [6864/6906] Built R210.ActualAnnularReceiver
+warning: ./R210/ActualAnnularReceiver.lean:22:53: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6865/6906] Built R210.ActualDyadicGrid
+✔ [6866/6906] Built R210.ActualDyadicPairs
+✔ [6867/6906] Built R210.ActualFineCenters
+⚠ [6868/6906] Built R210.ActualDyadicAnnulus
+warning: ./R210/ActualDyadicAnnulus.lean:33:5: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6869/6906] Built R210.ActualSmoothDiskProfiles
+warning: ./R210/ActualSmoothDiskProfiles.lean:20:13: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualSmoothDiskProfiles.lean:28:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R210/ActualSmoothDiskProfiles.lean:74:2: Try this: ring_nf
+✔ [6870/6906] Built R210.ActualFinePackets
+⚠ [6871/6906] Built R210.ActualUpperEdges
+warning: ./R210/ActualUpperEdges.lean:83:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6872/6906] Built R210.ActualFinePacketKernel
+✔ [6873/6906] Built R210.ActualBoundaryGeometry
+✔ [6874/6906] Built R210.ActualFinePacketIdentity
+✔ [6875/6906] Built R210.ActualEdgeNormalize
+✔ [6876/6906] Built R210.ActualFinePacketFrequency
+⚠ [6877/6906] Built R210.ActualEdgePackets
+warning: ./R210/ActualEdgePackets.lean:130:23: unused variable `hN`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6878/6906] Built R210.ActualFinePacketBridge
+⚠ [6879/6906] Built R210.ActualFineMixedAssembly
+warning: ./R210/ActualFineMixedAssembly.lean:18:30: unused variable `hJ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6880/6906] Built R210.ActualStripPackets
+⚠ [6881/6906] Built R210.ActualSmoothPatchUpper
+warning: ./R210/ActualSmoothPatchUpper.lean:110:54: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R210/ActualSmoothPatchUpper.lean:110:54: 'linarith' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6882/6906] Built R210.ActualBoundaryAssembly
+✔ [6883/6906] Built R210.ActualRotation
+⚠ [6884/6906] Built R210.ActualBoundaryUpper
+warning: ./R210/ActualBoundaryUpper.lean:13:23: unused variable `hN`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6885/6906] Built R210.ActualAngularPatches
+⚠ [6886/6906] Built R210.ActualPolygonRotation
+warning: ./R210/ActualPolygonRotation.lean:79:23: unused variable `hN`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6887/6906] Built R210.ActualSmoothDiskUpper
+⚠ [6888/6906] Built R210.ActualSmoothInterior
+warning: ./R210/ActualSmoothInterior.lean:38:6: 'change _ = _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6889/6906] Built R210.ActualPolygonUpper
+warning: ./R210/ActualPolygonUpper.lean:58:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R210/ActualPolygonUpper.lean:181:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6890/6906] Built R210.ActualLpCompletionTools
+warning: ./R210/ActualLpCompletionTools.lean:44:58: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6891/6906] Built R210.ActualVectorNorm
+warning: ./R210/ActualVectorNorm.lean:53:8: 'change ∑ i, a i ^ 2 + ∑ i, b i ^ 2 + 2 * ∑ i, a i * b i ≤ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6892/6906] Built R210.ActualMixedDensity
+✔ [6893/6906] Built R210.ActualPhysicalCutoff
+✔ [6894/6906] Built R210.ActualSpectrumDensity
+⚠ [6895/6906] Built R210.ActualUpperComplete
+warning: ./R210/ActualUpperComplete.lean:21:47: unused variable `hf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6896/6906] Built R210.ActualSpectrumL2L4
+✔ [6897/6906] Built R210.ActualDualityTools
+✔ [6898/6906] Built R210.ActualPropL2
+✔ [6899/6906] Built R210.ActualEndpointDuality
+✔ [6900/6906] Built R210.ActualPolygonMain
+✔ [6901/6906] Built R210.ActualEndpointLpSpace
+✔ [6902/6906] Built R210.ActualPropFullLp
+✔ [6903/6906] Built R210.ActualWholeSpaceTheorem
+✔ [6904/6906] Built R210.ActualManuscriptAuxiliary
+✔ [6905/6906] Built R210
+Build completed successfully.
+      398.77 real       425.33 user        81.16 sys
+          4805459968  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            40463212  page reclaims
+                2972  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               18433  voluntary context switches
+             1063891  involuntary context switches
+         27697693005  instructions retired
+         10741291366  cycles elapsed
+           143078440  peak memory footprint
+BUILD_EXIT=0

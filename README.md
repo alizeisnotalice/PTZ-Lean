@@ -12,7 +12,7 @@ The directory names follow the paper titles. The original Lean module names are 
 | Capacity in Drury--Arveson Space | [Source](Papers/capacity-in-drury-arveson-space/) |
 | Additive Energy on Varieties Without Real Lines | [Verified source and audit](Papers/additive-energy-on-varieties-without-real-lines/) |
 | Sharp Constants in the Carbery--Wright Inequality | [Source](Papers/sharp-constants-in-the-carbery-wright-inequality/) |
-| Endpoint Bounds for Regular Polygon Multipliers | [Source](Papers/endpoint-bounds-for-regular-polygon-multipliers/) |
+| Endpoint Bounds for Regular Polygon Multipliers | [Verified source and audit](Papers/endpoint-bounds-for-regular-polygon-multipliers/) |
 | Aperture Thresholds for Gaussian Heat Square Functions | [Verified source and audit](Papers/aperture-thresholds-for-gaussian-heat-square-functions/) |
 | Riesz Transforms in Ball and Cube BMO | [Verified source and audit](Papers/riesz-transforms-in-ball-and-cube-bmo/) |
 | Sharp Growth and the Orlicz Endpoint in L\'epingle's Inequality | [Source](Papers/sharp-growth-and-the-orlicz-endpoint-in-l-epingle-s-inequality/) |

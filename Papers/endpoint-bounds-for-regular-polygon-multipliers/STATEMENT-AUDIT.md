@@ -1,0 +1,22 @@
+# Manuscript-to-kernel scope: R210
+
+**Public source:** Endpoint Bounds for Regular Polygon Multipliers, Hexagon 2612.07290v2, https://hexagonmath.org/2612.07290v2. The independently archived stamped public v2 PDF SHA-256 is 6149df46c89b0fa94ebf105393678a762f61c7e381bddc4e77bd19356397c9b4. The author-side preview PDF SHA-256 is 55b19126733df99b34b2935be14bfd0071c32504bbb450e670860c1388994656, and its extracted public TeX SHA-256 is f86fd379cde0fd70b7560c1f540e79eca827ea6821cd35adb46000e29fa274d7. Public stamped PDF numbered statements were independently compared to actual Lean declarations. Manuscript not modified.
+
+## Every numbered theorem, actual objects
+| Manuscript | Kernel declaration and exact scope |
+|---|---|
+| Theorem 1.1 | R210.Actual.paper_R210_theorem_full_Lp: absolute c,C > 0, all natural N≥3, all real orientations α; P_N is exactly the convex hull of N equally spaced unit-circle points. Two actual Mathlib continuous linear operators on the full complex L4 and L4/3 spaces on the Euclidean plane with Lebesgue measure; agree with the actual L² Fourier multiplier with indicator P_N on all common-domain functions; genuine operator norms satisfy c log(2+N) ≤ ‖A4‖ = ‖A43‖ ≤ C log(2+N). This is not just a restricted model or an asymptotic sufficiently-large-N result. |
+| Lemma 2.1 | R210.Actual.paper_R210_lemma_2_1: genuine pointwise finite maximal translates of rotating rectangle cutoff symbols and cutoff times the Hilbert sign symbol, and genuine positive-kernel-weighted convolutions; quantifies every real λ,μ>0, translations u,v, ordered angle list, bool choosing both operators, and actual L² data; integrability plus squared L² estimates with universal-in-width/count constants depending only on real C¹ compactly supported cutoffs. This includes the paper's smooth even cutoffs. Indices are 0,...,M, so M+1 terms; replacing log(2+M) by log(2+number of terms) only enlarges the bound. Any finite circularly ordered angle list can be represented using its angles in a single period, with the tail repeated; rotations and permutations preserve the claimed estimate. Squared inequalities imply precisely the stated unsquared strong L² estimates. |
+| Proposition 3.1 | R210.Actual.paper_R210_proposition_3_1_full: all rectangular semi-widths, real centers, ordered angles, actual smooth localized frequency symbols (in fact bounded integrable spectra) and actual kernels satisfying C1 P_j; genuine full Mathlib L4 continuous linear half-space-cut operators with exact true L² restriction; uniform square-energy estimate on every full L4 input family. Square energy is the square of the physical L4(ell²) norm, proved in vectorNorm_sq; taking square roots yields the stated L_M vector estimate. smoothRectangleSpectrum and smoothRectangleSpectrum_apply explicitly cover every smooth symbol with the original rectangle support. |
+ 
+## Principal unconditionally proved components
+- Exact regular polygon convex-hull geometry and all edge membership identities; true translated strips and oblique half-space projection.
+- Actual Carbery–Seeger-type dyadic multiscale interior estimate built using actual finite curvature/overlap counts, actual smooth frequency packets and actual fourth-power interpolation. No external analytic theorem assumed as axiom.
+- Genuine polygonal boundary patch estimates, rotations, small N finite product of half-space projections; true L²∩L4 upper and full Lp completion.
+- Genuine Bessel angular integral, true ODE and weighted log moments, radial Fourier/Wronskian identity, actual disc/polygon error. Lower proof uses physical compact radial tests and positive fourth-energy, all N via explicit identity test for finite small N. No imported Bessel asymptotic premise.
+- Actual dense common L²/Lp submodule, unique continuous extension and rigorous least-constant/operator-norm equality; true real-symbol adjoint and finite-ball conjugate duality. Actual simultaneous mixed Schwartz density and genuine vector norm convergence.
+
+The old conditional legacy receiver ExternalPolygonInputs is not in this dependency closure. No goal is simply included as a new hypothesis, no custom axioms, sorry or admits; only standard Lean axioms checked by Audit.lean. The independent clean build and all 35 direct audits of this source closure passed separately.
+
+## Reproducibility
+Lean v4.20.0, Mathlib pinned to c211948581bde9846a99e32d97a03f0d5307c31e by manifest. See README and verify.sh.
