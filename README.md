@@ -29,6 +29,8 @@ The directory names follow the paper titles. The original Lean module names are 
 | Positive spectral divergence of convex Wigner cutoffs in high dimension | [Verified source and audit](Papers/positive-spectral-divergence-of-convex-wigner-cutoffs-in-high-dimension/) |
 | Branching degrees in the Gilbert--Steiner problem | [Verified source and audit](Papers/branching-degrees-in-the-gilbert-steiner-problem/) |
 
+| Sharp Cardinality Bounds for Directional Maximal Operators | [Verified three main theorems and audit](Papers/sharp-cardinality-bounds-for-directional-maximal-operators/) |
+
 ## Verified release — 2026-12-25
 
 The four entries marked Verified source and audit each have pinned Lean 4.20.0/mathlib dependencies, per-file SHA-256 manifests, and independent build and axiom-audit records. Follow the reproduction command in the paper directory. Verification covers the actual original mathematical claims described in each audit, not external peer review.

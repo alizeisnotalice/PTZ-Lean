@@ -1,0 +1,2 @@
+'R411.actualChanRawHierarchy_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.paper_R411_main_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]

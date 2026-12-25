@@ -1,0 +1,457 @@
+⚠ [6784/6969] Built R411.ChanDeterministicReweight
+warning: <project>/R411/ChanDeterministicReweight.lean:38:61: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6785/6969] Built R411.Exponents
+⚠ [6786/6969] Built R411.ChanSamplingTail
+warning: <project>/R411/ChanSamplingTail.lean:90:28: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <project>/R411/ChanSamplingTail.lean:105:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/ChanSamplingTail.lean:90:28: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6787/6969] Built R411.ChanSwapCount
+✔ [6788/6969] Built R411.ChanRecurrence
+⚠ [6789/6969] Built R411.ChanConflictTransfer
+warning: <project>/R411/ChanConflictTransfer.lean:41:19: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ChanConflictTransfer.lean:41:30: unused variable `hD`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ChanConflictTransfer.lean:41:41: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6790/6969] Built R411.ChanCrossingBudget
+warning: <project>/R411/ChanCrossingBudget.lean:108:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/ChanCrossingBudget.lean:108:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6791/6969] Built R411.Geometry
+warning: <project>/R411/Geometry.lean:226:13: unused variable `hδ_pos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6792/6969] Built R411.ChanDoubleSample
+warning: <project>/R411/ChanDoubleSample.lean:153:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6793/6969] Built R411.Operators
+warning: <project>/R411/Operators.lean:203:5: unused variable `hlam_sum`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6794/6969] Built R411.Telescope
+✔ [6795/6969] Built R411.MainTheorems
+⚠ [6796/6969] Built R411.ActualDirectional
+warning: <project>/R411/ActualDirectional.lean:127:37: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6797/6969] Built R411.ChanVertexWeight
+✔ [6798/6969] Built R411.ChanCuttingVC
+✔ [6799/6969] Built R411.GeometryGeneralPosition
+✔ [6800/6969] Built R411.RadialHilbert
+✔ [6801/6969] Built R411.ChanSampleVertices
+✔ [6802/6969] Built R411.SphereNet
+✔ [6803/6969] Built R411.ChanNetVertex
+⚠ [6804/6969] Built R411.LowerNorm
+warning: <project>/R411/LowerNorm.lean:57:80: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6805/6969] Built R411.ChanWeightedSample
+⚠ [6806/6969] Built R411.LowerAllN
+warning: <project>/R411/LowerAllN.lean:52:67: unused variable `hp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6807/6969] Built R411.ChanWeightedNet
+✔ [6808/6969] Built R411.LowerComplete
+⚠ [6809/6969] Built R411.ChanCutParameters
+warning: <project>/R411/ChanCutParameters.lean:42:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/ChanCutParameters.lean:45:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6810/6969] Built R411.ChanGlobalParameters
+warning: <project>/R411/ChanGlobalParameters.lean:35:6: 'change b ^ 3 * (b ^ (2 * d + 3)) ^ (2 * k) = b ^ (chanNetExponent d k)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: <project>/R411/ChanGlobalParameters.lean:54:2: Try this: ring_nf
+warning: <project>/R411/ChanGlobalParameters.lean:149:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6811/6969] Built R411.FourierTranslation
+⚠ [6812/6969] Built R411.ChanLocalNet
+warning: <project>/R411/ChanLocalNet.lean:44:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6813/6969] Built R411.FourierIntegralBridge
+✔ [6814/6969] Built R411.LineConvolution
+✔ [6815/6969] Built R411.AbelIntegral
+✔ [6816/6969] Built R411.HilbertSchwartzPV
+ℹ [6817/6969] Built R411.HilbertAbelKernel
+info: <project>/R411/HilbertAbelKernel.lean:131:4: Try this: ring_nf
+⚠ [6818/6969] Built R411.HilbertAbelLimit
+warning: <project>/R411/HilbertAbelLimit.lean:95:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/HilbertAbelLimit.lean:107:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/HilbertAbelLimit.lean:96:4: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: <project>/R411/HilbertAbelLimit.lean:108:6: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6819/6969] Built R411.HilbertMultiplierConsistency
+✔ [6820/6969] Built R411.PositiveWeakVitali
+⚠ [6821/6969] Built R411.PositiveWeakTransfer
+warning: <project>/R411/PositiveWeakTransfer.lean:65:48: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6822/6969] Built R411.PositiveWeakAll
+✔ [6823/6969] Built R411.ThinWeakVitali
+⚠ [6824/6969] Built R411.ThinWeakTransfer
+warning: <project>/R411/ThinWeakTransfer.lean:83:48: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6825/6969] Built R411.ThinWeakAll
+✔ [6826/6969] Built R411.MikhlinSignLower
+✔ [6827/6969] Built R411.MikhlinFullLower
+✔ [6828/6969] Built R411.ThinPlaneFrames
+⚠ [6829/6969] Built R411.ThinBoxes
+warning: <project>/R411/ThinBoxes.lean:94:52: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ThinBoxes.lean:145:50: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6830/6969] Built R411.ThinPointwiseLower
+warning: <project>/R411/ThinPointwiseLower.lean:12:5: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6831/6969] Built R411.ThinLowerRatios
+warning: <project>/R411/ThinLowerRatios.lean:62:87: unused variable `hp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6832/6969] Built R411.ThinFullLower
+⚠ [6833/6969] Built R411.PositiveL2
+warning: <project>/R411/PositiveL2.lean:103:59: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [6834/6969] Built R411.PoissonFourier
+info: <project>/R411/PoissonFourier.lean:232:8: Try this: ring_nf
+✔ [6835/6969] Built R411.PoissonMaxControl
+✔ [6836/6969] Built R411.PoissonL2Convolution
+⚠ [6837/6969] Built R411.ConjugatePoissonBridge
+info: <project>/R411/ConjugatePoissonBridge.lean:116:6: Try this: ring_nf
+warning: <project>/R411/ConjugatePoissonBridge.lean:122:33: unused variable `j`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6838/6969] Built R411.LineFiberL2
+✔ [6839/6969] Built R411.HilbertSharpPhysical
+✔ [6840/6969] Built R411.HilbertMaxL2
+✔ [6841/6969] Built R411.HilbertPVAllL2
+✔ [6842/6969] Built R411.ActualLevelReceiver
+✔ [6843/6969] Built R411.LevelSquareEnvelope
+✔ [6844/6969] Built R411.HilbertHierarchy
+⚠ [6845/6969] Built R411.ChartHilbertReceiver
+warning: <project>/R411/ChartHilbertReceiver.lean:124:21: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ChartHilbertReceiver.lean:124:32: unused variable `hJ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6846/6969] Built R411.LocalFamilyEnvelope
+⚠ [6847/6969] Built R411.SymbolHierarchyReceiver
+warning: <project>/R411/SymbolHierarchyReceiver.lean:123:21: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/SymbolHierarchyReceiver.lean:123:32: unused variable `hJ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/SymbolHierarchyReceiver.lean:126:5: unused variable `hP`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6848/6969] Built R411.MikhlinActualOrthant
+warning: <project>/R411/MikhlinActualOrthant.lean:161:8: unused variable `ξ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6849/6969] Built R411.ActualLinearChange
+✔ [6850/6969] Built R411.ActualSymbolConjugacy
+⚠ [6851/6969] Built R411.SimplexCoordinateReceiver
+warning: <project>/R411/SimplexCoordinateReceiver.lean:77:8: unused variable `ξ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/SimplexCoordinateReceiver.lean:95:28: unused variable `hz`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/SimplexCoordinateReceiver.lean:97:13: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6852/6969] Built R411.ActualFamilyEnvelope
+✔ [6853/6969] Built R411.GeometryFacetConstruction
+⚠ [6854/6969] Built R411.ActualFamilyUnion
+info: <project>/R411/ActualFamilyUnion.lean:106:2: Try this: ring_nf
+warning: <project>/R411/ActualFamilyUnion.lean:66:44: unused variable `hz`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ActualFamilyUnion.lean:68:13: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ActualFamilyUnion.lean:69:13: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6855/6969] Built R411.MikhlinSharpChart
+info: <project>/R411/MikhlinSharpChart.lean:216:2: Try this: ring_nf
+warning: <project>/R411/MikhlinSharpChart.lean:98:43: unused variable `hS`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/MikhlinSharpChart.lean:102:21: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/MikhlinSharpChart.lean:102:32: unused variable `hJ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6856/6969] Built R411.DirectionPerturbation
+✔ [6857/6969] Built R411.MikhlinRescale
+✔ [6858/6969] Built R411.MikhlinGlobalReceiver
+⚠ [6859/6969] Built R411.MikhlinBoundedLeaves
+info: <project>/R411/MikhlinBoundedLeaves.lean:150:2: Try this: ring_nf
+warning: <project>/R411/MikhlinBoundedLeaves.lean:28:43: unused variable `hS`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/MikhlinBoundedLeaves.lean:32:21: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/MikhlinBoundedLeaves.lean:32:32: unused variable `hJ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6860/6969] Built R411.MikhlinGeometryStatement
+✔ [6861/6969] Built R411.PositiveBandlimitedKernel
+✔ [6862/6969] Built R411.ActualSmoothLocalization
+⚠ [6863/6969] Built R411.ActualSmoothConvolution
+warning: <project>/R411/ActualSmoothConvolution.lean:31:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/ActualSmoothConvolution.lean:57:61: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <project>/R411/ActualSmoothConvolution.lean:57:61: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6864/6969] Built R411.ActualSmoothMaxComparison
+warning: <project>/R411/ActualSmoothMaxComparison.lean:34:57: unused variable `hf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ActualSmoothMaxComparison.lean:62:5: unused variable `hx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6865/6969] Built R411.ActualSmoothRadius
+ℹ [6866/6969] Built R411.SmoothHilbertKernel
+info: <project>/R411/SmoothHilbertKernel.lean:27:2: Try this: ring_nf
+info: <project>/R411/SmoothHilbertKernel.lean:98:6: Try this: ring_nf
+info: <project>/R411/SmoothHilbertKernel.lean:148:4: Try this: ring_nf
+⚠ [6867/6969] Built R411.SmoothHilbertDecay
+info: <project>/R411/SmoothHilbertDecay.lean:106:88: Try this: ring_nf
+warning: <project>/R411/SmoothHilbertDecay.lean:106:84: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/SmoothHilbertDecay.lean:106:93: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6868/6969] Built R411.SmoothHilbertSharpCompare
+⚠ [6869/6969] Built R411.SmoothHilbertPhysical
+warning: <project>/R411/SmoothHilbertPhysical.lean:27:17: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6870/6969] Built R411.SmoothFamilyBounds
+⚠ [6871/6969] Built R411.SmoothChartReceiver
+warning: <project>/R411/SmoothChartReceiver.lean:53:38: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/SmoothChartReceiver.lean:54:5: unused variable `hy`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6872/6969] Built R411.CountableSmoothLimits
+✔ [6873/6969] Built R411.SmoothGlobalReceiver
+⚠ [6874/6969] Built R411.ActualLineL2Receiver
+warning: <project>/R411/ActualLineL2Receiver.lean:65:70: unused variable `hv`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ActualLineL2Receiver.lean:103:62: unused variable `hv`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6875/6969] Built R411.SmoothGeometryAndInduction
+warning: <project>/R411/SmoothGeometryAndInduction.lean:125:37: 'change T.D.leaf (j + 1) (T.D.path a.val (j + 1)) = false' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6876/6969] Built R411.GeometryPolyhedronReceiver
+⚠ [6877/6969] Built R411.DistributionInterpolation
+warning: <project>/R411/DistributionInterpolation.lean:27:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/DistributionInterpolation.lean:214:65: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/DistributionInterpolation.lean:321:38: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <project>/R411/DistributionInterpolation.lean:321:38: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6878/6969] Built R411.ActualInterpolation
+warning: <project>/R411/ActualInterpolation.lean:124:16: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ActualInterpolation.lean:197:86: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6879/6969] Built R411.GeometryPolytopeVertices
+✔ [6880/6969] Built R411.GeometrySimplexCover
+✔ [6881/6969] Built R411.AllLpHilbertTrunc
+✔ [6882/6969] Built R411.PVAllPFromWeak
+⚠ [6883/6969] Built R411.ArrangementFaces
+warning: <project>/R411/ArrangementFaces.lean:16:86: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6884/6969] Built R411.ArrangementRank
+⚠ [6885/6969] Built R411.ThinFiberLift
+warning: <project>/R411/ThinFiberLift.lean:116:65: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6886/6969] Built R411.ArrangementRay
+⚠ [6887/6969] Built R411.ThinHaarReceiver
+info: <project>/R411/ThinHaarReceiver.lean:211:24: Try this: ring_nf
+warning: <project>/R411/ThinHaarReceiver.lean:211:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6888/6969] Built R411.MainActualAssembly
+✔ [6889/6969] Built R411.ArrangementChains
+✔ [6890/6969] Built R411.SharedGeometry
+✔ [6891/6969] Built R411.ThinUniformCapLaw
+✔ [6892/6969] Built R411.ThinRandomRank
+✔ [6893/6969] Built R411.ArrangementIndependent
+✔ [6894/6969] Built R411.ThinReflectionLaw
+✔ [6895/6969] Built R411.ArrangementPositive
+✔ [6896/6969] Built R411.ThinMeasurableResidual
+✔ [6897/6969] Built R411.ArrangementDisjoint
+⚠ [6898/6969] Built R411.ThinSphereMarginal
+warning: <project>/R411/ThinSphereMarginal.lean:12:72: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: <project>/R411/ThinSphereMarginal.lean:95:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6899/6969] Built R411.ArrangementTriangulate
+✔ [6900/6969] Built R411.ThinPolarProbability
+✔ [6901/6969] Built R411.ArrangementFlags
+✔ [6902/6969] Built R411.ArrangementBasisCode
+✔ [6903/6969] Built R411.ThinCommonSlicingProof
+✔ [6904/6969] Built R411.ArrangementCodeInjective
+✔ [6905/6969] Built R411.MainFiveIngredients
+✔ [6906/6969] Built R411.FacetBallMax
+✔ [6907/6969] Built R411.ArrangementCount
+✔ [6908/6969] Built R411.ArrangementParent
+✔ [6909/6969] Built R411.FacetRadialCutoff
+✔ [6910/6969] Built R411.ArrangementActual
+✔ [6911/6969] Built R411.FacetAmbientConvolution
+✔ [6912/6969] Built R411.ArrangementBound
+⚠ [6913/6969] Built R411.FacetScaledKernel
+warning: <project>/R411/FacetScaledKernel.lean:82:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/FacetScaledKernel.lean:104:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6914/6969] Built R411.FacetTransportKernel
+warning: <project>/R411/FacetTransportKernel.lean:108:28: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: <project>/R411/FacetTransportKernel.lean:125:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <project>/R411/FacetTransportKernel.lean:132:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/FacetTransportKernel.lean:136:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/FacetTransportKernel.lean:125:68: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6915/6969] Built R411.CapacityGeometry
+✔ [6916/6969] Built R411.CapacityProjection
+✔ [6917/6969] Built R411.FacetPhysicalBridge
+⚠ [6918/6969] Built R411.CapacityRanks
+warning: <project>/R411/CapacityRanks.lean:30:23: unused variable `Kp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/CapacityRanks.lean:37:28: unused variable `Kp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6919/6969] Built R411.CapacityCuts
+⚠ [6920/6969] Built R411.FacetSwitchProved
+warning: <project>/R411/FacetSwitchProved.lean:122:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6921/6969] Built R411.CapacityActual
+✔ [6922/6969] Built R411.CapacityArrangement
+⚠ [6923/6969] Built R411.MainFourIngredients
+warning: <project>/R411/MainFourIngredients.lean:9:36: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: <project>/R411/MainFourIngredients.lean:66:2: Try this: ring_nf
+✔ [6924/6969] Built R411.CapacityPadding
+✔ [6925/6969] Built R411.KatzLineBase
+✔ [6926/6969] Built R411.KatzPartition
+⚠ [6927/6969] Built R411.KatzCell
+warning: <project>/R411/KatzCell.lean:97:5: unused variable `hy`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/KatzCell.lean:97:30: unused variable `hy1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6928/6969] Built R411.KatzRecursive
+warning: <project>/R411/KatzRecursive.lean:30:68: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/KatzRecursive.lean:43:32: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [6929/6969] Built R411.KatzGlobal
+info: <project>/R411/KatzGlobal.lean:127:2: Try this: ring_nf
+info: <project>/R411/KatzGlobal.lean:141:2: Try this: ring_nf
+✔ [6930/6969] Built R411.ScalarHilbertL2
+⚠ [6931/6969] Built R411.ScalarCZSelection
+warning: <project>/R411/ScalarCZSelection.lean:32:66: unused variable `hα`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6932/6969] Built R411.ScalarBadKernel
+warning: <project>/R411/ScalarBadKernel.lean:50:51: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ScalarBadKernel.lean:116:56: unused variable `hbm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ScalarBadKernel.lean:118:15: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6933/6969] Built R411.ScalarCZDecomposition
+✔ [6934/6969] Built R411.ScalarCZCutCount
+✔ [6935/6969] Built R411.ScalarCZTailBudget
+⚠ [6936/6969] Built R411.ScalarCZWeak
+warning: <project>/R411/ScalarCZWeak.lean:33:13: unused variable `hα`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6937/6969] Built R411.MainTwoIngredients
+warning: <project>/R411/MainTwoIngredients.lean:84:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6938/6969] Built R411.HonzikEvenMoment
+warning: <project>/R411/HonzikEvenMoment.lean:190:25: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6939/6969] Built R411.HonzikSliding
+✔ [6940/6969] Built R411.HonzikFourierCore
+⚠ [6941/6969] Built R411.HonzikPhase
+warning: <project>/R411/HonzikPhase.lean:46:38: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikPhase.lean:84:39: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikPhase.lean:102:11: unused variable `ξ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikPhase.lean:108:11: unused variable `ξ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikPhase.lean:122:11: `MeasureTheory.Integrable.prod_mul` has been deprecated: use `MeasureTheory.Integrable.mul_prod` instead
+✔ [6942/6969] Built R411.HonzikKernel
+⚠ [6943/6969] Built R411.HonzikSimplexBlock
+warning: <project>/R411/HonzikSimplexBlock.lean:37:23: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikSimplexBlock.lean:263:41: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikSimplexBlock.lean:264:21: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikSimplexBlock.lean:264:40: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6944/6969] Built R411.HonzikDecay
+⚠ [6945/6969] Built R411.HonzikSpectral
+warning: <project>/R411/HonzikSpectral.lean:20:11: unused variable `ξ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikSpectral.lean:75:4: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: <project>/R411/HonzikSpectral.lean:361:67: 'change honzikGridPhase M k ξ * w j ξ = 0' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: <project>/R411/HonzikSpectral.lean:496:2: Try this: ring_nf
+⚠ [6946/6969] Built R411.HonzikWholeSimplex
+warning: <project>/R411/HonzikWholeSimplex.lean:145:30: unused variable `hσ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6947/6969] Built R411.HonzikPaperAssembly
+warning: <project>/R411/HonzikPaperAssembly.lean:91:28: unused variable `hz`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikPaperAssembly.lean:93:13: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: <project>/R411/HonzikPaperAssembly.lean:165:2: Try this: ring_nf
+warning: <project>/R411/HonzikPaperAssembly.lean:125:44: unused variable `hz`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikPaperAssembly.lean:127:13: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikPaperAssembly.lean:128:13: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: <project>/R411/HonzikPaperAssembly.lean:290:2: Try this: ring_nf
+warning: <project>/R411/HonzikPaperAssembly.lean:169:43: unused variable `hS`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikPaperAssembly.lean:172:21: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/HonzikPaperAssembly.lean:172:32: unused variable `hJ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6948/6969] Built R411.GeometryGenericReceiver
+✔ [6949/6969] Built R411.GeometryChanRaw
+✔ [6950/6969] Built R411.GeometryTestSlice
+✔ [6951/6969] Built R411.GeometryTestVertices
+✔ [6952/6969] Built R411.GeometryTestFamily
+✔ [6953/6969] Built R411.ChanGeometryBridge
+⚠ [6954/6969] Built R411.ChanLocalCut
+warning: <project>/R411/ChanLocalCut.lean:60:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <project>/R411/ChanLocalCut.lean:60:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6955/6969] Built R411.ChanPartitionData
+✔ [6956/6969] Built R411.ChanPartitionRefinement
+ℹ [6957/6969] Built R411.CapacityReceiver
+info: <project>/R411/CapacityReceiver.lean:59:0: 'R411.chanCapacityReceiver_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6958/6969] Built R411.ChanGlobalRefine
+⚠ [6959/6969] Built R411.ChanRootPartition
+warning: <project>/R411/ChanRootPartition.lean:98:13: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ChanRootPartition.lean:100:13: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <project>/R411/ChanRootPartition.lean:100:15: unused variable `j`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [6960/6969] Built R411.ChanTestTransfer
+info: <project>/R411/ChanTestTransfer.lean:68:0: 'R411.chanMaxCross_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: <project>/R411/ChanTestTransfer.lean:69:0: 'R411.geometryGeneralPosition_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6961/6969] Built R411.ChanRawSmall
+✔ [6962/6969] Built R411.ChanBalanced
+✔ [6963/6969] Built R411.ChanHierarchyLevels
+✔ [6964/6969] Built R411.ChanRawAdapter
+⚠ [6965/6969] Built R411.ChanHierarchyBudget
+warning: <project>/R411/ChanHierarchyBudget.lean:79:11: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [6966/6969] Built R411.ChanFinal
+info: <project>/R411/ChanFinal.lean:71:0: 'R411.actualChanRawHierarchy_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: <project>/R411/ChanFinal.lean:72:0: 'R411.paper_R411_main_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6967/6969] Built R411.VerifiedTheorems
+info: <project>/R411/VerifiedTheorems.lean:18:0: 'R411.verified_theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: <project>/R411/VerifiedTheorems.lean:19:0: 'R411.verified_theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: <project>/R411/VerifiedTheorems.lean:20:0: 'R411.verified_theorem_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6968/6969] Built R411
+Build completed successfully.

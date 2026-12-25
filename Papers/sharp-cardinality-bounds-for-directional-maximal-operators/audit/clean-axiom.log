@@ -1,0 +1,339 @@
+'R411.Arrangement.simplexVertices_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.simplexVertices_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.simplexVertices_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.simplexVertices_no_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.actualArrangement_counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.selected_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.selected_vertex_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.normalSpan_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.normalSpan_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.selected_same_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.selected_vertex_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.wall_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.vertexCoeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.wallCoeff_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.actualArrangement_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.center_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.center_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.center_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.proper_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.proper_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.chain_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.chainSimplex_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.chainSimplex_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.chainSimplex_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.chainSimplex_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.chain_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.same_entry_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.sign_pos_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.same_nonzero_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.same_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.code_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.no_selected_wall_means_no_vertex_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.selected_vertex_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.fullChain_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.boundaryTuple_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.erase_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.chain_positive_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.sign_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.sign_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.sign_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.value_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.value_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.weakSign_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.mem_closedFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.exact_mem_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.below_refl' does not depend on any axioms
+'R411.Arrangement.below_trans' does not depend on any axioms
+'R411.Arrangement.closedFace_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.strictBelow_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.exactFace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.exactFace_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.exactFace_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.closedFace_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.closedFace_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.mix_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.rank_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.fullRank_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.exists_at_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.atRank_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.atRank_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.atRank_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.atRank_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.atRank_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.exists_enters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.selected_enters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.selected_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.enters_not_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.enters_mem_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.enters_span_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.proper_of_rank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.rank_le_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.chain_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.combinedA_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.combinedC_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.combinedA_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.combinedC_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.wallSet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.wallSet_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.combined_wall_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.parent_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.parent_interior_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.interiorTuple_sample_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.sign_weighted_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.exists_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.weighted_top_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.erase_top_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.chain_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.weighted_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.normalRank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.normalSpan_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.diff_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.strict_normalSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.strict_normalRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.face_eq_singleton_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.sign_ray_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.ray_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.radial_exit_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.center_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.short_chain_interior_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.interior_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.chain_interiors_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.fullCover_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.shortCover_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.finite_union_empty_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.shortCover_interior_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Arrangement.fullCover_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.interior_upper_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.slab_interiors_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.polytope_capacity_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.simplex_family_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.cut_below_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.cut_above_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.cutValue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.cutValue_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.group_cut_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.group_cut_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.simplex_halfspaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.slabNormals_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.slabPolytope_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.slab_interior_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.padIndex_surjective' does not depend on any axioms
+'R411.Capacity.pad_polytope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.hyperplane_empty_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.finite_avoid_hyperplanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.separating_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.sorted_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.groupCount_le' depends on axioms: [propext, Quot.sound]
+'R411.Capacity.groupCount_real_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.Capacity.groupIndex_surjective' depends on axioms: [propext, Quot.sound]
+'R411.Capacity.groupIndex_lower' depends on axioms: [propext, Quot.sound]
+'R411.Capacity.groupIndex_upper' depends on axioms: [propext, Quot.sound]
+'R411.Capacity.groupIndex_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanCapacityReceiver_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanBalance_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanBalancedAdvance_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanGrowth_linearized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanConflict_to_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanGrowth_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanLog_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanDeterministicCrossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanReciprocalPower_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanFailedCost_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSampleCutCost_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSignPattern_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSignFamily_shattered_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSignFamily_vcDim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSignFamily_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSimplexCrossFamily_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanGrowth_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanPenalty_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanMinVertexCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanDeterministicWeightedRefinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanHitCount_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanCardPairFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanDoubleSample_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanDoubleSample_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanDoubleSample_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanCrossMask_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanChartFrequency_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanChartEval_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanCrossMask_simplex_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanNetGrowth_pow2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanPow2_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanPow2_weighted_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanPow2_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanBoundaryCoeff_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanRefinement_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanCrossCount_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanMaxCross_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanGlobalRefine_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanCapacity_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanCross_recurrence_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanTest_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanLevelIndex_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSyncEdge_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanHierarchyLevels_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanVertexWeight_subtype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanCrossMask_memSignCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanArrangementCount_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSampleVertexWeight_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanLocalCut_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanLocalWeightedNet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanPool_simplex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanUniform_net_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.ChanPartitionCells.fiber_card_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.ChanPartitionCells.combine_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.ChanPartitionCells.combine_parent_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.ChanPartitionCells.combine_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanWeighted_crossCount_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanLocal_weight_sum_subcell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanRecurrence_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanRoot_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanRootA_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanRoot_contains_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanRoot_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanRoot_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSampleRestriction_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSampleVertexWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSampleVertexWeight_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanHit_exp_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanHit_lower_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanHit_exp_single_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanHeavyRange_half_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSwapGood_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanSwapGood_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.geometryGeneralPosition_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanMaxCross_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanTestFreq_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanMaxCross_actual_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanVertexWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanVertexWeight_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanWeightCopies_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanWeighted_net_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanVertexWeight_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanVertexWeight_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanVertexWeight_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanCopy_crossCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanPartitionReceiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanRaw_of_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.chanRaw_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.actualChanRawHierarchy_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.paper_R411_main_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.verified_theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.verified_theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.verified_theorem_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.lemma_3_1_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.actual_physical_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R411.actual_prefix_edge_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+def R411.PaperLineTheorem : Prop :=
+∀ (n : ℕ),
+  3 ≤ n →
+    (∀ (v : R411.DVec n),
+        v ≠ 0 →
+          ∀ (f : R411.DInput n),
+            Measurable f →
+              ∀ (p : ℝ),
+                1 ≤ p →
+                  p ≤ 2 → R411.actualInputLp p f < ⊤ → ∀ᵐ (x : R411.DVec n), ∃ h, R411.HasActualHilbertPV v f x h) ∧
+      (∀ (k : R411.DirectionalKind) (p : ℝ),
+          1 < p →
+            p ≤ 2 →
+              ∃ c C,
+                0 < c ∧
+                  0 < C ∧
+                    ∀ (N : ℕ),
+                      1 ≤ N →
+                        (∀ (V : Finset (R411.DVec n)),
+                            R411.AdmissibleDirections V N →
+                              ∀ (f : R411.DInput n),
+                                Measurable f →
+                                  R411.actualInputLp p f < ⊤ →
+                                    R411.actualOutputLp p (R411.actualFiniteMax k V f) ≤
+                                      ENNReal.ofReal (C * ↑N ^ ((↑n / p - 1) / (↑n - 1))) * R411.actualInputLp p f) ∧
+                          ∃ V,
+                            R411.AdmissibleDirections V N ∧
+                              ∃ f,
+                                Measurable f ∧
+                                  0 < R411.actualInputLp p f ∧
+                                    R411.actualInputLp p f < ⊤ ∧
+                                      ENNReal.ofReal (c * ↑N ^ ((↑n / p - 1) / (↑n - 1))) * R411.actualInputLp p f ≤
+                                        R411.actualOutputLp p (R411.actualFiniteMax k V f)) ∧
+        ∀ (k : R411.DirectionalKind),
+          ∃ c C,
+            0 < c ∧
+              0 < C ∧
+                ∀ (N : ℕ),
+                  1 ≤ N →
+                    (∀ (V : Finset (R411.DVec n)),
+                        R411.AdmissibleDirections V N →
+                          ∀ (f : R411.DInput n),
+                            Measurable f →
+                              R411.actualInputLp 1 f < ⊤ →
+                                R411.actualWeakL1 (R411.actualFiniteMax k V f) ≤
+                                  ENNReal.ofReal (C * ↑N) * R411.actualInputLp 1 f) ∧
+                      ∃ V,
+                        R411.AdmissibleDirections V N ∧
+                          ∃ f,
+                            Measurable f ∧
+                              0 < R411.actualInputLp 1 f ∧
+                                R411.actualInputLp 1 f < ⊤ ∧
+                                  ENNReal.ofReal (c * ↑N) * R411.actualInputLp 1 f ≤
+                                    R411.actualWeakL1 (R411.actualFiniteMax k V f)
+def R411.PaperMikhlinTheorem : Prop :=
+R411.PaperMikhlinUpper ∧ R411.PaperMikhlinLower
+def R411.PaperThinTheorem : Prop :=
+∀ (m k : ℕ),
+  1 ≤ k →
+    k + 2 ≤ m →
+      (∀ (p : ℝ),
+          1 < p →
+            p ≤ 2 →
+              ∃ c C,
+                0 < c ∧
+                  0 < C ∧
+                    ∀ (N : ℕ),
+                      1 ≤ N →
+                        ∀ (S : Set ℝ),
+                          S.Nonempty →
+                            S ⊆ Set.Ioi 0 →
+                              (∀ (V : Finset (R411.ActualGrassmannian k m)),
+                                  V.card ≤ N →
+                                    ∀ (f : R411.DInput m),
+                                      Measurable f →
+                                        R411.actualInputLp p f < ⊤ →
+                                          R411.actualOutputLp p (R411.actualThinMax V S f) ≤
+                                            ENNReal.ofReal (C * ↑N ^ ((↑(m - k + 1) / p - 1) / ↑(m - k))) *
+                                              R411.actualInputLp p f) ∧
+                                ∃ V,
+                                  V.card ≤ N ∧
+                                    ∃ f,
+                                      Measurable f ∧
+                                        0 < R411.actualInputLp p f ∧
+                                          R411.actualInputLp p f < ⊤ ∧
+                                            ENNReal.ofReal (c * ↑N ^ ((↑(m - k + 1) / p - 1) / ↑(m - k))) *
+                                                R411.actualInputLp p f ≤
+                                              R411.actualOutputLp p (R411.actualThinMax V S f)) ∧
+        ∃ c C,
+          0 < c ∧
+            0 < C ∧
+              ∀ (N : ℕ),
+                1 ≤ N →
+                  ∀ (S : Set ℝ),
+                    S.Nonempty →
+                      S ⊆ Set.Ioi 0 →
+                        (∀ (V : Finset (R411.ActualGrassmannian k m)),
+                            V.card ≤ N →
+                              ∀ (f : R411.DInput m),
+                                Measurable f →
+                                  R411.actualInputLp 1 f < ⊤ →
+                                    R411.actualWeakL1 (R411.actualThinMax V S f) ≤
+                                      ENNReal.ofReal (C * ↑N) * R411.actualInputLp 1 f) ∧
+                          ∃ V,
+                            V.card ≤ N ∧
+                              ∃ f,
+                                Measurable f ∧
+                                  0 < R411.actualInputLp 1 f ∧
+                                    R411.actualInputLp 1 f < ⊤ ∧
+                                      ENNReal.ofReal (c * ↑N) * R411.actualInputLp 1 f ≤
+                                        R411.actualWeakL1 (R411.actualThinMax V S f)
