@@ -1,0 +1,271 @@
+⚠ [6784/6813] Built R245.Subcaloric
+warning: ./R245/Subcaloric.lean:66:22: unused variable `hQ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/Subcaloric.lean:133:37: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/Subcaloric.lean:146:19: unused variable `hq1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6785/6813] Built R245.GaussianLower
+warning: ./R245/GaussianLower.lean:33:30: unused variable `p`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6786/6813] Built R245.ActualHeatGaussian
+warning: ./R245/ActualHeatGaussian.lean:14:24: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualHeatGaussian.lean:45:25: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualHeatGaussian.lean:89:48: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualHeatGaussian.lean:143:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6787/6813] Built R245.ActualLowerComplete
+warning: ./R245/ActualLowerComplete.lean:129:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualLowerComplete.lean:263:6: Try this: ring_nf
+info: ./R245/ActualLowerComplete.lean:319:16: Try this: ring_nf
+info: ./R245/ActualLowerComplete.lean:319:16: Try this: ring_nf
+warning: ./R245/ActualLowerComplete.lean:385:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualLowerComplete.lean:701:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualLowerComplete.lean:729:4: Try this: ring_nf
+info: ./R245/ActualLowerComplete.lean:918:0: 'R245.actual_critical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualLowerComplete.lean:919:0: 'R245.actual_supercritical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualLowerComplete.lean:920:0: 'R245.actualQ_gauss_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualLowerComplete.lean:921:0: 'R245.gaussEnergyMeasure_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6788/6813] Built R245.ActualCore
+warning: ./R245/ActualCore.lean:246:58: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R245/ActualCore.lean:246:58: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ./R245/ActualCore.lean:642:0: 'R245.heatPos_semigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualCore.lean:643:0: 'R245.heatPos_reversible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualCore.lean:644:0: 'R245.heatP_actual_coord_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualCore.lean:645:0: 'R245.heatDK_cross_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualCore.lean:646:0: 'R245.heatKernel_twotime_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualCore.lean:647:0: 'R245.heatPos_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6789/6813] Built R245.ActualRotaTail
+warning: ./R245/ActualRotaTail.lean:17:23: unused variable `hh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualRotaTail.lean:114:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ./R245/ActualRotaTail.lean:175:0: 'R245.rotaTail_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualRotaTail.lean:176:0: 'R245.rotaTail_later_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6790/6813] Built R245.ActualP2Complete
+info: ./R245/ActualP2Complete.lean:325:107: Try this: ring_nf
+warning: ./R245/ActualP2Complete.lean:325:99: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualP2Complete.lean:325:112: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualP2Complete.lean:490:69: unused variable `hab`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualP2Complete.lean:842:11: `MeasureTheory.lintegral_prod_of_measurable` has been deprecated: use `MeasureTheory.lintegral_prod` instead
+info: ./R245/ActualP2Complete.lean:912:2: Try this: ring_nf
+warning: ./R245/ActualP2Complete.lean:933:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualP2Complete.lean:1003:0: 'R245.aperture_energy_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualP2Complete.lean:1004:0: 'R245.heat_energy_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualP2Complete.lean:1005:0: 'R245.heat_l2_upper_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualP2Complete.lean:1006:0: 'R245.gauss_l2_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualP2Complete.lean:1007:0: 'R245.actual_p2_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6791/6813] Built R245.ActualRotaMomentCore
+warning: ./R245/ActualRotaMomentCore.lean:18:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualRotaMomentCore.lean:157:0: 'R245.rotaMoment_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualRotaMomentCore.lean:158:0: 'R245.rotaMoment_mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ./R245/ActualRotaMomentCore.lean:274:58: `Set.Ioc_disjoint_Ioc_same` has been deprecated: use `Set.Ioc_disjoint_Ioc_of_le` instead
+info: ./R245/ActualRotaMomentCore.lean:301:0: 'R245.fractional_tail_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6792/6813] Built R245.ActualHeatPDE
+warning: ./R245/ActualHeatPDE.lean:21:120: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualHeatPDE.lean:70:35: Try this: ring_nf
+warning: ./R245/ActualHeatPDE.lean:70:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualHeatPDE.lean:70:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6793/6813] Built R245.ActualRotaSharp
+warning: ./R245/ActualRotaSharp.lean:154:78: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R245/ActualRotaSharp.lean:154:78: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ./R245/ActualRotaSharp.lean:199:0: 'R245.rotaMoment_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6794/6813] Built R245.ActualBoundedCore
+warning: ./R245/ActualBoundedCore.lean:30:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualBoundedCore.lean:65:37: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R245/ActualBoundedCore.lean:77:100: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualBoundedCore.lean:65:37: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R245/ActualBoundedCore.lean:294:11: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualBoundedCore.lean:389:14: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualBoundedCore.lean:389:23: unused variable `hM1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualBoundedCore.lean:549:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualBoundedCore.lean:549:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6795/6813] Built R245.ActualFCore
+warning: ./R245/ActualFCore.lean:12:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualFCore.lean:23:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualFCore.lean:470:0: 'R245.heatF_subcaloric_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualFCore.lean:471:0: 'R245.heatF_grad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualFCore.lean:472:0: 'R245.heatQReal_eq_actualQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6796/6813] Built R245.ActualHeatMaxComplete
+warning: ./R245/ActualHeatMaxComplete.lean:27:22: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualHeatMaxComplete.lean:47:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualHeatMaxComplete.lean:71:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualHeatMaxComplete.lean:158:0: 'R245.actualHeatMax_bounded_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualHeatMaxComplete.lean:159:0: 'R245.heatPos_le_actualHeatMax_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ./R245/ActualHeatMaxComplete.lean:209:55: unused variable `n`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualHeatMaxComplete.lean:209:72: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualHeatMaxComplete.lean:224:31: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ./R245/ActualHeatMaxComplete.lean:243:42: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ./R245/ActualHeatMaxComplete.lean:247:0: 'R245.actualHeatMax_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualHeatMaxComplete.lean:248:0: 'R245.heatPos_le_actualHeatMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6797/6813] Built R245.ActualSubcaloricComplete
+warning: ./R245/ActualSubcaloricComplete.lean:195:5: unused variable `hHn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualSubcaloricComplete.lean:487:35: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R245/ActualSubcaloricComplete.lean:487:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualSubcaloricComplete.lean:487:35: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ./R245/ActualSubcaloricComplete.lean:714:0: 'R245.heatU_subcaloric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualSubcaloricComplete.lean:715:0: 'R245.heatU_energy_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualSubcaloricComplete.lean:716:0: 'R245.integrated_laplacian_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6798/6813] Built R245.ActualVarianceCore
+info: ./R245/ActualVarianceCore.lean:169:0: 'R245.varianceCost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ./R245/ActualVarianceCore.lean:254:53: unused variable `y`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ./R245/ActualVarianceCore.lean:304:0: 'R245.actualDuhamel_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6799/6813] Built R245.ActualSubcriticalEnergy
+warning: ./R245/ActualSubcriticalEnergy.lean:148:7: `MeasureTheory.lintegral_prod_of_measurable` has been deprecated: use `MeasureTheory.lintegral_prod` instead
+info: ./R245/ActualSubcriticalEnergy.lean:155:0: 'R245.heatWeightedEn_global_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6800/6813] Built R245.ActualVariancePositiveCore
+warning: ./R245/ActualVariancePositiveCore.lean:149:115: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualVariancePositiveCore.lean:189:0: 'R245.actualDuhamel_en' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualVariancePositiveCore.lean:190:0: 'R245.heatPos_time_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualVariancePositiveCore.lean:292:0: 'R245.smoothedVariance_outer_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualVariancePositiveCore.lean:293:0: 'R245.smoothedHeatEnergy_initial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6801/6813] Built R245.ActualSquareDualCore
+warning: ./R245/ActualSquareDualCore.lean:16:70: `Set.Ioc_disjoint_Ioc_same` has been deprecated: use `Set.Ioc_disjoint_Ioc_of_le` instead
+info: ./R245/ActualSquareDualCore.lean:52:6: Try this: ring_nf
+warning: ./R245/ActualSquareDualCore.lean:77:71: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R245/ActualSquareDualCore.lean:91:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R245/ActualSquareDualCore.lean:77:71: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R245/ActualSquareDualCore.lean:91:90: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ./R245/ActualSquareDualCore.lean:122:0: 'R245.S1_dual_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualSquareDualCore.lean:235:0: 'R245.heatGradSq_semigroup_Jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualSquareDualCore.lean:386:0: 'R245.heatLp_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6802/6813] Built R245.ActualPgt2Complete
+warning: ./R245/ActualPgt2Complete.lean:36:15: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ./R245/ActualPgt2Complete.lean:93:155: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualPgt2Complete.lean:166:0: 'R245.Sany_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ./R245/ActualPgt2Complete.lean:183:58: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R245/ActualPgt2Complete.lean:183:58: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R245/ActualPgt2Complete.lean:280:60: unused variable `hfin`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualPgt2Complete.lean:290:7: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R245/ActualPgt2Complete.lean:291:96: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R245/ActualPgt2Complete.lean:290:7: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R245/ActualPgt2Complete.lean:291:96: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ./R245/ActualPgt2Complete.lean:311:0: 'R245.actual_pgt2' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6803/6813] Built R245.ActualPositiveCore
+warning: ./R245/ActualPositiveCore.lean:9:49: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualPositiveCore.lean:97:75: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R245/ActualPositiveCore.lean:97:75: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ./R245/ActualPositiveCore.lean:159:0: 'R245.subcritical_upper_of_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ./R245/ActualPositiveCore.lean:190:24: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ./R245/ActualPositiveCore.lean:321:0: 'R245.heatR_continuous_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6804/6813] Built R245.ActualHeatScale
+warning: ./R245/ActualHeatScale.lean:62:11: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ./R245/ActualHeatScale.lean:97:0: 'R245.heatR_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualHeatScale.lean:98:0: 'R245.heatR_joint_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6805/6813] Built R245.ActualHeatRootCore
+info: ./R245/ActualHeatRootCore.lean:120:92: Try this: ring_nf
+info: ./R245/ActualHeatRootCore.lean:147:0: 'R245.HeatSmoothFamily.evolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualHeatRootCore.lean:148:0: 'R245.HeatSmoothFamily.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ./R245/ActualHeatRootCore.lean:205:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualHeatRootCore.lean:209:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualHeatRootCore.lean:212:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualHeatRootCore.lean:284:86: Try this: ring_nf
+warning: ./R245/ActualHeatRootCore.lean:284:82: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualHeatRootCore.lean:284:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualHeatRootCore.lean:297:0: 'R245.heatRootFamily_pde' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6806/6813] Built R245.ActualNestedSign
+info: ./R245/ActualNestedSign.lean:151:0: 'R245.nested_heat_dt_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6807/6813] Built R245.ActualNestedEndpoint
+warning: ./R245/ActualNestedEndpoint.lean:35:9: unused variable `s`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualNestedEndpoint.lean:93:77: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R245/ActualNestedEndpoint.lean:110:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualNestedEndpoint.lean:164:0: 'R245.nested_heat_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualNestedEndpoint.lean:165:0: 'R245.heatR_hypercontractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6808/6813] Built R245.ActualComparison
+info: ./R245/ActualComparison.lean:64:0: 'R245.heatComparison_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualComparison.lean:65:0: 'R245.heatComparison_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6809/6813] Built R245.ActualCompactExtension
+info: ./R245/ActualCompactExtension.lean:175:0: 'R245.heatLp_extend_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualCompactExtension.lean:176:0: 'R245.actual_subcritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6810/6813] Built R245.ActualMainComplete
+info: ./R245/ActualMainComplete.lean:71:0: 'R245.theorem_2_1_subcritical_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualMainComplete.lean:72:0: 'R245.theorem_2_1_dimension_free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualMainComplete.lean:73:0: 'R245.theorem_2_1_pge2_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualMainComplete.lean:74:0: 'R245.theorem_2_1_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6811/6813] Built R245.ActualPaperAudit
+info: ./R245/ActualPaperAudit.lean:28:0: 'R245.theorem_eq5_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:58:32: Try this: ring_nf
+info: ./R245/ActualPaperAudit.lean:68:0: 'R245.theorem_eq7_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:69:0: 'R245.theorem_eq6_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:70:0: 'R245.theorem_2_1_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:71:0: 'R245.theorem_2_1_subcritical_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:72:0: 'R245.heatComparison_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:73:0: 'R245.heatF_subcaloric_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:74:0: 'R245.heatF_grad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:75:0: 'R245.heatU_subcaloric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:76:0: 'R245.actualHeatMax_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:77:0: 'R245.heatPos_le_actualHeatMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:78:0: 'R245.actual_critical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:79:0: 'R245.actual_supercritical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:80:0: 'R245.actual_p2_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualPaperAudit.lean:81:0: 'R245.actual_pgt2' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6812/6813] Built R245
+Build completed successfully.

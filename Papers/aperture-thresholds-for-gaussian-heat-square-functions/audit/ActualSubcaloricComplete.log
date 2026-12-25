@@ -1,0 +1,11 @@
+R245/ActualSubcaloricComplete.lean:195:5: warning: unused variable `hHn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualSubcaloricComplete.lean:487:35: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R245/ActualSubcaloricComplete.lean:487:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R245/ActualSubcaloricComplete.lean:487:35: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'R245.heatU_subcaloric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatU_energy_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.integrated_laplacian_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

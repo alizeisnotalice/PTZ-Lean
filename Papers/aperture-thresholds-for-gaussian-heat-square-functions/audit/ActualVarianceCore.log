@@ -1,0 +1,4 @@
+'R245.varianceCost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+R245/ActualVarianceCore.lean:254:53: warning: unused variable `y`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'R245.actualDuhamel_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+R245/ActualCore.lean:246:58: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R245/ActualCore.lean:246:58: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'R245.heatPos_semigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatPos_reversible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatP_actual_coord_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatDK_cross_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatKernel_twotime_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatPos_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]

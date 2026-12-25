@@ -1,0 +1,20 @@
+R245/ActualPgt2Complete.lean:36:15: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+R245/ActualPgt2Complete.lean:93:155: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'R245.Sany_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+R245/ActualPgt2Complete.lean:183:58: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R245/ActualPgt2Complete.lean:183:58: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R245/ActualPgt2Complete.lean:280:60: warning: unused variable `hfin`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualPgt2Complete.lean:290:7: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R245/ActualPgt2Complete.lean:291:96: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R245/ActualPgt2Complete.lean:290:7: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R245/ActualPgt2Complete.lean:291:96: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'R245.actual_pgt2' depends on axioms: [propext, Classical.choice, Quot.sound]

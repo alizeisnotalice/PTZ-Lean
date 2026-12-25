@@ -1,0 +1,7 @@
+R245/ActualFCore.lean:12:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R245/ActualFCore.lean:23:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'R245.heatF_subcaloric_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatF_grad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatQReal_eq_actualQ' depends on axioms: [propext, Classical.choice, Quot.sound]

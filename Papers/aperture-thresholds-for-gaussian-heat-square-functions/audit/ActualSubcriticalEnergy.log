@@ -1,0 +1,2 @@
+R245/ActualSubcriticalEnergy.lean:148:7: warning: `MeasureTheory.lintegral_prod_of_measurable` has been deprecated: use `MeasureTheory.lintegral_prod` instead
+'R245.heatWeightedEn_global_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+R245/ActualSquareDualCore.lean:16:70: warning: `Set.Ioc_disjoint_Ioc_same` has been deprecated: use `Set.Ioc_disjoint_Ioc_of_le` instead
+Try this: ring_nf
+R245/ActualSquareDualCore.lean:77:71: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R245/ActualSquareDualCore.lean:91:90: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R245/ActualSquareDualCore.lean:77:71: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R245/ActualSquareDualCore.lean:91:90: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'R245.S1_dual_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatGradSq_semigroup_Jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatLp_extend' depends on axioms: [propext, Classical.choice, Quot.sound]

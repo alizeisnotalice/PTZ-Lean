@@ -1,0 +1,2 @@
+'R245.heatComparison_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatComparison_compact' depends on axioms: [propext, Classical.choice, Quot.sound]

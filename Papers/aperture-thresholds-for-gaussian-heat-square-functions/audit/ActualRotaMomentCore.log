@@ -1,0 +1,6 @@
+R245/ActualRotaMomentCore.lean:18:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'R245.rotaMoment_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.rotaMoment_mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+R245/ActualRotaMomentCore.lean:274:58: warning: `Set.Ioc_disjoint_Ioc_same` has been deprecated: use `Set.Ioc_disjoint_Ioc_of_le` instead
+'R245.fractional_tail_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

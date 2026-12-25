@@ -1,0 +1,15 @@
+Try this: ring_nf
+'R245.HeatSmoothFamily.evolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.HeatSmoothFamily.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+R245/ActualHeatRootCore.lean:205:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R245/ActualHeatRootCore.lean:209:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R245/ActualHeatRootCore.lean:212:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Try this: ring_nf
+R245/ActualHeatRootCore.lean:284:82: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R245/ActualHeatRootCore.lean:284:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'R245.heatRootFamily_pde' depends on axioms: [propext, Classical.choice, Quot.sound]

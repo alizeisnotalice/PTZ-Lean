@@ -1,0 +1,4 @@
+'R245.theorem_2_1_subcritical_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.theorem_2_1_dimension_free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.theorem_2_1_pge2_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.theorem_2_1_actual' depends on axioms: [propext, Classical.choice, Quot.sound]

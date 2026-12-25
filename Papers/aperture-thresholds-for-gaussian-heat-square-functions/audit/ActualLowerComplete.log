@@ -1,0 +1,14 @@
+R245/ActualLowerComplete.lean:129:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+R245/ActualLowerComplete.lean:385:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R245/ActualLowerComplete.lean:701:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Try this: ring_nf
+'R245.actual_critical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.actual_supercritical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.actualQ_gauss_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.gaussEnergyMeasure_shell' depends on axioms: [propext, Classical.choice, Quot.sound]

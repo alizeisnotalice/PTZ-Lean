@@ -1,0 +1,18 @@
+R245/ActualBoundedCore.lean:30:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R245/ActualBoundedCore.lean:65:37: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R245/ActualBoundedCore.lean:77:100: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R245/ActualBoundedCore.lean:65:37: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R245/ActualBoundedCore.lean:294:11: warning: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualBoundedCore.lean:389:14: warning: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualBoundedCore.lean:389:23: warning: unused variable `hM1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualBoundedCore.lean:549:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R245/ActualBoundedCore.lean:549:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`

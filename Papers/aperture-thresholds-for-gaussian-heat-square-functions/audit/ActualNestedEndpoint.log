@@ -1,0 +1,8 @@
+R245/ActualNestedEndpoint.lean:35:9: warning: unused variable `s`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualNestedEndpoint.lean:93:77: warning: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R245/ActualNestedEndpoint.lean:110:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'R245.nested_heat_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatR_hypercontractive' depends on axioms: [propext, Classical.choice, Quot.sound]

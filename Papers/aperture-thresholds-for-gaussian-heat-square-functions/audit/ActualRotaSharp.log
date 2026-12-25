@@ -1,0 +1,5 @@
+R245/ActualRotaSharp.lean:154:78: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R245/ActualRotaSharp.lean:154:78: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'R245.rotaMoment_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

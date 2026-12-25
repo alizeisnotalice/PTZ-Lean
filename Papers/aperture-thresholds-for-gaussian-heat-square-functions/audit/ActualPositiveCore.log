@@ -1,0 +1,10 @@
+R245/ActualPositiveCore.lean:9:49: warning: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualPositiveCore.lean:97:75: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R245/ActualPositiveCore.lean:97:75: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'R245.subcritical_upper_of_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+R245/ActualPositiveCore.lean:190:24: warning: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'R245.heatR_continuous_space' depends on axioms: [propext, Classical.choice, Quot.sound]

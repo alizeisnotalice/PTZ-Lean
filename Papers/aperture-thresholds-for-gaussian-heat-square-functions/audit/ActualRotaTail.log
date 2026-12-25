@@ -1,0 +1,6 @@
+R245/ActualRotaTail.lean:17:23: warning: unused variable `hh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualRotaTail.lean:114:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'R245.rotaTail_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.rotaTail_later_hit' depends on axioms: [propext, Classical.choice, Quot.sound]

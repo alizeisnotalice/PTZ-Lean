@@ -1,0 +1,16 @@
+Try this: ring_nf
+R245/ActualP2Complete.lean:325:99: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R245/ActualP2Complete.lean:325:112: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+R245/ActualP2Complete.lean:490:69: warning: unused variable `hab`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualP2Complete.lean:842:11: warning: `MeasureTheory.lintegral_prod_of_measurable` has been deprecated: use `MeasureTheory.lintegral_prod` instead
+Try this: ring_nf
+R245/ActualP2Complete.lean:933:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'R245.aperture_energy_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heat_energy_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heat_l2_upper_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.gauss_l2_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.actual_p2_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'R245.heatLp_extend_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.actual_subcritical' depends on axioms: [propext, Classical.choice, Quot.sound]

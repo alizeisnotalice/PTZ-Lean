@@ -1,0 +1,8 @@
+R245/ActualHeatGaussian.lean:14:24: warning: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualHeatGaussian.lean:45:25: warning: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualHeatGaussian.lean:89:48: warning: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R245/ActualHeatGaussian.lean:143:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`

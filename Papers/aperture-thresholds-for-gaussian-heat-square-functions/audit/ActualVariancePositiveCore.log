@@ -1,0 +1,6 @@
+R245/ActualVariancePositiveCore.lean:149:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'R245.actualDuhamel_en' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.heatPos_time_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.smoothedVariance_outer_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R245.smoothedHeatEnergy_initial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
