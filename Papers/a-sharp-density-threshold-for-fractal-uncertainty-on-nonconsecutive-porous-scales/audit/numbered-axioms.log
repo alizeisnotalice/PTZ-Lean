@@ -1,0 +1,159 @@
+'R493.paper_chain_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.actualChain_for_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.exact_weighted_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.paper_weighted_all_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.paper_partial_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.paper_partial_uniform_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.paper_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.greedy_exact_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.greedy_feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.paper_first_positive_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.paper_window_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.paper_R493_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+R493.paper_chain_lemma (d : ℕ) (hd : 1 ≤ d) (ν r : ℝ) (hν : 0 < ν) (hν' : ν < 1 / 4) (hr : 0 < r) :
+  ∃ C delta,
+    0 < C ∧
+      0 < delta ∧
+        delta < 1 / 16 ∧
+          ∀ (J : ℕ),
+            0 < J →
+              R493.chainRadius (1 + √↑d) (1 + delta / 2) J ≤ r →
+                ∀ (ε : ℝ),
+                  0 < ε →
+                    ε < 1 →
+                      ∃ m,
+                        0 < m ∧
+                          ∀ (S : Set (R493.DVec d)) (u : ℕ → ℕ),
+                            m ≤ u 0 →
+                              (∀ (j : ℕ), j + 1 < J → u j + m ≤ u (j + 1)) →
+                                (∀ j < J, R493.LinePorous S ν (2 ^ u j)) →
+                                  ∀ (g : ↥(R493.ActualL2 d)),
+                                    R493.FreqSupport g (R493.bufferedSet S 1) →
+                                      ∀ (k : R493.LatticeIndex d) (z : R493.DVec d),
+                                        Metric.ball z r ⊆ R493.latticeCell k →
+                                          R493.regionNorm (R493.latticeCell k) g ≤
+                                            Real.exp (C * R493.actualChainCost (1 + √↑d) (1 + delta / 2) u J) *
+                                                R493.regionNorm (Metric.ball z r) g +
+                                              ε * ‖g‖
+R493.exact_weighted_partial (d : ℕ) (hd : 1 ≤ d) (ν r : ℝ) (hν : 0 < ν) (hν' : ν < 1 / 4) (hr : 0 < r) :
+  ∃ C Cstar delta,
+    0 < C ∧
+      1 ≤ Cstar ∧
+        0 < delta ∧
+          delta < 1 / 16 ∧
+            ∀ (J : ℕ),
+              0 < J →
+                R493.chainRadius (1 + √↑d) (1 + delta / 2) J ≤ r →
+                  ∀ (ε : ℝ),
+                    0 < ε →
+                      ε < 1 →
+                        ∃ m,
+                          0 < m ∧
+                            ∀ (F S : Set (R493.DVec d)) (u : ℕ → ℕ),
+                              m ≤ u 0 →
+                                (∀ (j : ℕ), j + 1 < J → u j + m ≤ u (j + 1)) →
+                                  (∀ j < J, R493.LinePorous S ν (2 ^ u j)) →
+                                    ∀ (f : ↥(R493.ActualL2 d)),
+                                      R493.FreqSupport f S →
+                                        ∀ (G : Set (R493.LatticeIndex d)) (z : R493.LatticeIndex d → R493.DVec d),
+                                          (∀ k ∈ G, Metric.ball (z k) r ⊆ R493.latticeCell k) →
+                                            let E := R493.actualChainCost (1 + √↑d) (1 + delta / 2) u J;
+                                            let D :=
+                                              ∫ (x : R493.DVec d) in R493.cellUnion G, R493.weightedDensity F 1 f x;
+                                            let V :=
+                                              ∫ (x : R493.DVec d) in R493.holeUnion G z r, R493.weightedDensity F 1 f x;
+                                            let M := R493.weightedMass F 1 f;
+                                            √D ≤ Cstar * Real.exp (C * E) * √V + Cstar * ε * √M ∧
+                                              max 0 (√D - Cstar * ε * √M) ^ 2 / (Cstar ^ 2 * Real.exp (C * E) ^ 2) ≤ V
+R493.paper_weighted_all_cells (d : ℕ) (hd : 1 ≤ d) (ν r : ℝ) (hν : 0 < ν) (hν' : ν < 1 / 4) (hr : 0 < r) :
+  ∃ C Cs δ,
+    0 < C ∧
+      1 ≤ Cs ∧
+        0 < δ ∧
+          δ < 1 / 16 ∧
+            ∀ (J : ℕ),
+              0 < J →
+                R493.chainRadius (1 + √↑d) (1 + δ / 2) J ≤ r →
+                  ∃ m,
+                    0 < m ∧
+                      ∀ (F S : Set (R493.DVec d)) (u : ℕ → ℕ),
+                        m ≤ u 0 →
+                          (∀ (j : ℕ), j + 1 < J → u j + m ≤ u (j + 1)) →
+                            (∀ j < J, R493.LinePorous S ν (2 ^ u j)) →
+                              ∀ (f : ↥(R493.ActualL2 d)),
+                                R493.FreqSupport f S →
+                                  ∀ (z : R493.LatticeIndex d → R493.DVec d),
+                                    (∀ (k : R493.LatticeIndex d), Metric.ball (z k) r ⊆ R493.latticeCell k) →
+                                      let E := R493.actualChainCost (1 + √↑d) (1 + δ / 2) u J;
+                                      R493.weightedMass F 1 f / (4 * Cs ^ 2 * Real.exp (C * E) ^ 2) ≤
+                                        ∫ (x : R493.DVec d) in R493.holeUnion Set.univ z r, R493.weightedDensity F 1 f x
+R493.paper_partial_physical (d : ℕ) (hd : 1 ≤ d) (ν : ℝ) (hν : 0 < ν) (hν' : ν < 1 / 4) :
+  ∃ C Cstar delta,
+    0 < C ∧
+      1 ≤ Cstar ∧
+        0 < delta ∧
+          delta < 1 / 16 ∧
+            ∀ (J : ℕ),
+              0 < J →
+                R493.chainRadius (1 + √↑d) (1 + delta / 2) J ≤ ν / 4 →
+                  ∀ (ε : ℝ),
+                    0 < ε →
+                      ε < 1 →
+                        ∃ m,
+                          0 < m ∧
+                            ∀ (i : ℕ) (X Y : Set (R493.DVec d)),
+                              X.Nonempty →
+                                ∀ (u : ℕ → ℕ),
+                                  m ≤ u 0 →
+                                    (∀ (j : ℕ), j + 1 < J → u j + m ≤ u (j + 1)) →
+                                      (∀ j < J, R493.LinePorous Y ν (2 ^ (i + u j))) →
+                                        ∀ (f : ↥(R493.ActualL2 d)),
+                                          R493.FreqSupport f Y →
+                                            f ≠ 0 →
+                                              ∀ (G : Set (R493.LatticeIndex d)) (z : R493.LatticeIndex d → R493.DVec d),
+                                                let t := R493.dyadicLength i;
+                                                let r := ν / 4;
+                                                (∀ k ∈ G,
+                                                    Metric.ball (t • z k) (2 * r * t) ⊆
+                                                        Metric.ball (t • R493.latticePoint k) (t / 4) ∧
+                                                      Disjoint (Metric.ball (t • z k) (2 * r * t)) X) →
+                                                  let E := R493.actualChainCost (1 + √↑d) (1 + delta / 2) u J;
+                                                  let M := R493.weightedMass X t f;
+                                                  let θ :=
+                                                    (∫ (x : R493.DVec d) in R493.physicalCellUnion t G,
+                                                        R493.weightedDensity X t f x) /
+                                                      M;
+                                                  0 ≤ θ ∧
+                                                    θ ≤ 1 ∧
+                                                      R493.weightedMass X (t / 2) f ≤
+                                                        (1 -
+                                                            r / (1 + 2 * r) * Cstar⁻¹ ^ 2 * Real.exp (-2 * C * E) *
+                                                              max 0 (√θ - Cstar * ε) ^ 2) *
+                                                          M
+R493.paper_partial_uniform_factor (θ θ0 Cs ε : ℝ) (hθ0 : 0 < θ0) (hle : θ0 ≤ θ) (hCs : 0 < Cs)
+  (he : ε ≤ √θ0 / (2 * Cs)) : θ0 / 4 ≤ max 0 (√θ - Cs * ε) ^ 2
+R493.paper_survival (d : ℕ) (hd : 1 ≤ d) (ν : ℝ) (hν : 0 < ν) (hν' : ν < 1 / 4) :
+  ∃ C Cstar delta,
+    0 < C ∧
+      1 ≤ Cstar ∧
+        0 < delta ∧
+          delta < 1 / 16 ∧
+            ∀ (J : ℕ),
+              0 < J →
+                R493.chainRadius (1 + √↑d) (1 + delta / 2) J ≤ ν / 4 →
+                  ∃ m,
+                    0 < m ∧
+                      ∀ (N : ℕ) (X Y : Set (R493.DVec d)) (A B : Finset ℕ),
+                        MeasurableSet X →
+                          R493.GoodScales ν N X Y A B →
+                            ∀ (f : ↥(R493.ActualL2 d)),
+                              R493.FreqSupport f Y →
+                                let H := R493.feasibleGreedy A B J m;
+                                let E := R493.greedyCost B J m (1 + √↑d) (1 + delta / 2);
+                                let r := ν / 4;
+                                let κ := r / (1 + 2 * r) / (4 * Cstar ^ 2);
+                                R493.regionNorm X f ≤ (∏ i ∈ H, √(1 - κ * Real.exp (-2 * C * E i))) * ‖f‖ ∧
+                                  ∏ i ∈ H, √(1 - κ * Real.exp (-2 * C * E i)) ≤
+                                    Real.exp (-(κ / 2) * ∑ i ∈ H, Real.exp (-2 * C * E i))
+R493.paper_window_count (A B : Finset ℕ) (N K L : ℕ) (hN : 0 < N) (hL : 0 < L) (hA : A ⊆ Finset.range N)
+  (hB : B ⊆ Finset.range N) : ↑A.card + ↑B.card - ↑N - ↑K * ↑⌈↑N / ↑L⌉₊ ≤ ↑(R493.enoughInWindow A B K L).card

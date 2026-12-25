@@ -1,0 +1,304 @@
+R466.R466_V5_theorem_1_1.{u} {ι : Type u} [Countable ι] {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)] (hp : 2 < p)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hinj : Function.Injective z)
+  (hSI : R466.SimplyInterpolating z) : R466.HardyCarlesonConclusionsV5 z ∧ R466.UniversallyInterpolating z
+'R466.R466_V5_theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.R466_V5_theorem_1_1_classical_analytic.{u} {ι : Type u} [Countable ι] {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)]
+  (hp : 2 < p) (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hinj : Function.Injective z)
+  (hSI :
+    ∀ (b : ι → ℂ),
+      Memℓp b (ENNReal.ofReal p) →
+        ∃ f,
+          DifferentiableOn ℂ f (R466.polydisc d 1) ∧
+            R466.hardyPowerIntegral d p f ≠ ⊤ ∧ ∀ (i : ι), b i = ↑(R466.hardyWeight (z i) ^ (1 / p)) * f (z i)) :
+  R466.HardyCarlesonConclusionsV5 z ∧ R466.UniversallyInterpolating z
+'R466.R466_V5_theorem_1_1_classical_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.R466_V5_proposition_5_1.{u} {ι : Type u} [Countable ι] {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)] (hp : 2 < p)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hinj : Function.Injective z)
+  (hTests : R466.FiniteSignFractionCondition z ∨ R466.FiniteSignMomentCondition z) : R466.HardyCarlesonConclusionsV5 z
+'R466.R466_V5_proposition_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.R466_V5_proposition_6_1.{u} {ι : Type u} [Countable ι] {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)] (hp : 2 < p)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hinj : Function.Injective z)
+  (hSI : R466.BergmanSimplyInterpolating z) :
+  (∃ C,
+      C ≠ ⊤ ∧
+        ∀ (s : ℝ),
+          0 < s →
+            ∀ (f : (Fin d → ℂ) → ℂ),
+              R466.PolydiscAnalytic f →
+                ∑' (i : ι), ENNReal.ofReal (R466.bergmanWeight (z i)) * ENNReal.ofReal (‖f (z i)‖ ^ s) ≤
+                  C * R466.bergmanPowerIntegral d s f) ∧
+    R466.BergmanUniversallyInterpolating z
+'R466.R466_V5_proposition_6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.R466_V5_proposition_6_1_classical_analytic.{u} {ι : Type u} [Countable ι] {d : ℕ} (hd : 0 < d) {p : ℝ}
+  [Fact (1 ≤ p)] (hp : 2 < p) (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1)
+  (hinj : Function.Injective z)
+  (hSI :
+    ∀ (b : ι → ℂ),
+      Memℓp b (ENNReal.ofReal p) →
+        ∃ f,
+          DifferentiableOn ℂ f (R466.polydisc d 1) ∧
+            R466.bergmanPowerIntegral d p f ≠ ⊤ ∧ ∀ (i : ι), b i = ↑(R466.bergmanWeight (z i) ^ (1 / p)) * f (z i)) :
+  (∃ C,
+      C ≠ ⊤ ∧
+        ∀ (s : ℝ),
+          0 < s →
+            ∀ (f : (Fin d → ℂ) → ℂ),
+              R466.PolydiscAnalytic f →
+                ∑' (i : ι), ENNReal.ofReal (R466.bergmanWeight (z i)) * ENNReal.ofReal (‖f (z i)‖ ^ s) ≤
+                  C * R466.bergmanPowerIntegral d s f) ∧
+    R466.BergmanUniversallyInterpolating z
+'R466.R466_V5_proposition_6_1_classical_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.hardyCompleteSpace {d : ℕ} {p : ℝ} [Fact (1 ≤ p)] : CompleteSpace (R466.HardySpace d p)
+'R466.hardyCompleteSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.simple_interpolation_uniform_cost.{u} {d : ℕ} {p : ℝ} [Fact (1 ≤ p)] {ι : Type u} (z : ι → Fin d → ℂ)
+  (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hSI : R466.SimplyInterpolating z) :
+  ∃ C, 0 < C ∧ ∀ (b : R466.TraceLp ι p), ∃ f, (∀ (i : ι), ↑b i = R466.traceCoordinate (z i) f) ∧ ‖f‖ ≤ C * ‖b‖
+'R466.simple_interpolation_uniform_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.uniform_cost_synthesis_lower.{u} {ι : Type u} {d : ℕ} {p q : ℝ} [Fact (1 ≤ p)] (hpq : p.HolderConjugate q)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (C : ℝ) (hC : 0 < C)
+  (hcost : ∀ (b : R466.TraceLp ι p), ∃ f, (∀ (i : ι), ↑b i = R466.traceCoordinate (z i) f) ∧ ‖f‖ ≤ C * ‖b‖)
+  (J : Finset ι) (c : { x // x ∈ J } → ℂ) :
+  C⁻¹ * (∑ i, ‖c i‖ ^ q) ^ (1 / q) ≤
+    (∫ (ξ : Fin d → R466.Torus1), ‖R466.finiteSzegoSynthesis p (fun i => z ↑i) c ξ‖ ^ q ∂R466.torusMeasure d) ^ (1 / q)
+'R466.uniform_cost_synthesis_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.simple_interpolation_synthesis_lower.{u} {ι : Type u} {d : ℕ} {p q : ℝ} [Fact (1 ≤ p)] (hpq : p.HolderConjugate q)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hSI : R466.SimplyInterpolating z) :
+  ∃ C,
+    0 < C ∧
+      ∀ (J : Finset ι) (c : { x // x ∈ J } → ℂ),
+        C⁻¹ * (∑ i, ‖c i‖ ^ q) ^ (1 / q) ≤
+          (∫ (ξ : Fin d → R466.Torus1), ‖R466.finiteSzegoSynthesis p (fun i => z ↑i) c ξ‖ ^ q ∂R466.torusMeasure d) ^
+            (1 / q)
+'R466.simple_interpolation_synthesis_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.hardy_receiver_packing_from_signed.{u} {ι : Type u} {d : ℕ} (hd : 0 < d) {q : ℝ} (hq : 1 < q) (hq2 : q < 2)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (θ : ι → Fin d → R466.Torus1)
+  (hθ : ∀ (i : ι) (j : Fin d), z i j = ↑‖z i j‖ * R466.circlePoint (θ i j)) (c : ℝ) (hc : 0 < c)
+  (hSigned :
+    ∀ (J : Finset ι),
+      J.Nonempty → c * ∑ i, R466.hardyWeight (z ↑i) ≤ R466.signAverage (R466.signedKernelIntegral q fun i => z ↑i)) :
+  ∃ N P,
+    0 < P ∧
+      ∀ (J : Finset ι),
+        ENNReal.ofReal (∑ i ∈ J, R466.hardyWeight (z i)) ≤
+          ENNReal.ofReal P * (R466.torusMeasure d) (⋃ i ∈ J, R466.receiverRectangle N (z i) (θ i))
+'R466.hardy_receiver_packing_from_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.hardySI_receiver_packing.{u} {ι : Type u} {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)] (hp : 2 < p)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hSI : R466.SimplyInterpolating z)
+  (θ : ι → Fin d → R466.Torus1) (hθ : ∀ (i : ι) (j : Fin d), z i j = ↑‖z i j‖ * R466.circlePoint (θ i j)) :
+  ∃ N P,
+    0 < P ∧
+      ∀ (J : Finset ι),
+        ENNReal.ofReal (∑ i ∈ J, R466.hardyWeight (z i)) ≤
+          ENNReal.ofReal P * (R466.torusMeasure d) (⋃ i ∈ J, R466.receiverRectangle N (z i) (θ i))
+'R466.hardySI_receiver_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.hardy_atomic_measure_apply.{u} {ι : Type u} [Countable ι] {d : ℕ} (z : ι → Fin d → ℂ) (A : Set (Fin d → ℂ)) :
+  (R466.hardyAtomicMeasure z) A = ∑' (i : ι), if z i ∈ A then ENNReal.ofReal (R466.hardyWeight (z i)) else 0
+'R466.hardy_atomic_measure_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.actualTentSet_univ (d : ℕ) : R466.actualTentSet Set.univ = R466.polydisc d 1
+'R466.actualTentSet_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.hardy_atomic_measure_tent_le.{u} {ι : Type u} [Countable ι] {d : ℕ} (z : ι → Fin d → ℂ)
+  (θ : ι → Fin d → R466.Torus1) (hθ : ∀ (i : ι) (j : Fin d), z i j = ↑‖z i j‖ * R466.circlePoint (θ i j))
+  (U : Set (Fin d → R466.Torus1)) :
+  (R466.hardyAtomicMeasure z) (R466.actualTentSet U) ≤
+    ∑' (i : ι), if R466.nodeInTent U (z i) (θ i) then ENNReal.ofReal (R466.hardyWeight (z i)) else 0
+'R466.hardy_atomic_measure_tent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.hardy_analytic_embedding_from_packing.{u} {ι : Type u} {d : ℕ} (z : ι → Fin d → ℂ)
+  (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (θ : ι → Fin d → R466.Torus1)
+  (hθ : ∀ (i : ι) (j : Fin d), z i j = ↑‖z i j‖ * R466.circlePoint (θ i j)) (N : ℕ) (P : ENNReal)
+  (hPack :
+    ∀ (J : Finset ι),
+      ENNReal.ofReal (∑ i ∈ J, R466.hardyWeight (z i)) ≤
+        P * (R466.torusMeasure d) (⋃ i ∈ J, R466.receiverRectangle N (z i) (θ i)))
+  (s : ℝ) (hs : 0 < s) (f : (Fin d → ℂ) → ℂ) (hf : R466.PolydiscAnalytic f) :
+  ∑' (i : ι), ENNReal.ofReal (R466.hardyWeight (z i)) * ENNReal.ofReal (‖f (z i)‖ ^ s) ≤
+    P * (ENNReal.ofReal (2048 * (2 * 2 ^ N)) ^ d) ^ 2 * 32 ^ d * R466.hardyPowerIntegral d s f
+'R466.hardy_analytic_embedding_from_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.separateContinuous_measurable.{u_1, u_2} {X : Type u_1} {E : Type u_2} [MetricSpace X]
+  [TopologicalSpace.SeparableSpace X] [Nonempty X] [MeasurableSpace X] [BorelSpace X] [MetricSpace E]
+  [MeasurableSpace E] [BorelSpace E] {d : ℕ} (f : (Fin d → X) → E) (hf : R466.SeparateContinuous f) : Measurable f
+'R466.separateContinuous_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.actual_separate_product_poisson {d : ℕ} (f : (Fin d → ℂ) → ℂ) (hf : R466.SeparateDiskHarmonic f)
+  (R : R466.HardyRadius) (hF : MeasureTheory.Integrable (fun ξ => f (R466.radialPoint (↑R) ξ)) (R466.torusMeasure d))
+  (w : Fin d → ℂ) (hw : ∀ (j : Fin d), ‖w j‖ < ↑R) :
+  ∫ (ξ : Fin d → R466.Torus1),
+      (∏ j, ↑(R466.poissonKernel (↑R) (w j) (ξ j))) * f (R466.radialPoint (↑R) ξ) ∂R466.torusMeasure d =
+    f w
+'R466.actual_separate_product_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.separate_harmonic_joint_continuous {d : ℕ} (f : (Fin d → ℂ) → ℂ) (hf : R466.SeparateDiskHarmonic f) (s : ℝ)
+  (hs : 1 < s) (hfinite : R466.hardyPowerIntegral d s f ≠ ⊤) : ContinuousOn f (R466.polydisc d 1)
+'R466.separate_harmonic_joint_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.hardySI_harmonic_embedding.{u} {ι : Type u} {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)] (hp : 2 < p)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hSI : R466.SimplyInterpolating z) (s : ℝ)
+  (hs : 1 < s) :
+  ∃ C,
+    C ≠ ⊤ ∧
+      ∀ (f : (Fin d → ℂ) → ℂ),
+        R466.PolydiscHarmonic f →
+          ∑' (i : ι), ENNReal.ofReal (R466.hardyWeight (z i)) * ENNReal.ofReal (‖f (z i)‖ ^ s) ≤
+            C * R466.hardyPowerIntegral d s f
+'R466.hardySI_harmonic_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.hardySI_analytic_and_universal.{u} {ι : Type u} {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)] (hp : 2 < p)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hSI : R466.SimplyInterpolating z) :
+  (∃ C,
+      C ≠ ⊤ ∧
+        ∀ (s : ℝ),
+          0 < s →
+            ∀ (f : (Fin d → ℂ) → ℂ),
+              R466.PolydiscAnalytic f →
+                ∑' (i : ι), ENNReal.ofReal (R466.hardyWeight (z i)) * ENNReal.ofReal (‖f (z i)‖ ^ s) ≤
+                  C * R466.hardyPowerIntegral d s f) ∧
+    R466.UniversallyInterpolating z
+'R466.hardySI_analytic_and_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.finite_hardy_interpolation.{u} {κ : Type u} [Fintype κ] {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)]
+  (z : κ → Fin d → ℂ) (hz : ∀ (i : κ), z i ∈ R466.polydisc d 1) (hinj : Function.Injective z) (b : κ → ℂ) :
+  ∃ f, ∀ (i : κ), f.val (z i) = b i
+'R466.finite_hardy_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.signed_cost_pairing.{u} {κ : Type u} [Fintype κ] [Nonempty κ] {d : ℕ} (hd : 0 < d) {p q : ℝ} [Fact (1 ≤ p)]
+  (hpq : p.HolderConjugate q) (z : κ → Fin d → ℂ) (hz : ∀ (i : κ), z i ∈ R466.polydisc d 1)
+  (hinj : Function.Injective z) (ε : R466.SignFamily κ) :
+  0 < R466.signedCost z ε ∧
+    ∑ i, R466.hardyWeight (z i) ≤ R466.signedCost z ε * R466.signedKernelIntegral q z ε ^ (1 / q)
+'R466.signed_cost_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.sign_moment_implies_fraction.{u} {ι : Type u} {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)] (z : ι → Fin d → ℂ)
+  (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hinj : Function.Injective z) (hMoment : R466.FiniteSignMomentCondition z) :
+  R466.FiniteSignFractionCondition z
+'R466.sign_moment_implies_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.hardy_receiver_packing_from_finite_tests.{u} {ι : Type u} {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)] (hp : 2 < p)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hinj : Function.Injective z)
+  (θ : ι → Fin d → R466.Torus1) (hθ : ∀ (i : ι) (j : Fin d), z i j = ↑‖z i j‖ * R466.circlePoint (θ i j))
+  (hTests : R466.FiniteSignFractionCondition z ∨ R466.FiniteSignMomentCondition z) :
+  ∃ N P,
+    0 < P ∧
+      ∀ (J : Finset ι),
+        ENNReal.ofReal (∑ i ∈ J, R466.hardyWeight (z i)) ≤
+          ENNReal.ofReal P * (R466.torusMeasure d) (⋃ i ∈ J, R466.receiverRectangle N (z i) (θ i))
+'R466.hardy_receiver_packing_from_finite_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.R466_subunit_remark_from_CD.{u} {ι : Type u} (p : ℝ) (hp : 0 < p) (hp2 : p ≤ 2) (d : ℕ) (hd : 2 ≤ d)
+  (hCD : ∀ (r : ℝ), 1 ≤ r → r ≤ 2 → R466.ExistsNegativeExample ι 2 r) : R466.ExistsNegativeExample ι d p
+'R466.R466_subunit_remark_from_CD' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.bergmanDiskMeasure_probability (d : ℕ) : MeasureTheory.IsProbabilityMeasure (R466.bergmanDiskMeasure d)
+'R466.bergmanDiskMeasure_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.disk_polar_integral.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E] (g : ℂ → E)
+  (R : ℝ) (hR : 0 < R) (hg : ContinuousOn g (Metric.closedBall 0 R)) :
+  ∫ (w : ℂ) in Metric.closedBall 0 R, g w ∂R466.areaMeasure =
+    ∫ (r : ℝ) in Set.Ioo 0 R, (2 * r) • ∫ (ξ : R466.Torus1), g (↑r * R466.circlePoint ξ)
+'R466.disk_polar_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.analytic_disk_submean (f : ℂ → ℂ) (z : ℂ) (r : ℝ) (hr : 0 < r) (hf : DifferentiableOn ℂ f (Metric.closedBall z r))
+  (s : ℝ) (hs : 0 < s) :
+  ENNReal.ofReal (r ^ 2) * ENNReal.ofReal (‖f z‖ ^ s) ≤
+    ∫⁻ (w : ℂ) in Metric.closedBall z r, ENNReal.ofReal (‖f w‖ ^ s) ∂R466.areaMeasure
+'R466.analytic_disk_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.product_disk_submean {d : ℕ} (f : (Fin d → ℂ) → ℂ) (hf : R466.PolydiscAnalytic f) (hm : Measurable f)
+  (z : Fin d → ℂ) (r : Fin d → ℝ) (hr : ∀ (j : Fin d), 0 < r j) (hzr : ∀ (j : Fin d), ‖z j‖ + r j < 1) (s : ℝ)
+  (hs : 0 < s) :
+  (∏ j, R466.areaMeasure (Metric.closedBall (z j) (r j))) * ENNReal.ofReal (‖f z‖ ^ s) ≤
+    ∫⁻ (w : Fin d → ℂ) in Set.univ.pi fun j => Metric.closedBall (z j) (r j),
+      ENNReal.ofReal (‖f w‖ ^ s) ∂R466.bergmanMeasure d
+'R466.product_disk_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.actual_product_bergman {d : ℕ} (f : (Fin d → ℂ) → ℂ) (hf : R466.PolydiscAnalytic f)
+  (hi : MeasureTheory.IntegrableOn f (R466.polydisc d 1) (R466.bergmanMeasure d)) (z : Fin d → ℂ)
+  (hz : z ∈ R466.polydisc d 1) :
+  ∫ (w : Fin d → ℂ) in R466.polydisc d 1, R466.productBergmanConj z w * f w ∂R466.bergmanMeasure d = f z
+'R466.actual_product_bergman' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.bergmanCompleteSpace {d : ℕ} {p : ℝ} [Fact (1 ≤ p)] : CompleteSpace (R466.BergmanSpace d p)
+'R466.bergmanCompleteSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.bergman_simple_interpolation_uniform_cost.{u} {d : ℕ} {p : ℝ} [Fact (1 ≤ p)] {ι : Type u} (z : ι → Fin d → ℂ)
+  (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hSI : R466.BergmanSimplyInterpolating z) :
+  ∃ C, 0 < C ∧ ∀ (b : R466.TraceLp ι p), ∃ f, (∀ (i : ι), ↑b i = R466.bergmanTraceCoordinate (z i) f) ∧ ‖f‖ ≤ C * ‖b‖
+'R466.bergman_simple_interpolation_uniform_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.bergman_uniform_cost_synthesis_lower.{u} {ι : Type u} {d : ℕ} {p q : ℝ} [Fact (1 ≤ p)] (hpq : p.HolderConjugate q)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (C : ℝ) (hC : 0 < C)
+  (hcost : ∀ (b : R466.TraceLp ι p), ∃ f, (∀ (i : ι), ↑b i = R466.bergmanTraceCoordinate (z i) f) ∧ ‖f‖ ≤ C * ‖b‖)
+  (J : Finset ι) (c : { x // x ∈ J } → ℂ) :
+  C⁻¹ * (∑ i, ‖c i‖ ^ q) ^ (1 / q) ≤
+    (∫ (w : Fin d → ℂ), ‖R466.finiteBergmanSynthesis p (fun i => z ↑i) c w‖ ^ q ∂R466.bergmanMeasure d) ^ (1 / q)
+'R466.bergman_uniform_cost_synthesis_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.bergman_signed_lower_from_dual.{u} {ι : Type u} {d : ℕ} {p q : ℝ} (hpq : p.HolderConjugate q) (z : ι → Fin d → ℂ)
+  (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (C : ℝ) (hC : 0 < C)
+  (hDual :
+    ∀ (J : Finset ι) (c : { x // x ∈ J } → ℂ),
+      C⁻¹ * (∑ i, ‖c i‖ ^ q) ^ (1 / q) ≤
+        (∫ (w : Fin d → ℂ), ‖R466.finiteBergmanSynthesis p (fun i => z ↑i) c w‖ ^ q ∂R466.bergmanMeasure d) ^ (1 / q))
+  (J : Finset ι) :
+  C ^ (-q) * ∑ i, R466.bergmanWeight (z ↑i) ≤
+    R466.signAverage fun ε =>
+      ∫ (w : Fin d → ℂ),
+        ‖R466.signedSynthesis (fun i => R466.bergmanNormalizedKernel (z ↑i) w) ε‖ ^ q ∂R466.bergmanMeasure d
+'R466.bergman_signed_lower_from_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.bergmanSI_receiver_packing.{u} {ι : Type u} {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)] (hp : 2 < p)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hSI : R466.BergmanSimplyInterpolating z) :
+  ∃ N P,
+    0 < P ∧
+      ∀ (J : Finset ι),
+        ENNReal.ofReal (∑ i ∈ J, R466.bergmanWeight (z i)) ≤
+          ENNReal.ofReal P * (R466.bergmanMeasure d) (⋃ i ∈ J, R466.bergmanReceiver N (z i))
+'R466.bergmanSI_receiver_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.bergman_embedding_from_packing.{u} {ι : Type u} {d : ℕ} (z : ι → Fin d → ℂ)
+  (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (N : ℕ) (P : ENNReal)
+  (hPack :
+    ∀ (J : Finset ι),
+      ENNReal.ofReal (∑ i ∈ J, R466.bergmanWeight (z i)) ≤
+        P * (R466.bergmanMeasure d) (⋃ i ∈ J, R466.bergmanReceiver N (z i)))
+  (s : ℝ) (hs : 0 < s) (f : (Fin d → ℂ) → ℂ) (hf : R466.PolydiscAnalytic f) :
+  ∑' (i : ι), ENNReal.ofReal (R466.bergmanWeight (z i)) * ENNReal.ofReal (‖f (z i)‖ ^ s) ≤
+    P * R466.bergmanMaxFactor N d ^ 2 * 128 ^ d * R466.bergmanPowerIntegral d s f
+'R466.bergman_embedding_from_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.bergman_embedding_bounded_trace.{u} {ι : Type u} {d : ℕ} {p : ℝ} [Fact (1 ≤ p)] (z : ι → Fin d → ℂ)
+  (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (C : ENNReal) (hC : C ≠ ⊤)
+  (hEmbed :
+    ∀ (f : R466.BergmanSpace d p),
+      ∑' (i : ι), ENNReal.ofReal (R466.bergmanWeight (z i)) * ENNReal.ofReal (‖f.val (z i)‖ ^ p) ≤
+        C * R466.bergmanPowerIntegral d p f.val)
+  (f : R466.BergmanSpace d p) :
+  ∃ b, (∀ (i : ι), ↑b i = R466.bergmanTraceCoordinate (z i) f) ∧ ‖b‖ ≤ C.toReal ^ (1 / p) * ‖f‖
+'R466.bergman_embedding_bounded_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.paper_R466_bergman_prop.{u} {ι : Type u} {d : ℕ} (hd : 0 < d) {p : ℝ} [Fact (1 ≤ p)] (hp : 2 < p)
+  (z : ι → Fin d → ℂ) (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) (hSI : R466.BergmanSimplyInterpolating z) :
+  (∃ C,
+      C ≠ ⊤ ∧
+        ∀ (s : ℝ),
+          0 < s →
+            ∀ (f : (Fin d → ℂ) → ℂ),
+              R466.PolydiscAnalytic f →
+                ∑' (i : ι), ENNReal.ofReal (R466.bergmanWeight (z i)) * ENNReal.ofReal (‖f (z i)‖ ^ s) ≤
+                  C * R466.bergmanPowerIntegral d s f) ∧
+    R466.BergmanUniversallyInterpolating z
+'R466.paper_R466_bergman_prop' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.hardy_uniform_kernel_packing.{u} (d : ℕ) (hd : 0 < d) {q c : ℝ} (hq : 1 < q) (hq2 : q < 2) (hc : 0 < c) :
+  ∃ N P,
+    0 < P ∧
+      ∀ (ι : Type u) [inst : Fintype ι] [Nonempty ι] (z : ι → Fin d → ℂ),
+        (∀ (i : ι) (j : Fin d), ‖z i j‖ < 1) →
+          ∀ (θ : ι → Fin d → R466.Torus1),
+            (∀ (i : ι) (j : Fin d), z i j = ↑‖z i j‖ * R466.circlePoint (θ i j)) →
+              (c * ∑ i, ∏ j, R466.oneWeight (z i j) ≤
+                  R466.signAverage fun ε =>
+                    ∫ (x : Fin d → R466.Torus1),
+                      ‖R466.signedSynthesis (fun i => R466.hardyNormalizedKernel (z i) x) ε‖ ^
+                        q ∂MeasureTheory.Measure.pi fun x => MeasureTheory.volume) →
+                ENNReal.ofReal (∑ i, ∏ j, R466.oneWeight (z i j)) ≤
+                  ENNReal.ofReal P *
+                    (MeasureTheory.Measure.pi fun x => MeasureTheory.volume)
+                      (⋃ i, Set.univ.pi fun j => Metric.closedBall (θ i j) (2 ^ N * (1 - ‖z i j‖)))
+'R466.hardy_uniform_kernel_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.bergman_uniform_kernel_packing.{u} (d : ℕ) (hd : 0 < d) {q c : ℝ} (hq : 1 < q) (hq2 : q < 2) (hc : 0 < c) :
+  ∃ N P,
+    0 < P ∧
+      ∀ (ι : Type u) [inst : Fintype ι] [Nonempty ι] (z : ι → Fin d → ℂ),
+        (∀ (i : ι) (j : Fin d), ‖z i j‖ < 1) →
+          (c * ∑ i, ∏ j, R466.oneWeight (z i j) ^ 2 ≤
+              R466.signAverage fun ε =>
+                ∫ (x : Fin d → ℂ),
+                  ‖R466.signedSynthesis (fun i => R466.bergmanNormalizedKernel (z i) x) ε‖ ^
+                    q ∂MeasureTheory.Measure.pi fun x => R466.areaMeasure) →
+            ENNReal.ofReal (∑ i, ∏ j, R466.oneWeight (z i j) ^ 2) ≤
+              ENNReal.ofReal P *
+                (MeasureTheory.Measure.pi fun x => R466.areaMeasure)
+                  (⋃ i, Set.univ.pi fun j => Metric.closedBall (z i j) (2 ^ N * (1 - ‖z i j‖)))
+'R466.bergman_uniform_kernel_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.actual_SI_iff_raw_SI.{u} {ι : Type u} {d : ℕ} {p : ℝ} [Fact (1 ≤ p)] (z : ι → Fin d → ℂ)
+  (hz : ∀ (i : ι), z i ∈ R466.polydisc d 1) : R466.SimplyInterpolating z ↔ R466.RawSimplyInterpolating p z
+'R466.actual_SI_iff_raw_SI' depends on axioms: [propext, Classical.choice, Quot.sound]
+R466.classical_holomorphic_is_polydiscAnalytic {d : ℕ} (f : (Fin d → ℂ) → ℂ)
+  (hf : DifferentiableOn ℂ f (R466.polydisc d 1)) : R466.PolydiscAnalytic f
+'R466.classical_holomorphic_is_polydiscAnalytic' depends on axioms: [propext, Classical.choice, Quot.sound]

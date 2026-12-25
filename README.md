@@ -1,6 +1,6 @@
 # PTZ Lean proofs
 
-Lean 4 source organized by paper title. The supplied files include conditional results and auxiliary lemmas. Their coverage of each paper has not yet been audited.
+Lean 4 source organized by paper title. Paper directories marked **Verified** contain independently built, statement-audited Lean proofs of the cited results. Other legacy directories may contain conditional results or auxiliary lemmas and are not claimed to have complete coverage.
 
 The directory names follow the paper titles. The original Lean module names are retained inside each directory so imports are preserved.
 
@@ -24,7 +24,11 @@ The directory names follow the paper titles. The original Lean module names are 
 | Critical Growth in Orthonormal Strichartz Estimates on the Line | [Source](Papers/critical-growth-in-orthonormal-strichartz-estimates-on-the-line/) |
 | Supremum Bounds for Weighted Complete Sequences | [Source](Papers/supremum-bounds-for-weighted-complete-sequences/) |
 | Sharp Rescaling Constants for Rank-One Operators | [Source](Papers/sharp-rescaling-constants-for-rank-one-operators/) |
-| A sharp density threshold for fractal uncertainty on nonconsecutive porous scales | [Formalization in progress](Papers/a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales/) |
-| Simple interpolation in polydisc Hardy spaces | [Formalization in progress](Papers/simple-interpolation-in-polydisc-hardy-spaces/) |
-| Positive spectral divergence of convex Wigner cutoffs in high dimension | [Formalization in progress](Papers/positive-spectral-divergence-of-convex-wigner-cutoffs-in-high-dimension/) |
-| Branching degrees in the Gilbert--Steiner problem | [Formalization planned](Papers/branching-degrees-in-the-gilbert-steiner-problem/) |
+| A sharp density threshold for fractal uncertainty on nonconsecutive porous scales | [Verified source and audit](Papers/a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales/) |
+| Simple interpolation in polydisc Hardy spaces | [Verified source and audit](Papers/simple-interpolation-in-polydisc-hardy-spaces/) |
+| Positive spectral divergence of convex Wigner cutoffs in high dimension | [Verified source and audit](Papers/positive-spectral-divergence-of-convex-wigner-cutoffs-in-high-dimension/) |
+| Branching degrees in the Gilbert--Steiner problem | [Verified source and audit](Papers/branching-degrees-in-the-gilbert-steiner-problem/) |
+
+## Verified release — 2026-12-25
+
+The four entries marked Verified source and audit each have pinned Lean 4.20.0/mathlib dependencies, per-file SHA-256 manifests, and independent build and axiom-audit records. Follow the reproduction command in the paper directory. Verification covers the actual original mathematical claims described in each audit, not external peer review.

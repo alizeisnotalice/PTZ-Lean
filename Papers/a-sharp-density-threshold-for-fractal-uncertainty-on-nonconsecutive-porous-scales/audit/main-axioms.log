@@ -1,0 +1,133 @@
+R493.paper_R493_upper : R493.PaperR493Upper
+R493.paper_R493_sharp : R493.PaperR493Sharp
+R493.paper_R493_main : R493.PaperR493Upper ∧ R493.PaperR493Sharp
+def R493.PaperR493Upper : Prop :=
+∀ (d : ℕ),
+  1 ≤ d →
+    ∀ (ν η : ℝ),
+      0 < ν →
+        ν < 1 / 4 →
+          0 < η →
+            ∃ C β,
+              0 < C ∧
+                0 < β ∧
+                  ∀ (a b : ℝ),
+                    0 ≤ a →
+                      a ≤ 1 →
+                        0 ≤ b →
+                          b ≤ 1 →
+                            a + b - 1 = η →
+                              ∀ (N : ℕ),
+                                1 ≤ N →
+                                  ∀ (X Y : Set (R493.DVec d)),
+                                    MeasurableSet X →
+                                      MeasurableSet Y →
+                                        ∀ (A B : Finset ℕ),
+                                          R493.GoodScales ν N X Y A B →
+                                            a * ↑N ≤ ↑A.card →
+                                              b * ↑N ≤ ↑B.card →
+                                                ∀ (f : ↥(R493.ActualL2 d)),
+                                                  R493.FreqSupport f Y → R493.regionNorm X f ≤ C * (2 ^ (-↑N)) ^ β * ‖f‖
+def R493.PaperR493Sharp : Prop :=
+∀ (d : ℕ),
+  1 ≤ d →
+    ∀ (ν a b : ℝ),
+      0 < ν →
+        ν < 1 / 4 →
+          0 ≤ a →
+            a ≤ 1 →
+              0 ≤ b →
+                b ≤ 1 →
+                  a + b ≤ 1 →
+                    ∃ c,
+                      0 < c ∧
+                        ∀ (N : ℕ),
+                          1 ≤ N →
+                            ∃ r s,
+                              0 < r ∧
+                                0 < s ∧
+                                  let X := Metric.closedBall 0 r;
+                                  let Y := Metric.closedBall 0 s;
+                                  X ⊆ R493.coordBox 1 ∧
+                                    Y ⊆ R493.coordBox (2 ^ N) ∧
+                                      ∃ A B,
+                                        R493.GoodScales ν N X Y A B ∧
+                                          a * ↑N ≤ ↑A.card ∧
+                                            b * ↑N ≤ ↑B.card ∧
+                                              ∃ f,
+                                                f ≠ 0 ∧
+                                                  R493.FreqSupport ((R493.schwartzEmbed d) f) Y ∧
+                                                    R493.regionNorm X ((R493.schwartzEmbed d) f) =
+                                                      c * ‖(R493.schwartzEmbed d) f‖
+def R493.GoodScales : {d : ℕ} → ℝ → ℕ → Set (R493.DVec d) → Set (R493.DVec d) → Finset ℕ → Finset ℕ → Prop :=
+fun {d} ν N X Y A B =>
+  A ⊆ Finset.range N ∧
+    B ⊆ Finset.range N ∧ (∀ i ∈ A, R493.BallPorous X ν (2 ^ (-(↑i + 1)))) ∧ ∀ j ∈ B, R493.LinePorous Y ν (2 ^ j)
+def R493.BallPorous : {d : ℕ} → Set (R493.DVec d) → ℝ → ℝ → Prop :=
+fun {d} X ν R =>
+  ∀ (x : R493.DVec d), ∃ z, Metric.ball z (ν * R) ⊆ Metric.ball x (R / 2) ∧ Disjoint (Metric.ball z (ν * R)) X
+def R493.LinePorous : {d : ℕ} → Set (R493.DVec d) → ℝ → ℝ → Prop :=
+fun {d} Y ν R =>
+  ∀ (x e : R493.DVec d),
+    ‖e‖ = 1 →
+      ∃ s,
+        |s| ≤ R / 2 ∧
+          Metric.ball (x + s • e) (ν * R) ⊆ Metric.ball x (R / 2) ∧ Disjoint (Metric.ball (x + s • e) (ν * R)) Y
+def R493.FreqSupport : {d : ℕ} → ↥(R493.ActualL2 d) → Set (R493.DVec d) → Prop :=
+fun {d} f Y => ∀ᵐ (ξ : R493.DVec d), ξ ∉ Y → ↑↑((R493.actualFourierL2 d) f) ξ = 0
+def R493.bufferedSet : {d : ℕ} → Set (R493.DVec d) → ℝ → Set (R493.DVec d) :=
+fun {d} S r => {x | S.Nonempty ∧ Metric.infDist x S ≤ r}
+'R493.paper_R493_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.paper_R493_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.paper_R493_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.BF_single_scale_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.actual_BFAmplifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.BFmult_freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.slabSampling_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.LS.local_cell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.LS.absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.LS.exp_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.directionalFourier_iteratedDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.directionalFourier_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.lineAverage_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.capSampling_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.capWeighted_receiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.capInner_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.sampling_line_thick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R493.bfAggregate_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+def R493.PaperR493SharpRatio : Prop :=
+∀ (d : ℕ),
+  1 ≤ d →
+    ∀ (ν a b : ℝ),
+      0 < ν →
+        ν < 1 / 4 →
+          0 ≤ a →
+            a ≤ 1 →
+              0 ≤ b →
+                b ≤ 1 →
+                  a + b ≤ 1 →
+                    ∃ c,
+                      0 < c ∧
+                        ∀ (N : ℕ),
+                          1 ≤ N →
+                            ∃ r s,
+                              0 < r ∧
+                                0 < s ∧
+                                  let X := Metric.closedBall 0 r;
+                                  let Y := Metric.closedBall 0 s;
+                                  IsCompact X ∧
+                                    IsCompact Y ∧
+                                      X ⊆ R493.coordBox 1 ∧
+                                        Y ⊆ R493.coordBox (2 ^ N) ∧
+                                          ∃ A B,
+                                            R493.GoodScales ν N X Y A B ∧
+                                              a * ↑N ≤ ↑A.card ∧
+                                                b * ↑N ≤ ↑B.card ∧
+                                                  ∃ f,
+                                                    f ≠ 0 ∧
+                                                      0 < ‖(R493.schwartzEmbed d) f‖ ∧
+                                                        R493.FreqSupport ((R493.schwartzEmbed d) f) Y ∧
+                                                          R493.regionNorm X ((R493.schwartzEmbed d) f) /
+                                                              ‖(R493.schwartzEmbed d) f‖ =
+                                                            c
+'R493.paper_R493_sharp_literal_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+import R493
+#print axioms R493.actualFourierL2
+#print axioms R493.fupInverse_ae
+#print axioms R493.badWindow_block_card
+#print axioms R493.finiteWindow_count
+#print axioms R493.separatedChain_of_count
+#print axioms R493.separatedChain_window
+#print axioms R493.finiteWindow_density
+#print axioms R493.density_window_exists
+#print axioms R493.finiteSurvival
+#print axioms R493.closedBall_linePorous
+#print axioms R493.line_to_ballPorous
+#print axioms R493.sharpA_card
+#print axioms R493.sharpB_card
+#print axioms R493.reciprocalBall_geometry
+#print axioms R493.actualFourierL2_pullback
+#print axioms R493.regionPullback_norm
+#print axioms R493.compactFrequency_witness
+#print axioms R493.regionSchwartz_pos
+#print axioms R493.paper_R493_sharp
