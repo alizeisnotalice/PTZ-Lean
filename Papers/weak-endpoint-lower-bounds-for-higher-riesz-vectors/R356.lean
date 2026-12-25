@@ -1,5 +1,5 @@
-import R356.Constants
-import R356.AdditionAndMain
-import R356.DistinctCoords
-import R356.ScalarClass
-import R356.StrongP
+import R356.ActualConsequences
+import R356.ActualWeakScaling
+import R356.ActualStrongEnergy
+import R356.ActualL2PVBridge
+import R356.ActualHarmonicPolynomial

@@ -1,0 +1,293 @@
+✔ [6783/6805] Built R493.FourierCore
+⚠ [6784/6805] Built R245.Subcaloric
+warning: ./R245/Subcaloric.lean:66:22: unused variable `hQ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/Subcaloric.lean:133:37: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/Subcaloric.lean:146:19: unused variable `hq1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6785/6805] Built R493.FourierInverse
+✔ [6786/6808] Built R248.ActualRieszCore
+⚠ [6787/6808] Built R245.GaussianLower
+warning: ./R245/GaussianLower.lean:33:30: unused variable `p`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6788/6808] Built R248.ActualSphereBetaAlgebra
+✔ [6789/6808] Built R248.ActualFourierCompat
+⚠ [6790/6808] Built R245.ActualHeatGaussian
+warning: ./R245/ActualHeatGaussian.lean:14:24: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualHeatGaussian.lean:45:25: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualHeatGaussian.lean:89:48: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualHeatGaussian.lean:143:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6791/6808] Built R248.ActualSphereBeta
+info: ./R248/ActualSphereBeta.lean:125:24: Try this: ring_nf
+info: ./R248/ActualSphereBeta.lean:125:24: Try this: ring_nf
+warning: ./R248/ActualSphereBeta.lean:171:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R248/ActualSphereBeta.lean:176:0: 'R248.Actual.actual_beta_mixture_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6792/6815] Built R248.ActualConvolution
+info: ./R248/ActualConvolution.lean:64:2: Try this: ring_nf
+⚠ [6793/6826] Built R245.ActualLowerComplete
+warning: ./R245/ActualLowerComplete.lean:129:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualLowerComplete.lean:263:6: Try this: ring_nf
+info: ./R245/ActualLowerComplete.lean:319:16: Try this: ring_nf
+info: ./R245/ActualLowerComplete.lean:319:16: Try this: ring_nf
+warning: ./R245/ActualLowerComplete.lean:385:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualLowerComplete.lean:701:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualLowerComplete.lean:729:4: Try this: ring_nf
+info: ./R245/ActualLowerComplete.lean:918:0: 'R245.actual_critical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualLowerComplete.lean:919:0: 'R245.actual_supercritical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualLowerComplete.lean:920:0: 'R245.actualQ_gauss_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualLowerComplete.lean:921:0: 'R245.gaussEnergyMeasure_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6794/6833] Built R245.ActualCore
+warning: ./R245/ActualCore.lean:246:58: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R245/ActualCore.lean:246:58: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ./R245/ActualCore.lean:642:0: 'R245.heatPos_semigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualCore.lean:643:0: 'R245.heatPos_reversible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualCore.lean:644:0: 'R245.heatP_actual_coord_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualCore.lean:645:0: 'R245.heatDK_cross_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualCore.lean:646:0: 'R245.heatKernel_twotime_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualCore.lean:647:0: 'R245.heatPos_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6795/6833] Built R245.ActualP2Complete
+info: ./R245/ActualP2Complete.lean:325:107: Try this: ring_nf
+warning: ./R245/ActualP2Complete.lean:325:99: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualP2Complete.lean:325:112: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R245/ActualP2Complete.lean:490:69: unused variable `hab`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R245/ActualP2Complete.lean:842:11: `MeasureTheory.lintegral_prod_of_measurable` has been deprecated: use `MeasureTheory.lintegral_prod` instead
+info: ./R245/ActualP2Complete.lean:912:2: Try this: ring_nf
+warning: ./R245/ActualP2Complete.lean:933:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R245/ActualP2Complete.lean:1003:0: 'R245.aperture_energy_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualP2Complete.lean:1004:0: 'R245.heat_energy_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualP2Complete.lean:1005:0: 'R245.heat_l2_upper_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualP2Complete.lean:1006:0: 'R245.gauss_l2_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R245/ActualP2Complete.lean:1007:0: 'R245.actual_p2_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6796/6852] Built R248.ActualEuclideanHeat
+info: ./R248/ActualEuclideanHeat.lean:133:4: Try this: ring_nf
+warning: ./R248/ActualEuclideanHeat.lean:125:42: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6797/6866] Built R356.Constants
+⚠ [6799/6881] Built R248.ActualHeatClock
+warning: ./R248/ActualHeatClock.lean:94:43: unused variable `hS`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6800/6881] Built R245.ActualGaussianMoments
+warning: ./R245/ActualGaussianMoments.lean:127:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [6801/6881] Built R356.ActualGammaAsymptotic
+info: ./R356/ActualGammaAsymptotic.lean:104:0: 'R356.weakLowerBound_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6802/6881] Built R356.DistinctCoords
+✔ [6803/6881] Built R356.ActualStrongArithmetic
+⚠ [6804/6881] Built R248.ActualTruncatedKernel
+warning: ./R248/ActualTruncatedKernel.lean:173:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6805/6881] Built R248.ActualClassicalKernel
+✔ [6806/6881] Built R248.ActualExteriorKernel
+✔ [6807/6881] Built R248.ActualKernelDecay
+ℹ [6808/6881] Built R248.ActualSphereMeasure
+info: ./R248/ActualSphereMeasure.lean:119:0: 'R248.Actual.sphere_polar_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R248/ActualSphereMeasure.lean:120:0: 'R248.Actual.sphereRieszConstant_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6809/6881] Built R248.ActualSphereInvariance
+ℹ [6810/6881] Built R248.ActualSpherePolarRadial
+info: ./R248/ActualSpherePolarRadial.lean:53:0: 'R248.Actual.sphere_polar_integral_radial_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6811/6881] Built R248.ActualSphereDifferential
+info: ./R248/ActualSphereDifferential.lean:105:0: 'R248.Actual.sphere_integral_partial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6812/6881] Built R248.ActualSphereIsotropy
+info: ./R248/ActualSphereIsotropy.lean:96:0: 'R248.Actual.sphere_coord_pair_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6813/6881] Built R248.ActualSphereCutoff
+warning: ./R248/ActualSphereCutoff.lean:90:39: unused variable `he`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ./R248/ActualSphereCutoff.lean:108:0: 'R248.Actual.sphereCut_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6814/6881] Built R248.ActualSphereFluxIdentity
+info: ./R248/ActualSphereFluxIdentity.lean:111:0: 'R248.Actual.sphere_cut_flux_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R248/ActualSphereFluxIdentity.lean:112:0: 'R248.Actual.sphere_flux_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6815/6881] Built R248.ActualSphereRadialPower
+info: ./R248/ActualSphereRadialPower.lean:63:4: Try this: ring_nf
+info: ./R248/ActualSphereRadialPower.lean:106:0: 'R248.Actual.sphereRadialPower_laplacian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R248/ActualSphereRadialPower.lean:107:0: 'R248.Actual.sphereFundamental_harmonic_off_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6816/6881] Built R248.ActualSphereParamIntegral
+⚠ [6817/6881] Built R248.ActualSphereFluxLimit
+warning: ./R248/ActualSphereFluxLimit.lean:68:31: unused variable `hR`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R248/ActualSphereFluxLimit.lean:113:27: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R248/ActualSphereFluxLimit.lean:113:27: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R248/ActualSphereFluxLimit.lean:157:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R248/ActualSphereFluxLimit.lean:231:0: 'R248.Actual.sphere_ball_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6818/6881] Built R248.ActualSphereGaussianLaw
+info: ./R248/ActualSphereGaussianLaw.lean:132:0: 'R248.Actual.sphereGaussCoord_direction_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6819/6881] Built R248.ActualSphereGreenField
+info: ./R248/ActualSphereGreenField.lean:59:0: 'R248.Actual.sphereGreenField_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6820/6881] Built R248.ActualSphereRegularization
+info: ./R248/ActualSphereRegularization.lean:68:0: 'R248.Actual.sphereRegFundamental_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6821/6881] Built R248.ActualSphereFluxCenter
+info: ./R248/ActualSphereFluxCenter.lean:67:0: 'R248.Actual.sphere_nested_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6822/6881] Built R248.ActualSphereGaussianProduct
+warning: ./R248/ActualSphereGaussianProduct.lean:104:8: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ./R248/ActualSphereGaussianProduct.lean:115:8: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ./R248/ActualSphereGaussianProduct.lean:171:0: 'R248.Actual.sphereGaussCoordProb_eq_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R248/ActualSphereGaussianProduct.lean:172:0: 'R248.Actual.sphereNormalPi_radius_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6823/6881] Built R248.ActualSphereLaplacianLinear
+ℹ [6824/6881] Built R248.ActualSphereKelvin
+info: ./R248/ActualSphereKelvin.lean:112:0: 'R248.Actual.sphereKelvinGreen_boundary_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R248/ActualSphereKelvin.lean:113:0: 'R248.Actual.sphereKelvinGreen_normal_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6825/6881] Built R248.ActualSphereGreenRegular
+info: ./R248/ActualSphereGreenRegular.lean:90:0: 'R248.Actual.sphereGreenReg_nested_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6826/6881] Built R248.ActualSphereGreenInner
+warning: ./R248/ActualSphereGreenInner.lean:28:47: unused variable `hH`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ./R248/ActualSphereGreenInner.lean:112:0: 'R248.Actual.sphereGreenReg_inner_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R248/ActualSphereGreenInner.lean:113:0: 'R248.Actual.sphereGreenReg_inner_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6827/6881] Built R248.ActualSpherePoisson
+info: ./R248/ActualSpherePoisson.lean:78:0: 'R248.Actual.spherePoisson_reproduces_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6828/6881] Built R248.ActualSphereHomogeneous
+info: ./R248/ActualSphereHomogeneous.lean:115:0: 'R248.Actual.sphereHom_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R248/ActualSphereHomogeneous.lean:116:0: 'R248.Actual.sphereHom_Euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6829/6881] Built R248.ActualSpherePolynomial
+info: ./R248/ActualSpherePolynomial.lean:105:0: 'R248.Actual.sphereHarmonic_radial_laplacian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6830/6881] Built R248.ActualSphereHarmonicDecomp
+info: ./R248/ActualSphereHarmonicDecomp.lean:95:0: 'R248.Actual.sphereHom_radial_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6831/6881] Built R248.ActualSphereHarmonicDensity
+info: ./R248/ActualSphereHarmonicDensity.lean:84:0: 'R248.Actual.sphereHarmSum_uniform_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6832/6881] Built R248.ActualSphereHarmonicEnergy
+info: ./R248/ActualSphereHarmonicEnergy.lean:185:0: 'R248.Actual.sphereHarmonic_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R248/ActualSphereHarmonicEnergy.lean:186:0: 'R248.Actual.sphereHarmonic_tangent_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6833/6881] Built R248.ActualSpherePoissonMoments
+info: ./R248/ActualSpherePoissonMoments.lean:124:0: 'R248.Actual.spherePoisson_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6834/6881] Built R248.ActualSphereHarmonicFinite
+info: ./R248/ActualSphereHarmonicFinite.lean:85:0: 'R248.Actual.sphereHom_finiteDimensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R248/ActualSphereHarmonicFinite.lean:86:0: 'R248.Actual.sphereHarmonicSubspace_finiteDimensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6835/6881] Built R248.ActualSphereParamDeriv
+warning: ./R248/ActualSphereParamDeriv.lean:51:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R248/ActualSphereParamDeriv.lean:51:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R248/ActualSphereParamDeriv.lean:59:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R248/ActualSphereParamDeriv.lean:66:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ./R248/ActualSphereParamDeriv.lean:104:0: 'R248.Actual.spherePotentialIntegral_hasDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R248/ActualSphereParamDeriv.lean:105:0: 'R248.Actual.sphereInverseMassIntegral_hasDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6836/6881] Built R248.ActualSphereHilbertBasis
+info: ./R248/ActualSphereHilbertBasis.lean:164:0: 'R248.Actual.sphereHarmonicBasis_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R248/ActualSphereHilbertBasis.lean:165:0: 'R248.Actual.sphereHilbertBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6837/6881] Built R248.ActualSphereInverseMoment
+warning: ./R248/ActualSphereInverseMoment.lean:33:15: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R248/ActualSphereInverseMoment.lean:32:85: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R248/ActualSphereInverseMoment.lean:33:15: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ./R248/ActualSphereInverseMoment.lean:97:0: 'R248.Actual.spherePoisson_inverse_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6838/6881] Built R356.ActualHarmonicPolynomial
+✔ [6839/6881] Built R356.ActualHarmonicRotation
+ℹ [6840/6881] Built R356.ActualHarmonicSupport
+info: ./R356/ActualHarmonicSupport.lean:85:0: 'R356.Actual.harmonicToLp_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6841/6881] Built R356.ActualHarmonicMean
+⚠ [6842/6881] Built R356.ActualHarmonicNonzero
+warning: ./R356/ActualHarmonicNonzero.lean:33:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6843/6881] Built R356.ActualRadialIntegration
+warning: ./R356/ActualRadialIntegration.lean:49:2: 'change
+  r ^ ((d - 1 : ℕ) + (m : ℝ)) * Real.exp (-t * r ^ 2) =
+    r ^ (d - 1) * (r ^ m * Real.exp (-t * r ^ 2))' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ./R356/ActualRadialIntegration.lean:148:0: 'R356.Actual.harmonic_gaussian_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6844/6881] Built R356.ActualAddition
+✔ [6845/6881] Built R356.ActualHarmonicGaussianTilt
+ℹ [6846/6881] Built R356.ActualNormalizedBasis
+info: ./R356/ActualNormalizedBasis.lean:68:0: 'R356.Actual.harmY_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R356/ActualNormalizedBasis.lean:69:0: 'R356.Actual.harmY_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6847/6881] Built R356.ActualHarmonicGaussianFourier
+info: ./R356/ActualHarmonicGaussianFourier.lean:103:0: 'R356.Actual.harmonic_gaussian_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6848/6881] Built R356.ActualRieszKernel
+info: ./R356/ActualRieszKernel.lean:58:2: Try this: ring_nf
+info: ./R356/ActualRieszKernel.lean:70:0: 'R356.Actual.actual_normalized_vector_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6849/6881] Built R356.ActualGammaIntegral
+ℹ [6850/6881] Built R356.ActualWeakKernel
+info: ./R356/ActualWeakKernel.lean:85:0: 'R356.Actual.higherKernel_level_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6851/6881] Built R356.ActualTimeKernel
+✔ [6852/6881] Built R356.ActualWeakOperator
+⚠ [6853/6881] Built R356.ActualTimeFactor
+warning: ./R356/ActualTimeFactor.lean:53:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+ℹ [6854/6881] Built R356.ActualWeakLower
+info: ./R356/ActualWeakLower.lean:51:0: 'R356.Actual.paper_lemma_2_1_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./R356/ActualWeakLower.lean:52:0: 'R356.Actual.paper_theorem_1_1_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6855/6881] Built R356.ActualTimeMultiplier
+warning: ./R356/ActualTimeMultiplier.lean:91:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ./R356/ActualTimeMultiplier.lean:105:2: Try this: ring_nf
+✔ [6856/6881] Built R356.ActualPVRadial
+✔ [6857/6881] Built R356.ActualPVIntegrable
+✔ [6858/6881] Built R356.ActualPVLimit
+✔ [6859/6881] Built R356.ActualWeakOrdering
+ℹ [6860/6881] Built R356.ActualHigherL2
+info: ./R356/ActualHigherL2.lean:93:0: 'R356.Actual.paper_l2_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6861/6881] Built R356.ActualDistinctPolynomial
+ℹ [6862/6881] Built R356.ActualL2PVBridge
+info: ./R356/ActualL2PVBridge.lean:98:0: 'R356.Actual.physicalPV_eq_actualL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6863/6881] Built R356.ActualPolynomialGradient
+warning: ./R356/ActualPolynomialGradient.lean:72:11: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6864/6881] Built R356.ActualZonal
+✔ [6865/6881] Built R356.ActualSphereNet
+⚠ [6866/6881] Built R356.ActualBallInverseMean
+warning: ./R356/ActualBallInverseMean.lean:40:37: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6867/6881] Built R356.ActualScalarUpper
+✔ [6868/6881] Built R356.ActualGaussianCoefficients
+✔ [6869/6881] Built R356.ActualStrongPointwise
+✔ [6870/6881] Built R356.ActualSphereFourth
+✔ [6871/6881] Built R356.ActualRandomHarmonic
+⚠ [6872/6881] Built R356.ActualStrongEnergy
+warning: ./R356/ActualStrongEnergy.lean:94:44: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R356/ActualStrongEnergy.lean:94:53: unused variable `hk`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ./R356/ActualStrongEnergy.lean:158:0: 'R356.Actual.paper_proposition_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6873/6881] Built R356.ActualDistinctWeak
+✔ [6874/6881] Built R356.ActualGaussianTail
+✔ [6875/6881] Built R356.ActualOrderedScaling
+✔ [6876/6881] Built R356.ActualGaussianGoodEvent
+✔ [6877/6881] Built R356.ActualWeakScaling
+⚠ [6878/6881] Built R356.ActualScalarLower
+info: ./R356/ActualScalarLower.lean:50:54: Try this: ring_nf
+warning: ./R356/ActualScalarLower.lean:50:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6879/6881] Built R356.ActualConsequences
+✔ [6880/6881] Built R356
+Build completed successfully.
+      377.04 real       428.19 user        76.41 sys
+          4800675840  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            32772337  page reclaims
+               19250  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               20940  voluntary context switches
+             1989915  involuntary context switches
+         27041524012  instructions retired
+         10445466973  cycles elapsed
+           141735024  peak memory footprint
+BUILD_EXIT=0

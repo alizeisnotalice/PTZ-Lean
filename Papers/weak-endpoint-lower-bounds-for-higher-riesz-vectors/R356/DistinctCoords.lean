@@ -1,6 +1,5 @@
 import Mathlib
 import R356.Constants
-import R356.AdditionAndMain
 
 /-!
 # R356: Products of Distinct Coordinates (Section 3)
