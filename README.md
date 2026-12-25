@@ -7,6 +7,7 @@ The directory names follow the paper titles. The original Lean module names are 
 | Paper | Lean source |
 |---|---|
 | Exact Fourier–Schur realization and failure of noncommutative restriction | [Verified source and audit](Papers/exact-fourier-schur-realization-and-failure-of-noncommutative-restriction/) |
+| Endpoint Sobolev Regularity of the Uncentered Hardy–Littlewood Maximal Operator | [Verified three main theorems and audit](Papers/endpoint-sobolev-regularity-of-the-uncentered-hardy-littlewood-maximal-operator/) |
 | Cantor Contact and Maximal Functions of BV Data | [Verified source and audit](Papers/cantor-contact-and-maximal-functions-of-bv-data/) |
 | Capacity in Drury--Arveson Space | [Source](Papers/capacity-in-drury-arveson-space/) |
 | Additive Energy on Varieties Without Real Lines | [Verified source and audit](Papers/additive-energy-on-varieties-without-real-lines/) |

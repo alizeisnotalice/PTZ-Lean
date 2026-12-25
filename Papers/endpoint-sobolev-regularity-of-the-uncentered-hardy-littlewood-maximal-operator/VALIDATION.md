@@ -1,0 +1,3 @@
+# Independent source replay
+
+All 453 files in the original frozen audit bundle were hash-verified. Only source, dependency pins, public paper hash, statement map and normalized validation evidence are distributed here. There were no precompiled local artifacts at the start of the independent build. The nine upstream dependency commits matched the manifest. Independent clean build and direct axiom audit both exited zero. Comment- and string-stripped scans of the 435 local Lean files found no sorry, admit, sorryAx, implemented_by or custom axiom/constant declaration. The published paper's three numbered main statements were compared against actual Lean declarations.
