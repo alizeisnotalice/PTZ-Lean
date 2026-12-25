@@ -24,3 +24,6 @@ The directory names follow the paper titles. The original Lean module names are 
 | Critical Growth in Orthonormal Strichartz Estimates on the Line | [Source](Papers/critical-growth-in-orthonormal-strichartz-estimates-on-the-line/) |
 | Supremum Bounds for Weighted Complete Sequences | [Source](Papers/supremum-bounds-for-weighted-complete-sequences/) |
 | Sharp Rescaling Constants for Rank-One Operators | [Source](Papers/sharp-rescaling-constants-for-rank-one-operators/) |
+| A sharp density threshold for fractal uncertainty on nonconsecutive porous scales | [Formalization in progress](Papers/a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales/) |
+| Simple interpolation in polydisc Hardy spaces | [Formalization in progress](Papers/simple-interpolation-in-polydisc-hardy-spaces/) |
+| Positive spectral divergence of convex Wigner cutoffs in high dimension | [Formalization in progress](Papers/positive-spectral-divergence-of-convex-wigner-cutoffs-in-high-dimension/) |
