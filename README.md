@@ -39,6 +39,8 @@ The directory names follow the paper titles. The original Lean module names are 
 
 | Sharp dimension dependence of the John–Nirenberg inequality on Euclidean balls | [Verified dedicated repository and audit](Papers/sharp-dimension-dependence-of-the-john-nirenberg-inequality-on-euclidean-balls/) |
 
+| Directional Maximal Operators in Higher Dimensions: A Counterexample and a Characterization | [Verified standalone source and audit](Papers/directional-maximal-operators-in-higher-dimensions/) |
+
 ## Verified release — 2026-12-25
 
 The entries marked Verified source and audit each have pinned Lean 4.20.0/mathlib dependencies, per-file SHA-256 manifests, and independent build and axiom-audit records. Follow the reproduction command in the paper directory. Verification covers the actual original mathematical claims described in each audit, not external peer review.

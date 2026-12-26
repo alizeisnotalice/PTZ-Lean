@@ -1,0 +1,708 @@
+Lean: Lean (version 4.20.0, x86_64-unknown-linux-gnu, commit 77cfc4d1a4f6, Release) | all source modules: 353
+1/353 START Directional.BorsukChain
+1/353 RC=0 Directional.BorsukChain 11.78s
+2/353 START Directional.BorsukSupport
+2/353 RC=0 Directional.BorsukSupport 6.64s
+3/353 START Directional.BorsukTower
+3/353 RC=0 Directional.BorsukTower 6.67s
+4/353 START Directional.BorsukSubdivision
+4/353 RC=0 Directional.BorsukSubdivision 11.06s
+5/353 START Directional.AdaptiveRank
+5/353 RC=0 Directional.AdaptiveRank 15.37s
+6/353 START Directional.Weight
+6/353 RC=0 Directional.Weight 10.57s
+7/353 START Directional.Precision
+7/353 RC=0 Directional.Precision 18.81s
+8/353 START Directional.ClosurePrecision
+8/353 RC=0 Directional.ClosurePrecision 7.03s
+9/353 START Directional.Chart
+9/353 RC=0 Directional.Chart 9.63s
+10/353 START Directional.Countability
+10/353 RC=0 Directional.Countability 8.05s
+11/353 START Directional.BorsukBarycenter
+11/353 RC=0 Directional.BorsukBarycenter 7.80s
+12/353 START Directional.BorsukCrossPolytope
+12/353 RC=0 Directional.BorsukCrossPolytope 11.33s
+13/353 START Directional.BorsukRealization
+13/353 RC=0 Directional.BorsukRealization 11.14s
+14/353 START Directional.BorsukSimplicialMap
+14/353 RC=0 Directional.BorsukSimplicialMap 11.86s
+15/353 START Directional.BorsukLabelObstruction
+15/353 RC=0 Directional.BorsukLabelObstruction 12.61s
+16/353 START Directional.BoxFourier
+16/353 RC=0 Directional.BoxFourier 6.79s
+17/353 START Directional.ActualArcs
+17/353 RC=0 Directional.ActualArcs 7.61s
+18/353 START Directional.Survival
+18/353 RC=0 Directional.Survival 9.33s
+19/353 START Directional.SurvivalBounds
+19/353 RC=0 Directional.SurvivalBounds 13.69s
+20/353 START Directional.SurvivalMass
+20/353 RC=0 Directional.SurvivalMass 8.16s
+21/353 START Directional.IndexedSurvival
+21/353 RC=0 Directional.IndexedSurvival 6.38s
+22/353 START Directional.TorusBoundary
+22/353 RC=0 Directional.TorusBoundary 9.65s
+23/353 START Directional.Equidistribution
+23/353 RC=0 Directional.Equidistribution 11.07s
+24/353 START Directional.Nonresonance
+24/353 RC=0 Directional.Nonresonance 4.92s
+25/353 START Directional.PhysicalWindows
+25/353 RC=0 Directional.PhysicalWindows 4.91s
+26/353 START Directional.WindowGain
+26/353 RC=0 Directional.WindowGain 7.93s
+27/353 START Directional.PathMotion
+27/353 RC=0 Directional.PathMotion 5.74s
+28/353 START Directional.TreeChartData
+28/353 RC=0 Directional.TreeChartData 16.69s
+29/353 START Directional.PhysicalSegments
+29/353 RC=0 Directional.PhysicalSegments 11.92s
+30/353 START Directional.CircularTube
+30/353 RC=0 Directional.CircularTube 13.81s
+31/353 START Directional.FiniteThickening
+31/353 RC=0 Directional.FiniteThickening 10.81s
+32/353 START Directional.TransportThickening
+32/353 RC=0 Directional.TransportThickening 12.67s
+33/353 START Directional.TubeScaling
+33/353 RC=0 Directional.TubeScaling 12.50s
+34/353 START Directional.GeometricRealization
+34/353 RC=0 Directional.GeometricRealization 11.17s
+35/353 START Directional.ActualIndicator
+35/353 RC=0 Directional.ActualIndicator 12.39s
+36/353 START Directional.ActualWeakObstruction
+36/353 RC=0 Directional.ActualWeakObstruction 9.31s
+37/353 START Directional.ActualCountableWeak
+37/353 RC=0 Directional.ActualCountableWeak 5.19s
+38/353 START Directional.ActualCharacterizationObstruction
+38/353 RC=0 Directional.ActualCharacterizationObstruction 6.71s
+39/353 START Directional.ActualStrongToWeak
+39/353 RC=0 Directional.ActualStrongToWeak 5.63s
+40/353 START Directional.ActualAllDimObstruction
+40/353 RC=0 Directional.ActualAllDimObstruction 6.87s
+41/353 START Directional.ExampleScales
+41/353 RC=0 Directional.ExampleScales 10.21s
+42/353 START Directional.ExampleDigits
+42/353 RC=0 Directional.ExampleDigits 8.77s
+43/353 START Directional.ExampleTree
+43/353 RC=0 Directional.ExampleTree 11.76s
+44/353 START Directional.ExampleAccumulation
+44/353 RC=0 Directional.ExampleAccumulation 11.12s
+45/353 START Directional.AnnularFirstOrder
+45/353 RC=0 Directional.AnnularFirstOrder 16.50s
+46/353 START Directional.AnnularFirstCover
+46/353 RC=0 Directional.AnnularFirstCover 14.65s
+47/353 START Directional.AnnularCombineCore
+47/353 RC=0 Directional.AnnularCombineCore 12.59s
+48/353 START Directional.AnnularCombineRegional
+48/353 RC=0 Directional.AnnularCombineRegional 11.09s
+49/353 START Directional.AnnularCombine
+49/353 RC=0 Directional.AnnularCombine 17.80s
+50/353 START Directional.ExampleComparison
+50/353 RC=0 Directional.ExampleComparison 10.88s
+51/353 START Directional.ExamplePaths
+51/353 RC=0 Directional.ExamplePaths 7.08s
+52/353 START Directional.ExampleResidual
+52/353 RC=0 Directional.ExampleResidual 18.00s
+53/353 START Directional.ExampleBlockCover
+53/353 RC=0 Directional.ExampleBlockCover 10.20s
+54/353 START Directional.ExampleGlobalCover
+54/353 RC=0 Directional.ExampleGlobalCover 12.10s
+55/353 START Directional.AnnularOrder
+55/353 RC=0 Directional.AnnularOrder 10.40s
+56/353 START Directional.AnnularTransport
+56/353 RC=0 Directional.AnnularTransport 9.79s
+57/353 START Directional.AnnularReciprocal
+57/353 RC=0 Directional.AnnularReciprocal 17.40s
+58/353 START Directional.AnnularFractional
+58/353 RC=0 Directional.AnnularFractional 10.11s
+59/353 START Directional.ExampleProjective
+59/353 RC=0 Directional.ExampleProjective 14.86s
+60/353 START Directional.CompleteGapCore
+60/353 RC=0 Directional.CompleteGapCore 9.41s
+61/353 START Directional.CompleteGapTransfer
+61/353 RC=0 Directional.CompleteGapTransfer 8.41s
+62/353 START Directional.ActualTheoremA
+62/353 RC=0 Directional.ActualTheoremA 6.99s
+63/353 START R136.Basic
+63/353 RC=0 R136.Basic 7.91s
+64/353 START R136.ActualBV
+64/353 RC=0 R136.ActualBV 10.09s
+65/353 START R136.ActualMaximal
+65/353 RC=0 R136.ActualMaximal 11.79s
+66/353 START R136.ActualWeakType
+66/353 RC=0 R136.ActualWeakType 10.93s
+67/353 START R136.StepGeometry
+67/353 RC=0 R136.StepGeometry 7.26s
+68/353 START R136.AffineVolume
+68/353 RC=0 R136.AffineVolume 12.68s
+69/353 START R136.StepVolume
+69/353 RC=0 R136.StepVolume 7.90s
+70/353 START R136.ActualStep
+70/353 RC=0 R136.ActualStep 7.76s
+71/353 START R136.ActualMaximalComparison
+71/353 RC=0 R136.ActualMaximalComparison 10.06s
+72/353 START R136.ActualWeakAperture
+72/353 RC=0 R136.ActualWeakAperture 11.37s
+73/353 START R136.BVZeroDistribution
+73/353 RC=0 R136.BVZeroDistribution 21.00s
+74/353 START R136.BVMollificationGradient
+74/353 RC=0 R136.BVMollificationGradient 13.28s
+75/353 START R136.BVTranslation
+75/353 RC=0 R136.BVTranslation 12.17s
+76/353 START R136.BVTranslationLimit
+76/353 RC=0 R136.BVTranslationLimit 10.56s
+77/353 START R136.BVApproximation
+77/353 RC=0 R136.BVApproximation 13.29s
+78/353 START R136.BVStrongApproximation
+78/353 RC=0 R136.BVStrongApproximation 16.50s
+79/353 START R17.Foundations
+79/353 RC=0 R17.Foundations 7.68s
+80/353 START R17.LayercakeStrong
+80/353 RC=0 R17.LayercakeStrong 11.33s
+81/353 START R17.ActualMaxTail
+81/353 RC=0 R17.ActualMaxTail 13.22s
+82/353 START R17.ActualStrongMax
+82/353 RC=0 R17.ActualStrongMax 15.15s
+83/353 START Directional.ActualBallStrong
+83/353 RC=0 Directional.ActualBallStrong 11.99s
+84/353 START Directional.ActualRealLine
+84/353 RC=0 Directional.ActualRealLine 11.09s
+85/353 START Directional.ActualLineMeasurable
+85/353 RC=0 Directional.ActualLineMeasurable 8.50s
+86/353 START Directional.ActualFixedAxis
+86/353 RC=0 Directional.ActualFixedAxis 22.10s
+87/353 START Directional.ActualAxisAE
+87/353 RC=0 Directional.ActualAxisAE 19.63s
+88/353 START Directional.ActualAxisConjugation
+88/353 RC=0 Directional.ActualAxisConjugation 11.93s
+89/353 START Directional.ActualTubeGeometry
+89/353 RC=0 Directional.ActualTubeGeometry 7.64s
+90/353 START Directional.ActualTubeMeasurable
+90/353 RC=0 Directional.ActualTubeMeasurable 13.51s
+91/353 START Directional.ActualTubeSlices
+91/353 RC=0 Directional.ActualTubeSlices 12.05s
+92/353 START Directional.ActualTubeComparison
+92/353 RC=0 Directional.ActualTubeComparison 16.83s
+93/353 START Directional.ActualTubeStrong
+93/353 RC=0 Directional.ActualTubeStrong 12.47s
+94/353 START Directional.ScalarTree
+94/353 RC=0 Directional.ScalarTree 7.32s
+95/353 START Directional.ActualComplexity
+95/353 RC=0 Directional.ActualComplexity 9.36s
+96/353 START Directional.ActualRankWitness
+96/353 RC=0 Directional.ActualRankWitness 7.89s
+97/353 START Directional.ActualSelectionMean
+97/353 RC=0 Directional.ActualSelectionMean 12.63s
+98/353 START Directional.ActualSelectionSeparation
+98/353 RC=0 Directional.ActualSelectionSeparation 11.22s
+99/353 START Directional.ActualSelectionCompact
+99/353 RC=0 Directional.ActualSelectionCompact 14.43s
+100/353 START Directional.ActualRankReduction
+100/353 RC=0 Directional.ActualRankReduction 13.42s
+101/353 START Directional.ActualDependentCover
+101/353 RC=0 Directional.ActualDependentCover 40.56s
+102/353 START Directional.ActualComplexityHelpers
+102/353 RC=0 Directional.ActualComplexityHelpers 22.80s
+103/353 START Directional.ActualComplexityInduction
+103/353 RC=0 Directional.ActualComplexityInduction 10.59s
+104/353 START Directional.ActualBorsukUlam
+104/353 RC=0 Directional.ActualBorsukUlam 13.04s
+105/353 START Directional.ActualAxisRescale
+105/353 RC=0 Directional.ActualAxisRescale 11.63s
+106/353 START Directional.ActualSubspaceStrong
+106/353 RC=0 Directional.ActualSubspaceStrong 25.43s
+107/353 START Directional.ActualComplexityNorm
+107/353 RC=0 Directional.ActualComplexityNorm 22.24s
+108/353 START Directional.ActualOrthantReceiver
+108/353 RC=0 Directional.ActualOrthantReceiver 17.57s
+109/353 START Directional.ActualLineMonotone
+109/353 RC=0 Directional.ActualLineMonotone 9.27s
+110/353 START Directional.ActualPositiveMollifier
+110/353 RC=0 Directional.ActualPositiveMollifier 16.68s
+111/353 START Directional.ActualSchwartzDensityReceiver
+111/353 RC=0 Directional.ActualSchwartzDensityReceiver 12.75s
+112/353 START R324.ActualOrthogonalHaar
+112/353 RC=0 R324.ActualOrthogonalHaar 13.05s
+113/353 START R324.ActualReflection
+113/353 RC=0 R324.ActualReflection 8.46s
+114/353 START R324.ActualSphereLaw
+114/353 RC=0 R324.ActualSphereLaw 9.82s
+115/353 START R324.ActualPolarPlane
+115/353 RC=0 R324.ActualPolarPlane 17.96s
+116/353 START R324.ActualCircleRotation
+116/353 RC=0 R324.ActualCircleRotation 11.88s
+117/353 START R324.ActualCircleDensity
+117/353 RC=0 R324.ActualCircleDensity 11.48s
+118/353 START R324.ActualCircleAntiConcentration
+118/353 RC=0 R324.ActualCircleAntiConcentration 14.95s
+119/353 START R324.ActualRadialOscillation
+119/353 RC=0 R324.ActualRadialOscillation 9.24s
+120/353 START R324.ActualFourierParseval
+120/353 RC=0 R324.ActualFourierParseval 7.54s
+121/353 START R324.ActualSchwartzFourier
+121/353 RC=0 R324.ActualSchwartzFourier 8.42s
+122/353 START R324.ActualShiftMultiplier
+122/353 RC=0 R324.ActualShiftMultiplier 8.84s
+123/353 START R324.ActualMultiplierSquare
+123/353 RC=0 R324.ActualMultiplierSquare 8.09s
+124/353 START R324.ActualAngularMultiplierDecay
+124/353 RC=0 R324.ActualAngularMultiplierDecay 13.26s
+125/353 START R324.ActualAngularMultiplierHigh
+125/353 RC=0 R324.ActualAngularMultiplierHigh 5.88s
+126/353 START R324.ActualCirclePairDensity
+126/353 RC=0 R324.ActualCirclePairDensity 10.62s
+127/353 START R324.ActualProjectedPhase
+127/353 RC=0 R324.ActualProjectedPhase 9.53s
+128/353 START R324.ActualEuclideanAnnulusMultiplier
+128/353 RC=0 R324.ActualEuclideanAnnulusMultiplier 12.11s
+129/353 START R324.ActualDyadicDecaySummation
+129/353 RC=0 R324.ActualDyadicDecaySummation 6.53s
+130/353 START R324.ActualAnnularSymbolEstimates
+130/353 RC=0 R324.ActualAnnularSymbolEstimates 8.21s
+131/353 START R324.ActualCircularShift
+131/353 RC=0 R324.ActualCircularShift 9.73s
+132/353 START R324.ActualGaussianPlane
+132/353 RC=0 R324.ActualGaussianPlane 10.46s
+133/353 START R324.ActualGaussianSemigroup
+133/353 RC=0 R324.ActualGaussianSemigroup 11.67s
+134/353 START R324.ActualHeatReal
+134/353 RC=0 R324.ActualHeatReal 10.73s
+135/353 START R324.ActualFiniteIndependentFiber
+135/353 RC=0 R324.ActualFiniteIndependentFiber 9.41s
+136/353 START R324.FiniteDisjointPath
+136/353 RC=0 R324.FiniteDisjointPath 10.78s
+137/353 START R324.GreedyFinitePath
+137/353 RC=0 R324.GreedyFinitePath 11.73s
+138/353 START R324.GreedyJumpComparison
+138/353 RC=0 R324.GreedyJumpComparison 6.54s
+139/353 START R324.GreedyDyadicPower
+139/353 RC=0 R324.GreedyDyadicPower 10.54s
+140/353 START R324.PositiveMomentSummation
+140/353 RC=0 R324.PositiveMomentSummation 8.64s
+141/353 START R324.GreedyMomentBound
+141/353 RC=0 R324.GreedyMomentBound 9.73s
+142/353 START R324.FinitePathMeasurable
+142/353 RC=0 R324.FinitePathMeasurable 7.01s
+143/353 START R324.GreedyEnergy
+143/353 RC=0 R324.GreedyEnergy 5.61s
+144/353 START R324.PredictableGreedyEnergy
+144/353 RC=0 R324.PredictableGreedyEnergy 5.17s
+145/353 START R324.ActualMartingaleJumpL2
+145/353 RC=0 R324.ActualMartingaleJumpL2 10.69s
+146/353 START R324.ActualCrossZeroEnergy
+146/353 RC=0 R324.ActualCrossZeroEnergy 9.36s
+147/353 START R324.ActualGaussianPath
+147/353 RC=0 R324.ActualGaussianPath 9.76s
+148/353 START R324.ActualGaussianPathJump
+148/353 RC=0 R324.ActualGaussianPathJump 9.55s
+149/353 START R324.ActualPredictableMaxL2
+149/353 RC=0 R324.ActualPredictableMaxL2 13.33s
+150/353 START R324.ActualAdaptiveGreedy
+150/353 RC=0 R324.ActualAdaptiveGreedy 13.65s
+151/353 START R324.ActualAdaptiveEnergy
+151/353 RC=0 R324.ActualAdaptiveEnergy 10.79s
+152/353 START R324.ActualAdaptiveDyadicReceive
+152/353 RC=0 R324.ActualAdaptiveDyadicReceive 13.35s
+153/353 START R324.ActualAdaptiveVariationBudget
+153/353 RC=0 R324.ActualAdaptiveVariationBudget 9.74s
+154/353 START R324.ActualGaussianSuffixLaw
+154/353 RC=0 R324.ActualGaussianSuffixLaw 8.89s
+155/353 START R324.FiniteAveragePower
+155/353 RC=0 R324.FiniteAveragePower 8.51s
+156/353 START R324.FiniteAverageMoment
+156/353 RC=0 R324.FiniteAverageMoment 11.89s
+157/353 START R324.ActualFiniteJumpAverage
+157/353 RC=0 R324.ActualFiniteJumpAverage 13.46s
+158/353 START R324.ActualJointJumpAverageL2
+158/353 RC=0 R324.ActualJointJumpAverageL2 17.24s
+159/353 START R324.ActualGaussianPathAveraging
+159/353 RC=0 R324.ActualGaussianPathAveraging 12.24s
+160/353 START R324.ActualHeatLongJumpL2
+160/353 RC=0 R324.ActualHeatLongJumpL2 11.18s
+161/353 START R324.ActualJumpPerturbation
+161/353 RC=0 R324.ActualJumpPerturbation 7.82s
+162/353 START R324.ActualJumpOrderTransfer
+162/353 RC=0 R324.ActualJumpOrderTransfer 6.17s
+163/353 START R324.ActualHeatSequenceJump
+163/353 RC=0 R324.ActualHeatSequenceJump 6.30s
+164/353 START R324.ActualComplexHeatJump
+164/353 RC=0 R324.ActualComplexHeatJump 7.43s
+165/353 START R324.ActualCircleKernel
+165/353 RC=0 R324.ActualCircleKernel 32.45s
+166/353 START R324.ActualRadialIntegralSwap
+166/353 RC=0 R324.ActualRadialIntegralSwap 14.77s
+167/353 START R324.ActualCircularEnergyDef
+167/353 RC=0 R324.ActualCircularEnergyDef 7.57s
+168/353 START R324.ActualCircularL2
+168/353 RC=0 R324.ActualCircularL2 13.87s
+169/353 START R324.ActualCircularEnergyParseval
+169/353 RC=0 R324.ActualCircularEnergyParseval 20.78s
+170/353 START R324.ActualAngularCorrelation
+170/353 RC=0 R324.ActualAngularCorrelation 9.01s
+171/353 START R324.ActualPairRadialSquare
+171/353 RC=0 R324.ActualPairRadialSquare 12.71s
+172/353 START R324.ActualProjectedPhaseEnergy
+172/353 RC=0 R324.ActualProjectedPhaseEnergy 9.90s
+173/353 START R324.ActualDyadicMiddleBudget
+173/353 RC=0 R324.ActualDyadicMiddleBudget 8.73s
+174/353 START R324.ActualAnnularAtomBudget
+174/353 RC=0 R324.ActualAnnularAtomBudget 10.75s
+175/353 START R324.ActualDyadicFrequencyBounds
+175/353 RC=0 R324.ActualDyadicFrequencyBounds 10.09s
+176/353 START R324.ActualCircularEnergySymbol
+176/353 RC=0 R324.ActualCircularEnergySymbol 10.59s
+177/353 START R324.ActualCircularEnergyBudget
+177/353 RC=0 R324.ActualCircularEnergyBudget 6.76s
+178/353 START R324.ActualCircularEnergySpatial
+178/353 RC=0 R324.ActualCircularEnergySpatial 14.67s
+179/353 START R324.ActualAnnularAtomCost
+179/353 RC=0 R324.ActualAnnularAtomCost 6.76s
+180/353 START R324.ActualAngularAtom
+180/353 RC=0 R324.ActualAngularAtom 17.14s
+181/353 START R324.ActualAngularAtomCosts
+181/353 RC=0 R324.ActualAngularAtomCosts 13.48s
+182/353 START R324.Orlicz
+182/353 RC=0 R324.Orlicz 7.90s
+183/353 START R324.ActualOrliczNorm
+183/353 RC=0 R324.ActualOrliczNorm 10.77s
+184/353 START R324.ActualAngularModularBudget
+184/353 RC=0 R324.ActualAngularModularBudget 8.96s
+185/353 START R324.ActualAngularPartialSum
+185/353 RC=0 R324.ActualAngularPartialSum 15.26s
+186/353 START R324.ActualAngularSymbolLinearity
+186/353 RC=0 R324.ActualAngularSymbolLinearity 10.29s
+187/353 START R324.ActualFrequencyEnergyNorm
+187/353 RC=0 R324.ActualFrequencyEnergyNorm 10.07s
+188/353 START R324.ActualAngularActiveRare
+188/353 RC=0 R324.ActualAngularActiveRare 10.39s
+189/353 START R324.ActualFrequencyEnergyAtomBudget
+189/353 RC=0 R324.ActualFrequencyEnergyAtomBudget 10.49s
+190/353 START R324.ActualFrequencyEnergyCutoff
+190/353 RC=0 R324.ActualFrequencyEnergyCutoff 8.92s
+191/353 START R324.ActualAngularAtomBudget
+191/353 RC=0 R324.ActualAngularAtomBudget 12.73s
+192/353 START R324.ActualLlogLAnnularSymbol
+192/353 RC=0 R324.ActualLlogLAnnularSymbol 9.43s
+193/353 START R324.ActualFiniteAnnuliL2
+193/353 RC=0 R324.ActualFiniteAnnuliL2 9.01s
+194/353 START R324.ActualFiniteAnnuliAtom
+194/353 RC=0 R324.ActualFiniteAnnuliAtom 13.38s
+195/353 START R324.ActualLlogLFiniteAnnuliL2
+195/353 RC=0 R324.ActualLlogLFiniteAnnuliL2 7.17s
+196/353 START R324.ActualLlogLShortEnergy
+196/353 RC=0 R324.ActualLlogLShortEnergy 6.93s
+197/353 START R324.ActualShortRadialVariation
+197/353 RC=0 R324.ActualShortRadialVariation 7.00s
+198/353 START R324.ActualFramePairLaw
+198/353 RC=0 R324.ActualFramePairLaw 17.87s
+199/353 START R324.ActualFrameMeasure
+199/353 RC=0 R324.ActualFrameMeasure 11.43s
+200/353 START R324.ActualFrameResponse
+200/353 RC=0 R324.ActualFrameResponse 12.17s
+201/353 START R324.ActualRadialAnnulus
+201/353 RC=0 R324.ActualRadialAnnulus 6.16s
+202/353 START R324.ActualPlaneCoordinates
+202/353 RC=0 R324.ActualPlaneCoordinates 6.63s
+203/353 START R324.ActualCircleModular
+203/353 RC=0 R324.ActualCircleModular 17.64s
+204/353 START R324.ActualFrameOrlicz
+204/353 RC=0 R324.ActualFrameOrlicz 22.81s
+205/353 START R324.ActualWeightedJumpAverage
+205/353 RC=0 R324.ActualWeightedJumpAverage 10.27s
+206/353 START R324.ActualFramePath
+206/353 RC=0 R324.ActualFramePath 37.24s
+207/353 START R324.ActualScaledRadialInterval
+207/353 RC=0 R324.ActualScaledRadialInterval 11.80s
+208/353 START R324.ActualLlogLShortVariation
+208/353 RC=0 R324.ActualLlogLShortVariation 8.55s
+209/353 START R324.ActualFourierFunctionClass
+209/353 RC=0 R324.ActualFourierFunctionClass 17.09s
+210/353 START R324.ActualGaussianDyadicSymbol
+210/353 RC=0 R324.ActualGaussianDyadicSymbol 12.60s
+211/353 START R324.ActualOffsetGeometry
+211/353 RC=0 R324.ActualOffsetGeometry 9.98s
+212/353 START R324.ActualOffsetLocalization
+212/353 RC=0 R324.ActualOffsetLocalization 8.13s
+213/353 START R324.ActualLocalizedAnnularSymbol
+213/353 RC=0 R324.ActualLocalizedAnnularSymbol 11.54s
+214/353 START R324.ActualCenteredGeometricBudget
+214/353 RC=0 R324.ActualCenteredGeometricBudget 8.02s
+215/353 START R324.ActualHeatBoundarySymbol
+215/353 RC=0 R324.ActualHeatBoundarySymbol 6.20s
+216/353 START R324.ActualOffsetSymbolBudgets
+216/353 RC=0 R324.ActualOffsetSymbolBudgets 6.40s
+217/353 START R324.ActualLocalizedAnnulusOperators
+217/353 RC=0 R324.ActualLocalizedAnnulusOperators 6.79s
+218/353 START R324.ActualLocalizedL2Budgets
+218/353 RC=0 R324.ActualLocalizedL2Budgets 11.11s
+219/353 START R324.ActualLocalizedJumpL2
+219/353 RC=0 R324.ActualLocalizedJumpL2 16.10s
+220/353 START R324.ActualFiniteWeightedSumJump
+220/353 RC=0 R324.ActualFiniteWeightedSumJump 14.87s
+221/353 START R324.ActualSummedOffsetJumpL2
+221/353 RC=0 R324.ActualSummedOffsetJumpL2 6.48s
+222/353 START R324.ActualOffsetExhaustionSymbol
+222/353 RC=0 R324.ActualOffsetExhaustionSymbol 6.82s
+223/353 START R324.ActualFourierPointwiseLimit
+223/353 RC=0 R324.ActualFourierPointwiseLimit 17.43s
+224/353 START R324.ActualOffsetExhaustion
+224/353 RC=0 R324.ActualOffsetExhaustion 9.16s
+225/353 START R324.ActualJumpPointwiseLimit
+225/353 RC=0 R324.ActualJumpPointwiseLimit 10.47s
+226/353 START R324.ActualAnnularTailJumpAtom
+226/353 RC=0 R324.ActualAnnularTailJumpAtom 9.29s
+227/353 START R324.ActualRadialTailGeometry
+227/353 RC=0 R324.ActualRadialTailGeometry 9.57s
+228/353 START R324.ActualDyadicTailIdentity
+228/353 RC=0 R324.ActualDyadicTailIdentity 14.70s
+229/353 START R324.ActualBlockErrorJump
+229/353 RC=0 R324.ActualBlockErrorJump 12.52s
+230/353 START R324.ActualPhysicalShellError
+230/353 RC=0 R324.ActualPhysicalShellError 12.36s
+231/353 START R324.ActualAngularJumpCost
+231/353 RC=0 R324.ActualAngularJumpCost 12.26s
+232/353 START R324.ActualAngularTailCutoff
+232/353 RC=0 R324.ActualAngularTailCutoff 13.21s
+233/353 START R324.ActualLlogLAnnularTailJump
+233/353 RC=0 R324.ActualLlogLAnnularTailJump 14.54s
+234/353 START R324.ActualMonotoneJumpReindex
+234/353 RC=0 R324.ActualMonotoneJumpReindex 6.26s
+235/353 START R324.ActualAnnularMonotoneJump
+235/353 RC=0 R324.ActualAnnularMonotoneJump 10.56s
+236/353 START R324.ActualPlanarAllRadiiJumpL2
+236/353 RC=0 R324.ActualPlanarAllRadiiJumpL2 20.36s
+237/353 START R324.ActualCircularEnergyParsevalClass
+237/353 RC=0 R324.ActualCircularEnergyParsevalClass 14.36s
+238/353 START R324.ActualCircularEnergyClass
+238/353 RC=0 R324.ActualCircularEnergyClass 14.90s
+239/353 START R324.ActualPlanarClassAllRadiiJumpL2
+239/353 RC=0 R324.ActualPlanarClassAllRadiiJumpL2 10.07s
+240/353 START R324.ActualMollifiedCompactApprox
+240/353 RC=0 R324.ActualMollifiedCompactApprox 21.68s
+241/353 START R324.ActualProbabilityShiftL2
+241/353 RC=0 R324.ActualProbabilityShiftL2 8.32s
+242/353 START R324.ActualHeatMaxL2
+242/353 RC=0 R324.ActualHeatMaxL2 12.08s
+243/353 START R324.ActualAdaptiveMoment
+243/353 RC=0 R324.ActualAdaptiveMoment 10.80s
+244/353 START R324.ActualPredictablePowerMax
+244/353 RC=0 R324.ActualPredictablePowerMax 7.92s
+245/353 START R324.ActualPredictableDoobLp
+245/353 RC=0 R324.ActualPredictableDoobLp 9.22s
+246/353 START R324.ActualHeatMaxLp
+246/353 RC=0 R324.ActualHeatMaxLp 14.22s
+247/353 START R324.ActualPowerBregman
+247/353 RC=0 R324.ActualPowerBregman 20.95s
+248/353 START R324.ActualAdaptivePowerAlgebra
+248/353 RC=0 R324.ActualAdaptivePowerAlgebra 14.62s
+249/353 START R324.ActualAdaptiveBregmanEnergy
+249/353 RC=0 R324.ActualAdaptiveBregmanEnergy 14.17s
+250/353 START R324.ActualAdaptiveBregmanLp
+250/353 RC=0 R324.ActualAdaptiveBregmanLp 12.04s
+251/353 START R324.ActualAdaptiveAboveTwo
+251/353 RC=0 R324.ActualAdaptiveAboveTwo 13.48s
+252/353 START R324.ActualAdaptiveAboveLp
+252/353 RC=0 R324.ActualAdaptiveAboveLp 17.92s
+253/353 START R324.ActualAdaptiveAllLp
+253/353 RC=0 R324.ActualAdaptiveAllLp 8.30s
+254/353 START R324.ActualSquareAverageLp
+254/353 RC=0 R324.ActualSquareAverageLp 10.01s
+255/353 START R324.ActualHeatPathSquareLp
+255/353 RC=0 R324.ActualHeatPathSquareLp 9.13s
+256/353 START R324.ActualHeatSquareLp
+256/353 RC=0 R324.ActualHeatSquareLp 6.62s
+257/353 START R324.ActualHeatSquareSequenceLp
+257/353 RC=0 R324.ActualHeatSquareSequenceLp 7.84s
+258/353 START R324.ActualLineChart
+258/353 RC=0 R324.ActualLineChart 9.03s
+259/353 START R324.ActualRealCenteredStrong
+259/353 RC=0 R324.ActualRealCenteredStrong 7.10s
+260/353 START R324.ActualLineStrongMax
+260/353 RC=0 R324.ActualLineStrongMax 12.17s
+261/353 START R324.ActualDirectionalMaxLp
+261/353 RC=0 R324.ActualDirectionalMaxLp 7.72s
+262/353 START R324.ActualMassHolder
+262/353 RC=0 R324.ActualMassHolder 10.76s
+263/353 START R324.ActualAngularDirectionalMax
+263/353 RC=0 R324.ActualAngularDirectionalMax 12.42s
+264/353 START R324.ActualPositiveAnnulusTransport
+264/353 RC=0 R324.ActualPositiveAnnulusTransport 11.89s
+265/353 START R324.ActualPositiveDualLp
+265/353 RC=0 R324.ActualPositiveDualLp 12.23s
+266/353 START R324.ActualAnnulusVectorAboveTwo
+266/353 RC=0 R324.ActualAnnulusVectorAboveTwo 13.71s
+267/353 START R324.ActualPositiveAnnulusPairGeneral
+267/353 RC=0 R324.ActualPositiveAnnulusPairGeneral 13.02s
+268/353 START R324.ActualPositiveAnnulusVectorAboveTwo
+268/353 RC=0 R324.ActualPositiveAnnulusVectorAboveTwo 16.42s
+269/353 START R324.ActualPositiveVectorDual
+269/353 RC=0 R324.ActualPositiveVectorDual 14.75s
+270/353 START R324.ActualTwoTailPowerIntegrals
+270/353 RC=0 R324.ActualTwoTailPowerIntegrals 19.21s
+271/353 START R324.ActualTwoTailInterpolation
+271/353 RC=0 R324.ActualTwoTailInterpolation 13.18s
+272/353 START R324.ActualSublinearInterpolation
+272/353 RC=0 R324.ActualSublinearInterpolation 10.01s
+273/353 START R324.ActualComplexDualLp
+273/353 RC=0 R324.ActualComplexDualLp 13.38s
+274/353 START Directional.GenericLpDual
+274/353 RC=0 Directional.GenericLpDual 13.52s
+275/353 START Directional.PositiveKernelVector
+275/353 RC=0 Directional.PositiveKernelVector 22.64s
+276/353 START Directional.DyadicProbability
+276/353 RC=0 Directional.DyadicProbability 19.00s
+277/353 START Directional.PositiveFactorization
+277/353 RC=0 Directional.PositiveFactorization 20.70s
+278/353 START Directional.SequenceInterpolation
+278/353 RC=0 Directional.SequenceInterpolation 95.96s
+279/353 START Directional.PolynomialProfile
+279/353 RC=0 Directional.PolynomialProfile 15.08s
+280/353 START Directional.ProductProfile
+280/353 RC=0 Directional.ProductProfile 17.42s
+281/353 START Directional.ActualCoordinateStrong
+281/353 RC=0 Directional.ActualCoordinateStrong 8.14s
+282/353 START Directional.ActualDirectionalSequence
+282/353 RC=0 Directional.ActualDirectionalSequence 7.26s
+283/353 START Directional.CompactSchwartz
+283/353 RC=0 Directional.CompactSchwartz 6.88s
+284/353 START Directional.SchwartzAxisConvolution
+284/353 RC=0 Directional.SchwartzAxisConvolution 16.68s
+285/353 START Directional.LineMajorant
+285/353 RC=0 Directional.LineMajorant 26.13s
+286/353 START Directional.DyadicCancellation
+286/353 RC=0 Directional.DyadicCancellation 7.07s
+287/353 START Directional.RatioShapes
+287/353 RC=0 Directional.RatioShapes 12.73s
+288/353 START R324.ActualPositiveAnnulusVectorAllP
+288/353 RC=0 R324.ActualPositiveAnnulusVectorAllP 9.42s
+289/353 START R324.ActualAnnularVectorAllP
+289/353 RC=0 R324.ActualAnnularVectorAllP 12.96s
+290/353 START R324.ActualShortAbsVectorLp
+290/353 RC=0 R324.ActualShortAbsVectorLp 9.13s
+291/353 START R324.ActualShortOffsetGeometry
+291/353 RC=0 R324.ActualShortOffsetGeometry 7.25s
+292/353 START R324.ActualShortOffsetL2
+292/353 RC=0 R324.ActualShortOffsetL2 12.34s
+293/353 START R324.ActualAnnulusAELimit
+293/353 RC=0 R324.ActualAnnulusAELimit 15.91s
+294/353 START R324.ActualShortOffsetAELimit
+294/353 RC=0 R324.ActualShortOffsetAELimit 14.66s
+295/353 START Directional.ScalarHeatSquare
+295/353 RC=0 Directional.ScalarHeatSquare 15.32s
+296/353 START Directional.GaussianRandomizer
+296/353 RC=0 Directional.GaussianRandomizer 23.00s
+297/353 START Directional.GaussianMatrixMoment
+297/353 RC=0 Directional.GaussianMatrixMoment 16.38s
+298/353 START Directional.GaussianVectorization
+298/353 RC=0 Directional.GaussianVectorization 9.28s
+299/353 START Directional.ScalarDyadicHeat
+299/353 RC=0 Directional.ScalarDyadicHeat 8.94s
+300/353 START R324.ActualHeatPairSquareLp
+300/353 RC=0 R324.ActualHeatPairSquareLp 7.40s
+301/353 START Directional.ScalarSmoothLP
+301/353 RC=0 Directional.ScalarSmoothLP 11.15s
+302/353 START Directional.CoordinateHeat
+302/353 RC=0 Directional.CoordinateHeat 9.08s
+303/353 START Directional.SmoothLPVector
+303/353 RC=0 Directional.SmoothLPVector 12.88s
+304/353 START Directional.ProductVectorKernel
+304/353 RC=0 Directional.ProductVectorKernel 24.83s
+305/353 START Directional.TensorSmoothLP
+305/353 RC=0 Directional.TensorSmoothLP 18.74s
+306/353 START Directional.RatioShapeOffsets
+306/353 RC=0 Directional.RatioShapeOffsets 10.16s
+307/353 START Directional.RatioShapesFinite
+307/353 RC=0 Directional.RatioShapesFinite 11.52s
+308/353 START Directional.RatioRectOperator
+308/353 RC=0 Directional.RatioRectOperator 21.74s
+309/353 START Directional.LineMajorantFourier
+309/353 RC=0 Directional.LineMajorantFourier 12.98s
+310/353 START Directional.LowLineKernel
+310/353 RC=0 Directional.LowLineKernel 16.85s
+311/353 START Directional.ComplexVectorDual
+311/353 RC=0 Directional.ComplexVectorDual 16.59s
+312/353 START Directional.RatioBilinear
+312/353 RC=0 Directional.RatioBilinear 7.11s
+313/353 START Directional.RatioRectEnergy
+313/353 RC=0 Directional.RatioRectEnergy 10.74s
+314/353 START Directional.RatioRectSynthesis
+314/353 RC=0 Directional.RatioRectSynthesis 12.22s
+315/353 START Directional.RatioDyadicExhaustion
+315/353 RC=0 Directional.RatioDyadicExhaustion 12.92s
+316/353 START Directional.InverseShiftConvolution
+316/353 RC=0 Directional.InverseShiftConvolution 7.65s
+317/353 START Directional.HighLineInclusion
+317/353 RC=0 Directional.HighLineInclusion 10.54s
+318/353 START Directional.RatioActSquare
+318/353 RC=0 Directional.RatioActSquare 18.84s
+319/353 START Directional.LinePointMajorants
+319/353 RC=0 Directional.LinePointMajorants 12.03s
+320/353 START Directional.HighLinePhysical
+320/353 RC=0 Directional.HighLinePhysical 12.33s
+321/353 START Directional.DyadicCells
+321/353 RC=0 Directional.DyadicCells 8.00s
+322/353 START Directional.LocalizationPointwise
+322/353 RC=0 Directional.LocalizationPointwise 11.53s
+323/353 START Directional.LocalizationEnergy
+323/353 RC=0 Directional.LocalizationEnergy 13.06s
+324/353 START Directional.ActualEnergyBootstrap
+324/353 RC=0 Directional.ActualEnergyBootstrap 7.70s
+325/353 START Directional.ActualDyadicLocalization
+325/353 RC=0 Directional.ActualDyadicLocalization 7.35s
+326/353 START Directional.ActualAxisEquivalence
+326/353 RC=0 Directional.ActualAxisEquivalence 6.59s
+327/353 START Directional.ActualTheoremD
+327/353 RC=0 Directional.ActualTheoremD 8.36s
+328/353 START Directional.ActualTheoremB
+328/353 RC=0 Directional.ActualTheoremB 7.69s
+329/353 START Directional.ActualSectionGeometry
+329/353 RC=0 Directional.ActualSectionGeometry 14.84s
+330/353 START Directional.ActualScalarLift
+330/353 RC=0 Directional.ActualScalarLift 11.46s
+331/353 START Directional.ActualScalarConverse
+331/353 RC=0 Directional.ActualScalarConverse 10.12s
+332/353 START Directional.ActualScalarAnnularBound
+332/353 RC=0 Directional.ActualScalarAnnularBound 14.71s
+333/353 START Directional.ActualFixedRank
+333/353 RC=0 Directional.ActualFixedRank 8.50s
+334/353 START Directional.ActualLiteralGaps
+334/353 RC=0 Directional.ActualLiteralGaps 15.76s
+335/353 START Directional.ActualLiteralGapReverse
+335/353 RC=0 Directional.ActualLiteralGapReverse 13.26s
+336/353 START Directional.ActualSectionCharacterization
+336/353 RC=0 Directional.ActualSectionCharacterization 12.21s
+337/353 START Directional.ActualPivotGeometry
+337/353 RC=0 Directional.ActualPivotGeometry 6.84s
+338/353 START Directional.ActualGramExpansion
+338/353 RC=0 Directional.ActualGramExpansion 6.21s
+339/353 START Directional.ActualOrthogonalComplexity
+339/353 RC=0 Directional.ActualOrthogonalComplexity 11.45s
+340/353 START Directional.ActualOrthogonalStep
+340/353 RC=0 Directional.ActualOrthogonalStep 21.74s
+341/353 START Directional.ActualOrthogonalFinish
+341/353 RC=0 Directional.ActualOrthogonalFinish 14.78s
+342/353 START Directional.ActualCompactSegmentReceiver
+342/353 RC=0 Directional.ActualCompactSegmentReceiver 11.29s
+343/353 START Directional.ActualPlanarLift
+343/353 RC=0 Directional.ActualPlanarLift 26.58s
+344/353 START Directional.ActualPlanarContinuity
+344/353 RC=0 Directional.ActualPlanarContinuity 16.50s
+345/353 START Directional.ActualLiteralAuxiliaries
+345/353 RC=0 Directional.ActualLiteralAuxiliaries 12.10s
+346/353 START Directional.ActualSchwartzLpDensity
+346/353 RC=0 Directional.ActualSchwartzLpDensity 26.15s
+347/353 START Directional.ActualRatioVector
+347/353 RC=0 Directional.ActualRatioVector 22.47s
+348/353 START Directional.ActualRatioLpExtension
+348/353 RC=0 Directional.ActualRatioLpExtension 34.72s
+349/353 START Directional.ActualRatioSquareRealization
+349/353 RC=0 Directional.ActualRatioSquareRealization 23.74s
+350/353 START Directional.ActualRatioSquareSource
+350/353 RC=0 Directional.ActualRatioSquareSource 6.70s
+351/353 START Directional.ActualFullPaper
+351/353 RC=0 Directional.ActualFullPaper 6.10s
+352/353 START Directional.AuditFullPaper
+352/353 RC=0 Directional.AuditFullPaper 377.54s
+353/353 START Directional
+353/353 RC=0 Directional 5.97s
+FULL COLD SOURCE REPLAY PASS
