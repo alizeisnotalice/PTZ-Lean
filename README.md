@@ -24,7 +24,7 @@ The directory names follow the paper titles. The original Lean module names are 
 | Centered Maximal Averages of a Box | [Verified source and audit](Papers/centered-maximal-averages-of-a-box/) |
 | Gaussian Gabor Phase Retrieval at Critical Density | [Verified source and audit](Papers/gaussian-gabor-phase-retrieval-at-critical-density/) |
 | Critical Growth in Orthonormal Strichartz Estimates on the Line | [Verified source and audit](Papers/critical-growth-in-orthonormal-strichartz-estimates-on-the-line/) |
-| Supremum Bounds for Weighted Complete Sequences | [Source](Papers/supremum-bounds-for-weighted-complete-sequences/) |
+| Supremum Bounds for Weighted Complete Sequences | [Verified source and audit](Papers/supremum-bounds-for-weighted-complete-sequences/) |
 | Sharp Rescaling Constants for Rank-One Operators | [Verified source and audit](Papers/sharp-rescaling-constants-for-rank-one-operators/) |
 | A sharp density threshold for fractal uncertainty on nonconsecutive porous scales | [Verified source and audit](Papers/a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales/) |
 | Simple interpolation in polydisc Hardy spaces | [Verified source and audit](Papers/simple-interpolation-in-polydisc-hardy-spaces/) |

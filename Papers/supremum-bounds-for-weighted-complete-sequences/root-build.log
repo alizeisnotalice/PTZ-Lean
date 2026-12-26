@@ -1,0 +1,94 @@
+✔ [2092/2112] Built R368.TailBasis
+⚠ [2104/2112] Built R368.AnalysisMap
+warning: ./R368/AnalysisMap.lean:48:0: automatically included section variable(s) unused in theorem 'R368.TailApprox.mem_col':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R368/AnalysisMap.lean:55:0: automatically included section variable(s) unused in theorem 'R368.TailApprox.card_col_le':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R368/AnalysisMap.lean:69:0: automatically included section variable(s) unused in theorem 'R368.exists_tailApprox':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R368/AnalysisMap.lean:114:0: automatically included section variable(s) unused in theorem 'R368.TailApprox.sum_err_sq_le':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R368/AnalysisMap.lean:115:26: unused variable `hδ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R368/AnalysisMap.lean:291:12: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ./R368/AnalysisMap.lean:393:12: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2105/2112] Built R368.MainTheorem
+warning: ./R368/MainTheorem.lean:103:0: automatically included section variable(s) unused in theorem 'R368.WeightedReconData.real_sup_lower_bound':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R368/MainTheorem.lean:384:0: automatically included section variable(s) unused in theorem 'R368.WeightedReconData.lp_lower_bound':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2106/2112] Built R368.CoeffDomain
+⚠ [2107/2112] Built R368.ActualPaper
+warning: ./R368/ActualPaper.lean:28:0: automatically included section variable(s) unused in theorem 'R368.coeffNorm_ofReal_eq_extended':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R368/ActualPaper.lean:28:60: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2108/2112] Built R368.ActualOperator
+warning: ./R368/ActualOperator.lean:46:10: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ./R368/ActualOperator.lean:51:0: automatically included section variable(s) unused in theorem 'R368.synthesis_summable_norm':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2109/2112] Built R368.ActualCoefficientMap
+warning: ./R368/ActualCoefficientMap.lean:14:0: automatically included section variable(s) unused in theorem 'R368.coefficientSeq_norm':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2110/2112] Built R368.ActualDomainExamples
+warning: ./R368/ActualDomainExamples.lean:11:0: automatically included section variable(s) unused in theorem 'R368.repeatedBasis_complete':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R368/ActualDomainExamples.lean:23:0: automatically included section variable(s) unused in theorem 'R368.repeatedBasis_coeffDomain_trivial':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2111/2112] Built R368
+Build completed successfully.
+       45.19 real        67.05 user         4.42 sys
+          2263400448  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1628483  page reclaims
+                 509  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                6359  voluntary context switches
+              175284  involuntary context switches
+          9501674062  instructions retired
+          3703352061  cycles elapsed
+           111440984  peak memory footprint
+BUILD_EXIT=0
