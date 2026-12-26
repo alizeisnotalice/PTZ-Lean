@@ -1,0 +1,5 @@
+'R324.actual_eLpNorm_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R324.actual_MemLp_moment_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R324.actual_MemLp_from_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R324.R324_Theorem2_1_MemLp_eq2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R324.R324_Theorem2_1_MemLp_representative' depends on axioms: [propext, Classical.choice, Quot.sound]

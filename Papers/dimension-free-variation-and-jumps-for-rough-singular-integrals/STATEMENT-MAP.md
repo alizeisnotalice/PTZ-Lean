@@ -1,0 +1,7 @@
+# Published v2 statement map
+- Eq(1) angularTruncation: real radius restricted radial response times actual sphere probability angular integral. sphereLaw_probability, sphereLaw_ae_unit, sphereLaw_unique. Euclidean unit sphere normalized probability characterized by orthogonal invariance. actual_angularLocalGood_ae_Lp: genuine absolutely integrable angular×radius product for every finite annulus at almost every x.
+- Section 2 exact angularAdmissibleScale, angularLuxemburgNorm using orliczModular = t log(e+t); angularLuxemburgNorm_nonneg; nonempty admissible scales = finite LlogL.
+- Source disjoint lists SourceDisjointRadii, sourceDisjointVariationSq, sourceDisjointJumpCount; true strict jumps. Source variation-square integrand raised to p/2, followed by p-th root. Jump integrand (λ² N)^(p/2), followed by p-th root.
+- Eq(2) complete summed norm inequality R324_Theorem2_1_eq2_all_p; all-p data and quantifier scope. Equivalent three moment inequalities R324_Theorem2_1_all_p.
+- Actual tail definition actualAngularTail is limUnder atTop real outer R. R324_Theorem2_1_tail_all_p verifies existence and identities on one a.e. common set for all positive real radii; R324_Theorem2_1_all_p PV measurable P, ε↓0 at right within filter, p moment and strong Lp.
+- Remark 2.2 constant dependence: sourceNormCpq_finite, sourceMaxCp_finite, sourceJumpCp_finite and sourceVariationCp_finite. Definitions do not involve dimension or input.

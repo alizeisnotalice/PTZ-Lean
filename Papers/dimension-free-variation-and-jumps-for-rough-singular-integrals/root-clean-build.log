@@ -1,0 +1,814 @@
+⚠ [6782/6967] Built R324.ActualRadialOscillation
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualRadialOscillation.lean:15:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [6784/6969] Built R324.ActualFourierParseval
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualFourierParseval.lean:19:2: Try this: ring_nf
+✔ [6785/6970] Built R324.ActualSchwartzFourier
+✔ [6786/6970] Built R136.Basic
+ℹ [6787/6970] Built R324.Orlicz
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/Orlicz.lean:150:28: Try this: ring_nf
+✔ [6788/6970] Built R324.PositiveMomentSummation
+⚠ [6789/6970] Built R324.FiniteDisjointPath
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FiniteDisjointPath.lean:91:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6790/6970] Built R324.ActualDyadicDecaySummation
+✔ [6791/6970] Built R324.ActualOrthogonalHaar
+⚠ [6792/6970] Built R324.ActualShiftMultiplier
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualShiftMultiplier.lean:75:0: automatically included section variable(s) unused in theorem 'R324.shiftMultiplier_bound':
+  [MeasurableSpace V]
+  [BorelSpace V]
+  [FiniteDimensional ℝ V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] [FiniteDimensional ℝ V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6793/6970] Built R136.ActualMaximal
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R136/ActualMaximal.lean:67:5: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6794/6970] Built R136.ActualBV
+✔ [6795/6970] Built R324.GreedyFinitePath
+✔ [6796/6970] Built R324.ActualDyadicMiddleBudget
+✔ [6797/6970] Built R324.ActualReflection
+✔ [6798/6970] Built R324.ActualMultiplierSquare
+✔ [6799/6970] Built R324.GreedyJumpComparison
+✔ [6800/6977] Built R324.ActualSphereLaw
+✔ [6801/6977] Built R324.GreedyDyadicPower
+✔ [6802/6977] Built R136.ActualWeakType
+✔ [6803/6980] Built R324.ActualPolarPlane
+⚠ [6804/6980] Built R324.GreedyMomentBound
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/GreedyMomentBound.lean:19:44: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/GreedyMomentBound.lean:43:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/GreedyMomentBound.lean:50:21: unused variable `hr2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6805/6980] Built R136.StepGeometry
+✔ [6806/6980] Built R324.ActualCircleRotation
+⚠ [6807/6980] Built R136.BVZeroDistribution
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R136/BVZeroDistribution.lean:25:67: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R136/BVZeroDistribution.lean:25:67: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R136/BVZeroDistribution.lean:41:6: `ext` did not consume the patterns: [a, b]
+note: this linter can be disabled with `set_option linter.unusedRCasesPattern false`
+⚠ [6808/6980] Built R324.FinitePathMeasurable
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FinitePathMeasurable.lean:10:0: automatically included section variable(s) unused in theorem 'R324.greedyApprox_succ':
+  [MeasurableSpace E]
+  [BorelSpace E]
+  [MeasurableSub₂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace E] [BorelSpace E] [MeasurableSub₂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FinitePathMeasurable.lean:38:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FinitePathMeasurable.lean:48:0: automatically included section variable(s) unused in theorem 'R324.finiteVariationPower_ne_top':
+  [MeasurableSpace E]
+  [BorelSpace E]
+  [MeasurableSub₂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace E] [BorelSpace E] [MeasurableSub₂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6809/6989] Built R136.AffineVolume
+✔ [6810/6989] Built R324.ActualFramePairLaw
+⚠ [6811/6989] Built R324.ActualCircleKernel
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualCircleKernel.lean:10:0: automatically included section variable(s) unused in theorem 'R324.circle_shift_integrable':
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+  [MeasurableSpace E]
+  [BorelSpace E]
+  [SecondCountableTopology E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] [CompleteSpace E] [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualCircleKernel.lean:30:0: automatically included section variable(s) unused in theorem 'R324.circleKernel_measurable':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6812/6989] Built R324.ActualCircleDensity
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualCircleDensity.lean:43:51: Try this: ring_nf
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualCircleDensity.lean:43:43: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6814/7092] Built R136.BVMollificationGradient
+✔ [6815/7092] Built R324.ActualJumpPerturbation
+⚠ [6816/7092] Built R324.FiniteAveragePower
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FiniteAveragePower.lean:11:0: automatically included section variable(s) unused in theorem 'R324.finiteVariation_of_norm':
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+  [MeasurableSpace E]
+  [BorelSpace E]
+  [SecondCountableTopology E]
+  [MeasurableSub₂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ
+  E] [CompleteSpace E] [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] [MeasurableSub₂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FiniteAveragePower.lean:16:0: automatically included section variable(s) unused in theorem 'R324.finiteVariation_ge_vector_norm':
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+  [MeasurableSpace E]
+  [BorelSpace E]
+  [SecondCountableTopology E]
+  [MeasurableSub₂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ
+  E] [CompleteSpace E] [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] [MeasurableSub₂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FiniteAveragePower.lean:27:5: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6817/7092] Built R324.GreedyEnergy
+✔ [6818/7092] Built R136.StepVolume
+✔ [6819/7092] Built R324.ActualFrameMeasure
+⚠ [6820/7092] Built R324.ActualOrliczNorm
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualOrliczNorm.lean:21:18: unused variable `b`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualOrliczNorm.lean:56:68: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6821/7092] Built R324.ActualCircleAntiConcentration
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualCircleAntiConcentration.lean:8:53: unused variable `hδ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6822/7092] Built R136.BVTranslation
+✔ [6823/7092] Built R324.ActualBlockErrorJump
+✔ [6824/7092] Built R324.ActualJumpOrderTransfer
+⚠ [6825/7092] Built R324.FiniteAverageMoment
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FiniteAverageMoment.lean:56:0: automatically included section variable(s) unused in theorem 'R324.finiteJumpCount_perturb':
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+  [MeasurableSpace E]
+  [BorelSpace E]
+  [SecondCountableTopology E]
+  [MeasurableSub₂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ
+  E] [CompleteSpace E] [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] [MeasurableSub₂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FiniteAverageMoment.lean:56:52: unused variable `hlam`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FiniteAverageMoment.lean:72:0: automatically included section variable(s) unused in theorem 'R324.greedyApprox_integrable':
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6826/7092] Built R324.PredictableGreedyEnergy
+✔ [6827/7092] Built R136.ActualStep
+⚠ [6828/7092] Built R324.ActualFrameResponse
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualFrameResponse.lean:32:5: unused variable `hmΩ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6829/7092] Built R324.ActualCircleModular
+⚠ [6830/7092] Built R324.ActualAngularMultiplierDecay
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularMultiplierDecay.lean:117:10: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+✔ [6831/7092] Built R136.BVTranslationLimit
+✔ [6832/7092] Built R324.ActualFiniteJumpAverage
+⚠ [6833/7092] Built R324.ActualMartingaleJumpL2
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualMartingaleJumpL2.lean:93:12: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6834/7092] Built R136.ActualMaximalComparison
+✔ [6835/7092] Built R324.ActualRadialAnnulus
+✔ [6836/7092] Built R324.ActualFrameOrlicz
+✔ [6837/7092] Built R324.ActualRadialIntegralSwap
+✔ [6838/7092] Built R324.ActualAngularMultiplierHigh
+⚠ [6839/7092] Built R136.BVApproximation
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R136/BVApproximation.lean:24:56: `ext` did not consume the patterns: [a, b]
+note: this linter can be disabled with `set_option linter.unusedRCasesPattern false`
+✔ [6840/7092] Built R324.ActualJointJumpAverageLp
+⚠ [6841/7092] Built R324.ActualWeightedJumpAverage
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualWeightedJumpAverage.lean:11:0: automatically included section variable(s) unused in theorem 'R324.finiteJumpCount_smul':
+  [CompleteSpace E]
+  [MeasurableSpace E]
+  [BorelSpace E]
+  [SecondCountableTopology E]
+  [MeasurableSub₂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace
+  E] [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] [MeasurableSub₂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualWeightedJumpAverage.lean:70:77: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6842/7092] Built R324.ActualJointJumpAverageL2
+⚠ [6843/7092] Built R324.ActualCrossZeroEnergy
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualCrossZeroEnergy.lean:53:12: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6844/7092] Built R136.ActualWeakAperture
+✔ [6845/7092] Built R324.ActualPlaneCoordinates
+⚠ [6846/7092] Built R324.ActualEuclideanAnnulusMultiplier
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualEuclideanAnnulusMultiplier.lean:26:44: unused variable `hmK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualEuclideanAnnulusMultiplier.lean:64:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6847/7092] Built R324.ActualCirclePairDensity
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualCirclePairDensity.lean:24:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualCirclePairDensity.lean:25:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualCirclePairDensity.lean:29:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6848/7092] Built R136.BVStrongApproximation
+⚠ [6849/7092] Built R324.ActualFiniteWeightedSumJump
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualFiniteWeightedSumJump.lean:62:13: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6850/7092] Built R324.ActualFramePath
+⚠ [6851/7092] Built R324.ActualAnnularSymbolEstimates
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAnnularSymbolEstimates.lean:71:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6852/7092] Built R324.ActualPairRadialSquare
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPairRadialSquare.lean:31:12: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+⚠ [6853/7092] Built R324.ActualProjectedPhase
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualProjectedPhase.lean:16:2: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualProjectedPhase.lean:72:48: unused variable `hmK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6854/7092] Built R17.Foundations
+✔ [6855/7092] Built R324.ActualJumpPointwiseLimit
+✔ [6856/7092] Built R324.ActualFrameAdmissible
+✔ [6857/7092] Built R324.ActualFiniteAnnuliL2
+⚠ [6858/7092] Built R324.ActualAnnularAtomBudget
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAnnularAtomBudget.lean:34:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6859/7092] Built R324.ActualAngularCorrelation
+⚠ [6860/7092] Built R324.ActualCircularShift
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualCircularShift.lean:59:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6861/7092] Built R17.ActualMaxTail
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R17/ActualMaxTail.lean:17:0: automatically included section variable(s) unused in theorem 'R17.posBallAvg_const':
+  [Nonempty (Fin d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty (Fin d)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R17/ActualMaxTail.lean:27:5: unused variable `hα`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6862/7092] Built R17.LayercakeStrong
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R17/LayercakeStrong.lean:14:0: automatically included section variable(s) unused in theorem 'R17.power_layercake':
+  [SFinite μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SFinite μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R17/LayercakeStrong.lean:135:2: Try this: ring_nf
+✔ [6863/7092] Built R324.ActualJumpAELimit
+✔ [6864/7092] Built R324.ActualPlanarJumpSlice
+✔ [6865/7092] Built R324.ActualAnnularAtomCost
+⚠ [6866/7092] Built R324.ActualDyadicFrequencyBounds
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualDyadicFrequencyBounds.lean:15:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6867/7092] Built R324.ActualProjectedPhaseEnergy
+✔ [6868/7092] Built R324.ActualCircularL2
+✔ [6869/7092] Built R324.ActualCircularEnergyDef
+✔ [6870/7092] Built R324.ActualGaussianPlane
+✔ [6871/7092] Built R17.ActualStrongMax
+✔ [6872/7092] Built R324.ActualTwoTailPowerIntegrals
+✔ [6873/7092] Built R324.ActualDimFreeJumpTransfer
+✔ [6874/7092] Built R324.ActualFiniteAnnuliAtom
+✔ [6875/7092] Built R324.ActualCircularEnergySymbol
+⚠ [6876/7092] Built R324.ActualShortRadialVariation
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualShortRadialVariation.lean:12:21: unused variable `huv`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6877/7092] Built R324.ActualCircularEnergyParseval
+⚠ [6878/7092] Built R324.ActualGaussianSemigroup
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualGaussianSemigroup.lean:28:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6879/7092] Built R324.ActualTwoTailInterpolation
+⚠ [6880/7092] Built R324.ActualVariationTransfer
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualVariationTransfer.lean:19:32: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6881/7092] Built R324.ActualCircularEnergyBudget
+⚠ [6882/7092] Built R324.ActualScaledRadialInterval
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualScaledRadialInterval.lean:41:40: unused variable `huv`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6883/7092] Built R324.ActualGaussianDyadicSymbol
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualGaussianDyadicSymbol.lean:52:75: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualGaussianDyadicSymbol.lean:52:75: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualGaussianDyadicSymbol.lean:68:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6884/7092] Built R324.ActualFourierFunctionClass
+⚠ [6885/7092] Built R324.ActualFiniteIndependentFiber
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualFiniteIndependentFiber.lean:11:0: automatically included section variable(s) unused in theorem 'R324.pi_insertNth_update':
+  [MeasurableSpace P]
+  [TopologicalSpace P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace P] [TopologicalSpace P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6886/7092] Built R324.ActualHeatReal
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualHeatReal.lean:58:41: unused variable `hmf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualHeatReal.lean:58:64: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6887/7092] Built R324.ActualSublinearInterpolation
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualSublinearInterpolation.lean:10:0: automatically included section variable(s) unused in theorem 'R324.BoundedData.indicator':
+  [SigmaFinite μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SigmaFinite μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualSublinearInterpolation.lean:17:0: automatically included section variable(s) unused in theorem 'R324.power_indicator_lintegral':
+  [SigmaFinite μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SigmaFinite μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualSublinearInterpolation.lean:17:40: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualSublinearInterpolation.lean:23:0: automatically included section variable(s) unused in theorem 'R324.actual_power_markov':
+  [SigmaFinite μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SigmaFinite μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualSublinearInterpolation.lean:23:51: unused variable `hF`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6888/7092] Built R324.ActualDimFreeVariationTransfer
+✔ [6889/7092] Built R324.ActualCircularEnergySpatial
+⚠ [6890/7092] Built R324.ActualAngularAtom
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularAtom.lean:46:10: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularAtom.lean:46:38: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularAtom.lean:39:10: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularAtom.lean:60:10: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularAtom.lean:60:38: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularAtom.lean:51:10: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularAtom.lean:73:10: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularAtom.lean:64:10: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6891/7092] Built R324.ActualOffsetGeometry
+✔ [6892/7092] Built R324.ActualCircularEnergyParsevalClass
+✔ [6893/7092] Built R324.ActualFourierPointwiseLimit
+⚠ [6894/7092] Built R324.ActualGaussianPath
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualGaussianPath.lean:57:87: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6895/7092] Built R324.ActualBalancedInterpolation
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualBalancedInterpolation.lean:7:62: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualBalancedInterpolation.lean:43:61: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualBalancedInterpolation.lean:55:61: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualBalancedInterpolation.lean:43:61: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualBalancedInterpolation.lean:55:61: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6896/7092] Built R324.ActualAngularAtomCosts
+✔ [6897/7092] Built R324.ActualCenteredGeometricBudget
+⚠ [6898/7092] Built R324.ActualOffsetLocalization
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualOffsetLocalization.lean:8:41: unused variable `hh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualOffsetLocalization.lean:38:42: unused variable `hh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6899/7092] Built R324.ActualGaussianPathJump
+✔ [6900/7092] Built R324.ActualSplitInterpolation
+✔ [6901/7092] Built R324.ActualAngularActiveRare
+⚠ [6902/7092] Built R324.ActualAngularModularBudget
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularModularBudget.lean:44:8: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularModularBudget.lean:44:36: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularModularBudget.lean:74:14: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularModularBudget.lean:81:50: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+⚠ [6903/7092] Built R324.ActualShortOffsetGeometry
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualShortOffsetGeometry.lean:33:48: unused variable `hh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6904/7092] Built R324.ActualLocalizedAnnularSymbol
+✔ [6905/7092] Built R324.ActualGaussianSuffixLaw
+✔ [6906/7092] Built R324.ActualPredictableMaxL2
+⚠ [6907/7092] Built R324.ActualBalancedSplit
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualBalancedSplit.lean:37:61: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualBalancedSplit.lean:49:61: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualBalancedSplit.lean:37:61: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualBalancedSplit.lean:49:61: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6908/7092] Built R324.ActualAngularPartialSum
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAngularPartialSum.lean:75:10: `Set.indicator_of_not_mem` has been deprecated: use `Set.indicator_of_notMem` instead
+✔ [6909/7092] Built R324.ActualHeatBoundarySymbol
+✔ [6910/7092] Built R324.ActualGaussianPathAveraging
+⚠ [6911/7092] Built R324.ActualAdaptiveGreedy
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAdaptiveGreedy.lean:23:25: unused variable `j`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAdaptiveGreedy.lean:26:31: unused variable `k`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6912/7092] Built R324.ActualAngularAtomBudget
+✔ [6913/7092] Built R324.ActualAngularSymbolLinearity
+✔ [6914/7092] Built R324.ActualOffsetSymbolBudgets
+⚠ [6915/7092] Built R324.ActualHeatLongJumpL2
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualHeatLongJumpL2.lean:42:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6916/7092] Built R324.ActualAdaptiveEnergy
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAdaptiveEnergy.lean:60:12: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6917/7092] Built R324.ActualLlogLAnnularSymbol
+✔ [6918/7092] Built R324.ActualFrequencyEnergyNorm
+✔ [6919/7092] Built R324.ActualLocalizedAnnulusOperators
+✔ [6920/7092] Built R324.ActualHeatSequenceJump
+✔ [6921/7092] Built R324.ActualAdaptiveDyadicReceive
+✔ [6922/7092] Built R324.ActualLlogLFiniteAnnuliL2
+✔ [6923/7092] Built R324.ActualFrequencyEnergyAtomBudget
+✔ [6924/7092] Built R324.ActualLocalizedL2Budgets
+✔ [6925/7092] Built R324.ActualComplexHeatJump
+✔ [6926/7092] Built R324.ActualAdaptiveVariationBudget
+✔ [6927/7092] Built R324.ActualFrequencyEnergyCutoff
+✔ [6928/7092] Built R324.ActualLocalizedJumpL2
+✔ [6929/7092] Built R324.ActualLlogLShortEnergy
+✔ [6930/7092] Built R324.ActualSummedOffsetJumpL2
+✔ [6931/7092] Built R324.ActualCircularEnergyClass
+✔ [6932/7092] Built R324.ActualLlogLShortVariation
+⚠ [6933/7092] Built R324.ActualOffsetExhaustionSymbol
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualOffsetExhaustionSymbol.lean:61:19: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualOffsetExhaustionSymbol.lean:61:19: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6934/7092] Built R324.ActualOffsetExhaustion
+✔ [6935/7092] Built R324.ActualAnnularTailJumpAtom
+✔ [6936/7092] Built R324.ActualRadialTailGeometry
+✔ [6937/7092] Built R324.ActualAngularTailCutoff
+✔ [6938/7092] Built R324.ActualAngularJumpCost
+✔ [6939/7092] Built R324.ActualDyadicTailIdentity
+✔ [6940/7092] Built R324.ActualLlogLAnnularTailJump
+✔ [6941/7092] Built R324.ActualPhysicalShellError
+✔ [6942/7092] Built R324.ActualMonotoneJumpReindex
+✔ [6943/7092] Built R324.ActualAnnularMonotoneJump
+✔ [6944/7092] Built R324.ActualPlanarAllRadiiJumpL2
+✔ [6945/7092] Built R324.ActualPlanarClassAllRadiiJumpL2
+✔ [6946/7092] Built R324.ActualMollifiedCompactApprox
+✔ [6947/7092] Built R324.ActualProbabilityShiftL2
+⚠ [6948/7092] Built R324.ActualHeatMaxL2
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualHeatMaxL2.lean:33:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6949/7092] Built R324.ActualProbabilityShiftLp
+⚠ [6950/7092] Built R324.ActualAnnulusAELimit
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAnnulusAELimit.lean:50:62: unused variable `hmK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6951/7092] Built R324.ActualAdaptiveMoment
+✔ [6952/7092] Built R324.ActualWeightedFiniteMaxL2
+✔ [6953/7092] Built R324.ActualPlanarBoundedJumpL2
+✔ [6954/7092] Built R324.ActualVariationAlgebra
+⚠ [6955/7092] Built R324.ActualPredictablePowerMax
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPredictablePowerMax.lean:103:83: unused variable `hM0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6956/7092] Built R324.ActualLocalizedTailMaxL2
+⚠ [6957/7092] Built R324.ActualPlanarRawJumpL2
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPlanarRawJumpL2.lean:78:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6958/7092] Built R324.ActualVariationMonotone
+✔ [6959/7092] Built R324.ActualHeatVariationL2
+⚠ [6960/7092] Built R324.ActualWeightedFiniteVariationL2
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualWeightedFiniteVariationL2.lean:66:0: automatically included section variable(s) unused in theorem 'R324.finiteVariationSquared_eq':
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+  [MeasurableSpace E]
+  [BorelSpace E]
+  [SecondCountableTopology E]
+  [MeasurableSub₂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ
+  E] [CompleteSpace E] [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] [MeasurableSub₂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualWeightedFiniteVariationL2.lean:66:50: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualWeightedFiniteVariationL2.lean:110:0: automatically included section variable(s) unused in theorem 'R324.actual_finite_variation_L2_ae_limit':
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+  [SecondCountableTopology E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] [CompleteSpace E] [SecondCountableTopology E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6961/7092] Built R324.ActualPredictableDoobLp
+✔ [6962/7092] Built R324.ActualAnnularTailMaxAtom
+✔ [6963/7092] Built R324.ActualShortErrorVariation
+✔ [6964/7092] Built R324.ActualLocalizedTailVariationL2
+⚠ [6965/7092] Built R324.ActualHeatMaxLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualHeatMaxLp.lean:22:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6966/7092] Built R324.ActualLlogLAnnularTailMax
+✔ [6967/7092] Built R324.ActualAnnularTailVariationAtom
+✔ [6968/7092] Built R324.ActualAdaptivePowerAlgebra
+⚠ [6969/7092] Built R324.ActualPowerBregman
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPowerBregman.lean:121:95: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPowerBregman.lean:121:117: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6970/7092] Built R324.ActualPlanarAllRadiiMaxL2
+✔ [6971/7092] Built R324.ActualLlogLAnnularTailVariation
+⚠ [6972/7092] Built R324.ActualFixedCore
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualFixedCore.lean:23:25: unused variable `j`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualFixedCore.lean:49:38: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6973/7092] Built R324.ActualAdaptiveBregmanEnergy
+⚠ [6974/7092] Built R324.ActualPlanarBoundedMaxL2
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPlanarBoundedMaxL2.lean:15:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6975/7092] Built R324.ActualPlanarAllRadiiVariationL2
+✔ [6976/7092] Built R324.ActualFixedPowerAlgebra
+⚠ [6977/7092] Built R324.ActualAdaptiveBregmanLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAdaptiveBregmanLp.lean:33:12: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [6978/7092] Built R324.ActualAdaptiveAboveTwo
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAdaptiveAboveTwo.lean:68:14: unused variable `hM0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6979/7092] Built R324.ActualPlanarRawMaxL2
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPlanarRawMaxL2.lean:17:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6980/7092] Built R324.ActualPlanarBoundedVariationL2
+✔ [6981/7092] Built R324.ActualFixedBregmanEnergy
+⚠ [6982/7092] Built R324.ActualAdaptiveAboveLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAdaptiveAboveLp.lean:12:60: unused variable `hM0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6983/7092] Built R324.ActualWeightedFamilyMaxAverage
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualWeightedFamilyMaxAverage.lean:19:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualWeightedFamilyMaxAverage.lean:47:5: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6984/7092] Built R324.ActualPlanarRawVariationL2
+⚠ [6985/7092] Built R324.ActualFixedAboveTwo
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualFixedAboveTwo.lean:44:14: unused variable `hM0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6986/7092] Built R324.ActualFixedBregmanLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualFixedBregmanLp.lean:33:12: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [6987/7092] Built R324.ActualAdaptiveAllLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAdaptiveAllLp.lean:59:34: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6988/7092] Built R324.ActualDimFreeMaxL2
+⚠ [6989/7092] Built R324.ActualFixedAboveLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualFixedAboveLp.lean:9:57: unused variable `hM0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6990/7092] Built R324.ActualHeatVariationLp
+⚠ [6991/7092] Built R324.ActualSquareAverageLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualSquareAverageLp.lean:11:0: automatically included section variable(s) unused in theorem 'R324.squareMoment_measurable':
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+  [SecondCountableTopology E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] [CompleteSpace E] [SecondCountableTopology E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6992/7092] Built R324.ActualAngularRadiusGeometry
+⚠ [6993/7092] Built R324.ActualHeatJumpLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualHeatJumpLp.lean:90:17: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6994/7092] Built R324.ActualHeatPathSquareLp
+✔ [6995/7092] Built R324.ActualAngularUnboundedL2
+✔ [6996/7092] Built R324.ActualHeatSequenceJumpLp
+✔ [6997/7092] Built R324.ActualHeatSquareLp
+✔ [6998/7092] Built R324.ActualAngularClip
+✔ [6999/7092] Built R324.ActualHeatSquareSequenceLp
+✔ [7000/7092] Built R324.ActualAngularLocalGood
+✔ [7001/7092] Built R324.ActualAngularUnboundedLp
+⚠ [7002/7092] Built R324.ActualLineChart
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualLineChart.lean:57:34: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7003/7092] Built R324.ActualMassHolder
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualMassHolder.lean:15:81: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualMassHolder.lean:15:81: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [7004/7092] Built R324.ActualHeatPairSquareLp
+✔ [7005/7092] Built R324.ActualRadialGrid
+✔ [7006/7092] Built R324.ActualAngularLocalGoodLp
+⚠ [7007/7092] Built R324.ActualRealCenteredStrong
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualRealCenteredStrong.lean:11:41: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7008/7092] Built R324.ActualPositiveDualLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveDualLp.lean:8:124: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveDualLp.lean:8:124: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [7009/7092] Built R324.ActualRadialContinuum
+⚠ [7010/7092] Built R324.ActualLineStrongMax
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualLineStrongMax.lean:51:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7011/7092] Built R324.ActualComplexDualLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualComplexDualLp.lean:23:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualComplexDualLp.lean:24:37: unused variable `hh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7012/7092] Built R324.ActualFiniteJumpCauchy
+⚠ [7013/7092] Built R324.ActualContinuumMJV
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualContinuumMJV.lean:24:17: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7014/7092] Built R324.ActualDirectionalMaxLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualDirectionalMaxLp.lean:25:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [7015/7092] Built R324.ActualPrincipalValue
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPrincipalValue.lean:32:40: `Filter.prod` has been deprecated:  Use `f ×ˢ g` instead.
+✔ [7016/7092] Built R324.ActualAngularDirectionalMax
+✔ [7017/7092] Built R324.ActualPrincipalValueStrong
+⚠ [7018/7092] Built R324.ActualPositiveAnnulusTransport
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveAnnulusTransport.lean:18:60: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveAnnulusTransport.lean:28:65: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveAnnulusTransport.lean:93:70: unused variable `hmK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveAnnulusTransport.lean:93:88: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveAnnulusTransport.lean:104:64: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7019/7092] Built R324.ActualInfiniteTail
+✔ [7020/7092] Built R324.ActualPositiveAnnulusPairGeneral
+⚠ [7021/7092] Built R324.ActualAnnulusVectorAboveTwo
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAnnulusVectorAboveTwo.lean:50:24: unused variable `hM0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7022/7092] Built R324.ActualL2SourceNorm
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualL2SourceNorm.lean:12:46: unused variable `a`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7023/7092] Built R324.ActualPositiveAnnulusVectorAboveTwo
+✔ [7024/7092] Built R324.ActualSourceDisjoint
+✔ [7025/7092] Built R324.ActualAllPSourceBudgets
+⚠ [7026/7092] Built R324.ActualPositiveVectorDual
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveVectorDual.lean:100:106: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7027/7092] Built R324.ActualPositiveAnnulusVectorAllP
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveAnnulusVectorAllP.lean:91:108: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [7028/7092] Built R324.ActualAnnularVectorAllP
+✔ [7029/7092] Built R324.ActualShortAbsVectorLp
+✔ [7030/7092] Built R324.ActualShortOffsetL2
+✔ [7031/7092] Built R324.ActualShortOffsetAELimit
+⚠ [7032/7092] Built R324.ActualHeatJumpUnnormalizedLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualHeatJumpUnnormalizedLp.lean:61:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7033/7092] Built R324.ActualShortOffsetOperator
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualShortOffsetOperator.lean:63:32: unused variable `j`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7034/7092] Built R324.ActualFiniteWeightedSumJumpLp
+✔ [7035/7092] Built R324.ActualHeatPairAdjoint
+✔ [7036/7092] Built R324.ActualShortOffsetRawLp
+ℹ [7037/7092] Built R324.ActualHeatDoubleFactor
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualHeatDoubleFactor.lean:59:2: Try this: ring_nf
+✔ [7038/7092] Built R324.ActualShortOffsetDecayLp
+⚠ [7039/7092] Built R324.ActualShortOffsetSumLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualShortOffsetSumLp.lean:41:54: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7040/7092] Built R324.ActualFiniteMinkowski
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualFiniteMinkowski.lean:19:21: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [7041/7092] Built R324.ActualHeatPairSynthesisLp
+ℹ [7042/7092] Built R324.ActualShortSummedOffsetsLp
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualShortSummedOffsetsLp.lean:75:4: Try this: ring_nf
+✔ [7043/7092] Built R324.ActualComplexVectorMinkowski
+✔ [7044/7092] Built R324.ActualHeatAnnulusCommute
+⚠ [7045/7092] Built R324.ActualShortOffsetExhaustionLp
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualShortOffsetExhaustionLp.lean:16:4: Try this: ring_nf
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualShortOffsetExhaustionLp.lean:36:36: unused variable `h`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7046/7092] Built R324.ActualDoubleFactorTotalLp
+⚠ [7047/7092] Built R324.ActualGaussianVarianceDifference
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualGaussianVarianceDifference.lean:16:85: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualGaussianVarianceDifference.lean:21:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualGaussianVarianceDifference.lean:28:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualGaussianVarianceDifference.lean:29:28: unused variable `hx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualGaussianVarianceDifference.lean:31:38: unused variable `hx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7048/7092] Built R324.ActualShortAbsoluteAllLp
+✔ [7049/7092] Built R324.ActualDoubleTotalUniformLp
+✔ [7050/7092] Built R324.ActualGaussianDensityReceiver
+⚠ [7051/7092] Built R324.ActualShortAngularScale
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualShortAngularScale.lean:13:47: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7052/7092] Built R324.ActualPositiveHeatVectorBase
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveHeatVectorBase.lean:72:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [7053/7092] Built R324.ActualBoundaryDifferenceGeometry
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualBoundaryDifferenceGeometry.lean:93:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [7054/7092] Built R324.ActualShortAngularAtomsLp
+⚠ [7055/7092] Built R324.ActualPositiveHeatVectorLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveHeatVectorLp.lean:72:75: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveHeatVectorLp.lean:72:75: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPositiveHeatVectorLp.lean:121:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7056/7092] Built R324.ActualShortAngularLinearity
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualShortAngularLinearity.lean:18:5: unused variable `hmL`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7057/7092] Built R324.ActualBoundarySmallVectorLp
+✔ [7058/7092] Built R324.ActualLlogLShortLp
+✔ [7059/7092] Built R324.ActualBoundaryComponentLp
+⚠ [7060/7092] Built R324.ActualShortDisjointLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualShortDisjointLp.lean:8:46: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7061/7092] Built R324.ActualBoundarySumLp
+✔ [7062/7092] Built R324.ActualShortErrorAllLp
+⚠ [7063/7092] Built R324.ActualDoubleLongRawMVJ
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualDoubleLongRawMVJ.lean:103:90: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualDoubleLongRawMVJ.lean:107:90: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7064/7092] Built R324.ActualLlogLShortMVJ
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualLlogLShortMVJ.lean:40:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7065/7092] Built R324.ActualLocalizedTailDecayBounded
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualLocalizedTailDecayBounded.lean:15:31: unused variable `j`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7066/7092] Built R324.ActualLongRawUniformC
+✔ [7067/7092] Built R324.ActualDoubleLocalizedDecayL2
+✔ [7068/7092] Built R324.ActualLongPathGauge
+⚠ [7069/7092] Built R324.ActualLongInterpolatedLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualLongInterpolatedLp.lean:31:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7070/7092] Built R324.ActualLongPowerBudget
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualLongPowerBudget.lean:41:53: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualLongPowerBudget.lean:121:39: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7071/7092] Built R324.ActualPathGaugeSumLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPathGaugeSumLp.lean:18:41: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7072/7092] Built R324.ActualLongSummedOffsetLp
+ℹ [7073/7092] Built R324.ActualDoubleOffsetReconstruction
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualDoubleOffsetReconstruction.lean:93:2: Try this: ring_nf
+⚠ [7074/7092] Built R324.ActualGaugeLimitLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualGaugeLimitLp.lean:24:32: unused variable `hlam`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7075/7092] Built R324.ActualAnnularTailAtomLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualAnnularTailAtomLp.lean:33:31: unused variable `j`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7076/7092] Built R324.ActualLongAngularScale
+✔ [7077/7092] Built R324.ActualLlogLLongLp
+⚠ [7078/7092] Built R324.ActualRadiiGaugeGeometry
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualRadiiGaugeGeometry.lean:43:53: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7079/7092] Built R324.ActualPlanarPhysicalAllLp
+✔ [7080/7092] Built R324.ActualPlanarRawAllLp
+⚠ [7081/7092] Built R324.ActualPlanarTransferAllLp
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPlanarTransferAllLp.lean:44:82: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualPlanarTransferAllLp.lean:44:82: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [7082/7092] Built R324.ActualAngularFiniteAllLp
+✔ [7083/7092] Built R324.ActualContinuumAllLp
+⚠ [7084/7092] Built R324.ActualFullMaxFromVariation
+warning: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/ActualFullMaxFromVariation.lean:15:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [7085/7092] Built R324.ActualInfiniteTailLp
+✔ [7086/7092] Built R324.ActualAllPLuxemburg
+✔ [7087/7092] Built R324.ActualPrincipalValueAllLp
+✔ [7088/7092] Built R324.ActualSourceDisjointAllLp
+✔ [7089/7092] Built R324.ActualSourceTailAllLp
+ℹ [7090/7092] Built R324.FullAllPSourceAudit
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:2:0: 'R324.sphereLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:3:0: 'R324.sphereLaw_ae_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:4:0: 'R324.sphereLaw_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:5:0: 'R324.actual_frame_pair_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:6:0: 'R324.actual_frame_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:7:0: 'R324.actual_radial_annulus_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:8:0: 'R324.frame_actual_orlicz_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:9:0: 'R324.frameScale_admissible_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:10:0: 'R324.actual_frame_kernel_mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:11:0: 'R324.actual_doubleTotal_uniform_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:12:0: 'R324.actual_doubleLocalizedBoundary_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:13:0: 'R324.actual_doubleLong_raw_MVJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:14:0: 'R324.actual_doubleLocalized_decay_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:15:0: 'R324.actual_balanced_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:16:0: 'R324.actual_doubleLocalized_interpolated_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:17:0: 'R324.actual_finite_weighted_sum_jump_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:18:0: 'R324.actual_pathSumReceiver_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:19:0: 'R324.actual_doubleSummedOffset_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:20:0: 'R324.actual_doubleOffset_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:21:0: 'R324.actual_longAtom_bounded_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:22:0: 'R324.actual_longAtom_scaled_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:23:0: 'R324.actual_longLlogL_bounded_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:24:0: 'R324.actual_short_absolute_bounded_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:25:0: 'R324.actual_short_Lp_LlogL' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:26:0: 'R324.actual_LlogL_unit_short_MVJ_all_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:27:0: 'R324.actual_longLlogL_monotone_bounded_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:28:0: 'R324.actual_planar_unit_dyadic_outer_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:29:0: 'R324.actual_planar_unit_all_radii_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:30:0: 'R324.actual_planar_unit_bounded_all_radii_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:31:0: 'R324.actual_planar_raw_all_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:32:0: 'R324.actual_PlanarFiniteVariationAt_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:33:0: 'R324.actual_PlanarFiniteJumpAt_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:34:0: 'R324.actual_dim_free_finite_variation_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:35:0: 'R324.actual_dim_free_finite_jump_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:36:0: 'R324.actual_weighted_shift_Lp_integrable_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:37:0: 'R324.actual_angularJoint_integrable_ae_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:38:0: 'R324.angularClip_annulus_ae_limit_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:39:0: 'R324.actual_angularLocalGood_ae_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:40:0: 'R324.actual_Lp_finite_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:41:0: 'R324.actual_Lp_finite_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:42:0: 'R324.actual_Lp_full_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:43:0: 'R324.actual_Lp_full_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:44:0: 'R324.allPositiveMaxSq_le_variationSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:45:0: 'R324.actual_Lp_full_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:46:0: 'R324.actual_signedTail_limits_ae_Lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:47:0: 'R324.actual_Lp_infinite_tail_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:48:0: 'R324.actual_Lp_tail_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:49:0: 'R324.actual_Lp_tail_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:50:0: 'R324.actual_Lp_principal_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:51:0: 'R324.power_bound_of_all_positive_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:52:0: 'R324.power_bound_of_all_angular_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:53:0: 'R324.actual_Lp_max_Luxemburg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:54:0: 'R324.actual_Lp_variation_Luxemburg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:55:0: 'R324.actual_Lp_jump_Luxemburg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:56:0: 'R324.actual_Lp_source_principal_strong_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:57:0: 'R324.sourceMaxCp_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:58:0: 'R324.sourceVariationCp_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:59:0: 'R324.sourceJumpCp_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:60:0: 'R324.sourceNormCpq_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:61:0: 'R324.R324_Theorem2_1_all_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:62:0: 'R324.R324_Theorem2_1_eq2_all_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /Volumes/data/CodexProjects/PTZ/.dot-lean-completion-20261225/root-audit-R324-full-1043/R324/FullAllPSourceAudit.lean:63:0: 'R324.R324_Theorem2_1_tail_all_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7091/7092] Built R324
+Build completed successfully.
