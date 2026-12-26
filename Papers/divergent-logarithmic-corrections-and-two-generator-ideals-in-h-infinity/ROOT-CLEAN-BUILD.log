@@ -1,0 +1,397 @@
+⚠ [2525/2577] Built R427.Threshold
+info: ./R427/Threshold.lean:107:38: Try this: ring_nf
+warning: ./R427/Threshold.lean:146:47: unused variable `hs0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2526/2577] Built R427.AnalyticInterface
+⚠ [2527/2577] Built R427.ActualContours
+warning: ./R427/ActualContours.lean:108:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2528/2577] Built R427.FiniteTemplate
+✔ [2529/2577] Built R427.VariableTarget
+⚠ [2530/2577] Built R427.RadialRows
+warning: ./R427/RadialRows.lean:29:46: unused variable `hs1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/RadialRows.lean:29:73: unused variable `has`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/RadialRows.lean:49:45: unused variable `hs1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/RadialRows.lean:225:45: unused variable `hq0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/RadialRows.lean:225:59: unused variable `hq2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2531/2577] Built R427.OutputBlocks
+✔ [2532/2577] Built R427.Residues
+✔ [2533/2577] Built R427.GlobalGluing
+⚠ [2534/2577] Built R427.ActualGluing
+warning: ./R427/ActualGluing.lean:289:48: unused variable `N`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualGluing.lean:518:5: unused variable `hη`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualGluing.lean:639:6: unused variable `z`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualGluing.lean:658:35: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualGluing.lean:693:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2535/2577] Built R427.ActualDamping
+warning: ./R427/ActualDamping.lean:15:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/ActualDamping.lean:37:36: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualDamping.lean:62:37: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R427/ActualDamping.lean:62:37: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ℹ [2536/2577] Built R427.ActualTemplates
+info: ./R427/ActualTemplates.lean:389:50: Try this: ring_nf
+⚠ [2537/2577] Built R427.ActualRings
+warning: ./R427/ActualRings.lean:200:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/ActualRings.lean:216:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/ActualRings.lean:225:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/ActualRings.lean:280:50: unused variable `hN`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualRings.lean:347:33: unused variable `hj2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualRings.lean:469:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/ActualRings.lean:493:76: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R427/ActualRings.lean:493:76: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R427/ActualRings.lean:510:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/ActualRings.lean:530:78: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R427/ActualRings.lean:530:78: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R427/ActualRings.lean:588:18: unused variable `hδ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualRings.lean:598:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2538/2577] Built R427.ActualRadialSharpness
+warning: ./R427/ActualRadialSharpness.lean:31:21: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R427/ActualRadialSharpness.lean:31:21: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R427/ActualRadialSharpness.lean:80:19: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R427/ActualRadialSharpness.lean:80:19: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R427/ActualRadialSharpness.lean:183:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2539/2577] Built R427.ActualMassLayers
+warning: ./R427/ActualMassLayers.lean:34:17: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R427/ActualMassLayers.lean:34:17: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R427/ActualMassLayers.lean:83:5: unused variable `hs0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualMassLayers.lean:174:6: unused variable `n`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualMassLayers.lean:174:8: unused variable `m`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualMassLayers.lean:187:51: unused variable `hab`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2540/2577] Built R427.ActualHardyScalar
+warning: ./R427/ActualHardyScalar.lean:208:26: unused variable `j`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualHardyScalar.lean:382:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2541/2577] Built R427.ActualKernel
+warning: ./R427/ActualKernel.lean:44:32: unused variable `n`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualKernel.lean:45:9: unused variable `n`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualKernel.lean:58:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2542/2577] Built R427.Gram
+warning: ./R427/Gram.lean:102:0: automatically included section variable(s) unused in theorem 'R427.inner_combination_eq':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2543/2577] Built R427.Leech
+warning: ./R427/Leech.lean:31:8: automatically included section variable(s) unused in theorem 'R427.hfst_apply':
+  [CompleteSpace E]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/Leech.lean:32:8: automatically included section variable(s) unused in theorem 'R427.hsnd_apply':
+  [CompleteSpace E]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/Leech.lean:33:8: automatically included section variable(s) unused in theorem 'R427.hinr_apply':
+  [CompleteSpace E]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/Leech.lean:34:8: automatically included section variable(s) unused in theorem 'R427.hpair_fst':
+  [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E]
+  [CompleteSpace E]
+  [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup
+  E] [InnerProductSpace ℂ
+  E] [CompleteSpace E] [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/Leech.lean:35:8: automatically included section variable(s) unused in theorem 'R427.hpair_snd':
+  [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E]
+  [CompleteSpace E]
+  [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup
+  E] [InnerProductSpace ℂ
+  E] [CompleteSpace E] [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/Leech.lean:37:0: automatically included section variable(s) unused in theorem 'R427.hpair_add':
+  [InnerProductSpace ℂ E]
+  [CompleteSpace E]
+  [InnerProductSpace ℂ H]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℂ E] [CompleteSpace E] [InnerProductSpace ℂ H] [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/Leech.lean:38:0: automatically included section variable(s) unused in theorem 'R427.hpair_smul':
+  [CompleteSpace E]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/Leech.lean:92:9: `DifferentiableAt.prod` has been deprecated: use `DifferentiableAt.prodMk` instead
+⚠ [2544/2577] Built R427.ActualLeech
+warning: ./R427/ActualLeech.lean:208:6: try 'simp at hn' instead of 'simpa using hn'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2545/2577] Built R427.RadialProfileActual
+info: ./R427/RadialProfileActual.lean:108:45: Try this: ring_nf
+info: ./R427/RadialProfileActual.lean:108:45: Try this: ring_nf
+warning: ./R427/RadialProfileActual.lean:121:137: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/RadialProfileActual.lean:126:137: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/RadialProfileActual.lean:230:0: automatically included section variable(s) unused in theorem 'R427.actualRowCoeff_hasSum':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2546/2577] Built R427.OperatorLeech
+warning: ./R427/OperatorLeech.lean:20:8: automatically included section variable(s) unused in theorem 'R427.hinl_apply':
+  [CompleteSpace U]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace U] [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2547/2577] Built R427.VectorHardy
+warning: ./R427/VectorHardy.lean:52:0: automatically included section variable(s) unused in theorem 'R427.vector_circle_inner':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/VectorHardy.lean:154:0: automatically included section variable(s) unused in theorem 'R427.vectorFiniteHardyPolynomial_diff':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/VectorHardy.lean:156:26: unused variable `j`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/VectorHardy.lean:180:0: automatically included section variable(s) unused in theorem 'R427.vectorFiniteHardyPolynomial_at_zero':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/VectorHardy.lean:188:0: automatically included section variable(s) unused in theorem 'R427.vectorTaylorCoeff_zero':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/VectorHardy.lean:195:5: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2548/2577] Built R427.VectorLowMass
+warning: ./R427/VectorLowMass.lean:105:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/VectorLowMass.lean:260:26: unused variable `hθ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/VectorLowMass.lean:337:5: unused variable `hθ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2549/2577] Built R427.MatrixHardy
+warning: ./R427/MatrixHardy.lean:32:0: automatically included section variable(s) unused in theorem 'R427.outputRow_diff':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2550/2577] Built R427.OperatorMoment
+warning: ./R427/OperatorMoment.lean:18:0: automatically included section variable(s) unused in theorem 'R427.vectorMoment_inner':
+  [CompleteSpace W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace W] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/OperatorMoment.lean:22:0: automatically included section variable(s) unused in theorem 'R427.vectorMoment_energy_summable':
+  [CompleteSpace W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace W] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/OperatorMoment.lean:109:0: automatically included section variable(s) unused in theorem 'R427.finite_weighted_inner_CS':
+  [CompleteSpace W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace W] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/OperatorMoment.lean:121:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2551/2577] Built R427.OperatorPositiveKernel
+warning: ./R427/OperatorPositiveKernel.lean:48:0: automatically included section variable(s) unused in theorem 'R427.moment_cross_expansion':
+  [CompleteSpace W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace W] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/OperatorPositiveKernel.lean:65:0: automatically included section variable(s) unused in theorem 'R427.scaled_vectorMoment':
+  [CompleteSpace W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace W] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2552/2577] Built R427.MatrixFactorization
+warning: ./R427/MatrixFactorization.lean:17:0: automatically included section variable(s) unused in theorem 'R427.commonScale_norm_le':
+  [CompleteSpace W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace W] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/MatrixFactorization.lean:24:0: automatically included section variable(s) unused in theorem 'R427.commonScale_inner':
+  [CompleteSpace W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace W] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/MatrixFactorization.lean:30:0: automatically included section variable(s) unused in theorem 'R427.commonScale_norm_sq':
+  [CompleteSpace W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace W] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2553/2577] Built R427.ActualOutputBlocks
+warning: ./R427/ActualOutputBlocks.lean:26:8: automatically included section variable(s) unused in theorem 'R427.blockRowOperator_apply':
+  [∀ (i : Fin d), CompleteSpace (B i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (i : Fin d), CompleteSpace (B i)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2554/2577] Built R427.MatrixSharpCore
+warning: ./R427/MatrixSharpCore.lean:104:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/MatrixSharpCore.lean:111:5: unused variable `hM0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2555/2577] Built R427.SeparatedPeaks
+warning: ./R427/SeparatedPeaks.lean:45:19: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R427/SeparatedPeaks.lean:45:19: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ./R427/SeparatedPeaks.lean:61:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/SeparatedPeaks.lean:61:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/SeparatedPeaks.lean:154:90: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R427/SeparatedPeaks.lean:165:5: unused variable `hL`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/SeparatedPeaks.lean:176:4: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R427/SeparatedPeaks.lean:207:17: unused variable `hf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2556/2577] Built R427.ActualMatrixSharp
+warning: ./R427/ActualMatrixSharp.lean:275:42: unused variable `hp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/ActualMatrixSharp.lean:275:61: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2557/2577] Built R427.InfiniteSchedule
+⚠ [2558/2577] Built R427.InfiniteBudget
+warning: ./R427/InfiniteBudget.lean:62:45: unused variable `hx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/InfiniteBudget.lean:79:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2559/2577] Built R427.InfiniteHilbert
+warning: ./R427/InfiniteHilbert.lean:10:0: automatically included section variable(s) unused in theorem 'R427.l2Seq_norm_sq':
+  [NormedSpace ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/InfiniteHilbert.lean:12:0: automatically included section variable(s) unused in theorem 'R427.l2Seq_summable':
+  [NormedSpace ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/InfiniteHilbert.lean:16:8: automatically included section variable(s) unused in theorem 'R427.l2Seq_ofSummable_apply':
+  [NormedSpace ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/InfiniteHilbert.lean:25:40: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2560/2577] Built R427.InfiniteRow
+⚠ [2561/2577] Built R427.InfiniteColumn
+warning: ./R427/InfiniteColumn.lean:15:55: unused variable `hR0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R427/InfiniteColumn.lean:15:67: unused variable `hR1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2562/2577] Built R427.InfiniteActual
+✔ [2563/2577] Built R427.InfiniteObstruction
+✔ [2564/2577] Built R427.GeneralCommonBlocks
+✔ [2565/2577] Built R427.GramDomination
+⚠ [2566/2577] Built R427.RieszProfile
+warning: ./R427/RieszProfile.lean:50:8: `Finsupp.not_mem_support_iff` has been deprecated: use `Finsupp.notMem_support_iff` instead
+warning: ./R427/RieszProfile.lean:63:8: `Finsupp.not_mem_support_iff` has been deprecated: use `Finsupp.notMem_support_iff` instead
+⚠ [2567/2577] Built R427.ScalarFactor
+warning: ./R427/ScalarFactor.lean:21:0: automatically included section variable(s) unused in theorem 'R427.target_div_scalar_square':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2568/2577] Built R427.HardyMultiplier
+warning: ./R427/HardyMultiplier.lean:13:0: automatically included section variable(s) unused in theorem 'R427.hardyEval_norm_summable':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/HardyMultiplier.lean:31:8: automatically included section variable(s) unused in theorem 'R427.hardyKernel_apply':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/HardyMultiplier.lean:41:0: automatically included section variable(s) unused in theorem 'R427.hardyKernel_pair':
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/HardyMultiplier.lean:66:29: unused variable `hs0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2569/2577] Built R427.GeneralProfile
+⚠ [2570/2577] Built R427.ActualHardyMultiplierExistence
+warning: ./R427/ActualHardyMultiplierExistence.lean:102:0: automatically included section variable(s) unused in theorem 'R427.hardyRowProduct_coeff_bound':
+  hB
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hB in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2571/2577] Built R427.CompleteProfile
+✔ [2572/2577] Built R427.ExactHardyProfile
+⚠ [2573/2577] Built R427.HardyOperatorMultiplier
+warning: ./R427/HardyOperatorMultiplier.lean:16:0: automatically included section variable(s) unused in theorem 'R427.hardyOpProduct_diff':
+  [CompleteSpace W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace W] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ./R427/HardyOperatorMultiplier.lean:19:0: automatically included section variable(s) unused in theorem 'R427.hardyOpProduct_coeff_bound':
+  hB
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hB in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2574/2577] Built R427.HardyOperatorGates
+✔ [2575/2577] Built R427.RieszHardyOrder
+✔ [2576/2577] Built R427
+Build completed successfully.
+PASS: 32 transitive Lean axiom audits, only standard axioms

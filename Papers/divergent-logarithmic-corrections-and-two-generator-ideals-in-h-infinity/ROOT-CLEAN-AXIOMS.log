@@ -1,0 +1,205 @@
+def R427.PaperTheorem1_1 : Prop :=
+∀ (ψ : R427.MonotoneWeight), ψ.HasActualDivergentIntegral → ∃ f1 f2 tau, R427.AnalyticCounterexample ψ f1 f2 tau
+def R427.AnalyticCounterexample : R427.MonotoneWeight → (ℂ → ℂ) → (ℂ → ℂ) → (ℂ → ℂ) → Prop :=
+fun ψ f1 f2 tau =>
+  R427.IsHInfinity f1 ∧
+    R427.IsHInfinity f2 ∧
+      R427.IsHInfinity tau ∧
+        (∀ z ∈ R427.unitDisk, R427.rowNorm f1 f2 z ≤ 1) ∧
+          (∀ z ∈ R427.unitDisk, ‖tau z‖ ≤ R427.Phi ψ (R427.rowNorm f1 f2 z)) ∧
+            (∀ z ∈ R427.unitDisk, f1 z ≠ 0 ∨ f2 z ≠ 0) ∧ ¬R427.AnalyticBezout f1 f2 tau
+def R427.MonotoneWeight.HasActualDivergentIntegral : R427.MonotoneWeight → Prop :=
+fun ψ => ∫⁻ (t : ℝ) in Set.Ioi 0, ENNReal.ofReal (ψ.toFun t) = ⊤
+def R427.ActualH2.{u_1} : {W : Type u_1} →
+  [inst : NormedAddCommGroup W] → [InnerProductSpace ℂ W] → [CompleteSpace W] → (ℂ → W) → Prop :=
+fun {W} [NormedAddCommGroup W] [InnerProductSpace ℂ W] [CompleteSpace W] g =>
+  ∃ (hg : DifferentiableOn ℂ g R427.unitDisk),
+    ∃ B, ∀ (r : ℝ) (hr0 : 0 ≤ r) (hr1 : r < 1), ‖R427.vectorCircleL2Map (R427.vectorCircleTrace g hr0 hr1 hg)‖ ^ 2 ≤ B
+def R427.ActualCoeffRiesz.{u_1} : {E : Type u_1} →
+  [inst : NormedAddCommGroup E] →
+    [inst_1 : InnerProductSpace ℂ E] → [CompleteSpace E] → (ℂ → E →L[ℂ] ℂ) → ℝ → ℝ → Prop :=
+fun {E} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [CompleteSpace E] F c K =>
+  ∀ (a : ℕ →₀ ℂ),
+    c * ∑ i ∈ a.support, R427.radialWeights F i * ‖a i‖ ^ 2 ≤
+        ‖(Finsupp.linearCombination ℂ (R427.rowCoeffVector F)) a‖ ^ 2 ∧
+      ‖(Finsupp.linearCombination ℂ (R427.rowCoeffVector F)) a‖ ^ 2 ≤
+        K * ∑ i ∈ a.support, R427.radialWeights F i * ‖a i‖ ^ 2
+def R427.IsHardyRowMultiplier.{u_1} : {E : Type u_1} →
+  [inst : NormedAddCommGroup E] →
+    [inst_1 : InnerProductSpace ℂ E] → (ℂ → E →L[ℂ] ℂ) → (↥(R427.L2Seq E) →L[ℂ] ↥(R427.L2Seq ℂ)) → Prop :=
+fun {E} [NormedAddCommGroup E] [InnerProductSpace ℂ E] F M =>
+  ∀ (u : ↥(R427.L2Seq E)) (z : ↑R427.unitDisk), R427.hardyEval (M u) ↑z = (F ↑z) (R427.hardyEval u ↑z)
+R427.paperTheorem1_1_proved : R427.PaperTheorem1_1
+R427.actual_variable_target_gate (ψ : R427.MonotoneWeight) {N R : ℕ} (hN : 3 ≤ N) (hR : 100 ≤ R)
+  (hσ : R427.sigmaNR N R ≤ 1e-6 * (ψ.toFun ((↑N + 3) * R427.Lval) / (1 + ψ.toFun 0)) * Real.exp (-R427.Lval / 2))
+  {z : ℂ} (hz : ‖z‖ ≤ 1) : ‖R427.tauN ψ N R z‖ ≤ 1 / 4 * R427.Phi ψ (R427.pairNormF N R z / 2)
+R427.paper_radial_row_theorem.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [CompleteSpace E]
+  {F : ℂ → E →L[ℂ] ℂ} (hF : DifferentiableOn ℂ F R427.unitDisk) (hrad : R427.IsRadialNorm F)
+  (hbound : ∀ z ∈ R427.unitDisk, ‖F z‖ ≤ 1) {τ : ℂ → ℂ} (hτ : DifferentiableOn ℂ τ R427.unitDisk)
+  (hgate : ∀ z ∈ R427.unitDisk, ‖τ z‖ ≤ ‖F z‖ ^ 2) :
+  ∃ G, DifferentiableOn ℂ G R427.unitDisk ∧ (∀ z ∈ R427.unitDisk, ‖G z‖ ≤ 17) ∧ ∀ z ∈ R427.unitDisk, (F z) (G z) = τ z
+R427.paper_radial_power_sharpness (q : ℝ) (hq0 : 0 < q) (hq2 : q < 2) (M : ℝ) :
+  ∃ f1 f2 tau,
+    R427.IsHInfinity f1 ∧
+      R427.IsHInfinity f2 ∧
+        R427.IsHInfinity tau ∧
+          (∀ z ∈ R427.unitDisk, R427.rowNorm f1 f2 z ≤ 1) ∧
+            (∀ (z w : ℂ), ‖z‖ = ‖w‖ → R427.rowNorm f1 f2 z = R427.rowNorm f1 f2 w) ∧
+              (∀ z ∈ R427.unitDisk, ‖tau z‖ ≤ R427.rowNorm f1 f2 z ^ q) ∧
+                ¬∃ g1 g2,
+                    R427.IsHInfinity g1 ∧
+                      R427.IsHInfinity g2 ∧
+                        (∀ z ∈ R427.unitDisk, f1 z * g1 z + f2 z * g2 z = tau z) ∧
+                          ∀ z ∈ R427.unitDisk, R427.rowNorm g1 g2 z ≤ M
+R427.paper_radial_all_larger_powers.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [CompleteSpace E] {F : ℂ → E →L[ℂ] ℂ} (hF : DifferentiableOn ℂ F R427.unitDisk) (hrad : R427.IsRadialNorm F)
+  (hFbound : ∀ z ∈ R427.unitDisk, ‖F z‖ ≤ 1) {τ : ℂ → ℂ} (hτ : DifferentiableOn ℂ τ R427.unitDisk) {q : ℝ} (hq : 2 ≤ q)
+  (hgate : ∀ z ∈ R427.unitDisk, ‖τ z‖ ≤ ‖F z‖ ^ q) :
+  ∃ G, DifferentiableOn ℂ G R427.unitDisk ∧ (∀ z ∈ R427.unitDisk, ‖G z‖ ≤ 17) ∧ ∀ z ∈ R427.unitDisk, (F z) (G z) = τ z
+R427.actual_radial_Hardy_diagonal.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [CompleteSpace E]
+  {F : ℂ → E →L[ℂ] ℂ} (hF : DifferentiableOn ℂ F R427.unitDisk) (hrad : R427.IsRadialNorm F)
+  (hbound : ∀ z ∈ R427.unitDisk, ‖F z‖ ≤ 1) :
+  let M := R427.actualHardyRowMultiplier F hF 1 ⋯ hbound;
+  let w := R427.radialWeights F;
+  let s := R427.cumulativeMass w;
+  ∃ (h0 : ∀ (n : ℕ), 0 ≤ s n) (h1 : ∀ (n : ℕ), s n ≤ 1),
+    M.comp (ContinuousLinearMap.adjoint M) =
+      (ContinuousLinearMap.adjoint (R427.hardyDiagRoot s h0 h1)).comp (R427.hardyDiagRoot s h0 h1)
+R427.paper_radial_Toeplitz_domination.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [CompleteSpace E] {F : ℂ → E →L[ℂ] ℂ} (hF : DifferentiableOn ℂ F R427.unitDisk) (hrad : R427.IsRadialNorm F)
+  (hbound : ∀ z ∈ R427.unitDisk, ‖F z‖ ≤ 1) {τ : ℂ → ℂ} (hτ : DifferentiableOn ℂ τ R427.unitDisk)
+  (hgate : ∀ z ∈ R427.unitDisk, ‖τ z‖ ≤ ‖F z‖ ^ 2) :
+  let T := fun z => R427.columnOp (τ z);
+  ∃ (hT : ∀ z ∈ R427.unitDisk, ‖T z‖ ≤ 1),
+    ∀ (u : ↥(R427.L2Seq ℂ)),
+      ‖(ContinuousLinearMap.adjoint (R427.actualHardyRowMultiplier T ⋯ 1 ⋯ hT)) u‖ ^ 2 ≤
+        289 * ∑' (n : ℕ), R427.cumulativeMass (R427.radialWeights F) n * ‖↑u n‖ ^ 2
+R427.paper_general_profile_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [CompleteSpace E]
+  {F : ℂ → E →L[ℂ] ℂ} (hF : DifferentiableOn ℂ F R427.unitDisk) (hbound : ∀ z ∈ R427.unitDisk, ‖F z‖ ≤ 1) {τ : ℂ → ℂ}
+  (hτ : DifferentiableOn ℂ τ R427.unitDisk) (w : ℕ → ℝ) (hw : ∀ (n : ℕ), 0 ≤ w n) (hws : Summable w)
+  (htotal : ∑' (n : ℕ), w n ≤ 1) {c K : ℝ} (hc : 0 < c) (hK : 0 < K)
+  (horder :
+    ∀ (u : ↥(R427.L2Seq ℂ)),
+      c * ∑' (n : ℕ), R427.cumulativeMass w n * ‖↑u n‖ ^ 2 ≤
+        ‖(ContinuousLinearMap.adjoint (R427.actualHardyRowMultiplier F hF 1 ⋯ hbound)) u‖ ^ 2)
+  (hFprofile : ∀ z ∈ R427.unitDisk, ‖F z‖ ^ 2 ≤ K * R427.radialProfile w ‖z‖)
+  (hgate : ∀ z ∈ R427.unitDisk, ‖τ z‖ ≤ ‖F z‖ ^ 2) :
+  ∃ G,
+    DifferentiableOn ℂ G R427.unitDisk ∧
+      (∀ z ∈ R427.unitDisk, ‖G z‖ ≤ 17 * K / √c) ∧ ∀ z ∈ R427.unitDisk, (F z) (G z) = τ z
+R427.paper_riesz_actual_gates.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [CompleteSpace E]
+  {F : ℂ → E →L[ℂ] ℂ} (hF : DifferentiableOn ℂ F R427.unitDisk) (hbound : ∀ z ∈ R427.unitDisk, ‖F z‖ ≤ 1) {c K : ℝ}
+  (hc : 0 < c) (hK : 0 < K) (hR : R427.ActualCoeffRiesz F c K) :
+  (∀ z ∈ R427.unitDisk, ‖F z‖ ^ 2 ≤ K * R427.radialProfile (R427.radialWeights F) ‖z‖) ∧
+    ∀ (u : ↥(R427.L2Seq ℂ)),
+      c * ∑' (n : ℕ), R427.cumulativeMass (R427.radialWeights F) n * ‖↑u n‖ ^ 2 ≤
+        ‖(ContinuousLinearMap.adjoint (R427.actualHardyRowMultiplier F hF 1 ⋯ hbound)) u‖ ^ 2
+R427.paper_riesz_profile_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [CompleteSpace E]
+  {F : ℂ → E →L[ℂ] ℂ} (hF : DifferentiableOn ℂ F R427.unitDisk) (hFbound : ∀ z ∈ R427.unitDisk, ‖F z‖ ≤ 1) {c K : ℝ}
+  (hc : 0 < c) (hK : 0 < K) (hR : R427.ActualCoeffRiesz F c K) {τ : ℂ → ℂ} (hτ : DifferentiableOn ℂ τ R427.unitDisk)
+  (hgate : ∀ z ∈ R427.unitDisk, ‖τ z‖ ≤ ‖F z‖ ^ 2) :
+  ∃ G,
+    DifferentiableOn ℂ G R427.unitDisk ∧
+      (∀ z ∈ R427.unitDisk, ‖G z‖ ≤ 17 * K / √c) ∧ ∀ z ∈ R427.unitDisk, (F z) (G z) = τ z
+R427.paper_radial_common_scalar_factor.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [CompleteSpace E] {F : ℂ → E →L[ℂ] ℂ} (hF : DifferentiableOn ℂ F R427.unitDisk) (hrad : R427.IsRadialNorm F)
+  (hFbound : ∀ z ∈ R427.unitDisk, ‖F z‖ ≤ 1) {h τ : ℂ → ℂ} (hh : DifferentiableOn ℂ h R427.unitDisk)
+  (hτ : DifferentiableOn ℂ τ R427.unitDisk) {M : ℝ} (hM : 0 ≤ M) (hhbound : ∀ z ∈ R427.unitDisk, ‖h z‖ ≤ M)
+  (hgate : ∀ z ∈ R427.unitDisk, ‖τ z‖ ≤ ‖h z • F z‖ ^ 2) :
+  ∃ G,
+    DifferentiableOn ℂ G R427.unitDisk ∧
+      (∀ z ∈ R427.unitDisk, ‖G z‖ ≤ 17 * M) ∧ ∀ z ∈ R427.unitDisk, (h z • F z) (G z) = τ z
+R427.paper_riesz_common_scalar_factor.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [CompleteSpace E] {F : ℂ → E →L[ℂ] ℂ} (hF : DifferentiableOn ℂ F R427.unitDisk)
+  (hFbound : ∀ z ∈ R427.unitDisk, ‖F z‖ ≤ 1) {c K : ℝ} (hc : 0 < c) (hK : 0 < K) (hR : R427.ActualCoeffRiesz F c K)
+  {h τ : ℂ → ℂ} (hh : DifferentiableOn ℂ h R427.unitDisk) (hτ : DifferentiableOn ℂ τ R427.unitDisk) {M : ℝ} (hM : 0 ≤ M)
+  (hhbound : ∀ z ∈ R427.unitDisk, ‖h z‖ ≤ M) (hgate : ∀ z ∈ R427.unitDisk, ‖τ z‖ ≤ ‖h z • F z‖ ^ 2) :
+  ∃ G,
+    DifferentiableOn ℂ G R427.unitDisk ∧
+      (∀ z ∈ R427.unitDisk, ‖G z‖ ≤ 17 * K / √c * M) ∧ ∀ z ∈ R427.unitDisk, (h z • F z) (G z) = τ z
+R427.paper_matrix_upper.{u_1, u_2} {d : ℕ} {B : Fin d → Type u_1} [(i : Fin d) → NormedAddCommGroup (B i)]
+  [(i : Fin d) → InnerProductSpace ℂ (B i)] [∀ (i : Fin d), CompleteSpace (B i)] {U : Type u_2} [NormedAddCommGroup U]
+  [InnerProductSpace ℂ U] [CompleteSpace U] {p : ℝ} (hp : 2 ≤ p) (hd : 1 ≤ d) (F : (i : Fin d) → ℂ → B i →L[ℂ] ℂ)
+  (hF : ∀ (i : Fin d), DifferentiableOn ℂ (F i) R427.unitDisk) (hrad : ∀ (i : Fin d), R427.IsRadialNorm (F i))
+  (hFbound : ∀ (i : Fin d), ∀ z ∈ R427.unitDisk, ‖F i z‖ ≤ 1) (τ : ℂ → U →L[ℂ] R427.Output)
+  (hτ : DifferentiableOn ℂ τ R427.unitDisk) (horder : R427.DiagonalOrder τ (fun i z => ‖F i z‖ ^ 2) p) :
+  ∃ G,
+    DifferentiableOn ℂ G R427.unitDisk ∧
+      (∀ z ∈ R427.unitDisk, ‖G z‖ ≤ √(1 + 289 * 3 ^ (p - 2)) * ↑d ^ (1 / (2 * (p - 1)))) ∧
+        ∀ z ∈ R427.unitDisk, (R427.blockRowOperator F z).comp (G z) = τ z
+R427.paper_matrix_sharpness_lower {p : ℝ} (hp : 2 ≤ p) {d : ℕ} (hd : 1 ≤ d) {G : ℂ → ℂ →L[ℂ] R427.SharpDomain d}
+  (hG : DifferentiableOn ℂ G R427.unitDisk)
+  (hEq :
+    ∀ z ∈ R427.unitDisk, (R427.blockRowOperator (R427.matrixSharpRows p d) z).comp (G z) = R427.matrixSharpColumn p d z)
+  {M : ℝ} (hM : ∀ z ∈ R427.unitDisk, ‖G z‖ ≤ M) : R427.matrixSharpLowerConst p * ↑d ^ (1 / (2 * (p - 1))) ≤ M
+R427.paper_common_profiles_arbitrary.{u_1, u_2, u_3} {I : Type u_1} {B : I → Type u_2}
+  [(i : I) → NormedAddCommGroup (B i)] [(i : I) → InnerProductSpace ℂ (B i)] [∀ (i : I), CompleteSpace (B i)]
+  {U : Type u_3} [NormedAddCommGroup U] [InnerProductSpace ℂ U] [CompleteSpace U] [Nonempty I]
+  (F : ℂ → ↥(R427.GeneralBlockSpace B) →L[ℂ] ↥(R427.GeneralOutput I)) (R : (i : I) → ℂ → B i →L[ℂ] ℂ)
+  (hblock : ∀ z ∈ R427.unitDisk, ∀ (u : ↥(R427.GeneralBlockSpace B)) (i : I), ↑((F z) u) i = (R i z) (↑u i))
+  (hR : ∀ (i : I), DifferentiableOn ℂ (R i) R427.unitDisk) (hrad : ∀ (i : I), R427.IsRadialNorm (R i))
+  (hRbound : ∀ (i : I), ∀ z ∈ R427.unitDisk, ‖R i z‖ ≤ 1)
+  (hcommon : ∀ (i j : I), ∀ z ∈ R427.unitDisk, ‖R i z‖ = ‖R j z‖) (τ : ℂ → U →L[ℂ] ↥(R427.GeneralOutput I))
+  (hτ : DifferentiableOn ℂ τ R427.unitDisk) {p : ℝ} (hp : 2 ≤ p)
+  (horder :
+    ∀ z ∈ R427.unitDisk,
+      ∀ (v : ↥(R427.GeneralOutput I)),
+        ‖(ContinuousLinearMap.adjoint (τ z)) v‖ ^ 2 ≤ ∑' (i : I), (‖R i z‖ ^ 2) ^ p * ‖↑v i‖ ^ 2) :
+  ∃ G,
+    DifferentiableOn ℂ G R427.unitDisk ∧ (∀ z ∈ R427.unitDisk, ‖G z‖ ≤ 17) ∧ ∀ z ∈ R427.unitDisk, (F z).comp (G z) = τ z
+R427.paper_infinite_output_obstruction (ψ : R427.MonotoneWeight) (hp : ∀ (t : ℝ), 0 ≤ t → 0 < ψ.toFun t) :
+  (∀ (i : ℕ), 0 < R427.infDelta ψ hp i ∧ 2 ≤ R427.infN ψ hp i) ∧
+    DifferentiableOn ℂ (R427.infF ψ hp) R427.unitDisk ∧
+      (∀ z ∈ R427.unitDisk, ‖R427.infF ψ hp z‖ ≤ 1) ∧
+        (∀ z ∈ R427.unitDisk,
+            ∀ (u : ↥R427.InfDomain) (i : ℕ),
+              ↑((R427.infF ψ hp z) u) i =
+                R427.radialSharpF1 (R427.infDelta ψ hp i) z * (↑u i).1 +
+                  R427.radialSharpF2 (R427.infDelta ψ hp i) (R427.infN ψ hp i) z * (↑u i).2) ∧
+          DifferentiableOn ℂ (R427.infTau ψ hp) R427.unitDisk ∧
+            (∀ z ∈ R427.unitDisk, ‖R427.infTau ψ hp z‖ ≤ R427.infTauBound ψ hp) ∧
+              (∀ z ∈ R427.unitDisk,
+                  ∀ (v : ↥R427.InfOutput) (i : ℕ),
+                    ↑(((R427.infF ψ hp z).comp (ContinuousLinearMap.adjoint (R427.infF ψ hp z))) v) i =
+                      ↑(R427.infMass ψ hp i z) * ↑v i) ∧
+                (∀ z ∈ R427.unitDisk,
+                    ∀ (v : ↥R427.InfOutput) (i : ℕ),
+                      ↑((R427.infDiagWeight ψ hp z) v) i =
+                        ↑(R427.infMass ψ hp i z * ψ.toFun (Real.log (1 / R427.infMass ψ hp i z))) * ↑v i) ∧
+                  (∀ z ∈ R427.unitDisk,
+                      ∀ (v : ↥R427.InfOutput),
+                        ‖(ContinuousLinearMap.adjoint (R427.infTau ψ hp z)) v‖ ^ 2 ≤
+                          ‖(R427.infDiagWeight ψ hp z) v‖ ^ 2) ∧
+                    ¬∃ g, R427.ActualH2 g ∧ ∀ z ∈ R427.unitDisk, (R427.infF ψ hp z) (g z) = (R427.infTau ψ hp z) 1
+'R427.MonotoneWeight.discrete_of_actual_divergent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.actual_variable_target_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.actual_ring_integral_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.exists_large_actual_disk_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.analytic_counterexample_of_disk_templates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paperTheorem1_1_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.actual_scalar_weighted_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.leech_of_positive_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.radial_coeff_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_radial_row_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_radial_power_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_radial_all_larger_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.actualHardyRowMultiplier_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.actualHardyOperatorMultiplier_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.actual_radial_Hardy_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_radial_Toeplitz_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_general_profile_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_riesz_actual_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_riesz_profile_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.target_div_scalar_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_radial_common_scalar_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_riesz_common_scalar_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.operator_leech_of_positive_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.actual_matrix_weighted_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_matrix_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.actual_matrix_sharp_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_matrix_sharpness_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_common_profiles_arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.infA_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.actualH2_iff_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.inf_no_coeff_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R427.paper_infinite_output_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

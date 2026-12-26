@@ -33,6 +33,8 @@ The directory names follow the paper titles. The original Lean module names are 
 
 | Sharp Cardinality Bounds for Directional Maximal Operators | [Verified three main theorems and audit](Papers/sharp-cardinality-bounds-for-directional-maximal-operators/) |
 
+| Divergent Logarithmic Corrections and Two-Generator Ideals in H∞ | [Verified source and submission reconciliation](Papers/divergent-logarithmic-corrections-and-two-generator-ideals-in-h-infinity/) |
+
 ## Verified release — 2026-12-25
 
 The entries marked Verified source and audit each have pinned Lean 4.20.0/mathlib dependencies, per-file SHA-256 manifests, and independent build and axiom-audit records. Follow the reproduction command in the paper directory. Verification covers the actual original mathematical claims described in each audit, not external peer review.
