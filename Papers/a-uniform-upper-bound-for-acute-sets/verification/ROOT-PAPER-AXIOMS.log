@@ -1,0 +1,177 @@
+AcuteSets.acute_sets_strict_bound (d : ℕ) (hd : 2 ≤ d) (S : Finset (AcuteSets.Point d)) (hS : AcuteSets.IsAcute ↑S) :
+  ↑S.card < 1999 / 2000 * 2 ^ d
+AcuteSets.acute_set_finite_and_strict (d : ℕ) (hd : 2 ≤ d) (S : Set (AcuteSets.Point d)) (hS : AcuteSets.IsAcute S) :
+  S.Finite ∧ ↑S.ncard < 1999 / 2000 * 2 ^ d
+AcuteSets.paper_main : AcuteSets.MainClaim
+AcuteSets.first_moment_spread {n : ℕ} {S : Finset (AcuteSets.Point (n + 1))}
+  (W : AcuteSets.Point (n + 1) ≃L[ℝ] AcuteSets.Point (n + 1)) (hS : AcuteSets.IsAcute ↑S)
+  (hfull : (interior (AcuteSets.hull S)).Nonempty)
+  (hW : ∀ (v : AcuteSets.Point (n + 1)), AcuteSets.directionalMoment (⇑W '' AcuteSets.differenceBody S) v = ‖v‖ ^ 2)
+  (H : Finset (AcuteSets.Point (n + 1))) (hH : H ⊆ S) {a : AcuteSets.Point (n + 1)} (ha : ‖a‖ = 1) (c : ℝ) :
+  let f := (1 / 2) ^ (n + 1) * ↑H.card;
+  max (max (f - 1 / 2) (6 * f / 5 - 611 / 1000)) (7 * f / 5 - 373 / 500) ≤
+    √2 * (1 / 2) ^ (n + 1) * ∑ p ∈ H, |inner ℝ a (W p) - c|
+AcuteSets.projected_length {n : ℕ} {S : Finset (AcuteSets.Point (n + 1))}
+  (W : AcuteSets.Point (n + 1) ≃L[ℝ] AcuteSets.Point (n + 1)) (hS : AcuteSets.IsAcute ↑S)
+  (hfull : (interior (AcuteSets.hull S)).Nonempty)
+  (hW : ∀ (v : AcuteSets.Point (n + 1)), AcuteSets.directionalMoment (⇑W '' AcuteSets.differenceBody S) v = ‖v‖ ^ 2)
+  (E : Finset (AcuteSets.Point (n + 1) × AcuteSets.Point (n + 1))) (hE : AcuteSets.IsDirectedMatching S E)
+  {a : AcuteSets.Point (n + 1)} (ha : ‖a‖ = 1) :
+  let ρ := (1 / 2) ^ (n + 1) * ↑S.card;
+  let f := (1 / 2) ^ (n + 1) * (2 * ↑E.card);
+  (1 / 2) ^ (n + 1) * ∑ e ∈ E, inner ℝ a (W e.2 - W e.1) ≤ (2 - ρ + f) * √3 / 2
+AcuteSets.subset_second_spread {n : ℕ} {S : Finset (AcuteSets.Point (n + 1))}
+  (W : AcuteSets.Point (n + 1) ≃L[ℝ] AcuteSets.Point (n + 1)) (hS : AcuteSets.IsAcute ↑S)
+  (hfull : (interior (AcuteSets.hull S)).Nonempty)
+  (hW : ∀ (v : AcuteSets.Point (n + 1)), AcuteSets.directionalMoment (⇑W '' AcuteSets.differenceBody S) v = ‖v‖ ^ 2)
+  (H : Finset (AcuteSets.Point (n + 1))) (hH : H ⊆ S) {a : AcuteSets.Point (n + 1)} (ha : ‖a‖ = 1) (c : ℝ) :
+  AcuteSets.L2 ((1 / 2) ^ (n + 1) * ↑H.card) ≤ (1 / 2) ^ (n + 1) * ∑ p ∈ H, (inner ℝ a (W p) - c) ^ 2
+AcuteSets.uniform_vertex_variance_upper {n : ℕ} {S : Finset (AcuteSets.Point (n + 1))}
+  (W : AcuteSets.Point (n + 1) ≃L[ℝ] AcuteSets.Point (n + 1)) (hS : AcuteSets.IsAcute ↑S)
+  (hfull : (interior (AcuteSets.hull S)).Nonempty)
+  (hW : ∀ (v : AcuteSets.Point (n + 1)), AcuteSets.directionalMoment (⇑W '' AcuteSets.differenceBody S) v = ‖v‖ ^ 2)
+  {a : AcuteSets.Point (n + 1)} (ha : ‖a‖ = 1) :
+  let ρ := (1 / 2) ^ (n + 1) * ↑S.card;
+  ρ *
+      ∫ (x : AcuteSets.Point (n + 1)),
+        (inner ℝ a x - ∫ (y : AcuteSets.Point (n + 1)), inner ℝ a y ∂AcuteSets.uniformVertexLaw W S) ^
+          2 ∂AcuteSets.uniformVertexLaw W S ≤
+    4 / ρ - ρ
+AcuteSets.matching_cone_literal {n : ℕ} {S : Finset (AcuteSets.Point (n + 1))}
+  (W : AcuteSets.Point (n + 1) ≃L[ℝ] AcuteSets.Point (n + 1)) (hn : 1 ≤ n) (hS : AcuteSets.IsAcute ↑S)
+  (hfull : (interior (AcuteSets.hull S)).Nonempty)
+  (hW : ∀ (v : AcuteSets.Point (n + 1)), AcuteSets.directionalMoment (⇑W '' AcuteSets.differenceBody S) v = ‖v‖ ^ 2)
+  {E : Finset (AcuteSets.Edge n)} (hE : AcuteSets.IsDirectedMatching S E)
+  (hf : 1 / 2 < (1 / 2) ^ (n + 1) * (2 * ↑E.card)) {a : AcuteSets.Point (n + 1)} (ha : ‖a‖ = 1) {θ : ℝ}
+  (hθ1 : θ < Real.pi / 2) (hangle : ∀ e ∈ E, InnerProductGeometry.angle a (AcuteSets.edgeVec W e) ≤ θ) :
+  let ρ := (1 / 2) ^ (n + 1) * ↑S.card;
+  let f := (1 / 2) ^ (n + 1) * (2 * ↑E.card);
+  AcuteSets.L1 f ≤ √6 * (2 - ρ + f) * Real.tan θ ∧ (θ ≤ Real.pi / 4 → AcuteSets.L2 f ≤ 8 * (4 / ρ - ρ) * Real.sin θ ^ 2)
+AcuteSets.arrow_height_literal {d : ℕ} {S : Finset (AcuteSets.Point d)} (W : AcuteSets.Point d ≃L[ℝ] AcuteSets.Point d)
+  {lam : ℝ} (hlam : 0 < lam) (hS : AcuteSets.IsAcute ↑S) {x p q : AcuteSets.Point d}
+  (hx : x ∉ AcuteSets.secondBody W lam S) (ha : AcuteSets.HasArrow W lam S x p q) :
+  let w := q - p;
+  let ω := ‖W w‖⁻¹ • W w;
+  let C := AcuteSets.secondBody W lam S;
+  let y := x - (AcuteSets.secondMap W lam) w;
+  let ell := inner ℝ ω x - AcuteSets.supportValue C ω;
+  ‖ω‖ = 1 ∧
+    ell = AcuteSets.supportValue C (-ω) + inner ℝ ω y ∧ Metric.infDist y (frontier C) ≤ ell ∧ ell ≤ Metric.infDist x C
+AcuteSets.exists_area_normalized_radius_literal {n : ℕ} {S : Finset (AcuteSets.Point (n + 1))}
+  (W : AcuteSets.Point (n + 1) ≃L[ℝ] AcuteSets.Point (n + 1)) (hfull : (interior (AcuteSets.hull S)).Nonempty) :
+  ∃ r,
+    0 < r ∧
+      ∃ m N b B,
+        ∃ (hn : ∀ (i : Fin (m + 1)), (AcuteSets.positiveCoeffs N i).Nonempty),
+          (∀ (i : Fin (m + 1)), ‖N i‖ = 1) ∧
+            (∀ (i : Fin (m + 1)), (B i) 0 = N i) ∧
+              (∀ (i : Fin (m + 1)), 0 < b i) ∧
+                (Function.Injective fun i => (N i, b i)) ∧
+                  AcuteSets.secondBody W r S = AcuteSets.halfspaceBody N b ∧
+                    0 < MeasureTheory.volume.real (AcuteSets.halfspaceBody N b) ∧
+                      AcuteSets.facetArea N b B = MeasureTheory.volume.real (AcuteSets.halfspaceBody N b) ∧
+                        MeasureTheory.IsProbabilityMeasure (AcuteSets.radiusLaw N b hn B) ∧
+                          ∫ (t : ℝ), t ∂AcuteSets.radiusLaw N b hn B = 1 ∧
+                            (∀ (v : ℝ),
+                                0 ≤ v →
+                                  1 - Real.exp (-v) ≤ ∫ (t : ℝ), min t v ∂AcuteSets.radiusLaw N b hn B ∧
+                                    1 - v ≤ AcuteSets.tailProb (AcuteSets.radiusLaw N b hn B) v) ∧
+                              MeasureTheory.Measure.map
+                                    (fun x => Metric.infDist x (frontier (AcuteSets.secondBody W r S)))
+                                    (AcuteSets.normalizedBody (AcuteSets.secondBody W r S)) =
+                                  MeasureTheory.volume.withDensity
+                                    (AcuteSets.radiusTailDensity (AcuteSets.radiusLaw N b hn B)) ∧
+                                ∃ g,
+                                  Measurable g ∧
+                                    AcuteSets.exteriorDistanceLaw (AcuteSets.secondBody W r S) =
+                                        MeasureTheory.volume.withDensity g ∧
+                                      g ≤ᵐ[MeasureTheory.volume] AcuteSets.expExteriorDensity
+AcuteSets.heat_upper_literal {n m : ℕ} {S : Finset (AcuteSets.Point (n + 1))}
+  (W : AcuteSets.Point (n + 1) ≃L[ℝ] AcuteSets.Point (n + 1)) {lam : ℝ} (hlam : 0 < lam) (hS : AcuteSets.IsAcute ↑S)
+  (hfull : (interior (AcuteSets.hull S)).Nonempty) (N : Fin (m + 1) → AcuteSets.Point (n + 1)) (b : Fin (m + 1) → ℝ)
+  (B : Fin (m + 1) → OrthonormalBasis (Fin (n + 1)) ℝ (AcuteSets.Point (n + 1))) (hN : ∀ (i : Fin (m + 1)), ‖N i‖ = 1)
+  (hb : ∀ (i : Fin (m + 1)), 0 < b i) (hp : Function.Injective fun i => (N i, b i))
+  (hB : ∀ (i : Fin (m + 1)), (B i) 0 = N i) (hCeq : AcuteSets.secondBody W lam S = AcuteSets.halfspaceBody N b)
+  (hpos : 0 < MeasureTheory.volume.real (AcuteSets.secondBody W lam S))
+  (hA : AcuteSets.facetArea N b B = MeasureTheory.volume.real (AcuteSets.halfspaceBody N b)) {t : ℝ} (ht : 0 < t) :
+  AcuteSets.packingRho S * AcuteSets.heatEntry (AcuteSets.secondBody W lam S) t - AcuteSets.arrowHeat W lam S t ≤
+    2 * (1 - AcuteSets.packingRho S) * (1 + t / 5) + t ^ 2 / 16
+AcuteSets.heat_lower_literal {n m : ℕ} {S : Finset (AcuteSets.Point (n + 1))}
+  (W : AcuteSets.Point (n + 1) ≃L[ℝ] AcuteSets.Point (n + 1)) (hn : 1 ≤ n) (hS : AcuteSets.IsAcute ↑S)
+  (hfull : (interior (AcuteSets.hull S)).Nonempty)
+  (hW : ∀ (v : AcuteSets.Point (n + 1)), AcuteSets.directionalMoment (⇑W '' AcuteSets.differenceBody S) v = ‖v‖ ^ 2)
+  (hρ : 1999 / 2000 ≤ AcuteSets.packingRho S) {lam : ℝ} (hlam : 0 < lam) (N : Fin (m + 1) → AcuteSets.Point (n + 1))
+  (b : Fin (m + 1) → ℝ) (hN : ∀ (i : Fin (m + 1)), ‖N i‖ = 1)
+  (hCeq : AcuteSets.secondBody W lam S = AcuteSets.halfspaceBody N b)
+  (hne : ∀ (i : Fin (m + 1)), (AcuteSets.positiveCoeffs N i).Nonempty)
+  (hpos : 0 < MeasureTheory.volume.real (AcuteSets.secondBody W lam S)) (hb : ∀ (i : Fin (m + 1)), 0 < b i)
+  (hp : Function.Injective fun i => (N i, b i))
+  (B : Fin (m + 1) → OrthonormalBasis (Fin (n + 1)) ℝ (AcuteSets.Point (n + 1)))
+  (hB : ∀ (i : Fin (m + 1)), (B i) 0 = N i)
+  (hA : AcuteSets.facetArea N b B = MeasureTheory.volume.real (AcuteSets.halfspaceBody N b)) {t h : ℝ} (ht : 0 < t)
+  (hh : 0 < h) :
+  AcuteSets.packingRho S * AcuteSets.heatEntry (AcuteSets.secondBody W lam S) t - AcuteSets.arrowHeat W lam S t ≥
+    AcuteSets.combinedGain (AcuteSets.radiusLaw N b hne B) (AcuteSets.packingRho S) t h - AcuteSets.densityPenalty t h
+AcuteSets.densityPenalty_paper_bound : AcuteSets.densityPenalty AcuteSets.paperT AcuteSets.paperH ≤ 90799 / 312000000
+AcuteSets.combinedGain_paper_bound (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ]
+  (hμ : ∀ᵐ (r : ℝ) ∂μ, 0 ≤ r) (hstop : ∀ (v : ℝ), 0 ≤ v → 1 - Real.exp (-v) ≤ ∫ (r : ℝ), min r v ∂μ) {ρ : ℝ}
+  (hρ : 1999 / 2000 ≤ ρ) : 135669931 / 100000000000 ≤ AcuteSets.combinedGain μ ρ AcuteSets.paperT AcuteSets.paperH
+'AcuteSets.acute_sets_strict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.acute_set_finite_and_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.paper_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.full_dimensional_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.reduce_to_full_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.exists_whitening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.first_moment_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.exists_covariance_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.projected_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.exists_covariance_projected_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.subset_second_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.uniform_vertex_variance_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.exists_covariance_second_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.L2_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.matching_cone_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.exists_covariance_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.arrow_height_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.arrows_pairwise_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.exists_area_normalized_radius_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.actual_radius_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.actual_interior_distance_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.actual_exterior_distance_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.heat_upper_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.exists_area_normalized_heat_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.heat_lower_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.exists_area_normalized_heat_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.apertureBeta_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.matching_aperture_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.normalPhi_zero_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.normalPhi_at_q_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.normalQ_at_q_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.normalQ_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.millsMoment_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.millsMoment_twenty_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.tail_power_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.tailCoefficient_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.tailCoefficient_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.densityPenalty_paper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.laplace_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.grid_c_le_C2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.rational_beta_le_aperture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.innerLength_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.interior_rational_minorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.outGain_gaussian_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.exterior_stoploss_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.exponentialComparison_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.exterior_rational_minorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.certified_K_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.certified_floor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.gain_on_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.all_gain_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.combinedGain_paper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.Certificate.grid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.Certificate.original_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.Certificate.gain_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.Certificate.loss_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.Certificate.upper_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.Certificate.exact_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AcuteSets.Certificate.strict_budget_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]

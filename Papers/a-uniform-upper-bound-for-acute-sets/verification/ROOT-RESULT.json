@@ -1,0 +1,310 @@
+{
+  "status": "PASS_FULL_ORIGINAL_V1",
+  "paper": "2612.05506v1",
+  "numbered_statements": 9,
+  "local_source_modules": 157,
+  "direct_axioms": {
+    "AcuteSets.acute_sets_strict_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.acute_set_finite_and_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.paper_main": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.full_dimensional_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.reduce_to_full_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.exists_whitening": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.first_moment_spread": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.exists_covariance_spread": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.projected_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.exists_covariance_projected_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.subset_second_spread": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.uniform_vertex_variance_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.exists_covariance_second_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.L2_literal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.matching_cone_literal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.exists_covariance_cone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.arrow_height_literal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.arrows_pairwise_endpoints": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.exists_area_normalized_radius_literal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.actual_radius_estimates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.actual_interior_distance_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.actual_exterior_distance_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.heat_upper_literal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.exists_area_normalized_heat_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.heat_lower_literal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.exists_area_normalized_heat_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.apertureBeta_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.matching_aperture_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.normalPhi_zero_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.normalPhi_at_q_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.normalQ_at_q_gt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.normalQ_affine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.millsMoment_recurrence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.millsMoment_twenty_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.tail_power_E": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.tailCoefficient_recurrence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.tailCoefficient_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.densityPenalty_paper_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.laplace_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.grid_c_le_C2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.rational_beta_le_aperture": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.innerLength_jensen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.interior_rational_minorant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.outGain_gaussian_swap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.exterior_stoploss_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.exponentialComparison_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.exterior_rational_minorant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.certified_K_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.certified_floor_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.gain_on_rectangle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.all_gain_rectangles": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.combinedGain_paper_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.Certificate.grid_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.Certificate.original_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.Certificate.gain_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.Certificate.loss_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.Certificate.upper_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.Certificate.exact_surplus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AcuteSets.Certificate.strict_budget_contradiction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "source_manifest_sha256": "a55ec4d28d516cc664ea90d1062bfcc8472379688bb96c90db2448b8a94e355c",
+  "agent_package_manifest_sha256": "7e0f3e4d0af120c60720e9a11ca6d1509bb3de38242d117f0370c645f3db67dd",
+  "source_archive_sha256": "6bb094e34caaf140a5a7d70f5467f2fd3d54264509bf95c5f7db22e60cba7f58",
+  "root_replay_log_sha256": "261635ffcce8a3ceee3a3e56d444bbc398046db088e287d112132b65b74b88e9",
+  "root_audit_log_sha256": "635353f0175d3fb0d1fe4f2f905da809efe3980ccfd5e79fac536805414d00fb",
+  "exit": "ROOT CLEAN REPLAY EXIT=0 2026-12-26T10:26:23Z",
+  "proof_domain": "actual arbitrary Euclidean acute set, finite with strict A(d)<1999/2000*2^d for d\u22652; full nine numbered original results; no claim of human review or Palomar registration"
+}
