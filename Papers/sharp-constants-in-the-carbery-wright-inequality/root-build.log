@@ -1,0 +1,288 @@
+✔ [2816/2873] Built R193.Chebyshev
+ℹ [2892/2921] Built R193.Affine
+info: <workspace>/root-audit-R193-0900/R193/Affine.lean:200:4: Try this: ring_nf
+✔ [2901/2921] Built R193.ModelLaw
+⚠ [2903/2924] Built R193.HigherDegree
+warning: <workspace>/root-audit-R193-0900/R193/HigherDegree.lean:156:19: unused variable `hp1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/HigherDegree.lean:192:18: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2905/2925] Built R193.Main
+✔ [2908/2930] Built R193.Version4
+⚠ [2911/2947] Built R193.ActualLaw
+warning: <workspace>/root-audit-R193-0900/R193/ActualLaw.lean:143:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2917/2966] Built R193.ActualMeasureIneq
+⚠ [2919/2966] Built R193.ActualSharpness
+warning: <workspace>/root-audit-R193-0900/R193/ActualSharpness.lean:173:8: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualSharpness.lean:232:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2922/2966] Built R193.ActualModel
+warning: <workspace>/root-audit-R193-0900/R193/ActualModel.lean:74:43: unused variable `hz`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2923/2966] Built R193.ActualAffine
+warning: <workspace>/root-audit-R193-0900/R193/ActualAffine.lean:86:31: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualAffine.lean:196:103: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualAffine.lean:204:28: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualAffine.lean:257:87: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualAffine.lean:350:6: unused variable `q`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualAffine.lean:682:2: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualAffine.lean:948:39: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2926/2966] Built R193.ActualThetaLaw
+warning: <workspace>/root-audit-R193-0900/R193/ActualThetaLaw.lean:23:43: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualThetaLaw.lean:71:8: `ENNReal.zero_toReal` has been deprecated: use `ENNReal.toReal_zero` instead
+warning: <workspace>/root-audit-R193-0900/R193/ActualThetaLaw.lean:84:57: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualThetaLaw.lean:140:53: `ENNReal.zero_toReal` has been deprecated: use `ENNReal.toReal_zero` instead
+⚠ [2927/2966] Built R193.ActualGeometry
+warning: <workspace>/root-audit-R193-0900/R193/ActualGeometry.lean:245:8: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2928/2966] Built R193.ActualThetaAffine
+warning: <workspace>/root-audit-R193-0900/R193/ActualThetaAffine.lean:29:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualThetaAffine.lean:78:73: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualThetaAffine.lean:78:73: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualThetaAffine.lean:142:72: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualThetaAffine.lean:142:72: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2929/2966] Built R193.ActualLogConcavity1D
+warning: <workspace>/root-audit-R193-0900/R193/ActualLogConcavity1D.lean:137:91: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualLogConcavity1D.lean:137:91: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualLogConcavity1D.lean:229:78: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualLogConcavity1D.lean:229:78: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualLogConcavity1D.lean:481:4: 'change _ = _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2930/2966] Built R193.ActualRemez1D
+warning: <workspace>/root-audit-R193-0900/R193/ActualRemez1D.lean:176:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2931/2966] Built R193.ActualDilationBridge
+⚠ [2932/2966] Built R193.ActualUniformDilation1D
+warning: <workspace>/root-audit-R193-0900/R193/ActualUniformDilation1D.lean:81:6: `MeasureTheory.measure_zero_iff_ae_nmem` has been deprecated: use `MeasureTheory.measure_zero_iff_ae_notMem` instead
+warning: <workspace>/root-audit-R193-0900/R193/ActualUniformDilation1D.lean:100:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualUniformDilation1D.lean:186:23: unused variable `hab`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualUniformDilation1D.lean:339:6: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualUniformDilation1D.lean:339:6: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2933/2966] Built R193.ActualExponentialDilation1D
+warning: <workspace>/root-audit-R193-0900/R193/ActualExponentialDilation1D.lean:201:24: unused variable `hFp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2934/2966] Built R193.ActualScalarAffineGeometry
+warning: <workspace>/root-audit-R193-0900/R193/ActualScalarAffineGeometry.lean:67:41: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualScalarAffineGeometry.lean:67:41: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualScalarAffineGeometry.lean:82:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualScalarAffineGeometry.lean:160:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualScalarAffineGeometry.lean:177:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2935/2966] Built R193.ActualPrekopaLeindler
+warning: <workspace>/root-audit-R193-0900/R193/ActualPrekopaLeindler.lean:295:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPrekopaLeindler.lean:296:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPrekopaLeindler.lean:359:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2936/2966] Built R193.ActualLogConcavePL
+⚠ [2937/2966] Built R193.ActualBodyAffineGeometry
+warning: <workspace>/root-audit-R193-0900/R193/ActualBodyAffineGeometry.lean:26:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualBodyAffineGeometry.lean:71:47: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualBodyAffineGeometry.lean:71:47: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2938/2966] Built R193.ActualCompactProbability
+warning: <workspace>/root-audit-R193-0900/R193/ActualCompactProbability.lean:26:0: automatically included section variable(s) unused in theorem 'R193.Actual.CompactProbability.states_compact':
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [BorelSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualCompactProbability.lean:49:0: automatically included section variable(s) unused in theorem 'R193.Actual.CompactProbability.stateCCLinear_pos':
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [BorelSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualCompactProbability.lean:127:0: automatically included section variable(s) unused in theorem 'R193.Actual.CompactProbability.state_evaluation_continuous':
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [BorelSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualCompactProbability.lean:137:0: automatically included section variable(s) unused in theorem 'R193.Actual.CompactProbability.cutoffClosed_bounds':
+  [CompactSpace X]
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace X] [MeasurableSpace X] [BorelSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualCompactProbability.lean:154:0: automatically included section variable(s) unused in theorem 'R193.Actual.CompactProbability.cutoffClosed_limit':
+  [CompactSpace X]
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace X] [MeasurableSpace X] [BorelSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2939/2966] Built R193.ActualLocalizationClosure
+warning: <workspace>/root-audit-R193-0900/R193/ActualLocalizationClosure.lean:102:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2940/2966] Built R193.ActualLocalizationPerturb
+warning: <workspace>/root-audit-R193-0900/R193/ActualLocalizationPerturb.lean:22:0: automatically included section variable(s) unused in theorem 'R193.Actual.CompactProbability.shiftWeight_measurable':
+  [CompactSpace ↑K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace ↑K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2941/2966] Built R193.ActualLocalizationLine
+⚠ [2942/2966] Built R193.ActualBanachAffineGeometry
+warning: <workspace>/root-audit-R193-0900/R193/ActualBanachAffineGeometry.lean:41:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualBanachAffineGeometry.lean:265:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2943/2966] Built R193.ActualLogConcaveRestriction
+warning: <workspace>/root-audit-R193-0900/R193/ActualLogConcaveRestriction.lean:54:0: automatically included section variable(s) unused in theorem 'R193.Actual.CompactProbability.restrictionSubtype_probability':
+  [CompactSpace ↑K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace ↑K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2944/2966] Built R193.ActualWeightedPrefix
+warning: <workspace>/root-audit-R193-0900/R193/ActualWeightedPrefix.lean:16:40: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2945/2966] Built R193.ActualRearrangement1D
+warning: <workspace>/root-audit-R193-0900/R193/ActualRearrangement1D.lean:288:13: unused variable `hL`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualRearrangement1D.lean:331:49: unused variable `hL`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2946/2966] Built R193.ActualCentralDilation
+warning: <workspace>/root-audit-R193-0900/R193/ActualCentralDilation.lean:58:26: unused variable `hL`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualCentralDilation.lean:169:74: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualCentralDilation.lean:379:10: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualCentralDilation.lean:379:10: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2947/2966] Built R193.ActualDensityDilation1D
+warning: <workspace>/root-audit-R193-0900/R193/ActualDensityDilation1D.lean:51:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualDensityDilation1D.lean:77:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2948/2966] Built R193.ActualLocalizedSmoothing
+warning: <workspace>/root-audit-R193-0900/R193/ActualLocalizedSmoothing.lean:21:40: unused variable `hε`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualLocalizedSmoothing.lean:47:45: unused variable `hε`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualLocalizedSmoothing.lean:113:51: unused variable `t`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualLocalizedSmoothing.lean:113:75: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualLocalizedSmoothing.lean:146:21: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualLocalizedSmoothing.lean:177:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2949/2966] Built R193.ActualFullLogConcaveGeometry
+warning: <workspace>/root-audit-R193-0900/R193/ActualFullLogConcaveGeometry.lean:18:17: unused variable `hF`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2950/2966] Built R193.ActualPowerConcaveStates
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerConcaveStates.lean:48:38: unused variable `hσ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerConcaveStates.lean:69:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2951/2966] Built R193.ActualAffineProjection
+warning: <workspace>/root-audit-R193-0900/R193/ActualAffineProjection.lean:124:13: `MeasureTheory.measure_zero_iff_ae_nmem` has been deprecated: use `MeasureTheory.measure_zero_iff_ae_notMem` instead
+warning: <workspace>/root-audit-R193-0900/R193/ActualAffineProjection.lean:125:13: `MeasureTheory.measure_zero_iff_ae_nmem` has been deprecated: use `MeasureTheory.measure_zero_iff_ae_notMem` instead
+⚠ [2952/2966] Built R193.ActualMedianBisection
+warning: <workspace>/root-audit-R193-0900/R193/ActualMedianBisection.lean:156:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualMedianBisection.lean:223:55: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2953/2966] Built R193.ActualPowerLineLocalization
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerLineLocalization.lean:328:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2954/2966] Built R193.ActualPowerNeedleDensity
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerNeedleDensity.lean:284:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerNeedleDensity.lean:320:8: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerNeedleDensity.lean:320:8: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [2955/2966] Built R193.ActualPowerRearrangement
+⚠ [2956/2966] Built R193.ActualPowerCentralBudget
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerCentralBudget.lean:115:17: unused variable `hJf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerCentralBudget.lean:116:5: unused variable `htop`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2957/2966] Built R193.ActualPositiveBBL
+warning: <workspace>/root-audit-R193-0900/R193/ActualPositiveBBL.lean:44:64: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPositiveBBL.lean:105:70: unused variable `hab`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPositiveBBL.lean:173:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPositiveBBL.lean:193:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPositiveBBL.lean:193:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2958/2966] Built R193.ActualPowerSurvival
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerSurvival.lean:151:79: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerSurvival.lean:151:79: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2959/2966] Built R193.ActualPowerDensityDilation
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerDensityDilation.lean:281:19: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerDensityDilation.lean:281:19: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2960/2966] Built R193.ActualPowerAffineDilation
+warning: <workspace>/root-audit-R193-0900/R193/ActualPowerAffineDilation.lean:49:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2961/2966] Built R193.ActualFullPowerGeometry
+✔ [2962/2966] Built R193.ActualFullBodyGeometry
+✔ [2963/2966] Built R193.ActualTheorem11
+⚠ [2964/2966] Built R193.ActualPublicV3
+info: <workspace>/root-audit-R193-0900/R193/ActualPublicV3.lean:36:4: Try this: ring_nf
+warning: <workspace>/root-audit-R193-0900/R193/ActualPublicV3.lean:38:84: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2965/2966] Built R193
+Build completed successfully.
+real 179.83
+user 247.14
+sys 28.89
+          3039264768  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            11064976  page reclaims
+                7354  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                9692  voluntary context switches
+             1586872  involuntary context switches
+         13458134078  instructions retired
+          5383161658  cycles elapsed
+           122975344  peak memory footprint
+BUILD_EXIT=0

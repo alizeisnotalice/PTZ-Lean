@@ -1,0 +1,720 @@
+R193.Actual.actual_polynomial_logconcave_upper.{v} (hF : FradeliziExpBridge) {n : ℕ} {E : Type v} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [CompleteSpace E] (μ : Measure (RealCoords n)) [IsProbabilityMeasure μ] (hμ : LogConcaveMeasure μ)
+  (P : VectorPolynomial n E) {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {r u : ℝ} (hr : 0 < r) (hu : 0 < u)
+  (hPi : Integrable (fun x => vpSize P x ^ r) μ) (hN : 0 < momentNorm μ (vpSize P) r) :
+  μ.real {x | vpSize P x ≤ u} ≤ C_kr k r (expMoment (↑k * r)) * (u / momentNorm μ (vpSize P) r) ^ (1 / ↑k)
+'R193.Actual.actual_polynomial_logconcave_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_polynomial_body_upper.{v} (hF : FradeliziBodyBridge) {n : ℕ} (hn : 1 ≤ n) {E : Type v}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E] {K : Set (RealCoords n)} (hK : IsConvexBody K)
+  (P : VectorPolynomial n E) {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {r u : ℝ} (hr : 0 < r) (hu : 0 < u)
+  (hPi : Integrable (fun x => vpSize P x ^ r) (normalizedVolume K))
+  (hN : 0 < momentNorm (normalizedVolume K) (vpSize P) r) :
+  (normalizedVolume K).real {x | vpSize P x ≤ u} ≤
+    C_kr k r (simplexMoment n (↑k * r)) * (u / momentNorm (normalizedVolume K) (vpSize P) r) ^ (1 / ↑k)
+'R193.Actual.actual_polynomial_body_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_fixed_dimension_isLeast (hF : FradeliziBodyBridge) {n k : ℕ} (hn : 1 ≤ n) (hk : 1 ≤ k) {r : ℝ}
+  (hr : 0 < r) : IsLeast {C | UniformBodyScalarBound n k r C} (C_kr k r (simplexMoment n (↑k * r)))
+'R193.Actual.actual_fixed_dimension_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_fixed_dimension_least_constant {n k : ℕ} (hn : 1 ≤ n) (hk : 1 ≤ k) {r C : ℝ} (hr : 0 < r)
+  (hC : UniformBodyScalarBound n k r C) : C_kr k r (simplexMoment n (↑k * r)) ≤ C
+'R193.Actual.actual_fixed_dimension_least_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_exponential_least_constant {k : ℕ} (hk : 1 ≤ k) {r C : ℝ} (hr : 0 < r)
+  (hC : UniformScalarBound exponentialLaw k r C) : C_kr k r (expMoment (↑k * r)) ≤ C
+'R193.Actual.actual_exponential_least_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_simplex_marginal {n : ℕ} (hn : 1 ≤ n) (i : Fin n) :
+  Measure.map (fun x => ↑n * x i) (normalizedVolume (solidSimplex n)) = simplexLaw n
+'R193.Actual.actual_simplex_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_higherDegree_simplex.{u_1} {α : Type u_1} [MeasurableSpace α] (μ : Measure α)
+  [IsProbabilityMeasure μ] {Z : α → ℝ} (hZ : Measurable Z) (hZ0 : ∀ (x : α), 0 ≤ Z x) {n k : ℕ} (hn : 1 ≤ n)
+  (hk : 2 ≤ k) {r u : ℝ} (hr : 0 < r) (hu : 0 < u) (hZi : Integrable (fun x => Z x ^ r) μ) (hN : 0 < momentNorm μ Z r)
+  (hF :
+    ∀ t > 0,
+      μ.real {x | Z x ≤ u} = (simplexLaw n).real (Iic t) →
+        ∀ a ≥ 1, μ {x | u * Polynomial.eval a (chebT k) < Z x} ≤ (simplexLaw n) (Ioi ((1 + a) * t / 2))) :
+  μ.real {x | Z x ≤ u} ≤ C_high k r (simplexMoment n (↑k * r)) * (u / momentNorm μ Z r) ^ (1 / ↑k)
+'R193.Actual.actual_higherDegree_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_affine_simplex.{u_1} {α : Type u_1} [MeasurableSpace α] (μ : Measure α) [IsProbabilityMeasure μ]
+  {Z : α → ℝ} (hZ : Measurable Z) (hZ0 : ∀ (x : α), 0 ≤ Z x) {n : ℕ} (hn : 1 ≤ n) {r u : ℝ} (hr : 0 < r) (hu : 0 < u)
+  (hZi : Integrable (fun x => Z x ^ r) μ) (hN : 0 < momentNorm μ Z r)
+  (hF :
+    ∀ t > 0,
+      μ.real {x | Z x ≤ u} = (simplexLaw n).real (Iic t) →
+        ∀ a ≥ 1, μ {x | u * Polynomial.eval a (chebT 1) < Z x} ≤ (simplexLaw n) (Ioi ((1 + a) * t / 2))) :
+  μ.real {x | Z x ≤ u} ≤ C_affine r (simplexMoment n r) * (u / momentNorm μ Z r)
+'R193.Actual.actual_affine_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_higherDegree_exponential.{u_1} {α : Type u_1} [MeasurableSpace α] (μ : Measure α)
+  [IsProbabilityMeasure μ] {Z : α → ℝ} (hZ : Measurable Z) (hZ0 : ∀ (x : α), 0 ≤ Z x) {k : ℕ} (hk : 2 ≤ k) {r u : ℝ}
+  (hr : 0 < r) (hu : 0 < u) (hZi : Integrable (fun x => Z x ^ r) μ) (hN : 0 < momentNorm μ Z r)
+  (hF :
+    ∀ t > 0,
+      μ.real {x | Z x ≤ u} = exponentialLaw.real (Iic t) →
+        ∀ a ≥ 1, μ {x | u * Polynomial.eval a (chebT k) < Z x} ≤ exponentialLaw (Ioi ((1 + a) * t / 2))) :
+  μ.real {x | Z x ≤ u} ≤ C_high k r (expMoment (↑k * r)) * (u / momentNorm μ Z r) ^ (1 / ↑k)
+'R193.Actual.actual_higherDegree_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_affine_exponential.{u_1} {α : Type u_1} [MeasurableSpace α] (μ : Measure α) [IsProbabilityMeasure μ]
+  {Z : α → ℝ} (hZ : Measurable Z) (hZ0 : ∀ (x : α), 0 ≤ Z x) {r u : ℝ} (hr : 0 < r) (hu : 0 < u)
+  (hZi : Integrable (fun x => Z x ^ r) μ) (hN : 0 < momentNorm μ Z r)
+  (hF :
+    ∀ t > 0,
+      μ.real {x | Z x ≤ u} = exponentialLaw.real (Iic t) →
+        ∀ a ≥ 1, μ {x | u * Polynomial.eval a (chebT 1) < Z x} ≤ exponentialLaw (Ioi ((1 + a) * t / 2))) :
+  μ.real {x | Z x ≤ u} ≤ C_affine r (expMoment r) * (u / momentNorm μ Z r)
+'R193.Actual.actual_affine_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.exponentialLaw_logConcave_compacts (A B : Set ℝ) (hA : IsCompact A) (hB : IsCompact B) (s : ℝ) (hs : 0 < s)
+  (hs1 : s < 1) :
+  exponentialLaw.real A ^ (1 - s) * exponentialLaw.real B ^ s ≤ exponentialLaw.real ((1 - s) • A + s • B)
+'R193.Actual.exponentialLaw_logConcave_compacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.exponentialCoordLaw_logConcave : LogConcaveMeasure exponentialCoordLaw
+'R193.Actual.exponentialCoordLaw_logConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_logconcave_least_constant {k : ℕ} (hk : 1 ≤ k) {r C : ℝ} (hr : 0 < r)
+  (hC : UniformLogConcaveScalarBound k r C) : C_kr k r (expMoment (↑k * r)) ≤ C
+'R193.Actual.actual_logconcave_least_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_logconcave_isLeast (hF : FradeliziExpBridge) {k : ℕ} (hk : 1 ≤ k) {r : ℝ} (hr : 0 < r) :
+  IsLeast {C | UniformLogConcaveScalarBound k r C} (C_kr k r (expMoment (↑k * r)))
+'R193.Actual.actual_logconcave_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_Remez_endpoint {k : ℕ} (hk : 0 < k) (p : Polynomial ℝ) (hp : p.natDegree ≤ k) {A : Set ℝ}
+  (hA : IsCompact A) {L u : ℝ} (hAL : A ⊆ Icc 0 L) (hm : 0 < volume.real A)
+  (hsmall : ∀ x ∈ A, |Polynomial.eval x p| ≤ u) :
+  |Polynomial.eval L p| ≤ u * Polynomial.eval (2 * L / volume.real A - 1) (chebT k)
+'R193.Actual.actual_Remez_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_Remez_interval {k : ℕ} (hk : 0 < k) (p : Polynomial ℝ) (hp : p.natDegree ≤ k) {A : Set ℝ}
+  (hA : IsCompact A) {a b x u : ℝ} (hAB : A ⊆ Icc a b) (hx : x ∈ Icc a b) (hm : 0 < volume.real A)
+  (hsmall : ∀ z ∈ A, |Polynomial.eval z p| ≤ u) :
+  |Polynomial.eval x p| ≤ u * Polynomial.eval (2 * (b - a) / volume.real A - 1) (chebT k)
+'R193.Actual.actual_Remez_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_Remez_vector_line.{u_1} {n k : ℕ} (hk : 0 < k) {E : Type u_1} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] {P : VectorPolynomial n E} (hP : vpDegreeLE P k) (a b : RealCoords n) {A : Set ℝ} (hA : IsCompact A)
+  {l r x u : ℝ} (hAB : A ⊆ Icc l r) (hx : x ∈ Icc l r) (hm : 0 < volume.real A)
+  (hsmall : ∀ z ∈ A, vpSize P (vpLine a b z) ≤ u) :
+  vpSize P (vpLine a b x) ≤ u * Polynomial.eval (2 * (r - l) / volume.real A - 1) (chebT k)
+'R193.Actual.actual_Remez_vector_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_Remez_vector_sublevel_line.{u_1} {n k : ℕ} (hk : 0 < k) {E : Type u_1} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] {P : VectorPolynomial n E} (hP : vpDegreeLE P k) (a b : RealCoords n) {l r x u t : ℝ} (hlr : l < r)
+  (ht : 1 ≤ t) (hu : 0 ≤ u) (hx : x ∈ Icc l r)
+  (hfrac : (r - l) / t ≤ volume.real (Icc l r ∩ {z | vpSize P (vpLine a b z) ≤ u})) :
+  vpSize P (vpLine a b x) ≤ u * Polynomial.eval (2 * t - 1) (chebT k)
+'R193.Actual.actual_Remez_vector_sublevel_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actualDilation_subset.{u_1} {n k : ℕ} (hk : 0 < k) {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {P : VectorPolynomial n E} (hP : vpDegreeLE P k) {u d : ℝ} (hu : 0 ≤ u) (hd : 1 < d) :
+  actualDilation {z | vpSize P z ≤ u} d ⊆ {z | vpSize P z ≤ u * Polynomial.eval d (chebT k)}
+'R193.Actual.actualDilation_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.expBridge_of_closedDilation.{v} (hD : LogConcaveClosedDilation) : FradeliziExpBridge
+'R193.Actual.expBridge_of_closedDilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.bodyBridge_of_closedDilation.{v} (hD : BodyClosedDilation) : FradeliziBodyBridge
+'R193.Actual.bodyBridge_of_closedDilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_uniform_volume_dilation {F : Set ℝ} (hF : IsCompact F) {a b T : ℝ} (hFB : F ⊆ Icc a b) (hab : a ≤ b)
+  (hT : 1 < T) : volume.real (Icc a b ∩ (realDilation F T)ᶜ) ≤ max (b - a - T * volume.real F) 0
+'R193.Actual.actual_uniform_volume_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_body_one_tail.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E] {K : Set (RealCoords 1)}
+  (hK : IsConvexBody K) (P : VectorPolynomial 1 E) {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u d : ℝ} (hu : 0 < u)
+  (hd : 1 < d) :
+  (normalizedVolume K).real {z | u * Polynomial.eval d (chebT k) < vpSize P z} ≤
+    max (1 - (1 + d) / 2 * (normalizedVolume K).real {z | vpSize P z ≤ u}) 0
+'R193.Actual.actual_body_one_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_body_one_simplex_bridge.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {K : Set (RealCoords 1)} (hK : IsConvexBody K) (P : VectorPolynomial 1 E) {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k)
+  {u : ℝ} (hu : 0 < u) (t : ℝ) :
+  t > 0 →
+    (normalizedVolume K).real {x | vpSize P x ≤ u} = (simplexLaw 1).real (Iic t) →
+      ∀ d ≥ 1,
+        (normalizedVolume K) {x | u * Polynomial.eval d (chebT k) < vpSize P x} ≤ (simplexLaw 1) (Ioi ((1 + d) * t / 2))
+'R193.Actual.actual_body_one_simplex_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_polynomial_body_one_upper.{v} {E : Type v} [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E]
+  {K : Set (RealCoords 1)} (hK : IsConvexBody K) (P : VectorPolynomial 1 E) {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k)
+  {r u : ℝ} (hr : 0 < r) (hu : 0 < u) (hPi : Integrable (fun x => vpSize P x ^ r) (normalizedVolume K))
+  (hN : 0 < momentNorm (normalizedVolume K) (vpSize P) r) :
+  (normalizedVolume K).real {x | vpSize P x ≤ u} ≤
+    C_kr k r (simplexMoment 1 (↑k * r)) * (u / momentNorm (normalizedVolume K) (vpSize P) r) ^ (1 / ↑k)
+'R193.Actual.actual_polynomial_body_one_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_body_one_isLeast {k : ℕ} (hk : 1 ≤ k) {r : ℝ} (hr : 0 < r) :
+  IsLeast {C | UniformBodyScalarBound 1 k r C} (C_kr k r (simplexMoment 1 (↑k * r)))
+'R193.Actual.actual_body_one_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.realDilation_prefix_volume {F : Set ℝ} (hF : IsCompact F) {T c y : ℝ} (hT : 1 < T)
+  (hc : c ∉ realDilation F T) (hcy : c ≤ y) : T * volume.real (F ∩ Icc c y) ≤ volume.real (realDilation F T ∩ Icc c y)
+'R193.Actual.realDilation_prefix_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.exponentialLaw_prefix_formula {S : Set ℝ} (hS : MeasurableSet S) (hSpos : S ⊆ Ioi 0) :
+  exponentialLaw S = ∫⁻ (y : ℝ), ENNReal.ofReal (rexp (-y)) * volume (S ∩ Iic y)
+'R193.Actual.exponentialLaw_prefix_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_exponential_dilation_closed {F : Set ℝ} (hF : IsClosed F) {T : ℝ} (hT : 1 < T) :
+  exponentialLaw.real (realDilation F T)ᶜ ≤ exponentialLaw.real Fᶜ ^ T
+'R193.Actual.actual_exponential_dilation_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_exponential_coord_bridge.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  (P : VectorPolynomial 1 E) {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u : ℝ} (hu : 0 < u) (t : ℝ) :
+  t > 0 →
+    exponentialCoordLaw.real {x | vpSize P x ≤ u} = exponentialLaw.real (Iic t) →
+      ∀ d ≥ 1,
+        exponentialCoordLaw {x | u * Polynomial.eval d (chebT k) < vpSize P x} ≤ exponentialLaw (Ioi ((1 + d) * t / 2))
+'R193.Actual.actual_exponential_coord_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_exponential_coord_upper.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [CompleteSpace E] (P : VectorPolynomial 1 E) {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {r u : ℝ} (hr : 0 < r)
+  (hu : 0 < u) (hPi : Integrable (fun x => vpSize P x ^ r) exponentialCoordLaw)
+  (hN : 0 < momentNorm exponentialCoordLaw (vpSize P) r) :
+  exponentialCoordLaw.real {x | vpSize P x ≤ u} ≤
+    C_kr k r (expMoment (↑k * r)) * (u / momentNorm exponentialCoordLaw (vpSize P) r) ^ (1 / ↑k)
+'R193.Actual.actual_exponential_coord_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.logConcave_measurable_mix {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {A B C : Set (RealCoords n)} (hA : MeasurableSet A) (hB : MeasurableSet B) {s : ℝ}
+  (hs : 0 < s) (hs1 : s < 1) (hC : (1 - s) • A + s • B ⊆ C) : μ.real A ^ (1 - s) * μ.real B ^ s ≤ μ.real C
+'R193.Actual.logConcave_measurable_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_scalar_affine_tail {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {f : RealCoords n → ℝ} (hf : Continuous f) (hAff : IsActualAffine f) {u d : ℝ} (hu : 0 < u)
+  (hd : 1 < d) : μ.real {x | d * u < |f x|} ≤ μ.real {x | u < |f x|} ^ ((1 + d) / 2)
+'R193.Actual.actual_scalar_affine_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.vpEval_real_affine {n : ℕ} {P : VectorPolynomial n ℝ} (hP : vpDegreeLE P 1) : IsActualAffine (vpEval P)
+'R193.Actual.vpEval_real_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_scalar_affine_polynomial_bridge {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) (P : VectorPolynomial n ℝ) (hP : vpDegreeLE P 1) {u : ℝ} (hu : 0 < u) (t : ℝ) :
+  t > 0 →
+    μ.real {x | vpSize P x ≤ u} = exponentialLaw.real (Iic t) →
+      ∀ d ≥ 1, μ {x | u * Polynomial.eval d (chebT 1) < vpSize P x} ≤ exponentialLaw (Ioi ((1 + d) * t / 2))
+'R193.Actual.actual_scalar_affine_polynomial_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_logconcave_scalar_affine_upper {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) (P : VectorPolynomial n ℝ) (hP : vpDegreeLE P 1) {r u : ℝ} (hr : 0 < r) (hu : 0 < u)
+  (hPi : Integrable (fun x => vpSize P x ^ r) μ) (hN : 0 < momentNorm μ (vpSize P) r) :
+  μ.real {x | vpSize P x ≤ u} ≤ C_kr 1 r (expMoment (1 * r)) * (u / momentNorm μ (vpSize P) r) ^ (1 / 1)
+'R193.Actual.actual_logconcave_scalar_affine_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_logconcave_scalar_affine_isLeast {r : ℝ} (hr : 0 < r) :
+  IsLeast {C | UniformLogConcaveScalarBound 1 r C} (C_kr 1 r (expMoment (1 * r)))
+'R193.Actual.actual_logconcave_scalar_affine_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_PL_real {a b : ℝ} (ha : 0 < a) (hb : 0 < b) (hab : a + b = 1) : ActualPL volume a b
+'R193.Actual.actual_PL_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_PL_pi {a b : ℝ} (ha : 0 < a) (hb : 0 < b) (hab : a + b = 1) (n : ℕ) : ActualPL volume a b
+'R193.Actual.actual_PL_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_BM_mul {n : ℕ} {S T C : Set (RealCoords n)} (hS : MeasurableSet S) (hT : MeasurableSet T)
+  (hC : MeasurableSet C) {a b : ℝ} (ha : 0 < a) (hb : 0 < b) (hab : a + b = 1) (hST : a • S + b • T ⊆ C) :
+  volume S ^ a * volume T ^ b ≤ volume C
+'R193.Actual.actual_BM_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_BM_compact {n : ℕ} (hn : 1 ≤ n) {S T : Set (RealCoords n)} (hS : IsCompact S) (hT : IsCompact T)
+  (hS0 : S.Nonempty) (hT0 : T.Nonempty) :
+  volume.real S ^ (1 / ↑n) + volume.real T ^ (1 / ↑n) ≤ volume.real (S + T) ^ (1 / ↑n)
+'R193.Actual.actual_BM_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_BM_compact_mix {n : ℕ} (hn : 1 ≤ n) {S T : Set (RealCoords n)} (hS : IsCompact S) (hT : IsCompact T)
+  (hS0 : S.Nonempty) (hT0 : T.Nonempty) {s : ℝ} (hs : 0 ≤ s) (hs1 : s ≤ 1) :
+  (1 - s) * volume.real S ^ (1 / ↑n) + s * volume.real T ^ (1 / ↑n) ≤ volume.real ((1 - s) • S + s • T) ^ (1 / ↑n)
+'R193.Actual.actual_BM_compact_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_body_compact_power_mix {n : ℕ} (hn : 1 ≤ n) {K : Set (RealCoords n)} (hK : IsConvexBody K)
+  {A B C : Set (RealCoords n)} (hA : IsCompact A) (hB : IsCompact B) (hAn : (A ∩ K).Nonempty) (hBn : (B ∩ K).Nonempty)
+  (hC : MeasurableSet C) {s : ℝ} (hs : 0 ≤ s) (hs1 : s ≤ 1) (hTarget : (1 - s) • A + s • B ⊆ C) :
+  (1 - s) * (normalizedVolume K).real A ^ (1 / ↑n) + s * (normalizedVolume K).real B ^ (1 / ↑n) ≤
+    (normalizedVolume K).real C ^ (1 / ↑n)
+'R193.Actual.actual_body_compact_power_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_body_measurable_power_mix {n : ℕ} (hn : 1 ≤ n) {K : Set (RealCoords n)} (hK : IsConvexBody K)
+  {A B C : Set (RealCoords n)} (hA : MeasurableSet A) (hB : MeasurableSet B) (hAn : 0 < (normalizedVolume K).real A)
+  (hBn : 0 < (normalizedVolume K).real B) (hC : MeasurableSet C) {s : ℝ} (hs : 0 ≤ s) (hs1 : s ≤ 1)
+  (hTarget : (1 - s) • A + s • B ⊆ C) :
+  (1 - s) * (normalizedVolume K).real A ^ (1 / ↑n) + s * (normalizedVolume K).real B ^ (1 / ↑n) ≤
+    (normalizedVolume K).real C ^ (1 / ↑n)
+'R193.Actual.actual_body_measurable_power_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_body_scalar_affine_tail {n : ℕ} (hn : 1 ≤ n) {K : Set (RealCoords n)} (hK : IsConvexBody K)
+  {f : RealCoords n → ℝ} (hf : Continuous f) (hAff : IsActualAffine f) {u d : ℝ} (hu : 0 < u) (hd : 1 < d) :
+  (normalizedVolume K).real {x | d * u < |f x|} ≤
+    max (1 - (1 + d) / 2 + (1 + d) / 2 * (normalizedVolume K).real {x | u < |f x|} ^ (1 / ↑n)) 0 ^ n
+'R193.Actual.actual_body_scalar_affine_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_body_scalar_affine_bridge {n : ℕ} (hn : 1 ≤ n) {K : Set (RealCoords n)} (hK : IsConvexBody K)
+  (P : VectorPolynomial n ℝ) (hP : vpDegreeLE P 1) {u : ℝ} (hu : 0 < u) (t : ℝ) :
+  t > 0 →
+    (normalizedVolume K).real {x | vpSize P x ≤ u} = (simplexLaw n).real (Iic t) →
+      ∀ d ≥ 1,
+        (normalizedVolume K) {x | u * Polynomial.eval d (chebT 1) < vpSize P x} ≤ (simplexLaw n) (Ioi ((1 + d) * t / 2))
+'R193.Actual.actual_body_scalar_affine_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_body_scalar_affine_upper {n : ℕ} (hn : 1 ≤ n) {K : Set (RealCoords n)} (hK : IsConvexBody K)
+  (P : VectorPolynomial n ℝ) (hP : vpDegreeLE P 1) {r u : ℝ} (hr : 0 < r) (hu : 0 < u)
+  (hPi : Integrable (fun x => vpSize P x ^ r) (normalizedVolume K))
+  (hN : 0 < momentNorm (normalizedVolume K) (vpSize P) r) :
+  (normalizedVolume K).real {x | vpSize P x ≤ u} ≤
+    C_kr 1 r (simplexMoment n (1 * r)) * (u / momentNorm (normalizedVolume K) (vpSize P) r) ^ (1 / 1)
+'R193.Actual.actual_body_scalar_affine_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_body_scalar_affine_isLeast {n : ℕ} (hn : 1 ≤ n) {r : ℝ} (hr : 0 < r) :
+  IsLeast {C | UniformBodyScalarBound n 1 r C} (C_kr 1 r (simplexMoment n (1 * r)))
+'R193.Actual.actual_body_scalar_affine_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.logMassProfile_integral.{u_1} {X : Type u_1} [MeasurableSpace X] (μ : Measure X) {f : X → ℝ≥0∞}
+  (hf : Measurable f) (hfinite : ∀ (x : X), f x ≠ ⊤) : ∫⁻ (t : ℝ), logMassProfile μ f t = ∫⁻ (x : X), f x ∂μ
+'R193.Actual.logMassProfile_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_logconcave_PL_finite {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {a b : ℝ} (ha : 0 < a) (hb : 0 < b) (hab : a + b = 1) {f g h : RealCoords n → ℝ≥0∞}
+  (hf : Measurable f) (hg : Measurable g) (hh : Measurable h) (hfinF : ∀ (x : RealCoords n), f x ≠ ⊤)
+  (hfinG : ∀ (x : RealCoords n), g x ≠ ⊤) (hfinH : ∀ (x : RealCoords n), h x ≠ ⊤)
+  (H : ∀ (x y : RealCoords n), f x ^ a * g y ^ b ≤ h (a • x + b • y)) :
+  (∫⁻ (x : RealCoords n), f x ∂μ) ^ a * (∫⁻ (x : RealCoords n), g x ∂μ) ^ b ≤ ∫⁻ (x : RealCoords n), h x ∂μ
+'R193.Actual.actual_logconcave_PL_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_logConcave_withDensity {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {w : RealCoords n → ℝ≥0∞} (hw : Measurable w) (hfinite : ∀ (x : RealCoords n), w x ≠ ⊤)
+  [IsFiniteMeasure (μ.withDensity w)]
+  (hlog : ∀ (a b : ℝ), 0 < a → 0 < b → a + b = 1 → ∀ (x y : RealCoords n), w x ^ a * w y ^ b ≤ w (a • x + b • y)) :
+  LogConcaveMeasure (μ.withDensity w)
+'R193.Actual.actual_logConcave_withDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_affine_weighted_logConcave {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {K : Set (RealCoords n)} (hK : IsCompact K) (hKc : Convex ℝ K) {f : RealCoords n → ℝ}
+  (hf : Continuous f) (hAff : IsActualAffine f) (hpos : ∀ x ∈ K, 0 ≤ f x)
+  [IsFiniteMeasure (μ.withDensity (K.indicator fun z => ENNReal.ofReal (f z)))] :
+  LogConcaveMeasure (μ.withDensity (K.indicator fun z => ENNReal.ofReal (f z)))
+'R193.Actual.actual_affine_weighted_logConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.law_ofProbability.{u_1} {X : Type u_1} [MetricSpace X] [CompactSpace X]
+  [MeasurableSpace X] [BorelSpace X] (μ : Measure X) [IsProbabilityMeasure μ] :
+  CompactProbability.law (CompactProbability.ofProbability μ) = μ
+'R193.Actual.CompactProbability.law_ofProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.mass_closed_superlevel.{u_1} {X : Type u_1} [MetricSpace X] [CompactSpace X]
+  [MeasurableSpace X] [BorelSpace X] {A : Set X} (hA : IsClosed A) (t : ℝ) :
+  IsClosed {Λ | t ≤ (CompactProbability.law Λ).real A}
+'R193.Actual.CompactProbability.mass_closed_superlevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.actual_logConcave_states_compact {n : ℕ} {K : Set (RealCoords n)} [CompactSpace ↑K] :
+  IsCompact {Λ | LogConcaveMeasure (CompactProbability.ambientLaw Λ)}
+'R193.Actual.CompactProbability.actual_logConcave_states_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.CompactProbability.actual_localization_maximizer {n : ℕ} {K : Set (RealCoords n)} [CompactSpace ↑K]
+  {F E : Set (RealCoords n)} (hF : IsClosed F) (hE : IsClosed E) (q : ℝ) (Λ0 : CompactProbability.State ↑K)
+  (h0 : LogConcaveMeasure (CompactProbability.ambientLaw Λ0)) (hq0 : q ≤ (CompactProbability.ambientLaw Λ0).real E) :
+  ∃ Λ,
+    LogConcaveMeasure (CompactProbability.ambientLaw Λ) ∧
+      q ≤ (CompactProbability.ambientLaw Λ).real E ∧
+        (∀ (Λ' : CompactProbability.State ↑K),
+            LogConcaveMeasure (CompactProbability.ambientLaw Λ') →
+              q ≤ (CompactProbability.ambientLaw Λ').real E →
+                (CompactProbability.ambientLaw Λ').real F ≤ (CompactProbability.ambientLaw Λ).real F) ∧
+          ∀ (Λ' : CompactProbability.State ↑K),
+            LogConcaveMeasure (CompactProbability.ambientLaw Λ') →
+              q ≤ (CompactProbability.ambientLaw Λ').real E →
+                (CompactProbability.ambientLaw Λ').real F = (CompactProbability.ambientLaw Λ).real F →
+                  CompactProbability.meanEnergy Λ' ≤ CompactProbability.meanEnergy Λ
+'R193.Actual.CompactProbability.actual_localization_maximizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.CompactProbability.shiftedState_logConcave {n : ℕ} {K : Set (RealCoords n)} [CompactSpace ↑K]
+  (Λ : CompactProbability.State ↑K) (hΛ : LogConcaveMeasure (CompactProbability.ambientLaw Λ)) {g : RealCoords n → ℝ}
+  (hg : Continuous g) (hAff : IsActualAffine g) (hK : IsCompact K) (hKc : Convex ℝ K) (hp : ∀ x ∈ K, 0 ≤ 1 + g x)
+  (hm : ∫ (x : ↑K), g ↑x ∂CompactProbability.law Λ = 0) :
+  LogConcaveMeasure (CompactProbability.ambientLaw (CompactProbability.shiftedState Λ hg hp hm))
+'R193.Actual.CompactProbability.shiftedState_logConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.extremizer_no_affine_covariance {n : ℕ} {K : Set (RealCoords n)} [CompactSpace ↑K]
+  (Λ : CompactProbability.State ↑K) (hΛ : LogConcaveMeasure (CompactProbability.ambientLaw Λ)) (hK : IsCompact K)
+  (hKc : Convex ℝ K) {F E : Set (RealCoords n)} (hF : MeasurableSet F) (hE : MeasurableSet E) {q : ℝ}
+  (hq : q ≤ (CompactProbability.ambientLaw Λ).real E)
+  (hMax :
+    ∀ (Λ' : CompactProbability.State ↑K),
+      LogConcaveMeasure (CompactProbability.ambientLaw Λ') →
+        q ≤ (CompactProbability.ambientLaw Λ').real E →
+          (CompactProbability.ambientLaw Λ').real F ≤ (CompactProbability.ambientLaw Λ).real F)
+  (hMaxEnergy :
+    ∀ (Λ' : CompactProbability.State ↑K),
+      LogConcaveMeasure (CompactProbability.ambientLaw Λ') →
+        q ≤ (CompactProbability.ambientLaw Λ').real E →
+          (CompactProbability.ambientLaw Λ').real F = (CompactProbability.ambientLaw Λ).real F →
+            CompactProbability.meanEnergy Λ' ≤ CompactProbability.meanEnergy Λ)
+  {g : RealCoords n → ℝ} (hg : Continuous g) (hAff : IsActualAffine g) (hbound : ∀ x ∈ K, |g x| ≤ 1)
+  (hm : ∫ (x : ↑K), g ↑x ∂CompactProbability.law Λ = 0)
+  (hEmean : ∫ (x : ↑K) in Subtype.val ⁻¹' E, g ↑x ∂CompactProbability.law Λ = 0) (i : Fin n) :
+  ∫ (x : ↑K), g ↑x * ↑x i ∂CompactProbability.law Λ = 0
+'R193.Actual.CompactProbability.extremizer_no_affine_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.CompactProbability.extremizer_probe_zero {n : ℕ} {K : Set (RealCoords n)} [CompactSpace ↑K]
+  (Λ : CompactProbability.State ↑K) (hΛ : LogConcaveMeasure (CompactProbability.ambientLaw Λ)) (hK : IsCompact K)
+  (hKc : Convex ℝ K) {F E : Set (RealCoords n)} (hF : MeasurableSet F) (hE : MeasurableSet E) {q : ℝ}
+  (hq : q ≤ (CompactProbability.ambientLaw Λ).real E)
+  (hMax :
+    ∀ (Λ' : CompactProbability.State ↑K),
+      LogConcaveMeasure (CompactProbability.ambientLaw Λ') →
+        q ≤ (CompactProbability.ambientLaw Λ').real E →
+          (CompactProbability.ambientLaw Λ').real F ≤ (CompactProbability.ambientLaw Λ).real F)
+  (hMaxEnergy :
+    ∀ (Λ' : CompactProbability.State ↑K),
+      LogConcaveMeasure (CompactProbability.ambientLaw Λ') →
+        q ≤ (CompactProbability.ambientLaw Λ').real E →
+          (CompactProbability.ambientLaw Λ').real F = (CompactProbability.ambientLaw Λ).real F →
+            CompactProbability.meanEnergy Λ' ≤ CompactProbability.meanEnergy Λ)
+  (a : RealCoords n) (ha : ∑ i, a i * CompactProbability.receiverCovector Λ E i = 0) :
+  ∀ᵐ (x : ↑K) ∂CompactProbability.law Λ, CompactProbability.affineProbe a (CompactProbability.stateMean Λ) ↑x = 0
+'R193.Actual.CompactProbability.extremizer_probe_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.extremizer_supported_line {n : ℕ} {K : Set (RealCoords n)} [CompactSpace ↑K]
+  (Λ : CompactProbability.State ↑K) (hΛ : LogConcaveMeasure (CompactProbability.ambientLaw Λ)) (hK : IsCompact K)
+  (hKc : Convex ℝ K) {F E : Set (RealCoords n)} (hF : MeasurableSet F) (hE : MeasurableSet E) {q : ℝ}
+  (hq : q ≤ (CompactProbability.ambientLaw Λ).real E)
+  (hMax :
+    ∀ (Λ' : CompactProbability.State ↑K),
+      LogConcaveMeasure (CompactProbability.ambientLaw Λ') →
+        q ≤ (CompactProbability.ambientLaw Λ').real E →
+          (CompactProbability.ambientLaw Λ').real F ≤ (CompactProbability.ambientLaw Λ).real F)
+  (hMaxEnergy :
+    ∀ (Λ' : CompactProbability.State ↑K),
+      LogConcaveMeasure (CompactProbability.ambientLaw Λ') →
+        q ≤ (CompactProbability.ambientLaw Λ').real E →
+          (CompactProbability.ambientLaw Λ').real F = (CompactProbability.ambientLaw Λ).real F →
+            CompactProbability.meanEnergy Λ' ≤ CompactProbability.meanEnergy Λ) :
+  ∀ᵐ (x : ↑K) ∂CompactProbability.law Λ,
+    ∃ t, ↑x = CompactProbability.stateMean Λ + t • CompactProbability.receiverCovector Λ E
+'R193.Actual.CompactProbability.extremizer_supported_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.actual_compact_logConcave_line_localization {n : ℕ} {K : Set (RealCoords n)}
+  [CompactSpace ↑K] (hK : IsCompact K) (hKc : Convex ℝ K) {F E : Set (RealCoords n)} (hF : IsClosed F) (hE : IsClosed E)
+  (Λ0 : CompactProbability.State ↑K) (hΛ0 : LogConcaveMeasure (CompactProbability.ambientLaw Λ0)) :
+  ∃ Λ m v,
+    LogConcaveMeasure (CompactProbability.ambientLaw Λ) ∧
+      (CompactProbability.ambientLaw Λ0).real F ≤ (CompactProbability.ambientLaw Λ).real F ∧
+        (CompactProbability.ambientLaw Λ0).real E ≤ (CompactProbability.ambientLaw Λ).real E ∧
+          ∀ᵐ (x : ↑K) ∂CompactProbability.law Λ, ∃ t, ↑x = m + t • v
+'R193.Actual.CompactProbability.actual_compact_logConcave_line_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.vpAffine_two_point_bound.{u_1} {n : ℕ} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {P : VectorPolynomial n E} (hP : vpDegreeLE P 1) (m v : RealCoords n) {a b x u d : ℝ} (hab : a < b) (hu : 0 ≤ u)
+  (hd : 1 ≤ d) (ha : vpSize P (vpLine m v a) ≤ u) (hb : vpSize P (vpLine m v b) ≤ u)
+  (hx : |x - (a + b) / 2| ≤ d * ((b - a) / 2)) : vpSize P (vpLine m v x) ≤ d * u
+'R193.Actual.vpAffine_two_point_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.actual_compact_Banach_affine_closed_mass.{u_1} {n : ℕ} {K : Set (RealCoords n)}
+  [CompactSpace ↑K] {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] (Λ0 : CompactProbability.State ↑K)
+  (hΛ0 : LogConcaveMeasure (CompactProbability.ambientLaw Λ0)) (hK : IsCompact K) (hKc : Convex ℝ K)
+  {P : VectorPolynomial n V} (hP : vpDegreeLE P 1) {u d : ℝ} (hu : 0 ≤ u) (hd : 1 < d) {F E : Set (RealCoords n)}
+  (hF : IsClosed F) (hE : IsClosed E) (hsmall : ∀ x ∈ F, vpSize P x ≤ u) (hlarge : ∀ x ∈ E, d * u < vpSize P x) :
+  (CompactProbability.ambientLaw Λ0).real E ≤ (1 - (CompactProbability.ambientLaw Λ0).real F) ^ ((1 + d) / 2)
+'R193.Actual.CompactProbability.actual_compact_Banach_affine_closed_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.normalizedRestriction_logConcave {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {K : Set (RealCoords n)} (hK : IsCompact K) (hc : Convex ℝ K) (hpos : 0 < μ K) :
+  LogConcaveMeasure (normalizedRestriction μ K)
+'R193.Actual.normalizedRestriction_logConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.restrictionState_ambientLaw {n : ℕ} {K : Set (RealCoords n)} [CompactSpace ↑K]
+  {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ] (hK : IsCompact K) (hpos : 0 < μ K) :
+  CompactProbability.ambientLaw (CompactProbability.restrictionState hK hpos) = normalizedRestriction μ K
+'R193.Actual.CompactProbability.restrictionState_ambientLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_Banach_affine_compact_events.{u_1} {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] {P : VectorPolynomial n V}
+  (hP : vpDegreeLE P 1) {u d : ℝ} (hu : 0 ≤ u) (hd : 1 < d) {F E : Set (RealCoords n)} (hF : IsCompact F)
+  (hE : IsCompact E) (hsmall : ∀ x ∈ F, vpSize P x ≤ u) (hlarge : ∀ x ∈ E, d * u < vpSize P x) :
+  μ.real E ≤ (1 - μ.real F) ^ ((1 + d) / 2)
+'R193.Actual.actual_Banach_affine_compact_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_Banach_affine_tail.{u_1} {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] {P : VectorPolynomial n V}
+  (hP : vpDegreeLE P 1) {u d : ℝ} (hu : 0 ≤ u) (hd : 1 < d) :
+  μ.real {x | d * u < vpSize P x} ≤ μ.real {x | u < vpSize P x} ^ ((1 + d) / 2)
+'R193.Actual.actual_Banach_affine_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_Banach_affine_polynomial_bridge.{u_1} {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] (P : VectorPolynomial n V)
+  (hP : vpDegreeLE P 1) {u : ℝ} (hu : 0 < u) (t : ℝ) :
+  t > 0 →
+    μ.real {x | vpSize P x ≤ u} = exponentialLaw.real (Iic t) →
+      ∀ d ≥ 1, μ {x | u * Polynomial.eval d (chebT 1) < vpSize P x} ≤ exponentialLaw (Ioi ((1 + d) * t / 2))
+'R193.Actual.actual_Banach_affine_polynomial_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_logconcave_Banach_affine_upper.{u_1} {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] (P : VectorPolynomial n V)
+  (hP : vpDegreeLE P 1) {r u : ℝ} (hr : 0 < r) (hu : 0 < u) (hPi : Integrable (fun x => vpSize P x ^ r) μ)
+  (hN : 0 < momentNorm μ (vpSize P) r) :
+  μ.real {x | vpSize P x ≤ u} ≤ C_kr 1 r (expMoment (1 * r)) * (u / momentNorm μ (vpSize P) r) ^ (1 / 1)
+'R193.Actual.actual_logconcave_Banach_affine_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_weighted_prefix_right {F : Set ℝ} (hF : IsCompact F) {w : ℝ → ℝ} (hw : Continuous w)
+  (hn : ∀ (x : ℝ), 0 ≤ w x) {T a b : ℝ} (hT : 1 < T) (ha : a ∉ realDilation F T) (hab : a ≤ b)
+  (hwmono : AntitoneOn w (Icc a b)) :
+  ENNReal.ofReal T * (realDensityLaw w) (F ∩ Ioc a b) ≤ (realDensityLaw w) (realDilation F T ∩ Ioc a b)
+'R193.Actual.actual_weighted_prefix_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_weighted_suffix_left {F : Set ℝ} (hF : IsCompact F) {w : ℝ → ℝ} (hw : Continuous w)
+  (hn : ∀ (x : ℝ), 0 ≤ w x) {T a b : ℝ} (hT : 1 < T) (hb : b ∉ realDilation F T) (hab : a ≤ b)
+  (hwmono : MonotoneOn w (Icc a b)) :
+  ENNReal.ofReal T * (realDensityLaw w) (F ∩ Ico a b) ≤ (realDensityLaw w) (realDilation F T ∩ Ico a b)
+'R193.Actual.actual_weighted_suffix_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.decreasingRearrangement_level {w : ℝ → ℝ} {M : ℝ} (hM : 0 ≤ M) (hbound : ∀ (x : ℝ), w x ≤ M)
+  (hc : ∀ r > 0, IsCompact (densityLevel w r)) {r : ℝ} (hr : 0 < r) :
+  densityLevel (decreasingRearrangement w) r = Ioc 0 (levelLength w r)
+'R193.Actual.decreasingRearrangement_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.decreasingRearrangement_total {w : ℝ → ℝ} {M : ℝ} (hw : Measurable w) (hn : ∀ (x : ℝ), 0 ≤ w x) (hM : 0 ≤ M)
+  (hbound : ∀ (x : ℝ), w x ≤ M) (hc : ∀ r > 0, IsCompact (densityLevel w r)) :
+  (realDensityLaw (decreasingRearrangement w)) univ = (realDensityLaw w) univ
+'R193.Actual.decreasingRearrangement_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.decreasingRearrangement_logConcave {w : ℝ → ℝ} {M : ℝ} (hM : 0 ≤ M) (hbound : ∀ (x : ℝ), w x ≤ M)
+  (hc : ∀ r > 0, IsCompact (densityLevel w r)) (hw : LogConcaveDensity1D w) :
+  LogConcaveDensity1D (decreasingRearrangement w)
+'R193.Actual.decreasingRearrangement_logConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.logConcaveDensity_superlevel_bathtub {w : ℝ → ℝ} {M : ℝ} (hw : Measurable w) (hn : ∀ (x : ℝ), 0 ≤ w x)
+  (hM : 0 ≤ M) (hbound : ∀ (x : ℝ), w x ≤ M) (hc : ∀ r > 0, IsCompact (densityLevel w r)) (hlog : LogConcaveDensity1D w)
+  (hprob : (realDensityLaw w) univ = 1) {A : Set ℝ} (hA : MeasurableSet A) {h δ : ℝ} (hh : 0 < h) (hδ : 0 < δ)
+  (hδ1 : δ < 1) (hvol : volume A ≤ ENNReal.ofReal (δ * levelLength w h)) :
+  (realDensityLaw w).real A ≤ 1 - (1 - (realDensityLaw w).real (densityLevel w h)) ^ δ
+'R193.Actual.logConcaveDensity_superlevel_bathtub' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.decreasingRearrangement_top_mass {w : ℝ → ℝ} {M : ℝ} (hw : Measurable w) (hn : ∀ (x : ℝ), 0 ≤ w x)
+  (hM : 0 ≤ M) (hbound : ∀ (x : ℝ), w x ≤ M) (hc : ∀ r > 0, IsCompact (densityLevel w r)) {J : Set ℝ}
+  (hJ : MeasurableSet J) (hJf : volume J ≠ ⊤) (htop : IsTopDensitySet w J) :
+  (realDensityLaw w) J = (realDensityLaw (decreasingRearrangement w)) (Ioc 0 (volume.real J))
+'R193.Actual.decreasingRearrangement_top_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_central_density_budget {w : ℝ → ℝ} {M : ℝ} (hw : Measurable w) (hn : ∀ (x : ℝ), 0 ≤ w x) (hM : 0 ≤ M)
+  (hbound : ∀ (x : ℝ), w x ≤ M) (hc : ∀ r > 0, IsCompact (densityLevel w r)) (hlog : LogConcaveDensity1D w)
+  (hprob : (realDensityLaw w) univ = 1) {F I J : Set ℝ} (hF : MeasurableSet F) (hI : MeasurableSet I)
+  (hJ : MeasurableSet J) (hJI : J ⊆ I) (hJf : volume J ≠ ⊤) (htop : IsTopDensitySet w J) {h δ : ℝ} (hh : 0 ≤ h)
+  (hδ : 0 < δ) (hδ1 : δ < 1) (hJdensity : ∀ x ∈ J, h ≤ w x) (hOutside : ∀ x ∈ I \ J, w x ≤ h)
+  (hvol : volume (F ∩ J) ≤ ENNReal.ofReal (δ * volume.real J))
+  (hclip : (realDensityLaw (clippedDensity w h)) (F ∩ I) ≤ ENNReal.ofReal δ * (realDensityLaw (clippedDensity w h)) I) :
+  (realDensityLaw w).real (F ∩ I) ≤
+    δ * ((realDensityLaw w).real I - (realDensityLaw w).real J) + 1 - (1 - (realDensityLaw w).real J) ^ δ
+'R193.Actual.actual_central_density_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.central_interval_right {w : ℝ → ℝ} {M : ℝ} (hw : Continuous w) (hn : ∀ (x : ℝ), 0 ≤ w x) (hM : 0 ≤ M)
+  (hbound : ∀ (x : ℝ), w x ≤ M) (hc : ∀ r > 0, IsCompact (densityLevel w r)) (hlog : LogConcaveDensity1D w)
+  (hprob : (realDensityLaw w) univ = 1) {F : Set ℝ} (hF : IsCompact F) {T a b m : ℝ} (hT : 1 < T)
+  (ha : a ∉ realDilation F T) (ham : a ≤ m) (hmb : m ≤ b) (hleft : MonotoneOn w (Iic m)) (hright : AntitoneOn w (Ici m))
+  (hend : w b ≤ w a) :
+  ∃ J ⊆ Ioo a b,
+    MeasurableSet J ∧
+      (realDensityLaw w).real (F ∩ Ioo a b) ≤
+        1 / T * ((realDensityLaw w).real (Ioo a b) - (realDensityLaw w).real J) + 1 -
+          (1 - (realDensityLaw w).real J) ^ (1 / T)
+'R193.Actual.central_interval_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.central_interval_left {w : ℝ → ℝ} {M : ℝ} (hw : Continuous w) (hn : ∀ (x : ℝ), 0 ≤ w x) (hM : 0 ≤ M)
+  (hbound : ∀ (x : ℝ), w x ≤ M) (hc : ∀ r > 0, IsCompact (densityLevel w r)) (hlog : LogConcaveDensity1D w)
+  (hprob : (realDensityLaw w) univ = 1) {F : Set ℝ} (hF : IsCompact F) {T a b m : ℝ} (hT : 1 < T)
+  (hb : b ∉ realDilation F T) (ham : a ≤ m) (hmb : m ≤ b) (hleft : MonotoneOn w (Iic m)) (hright : AntitoneOn w (Ici m))
+  (hend : w a ≤ w b) :
+  ∃ J ⊆ Ioo a b,
+    MeasurableSet J ∧
+      (realDensityLaw w).real (F ∩ Ioo a b) ≤
+        1 / T * ((realDensityLaw w).real (Ioo a b) - (realDensityLaw w).real J) + 1 -
+          (1 - (realDensityLaw w).real J) ^ (1 / T)
+'R193.Actual.central_interval_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_logConcave_density_dilation_compact {w : ℝ → ℝ} (hw : Continuous w) (hn : ∀ (x : ℝ), 0 ≤ w x)
+  (hc : ∀ r > 0, IsCompact (densityLevel w r)) (hlog : LogConcaveDensity1D w) (hprob : (realDensityLaw w) univ = 1)
+  {F : Set ℝ} (hF : IsCompact F) {T : ℝ} (hT : 1 < T) :
+  (realDensityLaw w).real (realDilation F T)ᶜ ≤ (realDensityLaw w).real Fᶜ ^ T
+'R193.Actual.actual_logConcave_density_dilation_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.normalizedTent_lintegral {ε : ℝ} (hε : 0 < ε) : ∫⁻ (x : ℝ), ENNReal.ofReal (normalizedTent ε x) = 1
+'R193.Actual.normalizedTent_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.smoothedCoordinateDensity_probability {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  {c : RealCoords n → ℝ} (hc : Continuous c) {ε : ℝ} (hε : 0 < ε) :
+  IsProbabilityMeasure (realDensityLaw (smoothedCoordinateDensity μ c ε))
+'R193.Actual.smoothedCoordinateDensity_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.smoothedCoordinateDensity_logConcave {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {c : RealCoords n → ℝ} (hc : Continuous c) (hAff : IsActualAffine c) {ε : ℝ} (hε : 0 < ε) :
+  LogConcaveDensity1D (smoothedCoordinateDensity μ c ε)
+'R193.Actual.smoothedCoordinateDensity_logConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.smoothedCoordinateDensity_preserves_mass {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  {c : RealCoords n → ℝ} (hc : Continuous c) {ε : ℝ} (hε : 0 < ε) {A : Set (RealCoords n)} (hA : MeasurableSet A)
+  {B : Set ℝ} (hB : MeasurableSet B) (hcontained : ∀ x ∈ A, Icc (c x - ε) (c x + ε) ⊆ B) :
+  μ A ≤ (realDensityLaw (smoothedCoordinateDensity μ c ε)) B
+'R193.Actual.smoothedCoordinateDensity_preserves_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.polynomial_line_supported_closed_mass.{u_1} {n : ℕ} {K : Set (RealCoords n)}
+  [CompactSpace ↑K] {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] (Λ : CompactProbability.State ↑K)
+  (hΛ : LogConcaveMeasure (CompactProbability.ambientLaw Λ)) (hK : IsCompact K) {P : VectorPolynomial n V} {k : ℕ}
+  (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u d : ℝ} (hu : 0 ≤ u) (hd : 1 < d) {F E : Set (RealCoords n)} (hF : IsClosed F)
+  (hE : IsClosed E) (hsmall : ∀ x ∈ F, vpSize P x ≤ u) (hlarge : ∀ x ∈ E, u * Polynomial.eval d (chebT k) < vpSize P x)
+  (m v : RealCoords n) (hline : ∀ᵐ (x : ↑K) ∂CompactProbability.law Λ, ∃ t, ↑x = m + t • v) :
+  (CompactProbability.ambientLaw Λ).real E ≤ (1 - (CompactProbability.ambientLaw Λ).real F) ^ ((1 + d) / 2)
+'R193.Actual.CompactProbability.polynomial_line_supported_closed_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.CompactProbability.actual_compact_logConcave_polynomial_closed_mass.{u_1} {n : ℕ} {K : Set (RealCoords n)}
+  [CompactSpace ↑K] {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] (Λ0 : CompactProbability.State ↑K)
+  (hΛ0 : LogConcaveMeasure (CompactProbability.ambientLaw Λ0)) (hK : IsCompact K) (hKc : Convex ℝ K)
+  {P : VectorPolynomial n V} {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u d : ℝ} (hu : 0 ≤ u) (hd : 1 < d)
+  {F E : Set (RealCoords n)} (hF : IsClosed F) (hE : IsClosed E) (hsmall : ∀ x ∈ F, vpSize P x ≤ u)
+  (hlarge : ∀ x ∈ E, u * Polynomial.eval d (chebT k) < vpSize P x) :
+  (CompactProbability.ambientLaw Λ0).real E ≤ (1 - (CompactProbability.ambientLaw Λ0).real F) ^ ((1 + d) / 2)
+'R193.Actual.CompactProbability.actual_compact_logConcave_polynomial_closed_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.actual_logConcave_polynomial_tail.{u_1} {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] {P : VectorPolynomial n V} {k : ℕ}
+  (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u d : ℝ} (hu : 0 ≤ u) (hd : 1 < d) :
+  μ.real {x | u * Polynomial.eval d (chebT k) < vpSize P x} ≤ μ.real {x | u < vpSize P x} ^ ((1 + d) / 2)
+'R193.Actual.actual_logConcave_polynomial_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_FradeliziExpBridge.{v} : FradeliziExpBridge
+'R193.Actual.actual_FradeliziExpBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_logConcave_polynomial_upper_unconditional.{v} {n : ℕ} {V : Type v} [NormedAddCommGroup V]
+  [NormedSpace ℝ V] [CompleteSpace V] (μ : Measure (RealCoords n)) [IsProbabilityMeasure μ] (hμ : LogConcaveMeasure μ)
+  (P : VectorPolynomial n V) {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {r u : ℝ} (hr : 0 < r) (hu : 0 < u)
+  (hPi : Integrable (fun x => vpSize P x ^ r) μ) (hN : 0 < momentNorm μ (vpSize P) r) :
+  μ.real {x | vpSize P x ≤ u} ≤ C_kr k r (expMoment (↑k * r)) * (u / momentNorm μ (vpSize P) r) ^ (1 / ↑k)
+'R193.Actual.actual_logConcave_polynomial_upper_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.actual_logConcave_polynomial_isLeast {k : ℕ} (hk : 1 ≤ k) {r : ℝ} (hr : 0 < r) :
+  IsLeast {C | UniformLogConcaveScalarBound k r C} (C_kr k r (expMoment (↑k * r)))
+'R193.Actual.actual_logConcave_polynomial_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.normalizedVolume_powerConcave {n : ℕ} (hn : 1 ≤ n) {K : Set (RealCoords n)} (hK : IsConvexBody K) :
+  PowerConcaveMeasure (1 / ↑n) (normalizedVolume K)
+'R193.Actual.normalizedVolume_powerConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.normalizedRestriction_powerConcave {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ] {σ : ℝ}
+  (hσ : 0 < σ) (hμ : PowerConcaveMeasure σ μ) {K : Set (RealCoords n)} (hK : MeasurableSet K) (hc : Convex ℝ K)
+  (hpos : 0 < μ K) : PowerConcaveMeasure σ (normalizedRestriction μ K)
+'R193.Actual.normalizedRestriction_powerConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.actual_powerConcave_states_closed {n : ℕ} {K : Set (RealCoords n)} [CompactSpace ↑K]
+  {σ : ℝ} (hσ : 0 < σ) : IsClosed {Λ | PowerConcaveMeasure σ (CompactProbability.ambientLaw Λ)}
+'R193.Actual.CompactProbability.actual_powerConcave_states_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.affine_projection_no_atom {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {c : RealCoords n → ℝ} (hc : Continuous c) (hAff : IsActualAffine c)
+  (hnc : ¬∃ t, ∀ᵐ (x : RealCoords n) ∂μ, c x = t) (t : ℝ) : μ {x | c x = t} = 0
+'R193.Actual.affine_projection_no_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.affine_cdf_exists_unique_median {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {c : RealCoords n → ℝ} (hc : Continuous c) (hAff : IsActualAffine c)
+  (hnull : ∀ (t : ℝ), μ {x | c x = t} = 0) (hbd : ∃ R, ∀ᵐ (x : RealCoords n) ∂μ, |c x| ≤ R) :
+  ∃! t, halfspaceMass μ univ c t = 1 / 2
+'R193.Actual.affine_cdf_exists_unique_median' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.affine_two_mass_bisection {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {B : Set (RealCoords n)} (hB : MeasurableSet B) (c : ℝ → RealCoords n → ℝ)
+  (hc : ∀ (s : ℝ), Continuous (c s)) (hAff : ∀ (s : ℝ), IsActualAffine (c s))
+  (hct : ∀ (x : RealCoords n), Continuous fun s => c s x) (hbd : ∀ (s : ℝ), ∃ R, ∀ᵐ (x : RealCoords n) ∂μ, |c s x| ≤ R)
+  (hnc : ∀ (s : ℝ), ¬∃ t, ∀ᵐ (x : RealCoords n) ∂μ, c s x = t) (hanti : c 1 = -c 0) :
+  ∃ s ∈ Icc 0 1, ∃ t, halfspaceMass μ univ (c s) t = 1 / 2 ∧ halfspaceMass μ B (c s) t = μ.real B / 2
+'R193.Actual.affine_two_mass_bisection' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.cutState_powerConcave {n : ℕ} {K : Set (RealCoords n)} [CompactSpace ↑K] {σ : ℝ}
+  (hσ : 0 < σ) (Λ : CompactProbability.State ↑K) (hΛ : PowerConcaveMeasure σ (CompactProbability.ambientLaw Λ))
+  {H : Set (RealCoords n)} (hp : 0 < (CompactProbability.ambientLaw Λ).real H) (hH : MeasurableSet H)
+  (hConv : Convex ℝ H) : PowerConcaveMeasure σ (CompactProbability.ambientLaw (CompactProbability.cutState Λ hp hH))
+'R193.Actual.CompactProbability.cutState_powerConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.actual_compact_powerConcave_line_localization {n : ℕ} {K : Set (RealCoords n)}
+  [CompactSpace ↑K] {σ : ℝ} (hσ : 0 < σ) (hK : IsCompact K) {F E : Set (RealCoords n)} (hF : IsClosed F)
+  (hE : IsClosed E) (Λ0 : CompactProbability.State ↑K)
+  (hΛ0 : PowerConcaveMeasure σ (CompactProbability.ambientLaw Λ0)) :
+  ∃ Λ m v,
+    PowerConcaveMeasure σ (CompactProbability.ambientLaw Λ) ∧
+      (CompactProbability.ambientLaw Λ0).real F ≤ (CompactProbability.ambientLaw Λ).real F ∧
+        (CompactProbability.ambientLaw Λ0).real E ≤ (CompactProbability.ambientLaw Λ).real E ∧
+          ∀ᵐ (x : ↑K) ∂CompactProbability.law Λ, ∃ t, ↑x = m + t • v
+'R193.Actual.CompactProbability.actual_compact_powerConcave_line_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.needleCDF_power_concave {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ] {σ : ℝ}
+  (hμ : PowerConcaveMeasure σ μ) {c : RealCoords n → ℝ} (hc : Continuous c) (hAff : IsActualAffine c) :
+  ConcaveOn ℝ (needleInterior μ c) fun x => needleCDF μ c x ^ σ
+'R193.Actual.needleCDF_power_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.needleDensity_power_concave {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ] {σ : ℝ}
+  (hσ : 0 < σ) (hσ1 : σ < 1) (hμ : PowerConcaveMeasure σ μ) {c : RealCoords n → ℝ} (hc : Continuous c)
+  (hAff : IsActualAffine c) (hnull : ∀ (t : ℝ), μ {x | c x = t} = 0) (hbd : ∃ R, ∀ᵐ (x : RealCoords n) ∂μ, |c x| ≤ R) :
+  ConcaveOn ℝ (needleInterior μ c) fun x => needleDensity μ c x ^ (σ / (1 - σ))
+'R193.Actual.needleDensity_power_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.needleCutDensity_restricted_measure {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ] {σ : ℝ}
+  (hσ : 0 < σ) (hσ1 : σ < 1) (hμ : PowerConcaveMeasure σ μ) {c : RealCoords n → ℝ} (hc : Continuous c)
+  (hAff : IsActualAffine c) (hnull : ∀ (t : ℝ), μ {x | c x = t} = 0) (hbd : ∃ R, ∀ᵐ (x : RealCoords n) ∂μ, |c x| ≤ R)
+  {a b : ℝ} (ha : a ∈ needleInterior μ c) (hb : b ∈ needleInterior μ c) (hab : a ≤ b) :
+  realDensityLaw (needleCutDensity μ c a b) = (Measure.map c μ).restrict (Icc a b)
+'R193.Actual.needleCutDensity_restricted_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.decreasingRearrangement_powerConcave {γ : ℝ} (hγ : 0 < γ) {w : ℝ → ℝ} {M : ℝ} (hn : ∀ (x : ℝ), 0 ≤ w x)
+  (hM : 0 ≤ M) (hbound : ∀ (x : ℝ), w x ≤ M) (hc : ∀ r > 0, IsCompact (densityLevel w r))
+  (hw : PowerConcaveDensity1D γ w) : PowerConcaveDensity1D γ (decreasingRearrangement w)
+'R193.Actual.decreasingRearrangement_powerConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_BBL_real {σ : ℝ} (hσ : 0 < σ) (hσ1 : σ < 1) {f g h : ℝ → ℝ} (hf : Measurable f) (hg : Measurable g)
+  (hh : Measurable h) (hnf : ∀ (x : ℝ), 0 ≤ f x) (hng : ∀ (x : ℝ), 0 ≤ g x) (hnh : ∀ (x : ℝ), 0 ≤ h x)
+  (hfb : BddAbove (range f)) (hgb : BddAbove (range g)) (hfpos : ∃ x, 0 < f x) (hfa : (realDensityLaw f) univ ≠ ⊤)
+  (hg0 : 0 < (realDensityLaw g).real univ) (hfin : (realDensityLaw h) univ ≠ ⊤) {a b : ℝ} (ha : 0 < a) (hb : 0 < b)
+  (hab : a + b = 1)
+  (H :
+    ∀ (x y : ℝ),
+      0 < f x → 0 < g y → a * f x ^ (σ / (1 - σ)) + b * g y ^ (σ / (1 - σ)) ≤ h (a * x + b * y) ^ (σ / (1 - σ))) :
+  a * (realDensityLaw f).real univ ^ σ + b * (realDensityLaw g).real univ ^ σ ≤ (realDensityLaw h).real univ ^ σ
+'R193.Actual.actual_BBL_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_central_density_budget_clock {w : ℝ → ℝ} {M : ℝ} (hw : Measurable w) (hn : ∀ (x : ℝ), 0 ≤ w x)
+  (hM : 0 ≤ M) (hbound : ∀ (x : ℝ), w x ≤ M) (hc : ∀ r > 0, IsCompact (densityLevel w r))
+  (hprob : (realDensityLaw w) univ = 1) {F I J : Set ℝ} (hF : MeasurableSet F) (hI : MeasurableSet I)
+  (hJ : MeasurableSet J) (hJI : J ⊆ I) (hJf : volume J ≠ ⊤) (htop : IsTopDensitySet w J) {h δ : ℝ} (hh : 0 ≤ h)
+  (hδ : 0 < δ) (hδ1 : δ < 1) (hJdensity : ∀ x ∈ J, h ≤ w x) (hOutside : ∀ x ∈ I \ J, w x ≤ h)
+  (hvol : volume (F ∩ J) ≤ ENNReal.ofReal (δ * volume.real J))
+  (hclip : (realDensityLaw (clippedDensity w h)) (F ∩ I) ≤ ENNReal.ofReal δ * (realDensityLaw (clippedDensity w h)) I)
+  {B : ℝ} (hpclock : (realDensityLaw (decreasingRearrangement w)).real (Ioc 0 (δ * volume.real J)) ≤ B) :
+  (realDensityLaw w).real (F ∩ I) ≤ δ * ((realDensityLaw w).real I - (realDensityLaw w).real J) + B
+'R193.Actual.actual_central_density_budget_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.top_mass_positive_clock {σ : ℝ} (hσ : 0 < σ) (hσ1 : σ < 1) {w : ℝ → ℝ} {M : ℝ} (hw : Measurable w)
+  (hn : ∀ (x : ℝ), 0 ≤ w x) (hM : 0 ≤ M) (hbound : ∀ (x : ℝ), w x ≤ M) (hc : ∀ r > 0, IsCompact (densityLevel w r))
+  (hpower : PowerConcaveDensity1D (σ / (1 - σ)) w) (hprob : (realDensityLaw w) univ = 1) {J : Set ℝ}
+  (hJ : MeasurableSet J) (hJf : volume J ≠ ⊤) (htop : IsTopDensitySet w J) {h δ : ℝ} (hh : 0 < h)
+  (hJdensity : ∀ x ∈ J, h ≤ w x) (hδ : 0 < δ) (hδ1 : δ < 1) :
+  (realDensityLaw (decreasingRearrangement w)).real (Ioc 0 (δ * volume.real J)) ≤
+    positiveMassClock σ δ ((realDensityLaw w).real J)
+'R193.Actual.top_mass_positive_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.positiveMassClock_slope {σ δ a b : ℝ} (hσ : 0 < σ) (hσ1 : σ < 1) (hδ : 0 < δ) (hδ1 : δ < 1) (ha : 0 ≤ a)
+  (hab : a ≤ b) (hb : b ≤ 1) : δ * (b - a) ≤ positiveMassClock σ δ b - positiveMassClock σ δ a
+'R193.Actual.positiveMassClock_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_power_density_dilation_compact {σ : ℝ} (hσ : 0 < σ) (hσ1 : σ < 1) {w : ℝ → ℝ} (hw : Measurable w)
+  (hn : ∀ (x : ℝ), 0 ≤ w x) (hc : ∀ r > 0, IsCompact (densityLevel w r))
+  (hpower : PowerConcaveDensity1D (σ / (1 - σ)) w) (hprob : (realDensityLaw w) univ = 1)
+  (hmode : ∃ m, 0 < w m ∧ ∀ (x : ℝ), w x ≤ w m) {F : Set ℝ} (hF : IsCompact F) {T : ℝ} (hT : 1 < T) :
+  (realDensityLaw w).real (realDilation F T)ᶜ ≤ max (1 - T + T * (realDensityLaw w).real Fᶜ ^ σ) 0 ^ (1 / σ)
+'R193.Actual.actual_power_density_dilation_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_power_cut_dilation {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ] {σ : ℝ} (hσ : 0 < σ)
+  (hσ1 : σ < 1) (hμ : PowerConcaveMeasure σ μ) {c : RealCoords n → ℝ} (hc : Continuous c) (hAff : IsActualAffine c)
+  (hnull : ∀ (t : ℝ), μ {x | c x = t} = 0) (hbd : ∃ R, ∀ᵐ (x : RealCoords n) ∂μ, |c x| ≤ R) {a b : ℝ}
+  (ha : a ∈ needleInterior μ c) (hb : b ∈ needleInterior μ c) (hab : a < b) {m : ℝ} (hm : 0 < m)
+  (hmass : (Measure.map c μ).real (Icc a b) = m) {S : Set ℝ} (hS : IsCompact S) {T : ℝ} (hT : 1 < T) :
+  (Measure.map c μ).real ((realDilation S T)ᶜ ∩ Icc a b) / m ≤
+    positiveTailClock σ T ((Measure.map c μ).real (Sᶜ ∩ Icc a b) / m)
+'R193.Actual.actual_power_cut_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_power_affine_dilation {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ] {σ : ℝ}
+  (hσ : 0 < σ) (hσ1 : σ < 1) (hμ : PowerConcaveMeasure σ μ) {c : RealCoords n → ℝ} (hc : Continuous c)
+  (hAff : IsActualAffine c) (hnull : ∀ (t : ℝ), μ {x | c x = t} = 0) (hbd : ∃ R, ∀ᵐ (x : RealCoords n) ∂μ, |c x| ≤ R)
+  {S : Set ℝ} (hS : IsCompact S) {T : ℝ} (hT : 1 < T) :
+  (Measure.map c μ).real (realDilation S T)ᶜ ≤ positiveTailClock σ T ((Measure.map c μ).real Sᶜ)
+'R193.Actual.actual_power_affine_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.CompactProbability.power_polynomial_line_supported_closed_mass.{u_1} {n : ℕ} {K : Set (RealCoords n)}
+  [CompactSpace ↑K] {σ : ℝ} (hσ : 0 < σ) (hσ1 : σ < 1) {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V]
+  (Λ : CompactProbability.State ↑K) (hΛ : PowerConcaveMeasure σ (CompactProbability.ambientLaw Λ)) (hK : IsCompact K)
+  {P : VectorPolynomial n V} {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u d : ℝ} (hu : 0 ≤ u) (hd : 1 < d)
+  {F E : Set (RealCoords n)} (hF : IsClosed F) (hE : IsClosed E) (hsmall : ∀ x ∈ F, vpSize P x ≤ u)
+  (hlarge : ∀ x ∈ E, u * Polynomial.eval d (chebT k) < vpSize P x) (m v : RealCoords n)
+  (hline : ∀ᵐ (x : ↑K) ∂CompactProbability.law Λ, ∃ t, ↑x = m + t • v) :
+  (CompactProbability.ambientLaw Λ).real E ≤
+    positiveTailClock σ ((1 + d) / 2) (1 - (CompactProbability.ambientLaw Λ).real F)
+'R193.Actual.CompactProbability.power_polynomial_line_supported_closed_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.CompactProbability.actual_compact_powerConcave_polynomial_closed_mass.{u_1} {n : ℕ} {K : Set (RealCoords n)}
+  [CompactSpace ↑K] {σ : ℝ} (hσ : 0 < σ) (hσ1 : σ < 1) {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V]
+  (Λ0 : CompactProbability.State ↑K) (hΛ0 : PowerConcaveMeasure σ (CompactProbability.ambientLaw Λ0)) (hK : IsCompact K)
+  {P : VectorPolynomial n V} {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u d : ℝ} (hu : 0 ≤ u) (hd : 1 < d)
+  {F E : Set (RealCoords n)} (hF : IsClosed F) (hE : IsClosed E) (hsmall : ∀ x ∈ F, vpSize P x ≤ u)
+  (hlarge : ∀ x ∈ E, u * Polynomial.eval d (chebT k) < vpSize P x) :
+  (CompactProbability.ambientLaw Λ0).real E ≤
+    positiveTailClock σ ((1 + d) / 2) (1 - (CompactProbability.ambientLaw Λ0).real F)
+'R193.Actual.CompactProbability.actual_compact_powerConcave_polynomial_closed_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R193.Actual.actual_powerConcave_polynomial_tail.{u_1} {n : ℕ} {μ : Measure (RealCoords n)} [IsProbabilityMeasure μ]
+  {σ : ℝ} (hσ : 0 < σ) (hσ1 : σ < 1) (hμ : PowerConcaveMeasure σ μ) {V : Type u_1} [NormedAddCommGroup V]
+  [NormedSpace ℝ V] {P : VectorPolynomial n V} {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u d : ℝ} (hu : 0 ≤ u)
+  (hd : 1 < d) :
+  μ.real {x | u * Polynomial.eval d (chebT k) < vpSize P x} ≤
+    positiveTailClock σ ((1 + d) / 2) (μ.real {x | u < vpSize P x})
+'R193.Actual.actual_powerConcave_polynomial_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_FradeliziBodyBridge.{v} : FradeliziBodyBridge
+'R193.Actual.actual_FradeliziBodyBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_polynomial_body_upper_unconditional.{v} {n : ℕ} (hn : 1 ≤ n) {E : Type v} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [CompleteSpace E] {K : Set (RealCoords n)} (hK : IsConvexBody K) (P : VectorPolynomial n E) {k : ℕ}
+  (hk : 1 ≤ k) (hP : vpDegreeLE P k) {r u : ℝ} (hr : 0 < r) (hu : 0 < u)
+  (hPi : Integrable (fun x => vpSize P x ^ r) (normalizedVolume K))
+  (hN : 0 < momentNorm (normalizedVolume K) (vpSize P) r) :
+  (normalizedVolume K).real {x | vpSize P x ≤ u} ≤
+    C_kr k r (simplexMoment n (↑k * r)) * (u / momentNorm (normalizedVolume K) (vpSize P) r) ^ (1 / ↑k)
+'R193.Actual.actual_polynomial_body_upper_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_fixed_dimension_isLeast_unconditional {n k : ℕ} (hn : 1 ≤ n) (hk : 1 ≤ k) {r : ℝ} (hr : 0 < r) :
+  IsLeast {C | UniformBodyScalarBound n k r C} (C_kr k r (simplexMoment n (↑k * r)))
+'R193.Actual.actual_fixed_dimension_isLeast_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_logConcave_Banach_isLeast {k : ℕ} (hk : 1 ≤ k) {r : ℝ} (hr : 0 < r) :
+  IsLeast {C | UniformLogConcaveBanachBound k r C} (C_kr k r (expMoment (↑k * r)))
+'R193.Actual.actual_logConcave_Banach_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_body_Banach_isLeast {n k : ℕ} (hn : 1 ≤ n) (hk : 1 ≤ k) {r : ℝ} (hr : 0 < r) :
+  IsLeast {C | UniformBodyBanachBound n k r C} (C_kr k r (simplexMoment n (↑k * r)))
+'R193.Actual.actual_body_Banach_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_logConcave_constant_formula {k : ℕ} (hk : 1 ≤ k) {r : ℝ} (hr : 0 < r) :
+  C_kr k r (expMoment (↑k * r)) = 2 ^ (2 - 1 / ↑k) * Gamma (1 + ↑k * r) ^ (1 / (↑k * r))
+'R193.Actual.actual_logConcave_constant_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+R193.Actual.actual_theorem_1_1 {n k : ℕ} (hn : 1 ≤ n) (hk : 1 ≤ k) {r : ℝ} (hr : 0 < r) :
+  IsLeast {C | UniformLogConcaveScalarBound k r C} (C_kr k r (expMoment (↑k * r))) ∧
+    IsLeast {C | UniformLogConcaveBanachBound k r C} (C_kr k r (expMoment (↑k * r))) ∧
+      IsLeast {C | UniformBodyScalarBound n k r C} (C_kr k r (simplexMoment n (↑k * r))) ∧
+        IsLeast {C | UniformBodyBanachBound n k r C} (C_kr k r (simplexMoment n (↑k * r)))
+'R193.Actual.actual_theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 77.67
+user 76.31
+sys 1.00
+          2707718144  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              261906  page reclaims
+                2368  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  42  voluntary context switches
+              102604  involuntary context switches
+          2406837396  instructions retired
+          1017836325  cycles elapsed
+            98284248  peak memory footprint
+AUDIT_EXIT=0

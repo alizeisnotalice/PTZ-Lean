@@ -1,0 +1,77 @@
+R193.Actual.actual_theorem_1_1 {n k : ℕ} (hn : 1 ≤ n) (hk : 1 ≤ k) {r : ℝ} (hr : 0 < r) :
+  IsLeast {C | UniformLogConcaveScalarBound k r C} (C_kr k r (expMoment (↑k * r))) ∧
+    IsLeast {C | UniformLogConcaveBanachBound k r C} (C_kr k r (expMoment (↑k * r))) ∧
+      IsLeast {C | UniformBodyScalarBound n k r C} (C_kr k r (simplexMoment n (↑k * r))) ∧
+        IsLeast {C | UniformBodyBanachBound n k r C} (C_kr k r (simplexMoment n (↑k * r)))
+R193.Actual.actual_lemma_2_1_logConcave.{u_1} {n : ℕ} (μ : Measure (RealCoords n)) [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] [CompleteSpace V]
+  (P : VectorPolynomial n V) {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u : ℝ} (hu : 0 < u)
+  (hp : μ.real {x | vpSize P x ≤ u} ∈ Ioo 0 1) :
+  ∃ t > 0,
+    μ.real {x | vpSize P x ≤ u} = exponentialLaw.real (Iic t) ∧
+      ∀ (b : ℝ), μ {x | b < vpSize P x / u} ≤ exponentialLaw {w | b < envelope k t w}
+R193.Actual.actual_lemma_2_1_body.{u_1} {n : ℕ} (hn : 1 ≤ n) {K : Set (RealCoords n)} (hK : IsConvexBody K)
+  {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] [CompleteSpace V] (P : VectorPolynomial n V) {k : ℕ}
+  (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u : ℝ} (hu : 0 < u)
+  (hp : (normalizedVolume K).real {x | vpSize P x ≤ u} ∈ Ioo 0 1) :
+  ∃ t > 0,
+    (normalizedVolume K).real {x | vpSize P x ≤ u} = (simplexLaw n).real (Iic t) ∧
+      ∀ (b : ℝ), (normalizedVolume K) {x | b < vpSize P x / u} ≤ (simplexLaw n) {w | b < envelope k t w}
+R193.Actual.actual_lemma_2_1_logConcave_at.{u_1} {n : ℕ} (μ : Measure (RealCoords n)) [IsProbabilityMeasure μ]
+  (hμ : LogConcaveMeasure μ) {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] [CompleteSpace V]
+  (P : VectorPolynomial n V) {k : ℕ} (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u t : ℝ} (hu : 0 < u) (ht : 0 < t)
+  (hp : μ.real {x | vpSize P x ≤ u} = exponentialLaw.real (Iic t)) (b : ℝ) :
+  μ {x | b < vpSize P x / u} ≤ exponentialLaw {w | b < envelope k t w}
+R193.Actual.actual_lemma_2_1_body_at.{u_1} {n : ℕ} (hn : 1 ≤ n) {K : Set (RealCoords n)} (hK : IsConvexBody K)
+  {V : Type u_1} [NormedAddCommGroup V] [NormedSpace ℝ V] [CompleteSpace V] (P : VectorPolynomial n V) {k : ℕ}
+  (hk : 1 ≤ k) (hP : vpDegreeLE P k) {u t : ℝ} (hu : 0 < u) (ht : 0 < t)
+  (hp : (normalizedVolume K).real {x | vpSize P x ≤ u} = (simplexLaw n).real (Iic t)) (b : ℝ) :
+  (normalizedVolume K) {x | b < vpSize P x / u} ≤ (simplexLaw n) {w | b < envelope k t w}
+R193.actual_public_proposition_4_1 {θ r : ℝ} (hθ : 0 ≤ θ) (hθ1 : θ ≤ 1) (hr : 0 < r) :
+  ⨆ t, ∫ (w : ℝ), ((1 - thetaSurv θ ↑t) * if w ≤ ↑t then 1 else 2 * w / ↑t - 1) ^ r ∂modelMeasure θ =
+    max 1 (2 ^ r * ∫ (w : ℝ), w ^ r ∂modelMeasure θ)
+'R193.Actual.actual_theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.Actual.actual_logConcave_constant_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.Actual.actual_lemma_2_1_logConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.Actual.actual_lemma_2_1_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.Actual.actual_lemma_2_1_logConcave_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.Actual.actual_lemma_2_1_body_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.actual_public_proposition_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.actual_proposition_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.Actual.actual_envelope_tail_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.modelMeasure_zero_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.modelMeasure_inv_nat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.modelMeasure_affine_actualMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.modelMeasure_eq_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.modelMeasure_stein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.modelMeasure_affine_envelope_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.modelMeasure_affine_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.thetaCDF_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.theta_clockP_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.theta_conditional_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.thetaSurv_cond_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.modelMeasure_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.modelMeasure_positive_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.Actual.actual_FradeliziExpBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R193.Actual.actual_FradeliziBodyBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 18.67
+user 18.00
+sys 0.61
+          2673377280  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              253459  page reclaims
+                 202  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  44  voluntary context switches
+               16232  involuntary context switches
+          2444727217  instructions retired
+           940535231  cycles elapsed
+            98218760  peak memory footprint
+AUDIT_EXIT=0
