@@ -1,0 +1,20 @@
+import R157.MainDensityAudit
+import R157.ActualWeightedSourceRep
+#print axioms R157.weighted_trunc_tendsto
+#print axioms R157.weighted_edit_error_tendsto
+#print axioms R157.positive_inverse_nat_limit
+#print axioms R157.positive_inverse_nat_ofReal_limit
+#print axioms R157.actual_weighted_tile_budget
+#print axioms R157.actual_weighted_reference_budget
+#print axioms R157.weighted_three_error
+#print axioms R157.actual_weighted_finite_standard_real_aware
+#print axioms R157.actual_weighted_countable_standard_real_aware
+#print axioms R157.weighted_map_aut
+#print axioms R157.weighted_linear_comp_norm
+#print axioms R157.weighted_transformed_locally_finite
+#print axioms R157.actual_weighted_lattice_density
+#print axioms R157.actual_source_weighted_density
+#print axioms R157.actual_source_weighted_countable
+#print axioms R157.locally_integrable_weight_density
+#print axioms R157.source_weighted_integral_memLp
+#print axioms R157.actual_source_weighted_real_weights

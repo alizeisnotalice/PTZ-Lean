@@ -1,0 +1,34 @@
+import R157.ActualRealPhysicalScope
+import R157.ActualRealSynthesisRestriction
+#print axioms R157.actual_equivariant_simple_mask_approx
+#print axioms R157.actual_CLM_scalar_spectral_unit
+#print axioms R157.finite_CLM_real_shift_units
+#print axioms R157.channelConj
+#print axioms R157.channelEndConj
+#print axioms R157.channelEndConj_real_shift
+#print axioms R157.actual_symmetric_invertible_simple_channel_mask
+#print axioms R157.actualSpatialAffine_real
+#print axioms R157.chartConjugation_ae
+#print axioms R157.actual_realReference_chart_conjugation
+#print axioms R157.actual_realReference_chart_real_iff
+#print axioms R157.actual_real_tupleMask_symmetry
+#print axioms R157.actual_symmetric_maskGenerator_real
+#print axioms R157.actual_finite_symmetric_torus_mask_approx
+#print axioms R157.real_reference_conj_repr
+#print axioms R157.realProjectionLp_real
+#print axioms R157.realProjectionLp_finite
+#print axioms R157.realProjectionLp_error
+#print axioms R157.real_positiveTuple_finite_approx
+#print axioms R157.actual_finite_real_positive_detail_Riesz_dense
+#print axioms R157.actual_real_positive_detail_Riesz_dense
+#print axioms R157.actual_source_real_positive_detail_tuple_dense
+#print axioms R157.actual_real_synthesis_commutes
+#print axioms R157.actual_real_Riesz_iff_real_coefficients
+#print axioms R157.actual_real_Riesz_restriction
+#print axioms R157.actualRealSeqIso
+#print axioms R157.actualRealL2Iso
+#print axioms R157.actualRealRieszSynthesis
+#print axioms R157.actualRealRieszSynthesis_single
+#print axioms R157.actualRealSpatialAffine_ae
+#print axioms R157.actual_source_complex_Riesz_real_receiver
+#print axioms R157.actual_source_real_Hilbert_positive_detail_dense

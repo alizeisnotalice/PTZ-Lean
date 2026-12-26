@@ -1,0 +1,11 @@
+import R157.HardyScalarPhysicalDistance
+#print axioms R157.scalarHardyDataCoeffs
+#print axioms R157.scalarHardyData_symbol
+#print axioms R157.scalarSourceGenerator_is_data
+#print axioms R157.scalarSourceGenerator_monomial
+#print axioms R157.scalarSourceRiesz_zero_free
+#print axioms R157.scalarSourcePolynomial_Riesz
+#print axioms R157.actual_scalar_zero_free_polynomial_dense
+#print axioms R157.actual_scalar_polynomial_distance
+#print axioms R157.actual_source_scalar_Hardy_distance
+#print axioms R157.actual_zeroFree_Hardy_first_distance

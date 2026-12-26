@@ -1,0 +1,38 @@
+import R157.HardySourceSharpScope
+import R157.HardySourceSquareInverseScope
+#print axioms R157.chainDelay_iff
+#print axioms R157.chartToeplitzEntry_delay
+#print axioms R157.boundedHardyWholeChain
+#print axioms R157.boundedHardyWholeChain_norm
+#print axioms R157.boundedHardyPhysicalSynthesis
+#print axioms R157.boundedHardyPhysicalSynthesis_norm
+#print axioms R157.chainAffine_coordinate
+#print axioms R157.boundedHardyPhysicalSynthesis_chart
+#print axioms R157.boundedHardyWholeChain_column
+#print axioms R157.boundedHardyPhysical_column_chart
+#print axioms R157.boundedHardyPhysicalSynthesis_actual
+#print axioms R157.boundedHardyWholeChain_right
+#print axioms R157.boundedHardyPhysicalRight
+#print axioms R157.boundedHardyPhysicalRight_norm
+#print axioms R157.boundedHardyPhysical_right
+#print axioms R157.boundedHardyPhysical_left
+#print axioms R157.actual_Hardy_frame_from_right_inverse
+#print axioms R157.actual_square_Hardy_Riesz
+#print axioms R157.actual_square_Hardy_criterion
+#print axioms R157.actualWholeChainOperator_fiber_lower
+#print axioms R157.actualWholeChainOperator_lower
+#print axioms R157.boundedHardyWholeChain_norm_lower
+#print axioms R157.boundedHardyPhysical_norm_exact
+#print axioms R157.boundedHardyPhysicalRight_norm_exact
+#print axioms R157.actual_Hardy_physical_norm_characterization
+#print axioms R157.actual_squared_operator_upper_iff
+#print axioms R157.actual_squared_operator_lower_iff
+#print axioms R157.sourceHardyFrame_iff
+#print axioms R157.actual_row_lower_iff_positive
+#print axioms R157.actual_source_square_Hardy_criterion
+#print axioms R157.hardySymbolSup_bounds
+#print axioms R157.actual_Hardy_physical_right_norm_characterization
+#print axioms R157.actual_source_square_Hardy_sharp_bounds
+
+#print axioms R157.SourceSquareSymbolInvertible
+#print axioms R157.actual_source_square_Hardy_inverse_iff
