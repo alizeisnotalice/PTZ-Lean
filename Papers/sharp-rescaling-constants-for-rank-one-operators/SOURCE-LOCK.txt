@@ -1,0 +1,5 @@
+Hexagon public version: https://hexagonmath.org/2612.07580v1
+Public source archive: https://hexagonmath.org/2612.07580v1/src
+Main published TeX verified byte-identical to original submission: 147c1651a23eb7c63ee57de607d7ca7d00d29380a0e6834db4231c1b6db1a3a0
+Public PDF SHA256: 711fff98321595650a47a9eaa91820b9f27073dd4f51f16c1f85c6ca08b96b11
+Archive SHA256: b4fd7dd9abd98eb9693aab24ff16a1337aa3307c184d0abe49d52c38d3c3b95a
