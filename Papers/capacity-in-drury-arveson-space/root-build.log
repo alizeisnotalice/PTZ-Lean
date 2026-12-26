@@ -1,0 +1,234 @@
+✔ [6784/6809] Built R144.Kernel
+✔ [6785/6809] Built R144.MaxPrinciple
+✔ [6786/6809] Built R144.ActualPositiveKernel
+✔ [6787/6809] Built R144.Main
+✔ [6788/6809] Built R144.ActualRKHS
+✔ [6789/6809] Built R144.ActualAtomic
+⚠ [6790/6809] Built R144.ActualEquilibrium
+warning: <workspace>/root-audit-R144-0932/R144/ActualEquilibrium.lean:90:0: automatically included section variable(s) unused in theorem 'R144.Actual.atomicMass_scale':
+  [InnerProductSpace ℂ H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℂ H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualEquilibrium.lean:118:0: automatically included section variable(s) unused in theorem 'R144.Actual.positive_support_mass':
+  [InnerProductSpace ℂ H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℂ H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6791/6809] Built R144.ActualCapacity
+✔ [6792/6809] Built R144.ActualDyadic
+⚠ [6793/6809] Built R144.ActualProbabilityEnergy
+warning: <workspace>/root-audit-R144-0932/R144/ActualProbabilityEnergy.lean:22:0: automatically included section variable(s) unused in theorem 'R144.Actual.kernel_integrable_compact':
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualProbabilityEnergy.lean:67:0: automatically included section variable(s) unused in theorem 'R144.Actual.atomicLaw_probability':
+  [InnerProductSpace ℂ H]
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℂ H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualProbabilityEnergy.lean:81:0: automatically included section variable(s) unused in theorem 'R144.Actual.atomicLaw_barycenter':
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6794/6809] Built R144.ActualEmbedding
+warning: <workspace>/root-audit-R144-0932/R144/ActualEmbedding.lean:16:0: automatically included section variable(s) unused in theorem 'R144.Actual.hullCapacity_mono':
+  [CompleteSpace H]
+  [MeasurableSpace H]
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualEmbedding.lean:34:0: automatically included section variable(s) unused in theorem 'R144.Actual.realLevel_measurable':
+  [CompleteSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualEmbedding.lean:148:5: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualEmbedding.lean:196:0: automatically included section variable(s) unused in theorem 'R144.Actual.probabilityCapacity_pos_of_ne':
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualEmbedding.lean:202:0: automatically included section variable(s) unused in theorem 'R144.Actual.embeddingBound_iff':
+  [CompleteSpace H]
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6795/6809] Built R144.ActualAttainment
+warning: <workspace>/root-audit-R144-0932/R144/ActualAttainment.lean:46:0: automatically included section variable(s) unused in theorem 'R144.Actual.affineKernelEval_bound':
+  [MeasurableSpace H]
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6796/6809] Built R144.ActualOperatorNorm
+warning: <workspace>/root-audit-R144-0932/R144/ActualOperatorNorm.lean:15:0: automatically included section variable(s) unused in theorem 'R144.Actual.eLpNorm_two_eval':
+  [CompleteSpace H]
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualOperatorNorm.lean:108:0: automatically included section variable(s) unused in theorem 'R144.Actual.paper_orientation_kernel':
+  [CompleteSpace H]
+  [MeasurableSpace H]
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualOperatorNorm.lean:112:0: automatically included section variable(s) unused in theorem 'R144.Actual.paper_orientation_norm':
+  [CompleteSpace H]
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6797/6809] Built R144.ActualRKernel
+warning: <workspace>/root-audit-R144-0932/R144/ActualRKernel.lean:21:70: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualRKernel.lean:21:70: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualRKernel.lean:31:100: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualRKernel.lean:31:100: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6798/6809] Built R144.ActualRComparisonMaps
+warning: <workspace>/root-audit-R144-0932/R144/ActualRComparisonMaps.lean:12:0: automatically included section variable(s) unused in theorem 'R144.Actual.conjCoeff_support':
+  [InnerProductSpace ℂ H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℂ H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualRComparisonMaps.lean:16:0: automatically included section variable(s) unused in theorem 'R144.Actual.conjCoeff_sub':
+  [InnerProductSpace ℂ H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℂ H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6799/6809] Built R144.ActualRComparison
+warning: <workspace>/root-audit-R144-0932/R144/ActualRComparison.lean:17:0: automatically included section variable(s) unused in theorem 'R144.Actual.rEmbeddingBound_iff':
+  [CompleteSpace H]
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualRComparison.lean:47:0: automatically included section variable(s) unused in theorem 'R144.Actual.actual_R_bound_from_D':
+  [CompleteSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualRComparison.lean:82:0: automatically included section variable(s) unused in theorem 'R144.Actual.actual_D_bound_from_R':
+  [CompleteSpace H]
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6800/6809] Built R144.ActualCompactCharges
+warning: <workspace>/root-audit-R144-0932/R144/ActualCompactCharges.lean:20:0: automatically included section variable(s) unused in theorem 'R144.Actual.chargeKernel_integrable':
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualCompactCharges.lean:37:0: automatically included section variable(s) unused in theorem 'R144.Actual.chargePotential_integrable':
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualCompactCharges.lean:101:0: automatically included section variable(s) unused in theorem 'R144.Actual.compact_kernel_bound':
+  [MeasurableSpace H]
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6801/6809] Built R144.ActualRDyadic
+warning: <workspace>/root-audit-R144-0932/R144/ActualRDyadic.lean:56:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6802/6809] Built R144.ActualROperatorNorm
+warning: <workspace>/root-audit-R144-0932/R144/ActualROperatorNorm.lean:15:0: automatically included section variable(s) unused in theorem 'R144.Actual.eLpNorm_two_rEval':
+  [CompleteSpace H]
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6803/6809] Built R144.ActualCompactMaximum
+warning: <workspace>/root-audit-R144-0932/R144/ActualCompactMaximum.lean:99:0: automatically included section variable(s) unused in theorem 'R144.Actual.charge_subtype_map':
+  [InnerProductSpace ℂ H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℂ H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6804/6809] Built R144.ActualComplexEnergy
+warning: <workspace>/root-audit-R144-0932/R144/ActualComplexEnergy.lean:88:0: automatically included section variable(s) unused in theorem 'R144.Actual.compact_density_smul_integrable':
+  [CompleteSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualComplexEnergy.lean:110:0: automatically included section variable(s) unused in theorem 'R144.Actual.actual_complex_R_energy':
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualComplexEnergy.lean:121:0: automatically included section variable(s) unused in theorem 'R144.Actual.actual_complex_K_energy':
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6805/6809] Built R144.ActualPositiveEnergy
+warning: <workspace>/root-audit-R144-0932/R144/ActualPositiveEnergy.lean:15:0: automatically included section variable(s) unused in theorem 'R144.Actual.rChargeKernel_integrable':
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6806/6809] Built R144.ActualMeasureEquilibrium
+warning: <workspace>/root-audit-R144-0932/R144/ActualMeasureEquilibrium.lean:61:0: automatically included section variable(s) unused in theorem 'R144.Actual.chargePotential_scale':
+  [BorelSpace H]
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace H] [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualMeasureEquilibrium.lean:72:0: automatically included section variable(s) unused in theorem 'R144.Actual.chargePotential_map':
+  [TopologicalSpace.SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace.SeparableSpace H] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: <workspace>/root-audit-R144-0932/R144/ActualMeasureEquilibrium.lean:103:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6807/6809] Built R144.ActualPublicV3
+✔ [6808/6809] Built R144
+Build completed successfully.
+real 91.04
+user 99.44
+sys 21.46
+          4504223744  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             8532144  page reclaims
+               14895  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               20253  voluntary context switches
+              440922  involuntary context switches
+         24284387400  instructions retired
+          9136081650  cycles elapsed
+           137966656  peak memory footprint
+BUILD_EXIT=0

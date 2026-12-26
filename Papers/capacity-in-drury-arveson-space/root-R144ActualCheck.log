@@ -1,0 +1,97 @@
+R144.Actual.K_quadratic_real_nonneg.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  {ι : Type u_2} [Fintype ι] (x : ι → Ball H) (c : ι → ℂ) :
+  0 ≤ (∑ i, ∑ j, (starRingEnd ℂ) (c i) * c j * K ↑(x i) ↑(x j)).re
+'R144.Actual.K_quadratic_real_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.kernelVector_inner.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] (x y : Ball H) :
+  ⟪kernelVector x, kernelVector y⟫_ℂ = K ↑x ↑y
+'R144.Actual.kernelVector_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.druryEval_injective.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] :
+  Function.Injective druryEval
+'R144.Actual.druryEval_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.kernelVector_continuous.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] :
+  Continuous kernelVector
+'R144.Actual.kernelVector_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_atomic_weak_max.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  {S : Finset (Ball H)} {w : Ball H → ℝ} (hw : ∀ z ∈ S, 0 ≤ w z) (hU : ∀ z ∈ S, atomicPotential S w z ≤ 1)
+  (x : Ball H) : atomicPotential S w x ≤ 1440
+'R144.Actual.actual_atomic_weak_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.finite_equilibrium.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] (S : Finset (Ball H))
+  (hS : S.Nonempty) :
+  ∃ p T w c,
+    p ∈ finiteHull S ∧
+      (∀ q ∈ finiteHull S, ‖p‖ ≤ ‖q‖) ∧
+        T ⊆ S ∧
+          (∀ z ∈ T, 0 ≤ w z) ∧
+            0 < c ∧
+              c = (‖p‖ ^ 2)⁻¹ ∧
+                atomicMass T w = c ∧
+                  atomicVector T w = ↑c • p ∧
+                    ‖atomicVector T w‖ ^ 2 = c ∧
+                      (∀ x ∈ S, 1 ≤ atomicPotential T w x) ∧
+                        (∀ x ∈ T, atomicPotential T w x = 1) ∧ ∀ (x : Ball H), atomicPotential T w x ≤ 1440
+'R144.Actual.finite_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_probability_energy.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {E : Set (Ball H)} (hE : IsCompact E)
+  (ν : Measure ↑E) [IsProbabilityMeasure ν] : probEnergy E ν = ‖barycenter E ν‖ ^ 2
+'R144.Actual.actual_probability_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_capacity_eq_hull.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {E : Set (Ball H)} (hE : IsCompact E) :
+  probabilityCapacity E = hullCapacity E
+'R144.Actual.actual_capacity_eq_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_probability_minimum.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {E : Set (Ball H)} (hE : IsCompact E)
+  (hne : E.Nonempty) :
+  ∃ ν, IsProbabilityMeasure ν ∧ IsLeast (energySet E) (probEnergy E ν) ∧ probabilityCapacity E = (probEnergy E ν)⁻¹
+'R144.Actual.actual_probability_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_dyadic_capacity.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] (J : Finset ℤ)
+  (f : DruryHilbert H) (E : ℤ → Set (Ball H)) (hE : ∀ j ∈ J, ∀ x ∈ E j, 2 ^ j ≤ |(druryEval f x).re|) :
+  ∑ j ∈ J, 4 ^ j * hullCapacity (E j) ≤ 2881 * ‖f‖ ^ 2
+'R144.Actual.actual_dyadic_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_complex_embedding.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure (Ball H))
+  [IsFiniteMeasure μ] {B : ℝ} (hB : 0 ≤ B) (h : compactCapacityBound μ B) : actualEmbeddingBound μ (17286 * B)
+'R144.Actual.actual_complex_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_capacity_necessary.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure (Ball H))
+  {C : ℝ} (hC : 0 ≤ C) (h : actualEmbeddingBound μ C) : compactCapacityBound μ C
+'R144.Actual.actual_capacity_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_R144_main.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure (Ball H)) [IsFiniteMeasure μ] :
+  capacityConstant μ ≤ embeddingNormSq μ ∧ embeddingNormSq μ ≤ 17286 * capacityConstant μ
+'R144.Actual.actual_R144_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actualEmbeddingMap_ae_eval.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {μ : Measure (Ball H)}
+  {C : ℝ} (hC : 0 ≤ C) (h : actualEmbeddingBound μ C) (f : DruryHilbert H) :
+  ↑↑((actualEmbeddingMap hC h) f) =ᶠ[ae μ] druryEval f
+'R144.Actual.actualEmbeddingMap_ae_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actualEmbeddingMap_norm_sq.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {μ : Measure (Ball H)}
+  {C : ℝ} (hC : 0 ≤ C) (h : actualEmbeddingBound μ C) :
+  ENNReal.ofReal (‖actualEmbeddingMap hC h‖ ^ 2) = embeddingNormSq μ
+'R144.Actual.actualEmbeddingMap_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.paper_orientation_norm.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure (Ball H)) :
+  ⨆ f, (∫⁻ (x : Ball H), ENNReal.ofReal (‖(starRingEnd ℂ) (druryEval f x)‖ ^ 2) ∂μ) / ENNReal.ofReal (‖f‖ ^ 2) =
+    embeddingNormSq μ
+'R144.Actual.paper_orientation_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 12.69
+user 11.09
+sys 0.98
+          4376985600  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              372819  page reclaims
+                5347  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  43  voluntary context switches
+               15150  involuntary context switches
+          2443670610  instructions retired
+           994042319  cycles elapsed
+           100184768  peak memory footprint
+AUDIT_EXIT=0

@@ -1,0 +1,196 @@
+R144.Actual.R_quadratic_real_nonneg.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  {ι : Type u_2} [Fintype ι] (x : ι → Ball H) (c : ι → ℂ) :
+  0 ≤ (∑ i, ∑ j, (starRingEnd ℂ) (c i) * c j * RK (x i) (x j)).re
+'R144.Actual.R_quadratic_real_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_R_gram_identity.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  {ι : Type u_2} [Fintype ι] (x : ι → Ball H) (c : ι → ℂ) :
+  ∑ i, ∑ j, (starRingEnd ℂ) (c i) * c j * RK (x i) (x j) = ↑(‖∑ i, c i • rKernelVector (x i)‖ ^ 2)
+'R144.Actual.actual_R_gram_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.RK_average.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] (x y : Ball H) :
+  RK x y = (K ↑x ↑y + (starRingEnd ℂ) (K ↑x ↑y)) / 2
+'R144.Actual.RK_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.rKernelVector_inner.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] (x y : Ball H) :
+  ⟪rKernelVector x, rKernelVector y⟫_ℂ = RK x y
+'R144.Actual.rKernelVector_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.rKernelEval_reproduces.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] (x y : Ball H) :
+  rKernelEval (rKernelVector y) x = RK x y
+'R144.Actual.rKernelEval_reproduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.rKernelEval_injective.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] :
+  Function.Injective rKernelEval
+'R144.Actual.rKernelEval_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.rKernelVector_continuous.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] :
+  Continuous rKernelVector
+'R144.Actual.rKernelVector_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.rKernel_norm_identity.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  (a : RealKernelHilbert H) : ‖uExt a‖ ^ 2 + ‖vExt a‖ ^ 2 = 2 * ‖a‖ ^ 2
+'R144.Actual.rKernel_norm_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.rKernelEval_average.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  (a : RealKernelHilbert H) (x : Ball H) :
+  rKernelEval a x = (druryEval (uExt a) x + (starRingEnd ℂ) (druryEval (vExt a) x)) / 2
+'R144.Actual.rKernelEval_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.rKernelEval_adjoint.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] (f : DruryHilbert H)
+  (x : Ball H) : rKernelEval ((ContinuousLinearMap.adjoint uMap) f) x = druryEval f x
+'R144.Actual.rKernelEval_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_R_bound_from_D.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure (Ball H)) {C : ℝ} (hC : 0 ≤ C)
+  (h : actualEmbeddingBound μ C) : rEmbeddingBound μ C
+'R144.Actual.actual_R_bound_from_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_D_bound_from_R.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure (Ball H)) {C : ℝ} (hC : 0 ≤ C)
+  (h : rEmbeddingBound μ C) : actualEmbeddingBound μ (2 * C)
+'R144.Actual.actual_D_bound_from_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_lemma_2_1.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure (Ball H)) :
+  (∀ {ι : Type} [inst : Fintype ι] (x : ι → Ball H) (c : ι → ℂ),
+      0 ≤ (∑ i, ∑ j, (starRingEnd ℂ) (c i) * c j * RK (x i) (x j)).re) ∧
+    (∀ (x y : Ball H), 1 / 2 ≤ R ↑x ↑y) ∧
+      rEmbeddingNormSq μ ≤ embeddingNormSq μ ∧ embeddingNormSq μ ≤ 2 * rEmbeddingNormSq μ
+'R144.Actual.actual_lemma_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.rEmbeddingMap_ae_eval.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {μ : Measure (Ball H)} {C : ℝ} (hC : 0 ≤ C)
+  (h : rEmbeddingBound μ C) (f : RealKernelHilbert H) : ↑↑((rEmbeddingMap hC h) f) =ᶠ[ae μ] rKernelEval f
+'R144.Actual.rEmbeddingMap_ae_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.rEmbeddingMap_norm_sq.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {μ : Measure (Ball H)} {C : ℝ} (hC : 0 ≤ C)
+  (h : rEmbeddingBound μ C) : ENNReal.ofReal (‖rEmbeddingMap hC h‖ ^ 2) = rEmbeddingNormSq μ
+'R144.Actual.rEmbeddingMap_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.probabilityCapacity_le_two.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {F : Set (Ball H)} (hF : IsCompact F)
+  (hne : F.Nonempty) : 0 < probabilityCapacity F ∧ probabilityCapacity F ≤ 2
+'R144.Actual.probabilityCapacity_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_atomic_probability_energy_approx.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {F : Set (Ball H)} (hF : IsCompact F)
+  (ν : Measure ↑F) [IsProbabilityMeasure ν] {ε : ℝ} (hε : 0 < ε) :
+  ∃ S,
+    ∃ (hS : ↑S ⊆ F),
+      ∃ w,
+        (∀ z ∈ S, 0 ≤ w z) ∧
+          atomicMass S w = 1 ∧
+            IsProbabilityMeasure (atomicLaw S hS w) ∧ |probEnergy F (atomicLaw S hS w) - probEnergy F ν| < ε
+'R144.Actual.actual_atomic_probability_energy_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_complex_measure_density.{u_1} {α : Type u_1} [MeasurableSpace α] (ν : ComplexMeasure α) :
+  (complexDom ν).withDensityᵥ (complexDensity ν) = ν
+'R144.Actual.actual_complex_measure_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_complex_measure_set_integral.{u_1} {α : Type u_1} [MeasurableSpace α] (ν : ComplexMeasure α)
+  {s : Set α} (hs : MeasurableSet s) : ∫ (x : α) in s, complexDensity ν x ∂complexDom ν = ↑ν s
+'R144.Actual.actual_complex_measure_set_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_conjugate_measure_apply.{u_1} {α : Type u_1} [MeasurableSpace α] (ν : ComplexMeasure α) {s : Set α}
+  (hs : MeasurableSet s) : ↑(actualConjugateMeasure ν) s = (starRingEnd ℂ) (↑ν s)
+'R144.Actual.actual_conjugate_measure_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_ambient_complex_measure_representation.{u_1} {H : Type u_1} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {E : Set (Ball H)}
+  (hE : IsCompact E) (ν : ComplexMeasure (Ball H)) (hSupp : (complexDom ν) Eᶜ = 0) :
+  ∃ νE, VectorMeasure.map νE Subtype.val = ν
+'R144.Actual.actual_ambient_complex_measure_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_complex_R_energy.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {E : Set (Ball H)} (hE : IsCompact E)
+  (ν : ComplexMeasure ↑E) : ↑‖complexRVector ν‖ ^ 2 = actualComplexEnergy ν RK
+'R144.Actual.actual_complex_R_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_complex_K_energy.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {E : Set (Ball H)} (hE : IsCompact E)
+  (ν : ComplexMeasure ↑E) : ↑‖complexKVector ν‖ ^ 2 = actualComplexEnergy ν fun x y => K ↑x ↑y
+'R144.Actual.actual_complex_K_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_double_inner_integral.{u_1, u_2} {α : Type u_1} [MeasurableSpace α] {V : Type u_2}
+  [NormedAddCommGroup V] [InnerProductSpace ℂ V] [CompleteSpace V] (μ : Measure α) (f : α → V) (hf : Integrable f μ) :
+  ↑‖∫ (x : α), f x ∂μ‖ ^ 2 = ∫ (x : α), ∫ (y : α), ⟪f x, f y⟫_ℂ ∂μ ∂μ
+'R144.Actual.actual_double_inner_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.compact_charge_approx.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {F : Set (Ball H)} (hF : IsCompact F)
+  (μ : Measure ↑F) [IsFiniteMeasure μ] (T : Set (Ball H)) (hT : ∀ᵐ (z : ↑F) ∂μ, ↑z ∈ T) {ε : ℝ} (hε : 0 < ε) :
+  ∃ S w, ↑S ⊆ T ∧ (∀ z ∈ S, 0 ≤ w z) ∧ atomicMass S w = chargeMass μ ∧ ‖atomicVector S w - chargeVector μ‖ < ε
+'R144.Actual.compact_charge_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_geometry_lemma.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] (a b c : Ball H) :
+  D ↑a ↑c ≤ 2 * (D ↑a ↑b + D ↑b ↑c) ∧ Δ ↑a ↑c ≤ 3 * (Δ ↑a ↑b + Δ ↑b ↑c)
+'R144.Actual.actual_geometry_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_measure_box_subtype.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {F : Set (Ball H)} (hF : IsCompact F)
+  (lam : Measure ↑F) [IsFiniteMeasure lam] (hU : ∀ (x : ↑F), chargePotential lam ↑x ≤ 1) (x : Ball H) {s : ℝ}
+  (hs : 0 < s) : lam.real {z | Δ ↑x ↑↑z < s} ≤ 81 * s
+'R144.Actual.actual_measure_box_subtype' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_measure_maximum_subtype.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {F : Set (Ball H)} (hF : IsCompact F)
+  (lam : Measure ↑F) [IsFiniteMeasure lam] (hU : ∀ (x : ↑F), chargePotential lam ↑x ≤ 1) (x : Ball H) :
+  chargePotential lam x ≤ 1440
+'R144.Actual.actual_measure_maximum_subtype' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_measure_box.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [MeasurableSpace H]
+  [BorelSpace H] [TopologicalSpace.SeparableSpace H] {F : Set (Ball H)} (hF : IsCompact F) (lam : Measure (Ball H))
+  [IsFiniteMeasure lam] (hSupp : lam Fᶜ = 0) (hU : ∀ x ∈ F, ambientPotential lam x ≤ 1) (x : Ball H) {s : ℝ}
+  (hs : 0 < s) : lam.real {z | Δ ↑x ↑z < s} ≤ 81 * s
+'R144.Actual.actual_measure_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_measure_maximum.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {F : Set (Ball H)} (hF : IsCompact F)
+  (lam : Measure (Ball H)) [IsFiniteMeasure lam] (hSupp : lam Fᶜ = 0) (hU : ∀ x ∈ F, ambientPotential lam x ≤ 1)
+  (x : Ball H) : ambientPotential lam x ≤ 1440
+'R144.Actual.actual_measure_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.minimizing_probability_projection.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {E : Set (Ball H)} (hE : IsCompact E)
+  (hne : E.Nonempty) (ν : Measure ↑E) [IsProbabilityMeasure ν] (hmin : IsLeast (energySet E) (probEnergy E ν)) :
+  (∀ x ∈ E, ‖barycenter E ν‖ ^ 2 ≤ (druryEval (barycenter E ν) x).re) ∧
+    0 < ‖barycenter E ν‖ ^ 2 ∧ probabilityCapacity E = (‖barycenter E ν‖ ^ 2)⁻¹
+'R144.Actual.minimizing_probability_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_equilibrium_measure.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {E : Set (Ball H)} (hE : IsCompact E)
+  (hne : E.Nonempty) (ν : Measure ↑E) [IsProbabilityMeasure ν] (hmin : IsLeast (energySet E) (probEnergy E ν)) :
+  let lam := equilibriumCharge ν;
+  chargeMass lam = probabilityCapacity E ∧
+    ‖rChargeVector lam‖ ^ 2 = probabilityCapacity E ∧
+      (∀ x ∈ E, 1 ≤ chargePotential lam x) ∧
+        (∀ x ∈ actualMeasureSupport (equilibriumAmbient ν), chargePotential lam x = 1) ∧
+          ∀ (x : Ball H), chargePotential lam x ≤ 1440
+'R144.Actual.actual_equilibrium_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.chargeEnergy_identity.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {F : Set (Ball H)} (hF : IsCompact F)
+  (μ : Measure ↑F) [IsFiniteMeasure μ] : ‖chargeVector μ‖ ^ 2 = ∫ (x : ↑F), chargePotential μ ↑x ∂μ
+'R144.Actual.chargeEnergy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.rChargeEnergy_identity.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {F : Set (Ball H)} (hF : IsCompact F)
+  (μ : Measure ↑F) [IsFiniteMeasure μ] : ‖rChargeVector μ‖ ^ 2 = ∫ (x : ↑F), chargePotential μ ↑x ∂μ
+'R144.Actual.rChargeEnergy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.rChargeEnergy_eq_D.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [MeasurableSpace H]
+  [BorelSpace H] [TopologicalSpace.SeparableSpace H] {F : Set (Ball H)} (hF : IsCompact F) (μ : Measure ↑F)
+  [IsFiniteMeasure μ] : ‖rChargeVector μ‖ ^ 2 = ‖chargeVector μ‖ ^ 2
+'R144.Actual.rChargeEnergy_eq_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_r_dyadic_hull.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] (J : Finset ℤ)
+  (f : RealKernelHilbert H) (E : ℤ → Set (Ball H)) (hE : ∀ j ∈ J, ∀ x ∈ E j, 2 ^ j ≤ ‖rKernelEval f x‖) :
+  ∑ j ∈ J, 4 ^ j * hullCapacity (E j) ≤ 2881 * ‖f‖ ^ 2
+'R144.Actual.actual_r_dyadic_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_r_strong_capacity.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] (J : Finset ℤ) (f : RealKernelHilbert H)
+  (E : ℤ → Set (Ball H)) (hcompact : ∀ j ∈ J, IsCompact (E j)) (hE : ∀ j ∈ J, ∀ x ∈ E j, 2 ^ j ≤ ‖rKernelEval f x‖) :
+  ∑ j ∈ J, 4 ^ j * probabilityCapacity (E j) ≤ 2881 * ‖f‖ ^ 2
+'R144.Actual.actual_r_strong_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_R144_main.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure (Ball H)) [IsFiniteMeasure μ] :
+  capacityConstant μ ≤ embeddingNormSq μ ∧ embeddingNormSq μ ≤ 17286 * capacityConstant μ
+'R144.Actual.actual_R144_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actual_probability_minimum.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {E : Set (Ball H)} (hE : IsCompact E)
+  (hne : E.Nonempty) :
+  ∃ ν, IsProbabilityMeasure ν ∧ IsLeast (energySet E) (probEnergy E ν) ∧ probabilityCapacity E = (probEnergy E ν)⁻¹
+'R144.Actual.actual_probability_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+R144.Actual.actualEmbeddingMap_norm_sq.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [TopologicalSpace.SeparableSpace H] {μ : Measure (Ball H)}
+  {C : ℝ} (hC : 0 ≤ C) (h : actualEmbeddingBound μ C) :
+  ENNReal.ofReal (‖actualEmbeddingMap hC h‖ ^ 2) = embeddingNormSq μ
+'R144.Actual.actualEmbeddingMap_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 24.57
+user 23.45
+sys 1.00
+          4437868544  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              377072  page reclaims
+                1408  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  45  voluntary context switches
+               33430  involuntary context switches
+          2395876161  instructions retired
+          1060374405  cycles elapsed
+            98104024  peak memory footprint
+AUDIT_EXIT=0
