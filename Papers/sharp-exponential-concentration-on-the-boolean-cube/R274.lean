@@ -6,3 +6,7 @@ import R274.CoreBounds
 import R274.Symmetrization
 import R274.Entropy
 import R274.Main
+
+import R274.ActualPolynomial
+import R274.ActualPublicV2
+import R274.ActualEquations

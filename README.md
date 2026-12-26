@@ -17,7 +17,7 @@ The directory names follow the paper titles. The original Lean module names are 
 | Riesz Transforms in Ball and Cube BMO | [Verified source and audit](Papers/riesz-transforms-in-ball-and-cube-bmo/) |
 | Sharp Growth and the Orlicz Endpoint in L\'epingle's Inequality | [Verified source and audit](Papers/sharp-growth-and-the-orlicz-endpoint-in-l-epingle-s-inequality/) |
 | The Critical Aperture for Poisson Maximal Functions | [Verified source and audit](Papers/the-critical-aperture-for-poisson-maximal-functions/) |
-| Sharp Exponential Concentration on the Boolean Cube | [Source](Papers/sharp-exponential-concentration-on-the-boolean-cube/) |
+| Sharp Exponential Concentration on the Boolean Cube | [Verified source and audit](Papers/sharp-exponential-concentration-on-the-boolean-cube/) |
 | Dimension-Free Variation and Jumps for Rough Singular Integrals | [Source](Papers/dimension-free-variation-and-jumps-for-rough-singular-integrals/) |
 | Universal Projection Directions of Upper Box Dimension Zero | [Source](Papers/universal-projection-directions-of-upper-box-dimension-zero/) |
 | Weak Endpoint Lower Bounds for Higher Riesz Vectors | [Verified source and audit](Papers/weak-endpoint-lower-bounds-for-higher-riesz-vectors/) |

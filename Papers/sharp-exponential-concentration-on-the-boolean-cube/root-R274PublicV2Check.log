@@ -1,0 +1,122 @@
+R274.actual_equation_1 {n d : ℕ} (hd : d ≤ n) :
+  ↑(D n (d / 2)) ≤ actualN n d ∧ actualN n d ≤ (↑n + 2) ^ 17 * ↑(D n ((d + 1) / 2))
+R274.actual_entropy_log_bound {n d : ℕ} (hn : 1 ≤ n) (hd : d ≤ n) :
+  |Real.log (actualN n d) - ↑n * binEntropy (↑d / (2 * ↑n))| ≤ 20 * Real.log (↑n + 2)
+R274.actual_PS_limit {d : ℕ → ℕ} (hd : ∀ (n : ℕ), d n ≤ n) {θ : ℝ} (hθ : θ ∈ Set.Icc 0 1)
+  (hlim : Tendsto (fun n => ↑(d n) / ↑n) atTop (𝓝 θ)) :
+  Tendsto (fun n => Real.log (actualN n (d n)) / ↑n) atTop (𝓝 (binEntropy (θ / 2)))
+R274.actual_PS_fixed_delta {n d : ℕ} (hn : 1 ≤ n) {δ : ℝ} (hδ : δ ∈ Set.Icc 0 1) (hd : ↑d ≤ δ * ↑n)
+  (f : (Fin n → Bool) → ℂ) (hf : HasDegreeLe n d f) :
+  ‖f‖ ≤ Real.exp (-↑n * (Real.log 2 - binEntropy (δ / 2)) + 20 * Real.log (↑n + 2)) * ∑ x, ‖f x‖
+R274.actual_equation_2 {n d : ℕ} (hd : d ≤ n) :
+  ∃ r,
+    StrictMono r ∧
+      (∀ (i : Fin d), 1 ≤ r i ∧ r i ≤ n) ∧
+        ∃ P,
+          P.natDegree ≤ d ∧
+            Polynomial.eval 0 P = 1 ∧
+              (∀ (Q : Polynomial ℝ), Q.natDegree ≤ d → Polynomial.eval 0 Q = 1 → L1Obj n P ≤ L1Obj n Q) ∧
+                ∀ (x : ℝ), Polynomial.eval x P = ∏ i, (1 - x / ↑(r i))
+R274.actual_equation_3 {n d : ℕ} (hn : 1 ≤ n) {r : Fin d → ℕ} (hr : StrictMono r)
+  (hrm : ∀ (i : Fin d), 1 ≤ r i ∧ r i ≤ n) {k : ℕ} (hk : k ≤ n) (hnot : k ∉ rootSet r) :
+  |Polynomial.eval (↑k) (polyOfRoots (oddRoots r)) / Polynomial.eval (↑k) (polyOfRoots (evenRoots r))| ≤ ↑n ^ 4
+R274.actual_equation_4 {n k : ℕ} (hk : k ≤ n) :
+  w n k ≤ W n k ∧ W n k = ↑(n + 1) / ↑(n + 1 - k) * w n k ∧ W n k ≤ (↑n + 1) * w n k
+R274.actual_equation_5 {n d : ℕ} {r : Fin d → ℕ} (hr : StrictMono r) (hrm : ∀ (i : Fin d), 1 ≤ r i ∧ r i ≤ n) {k : ℕ}
+  (hk2 : 2 ≤ k) (hkn : k + 2 ≤ n) (hm : k - 1 ∈ oddRoots r) (hp : k + 1 ∈ oddRoots r) (hnot : k ∉ oddRoots r) :
+  (↑k + 1) / (↑k - 1) * ((↑(n + 1 - k) + 1) / (↑(n + 1 - k) - 1)) ≤
+    |Polynomial.eval (↑(k - 2)) (polyOfRoots (oddRoots r)) * Polynomial.eval (↑(k + 2)) (polyOfRoots (oddRoots r))| /
+      Polynomial.eval (↑k) (polyOfRoots (oddRoots r)) ^ 2
+R274.actual_equation_6 {n d : ℕ} {r : Fin d → ℕ} (hr : StrictMono r) (hrm : ∀ (i : Fin d), 1 ≤ r i ∧ r i ≤ n) {k : ℕ}
+  (hk2 : 2 ≤ k) (hkn : k + 2 ≤ n) (hm : k - 1 ∈ oddRoots r) (hp : k + 1 ∈ oddRoots r) (hnot : k ∉ oddRoots r) :
+  1 < eq6Factor n k ∧
+    eq6Factor n k ≤
+      W n (k - 2) * Polynomial.eval (↑(k - 2)) (polyOfRoots (oddRoots r)) ^ 2 *
+          (W n (k + 2) * Polynomial.eval (↑(k + 2)) (polyOfRoots (oddRoots r)) ^ 2) /
+        (W n k * Polynomial.eval (↑k) (polyOfRoots (oddRoots r)) ^ 2) ^ 2
+R274.endpoint_dist_le_two_bound {n d : ℕ} {r : Fin d → ℕ} (hr_mem : ∀ (i : Fin d), 1 ≤ r i ∧ r i ≤ n) {k q : ℕ}
+  (hk : k ≤ n) (hq : q ≤ n) (hq_not : q ∉ rootSet r) (h1 : ↑k - ↑q ≤ 2) (h2 : ↑q - ↑k ≤ 2) :
+  W n k * Polynomial.eval (↑k) (polyOfRoots (oddRoots r)) ^ 2 ≤
+    (↑n + 2) ^ 10 * (W n q * Polynomial.eval (↑q) (polyOfRoots (oddRoots r)) ^ 2)
+R274.actual_equation_8 {n q : ℕ} (hq : q ≤ n) :
+  ∏ j ∈ Finset.range (q / 2), (1 + ↑(n - q) / ↑(2 * j + 1)) ^ 2 ≤ (↑q + 1) * ↑(n.choose q)
+R274.weighted_sq_le_L1 {n d : ℕ} {r : Fin d → ℕ} (hr_mono : StrictMono r) (hr_mem : ∀ (i : Fin d), 1 ≤ r i ∧ r i ≤ n) :
+  ∑ k ∈ Finset.range (n + 1), w n k * Polynomial.eval (↑k) (polyOfRoots (oddRoots r)) ^ 2 ≤
+    (↑n + 2) ^ 17 * ∑ k ∈ Finset.range (n + 1), w n k * |Polynomial.eval (↑k) (polyOfRoots (rootSet r))|
+R274.actualN_eq_mvPolynomialSup (n d : ℕ) :
+  actualN n d =
+    sSup
+      {a |
+        ∃ P,
+          P.totalDegree ≤ d ∧
+            (fun x => (MvPolynomial.eval (bitC x)) P) ≠ 0 ∧
+              a = ‖fun x => (MvPolynomial.eval (bitC x)) P‖ / cubeL1 fun x => (MvPolynomial.eval (bitC x)) P}
+'R274.actual_equation_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actual_entropy_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actual_PS_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actual_uniform_counting_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actual_PS_fixed_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actual_equation_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actual_equation_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actual_equation_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actual_equation_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actual_equation_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.endpoint_dist_le_two_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.every_even_root_bounded_by_nonroot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actual_equation_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.weighted_sq_le_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actualN_eq_mvPolynomialSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.cubeProbability_isProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.cubeL1_eq_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.cubeSupNorm_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.actualN_eq_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.degree_iff_polynomial_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.polynomial_restriction_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.totalDegree_walshPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.eval_walshPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.symmetrize_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.exists_L1_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.augment_minimizer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.exists_minimizer_with_d_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.exists_root_minimizer_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.outside_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.outside_root_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.interior_P1_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.interior_weighted_strict_log_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.root_block_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.terminal_block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.terminal_inside_prod_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.prod_odd_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.prod_odd_sq_le_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.prod_one_add_div_eq_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.walsh_cauchy_schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.lower_bound_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.exp_binEntropy_div_le_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.D_le_mul_exp_binEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.log_D_floor_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.log_D_ceil_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.binEntropy_eq_negMulLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.eq1_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.polyanskiy_samorodnitsky_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R274.polyanskiy_samorodnitsky_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 15.89
+user 14.71
+sys 0.84
+          2492923904  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              251613  page reclaims
+                2310  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  43  voluntary context switches
+               25216  involuntary context switches
+          2433980216  instructions retired
+          1030331535  cycles elapsed
+            98202376  peak memory footprint
+AUDIT_EXIT=0

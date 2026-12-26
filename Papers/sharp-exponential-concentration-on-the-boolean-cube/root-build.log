@@ -1,0 +1,36 @@
+✔ [2813/2832] Built R274.Basic
+✔ [2814/2832] Built R274.AlternatingSplit
+✔ [2816/2832] Built R274.Symmetrization
+✔ [2817/2832] Built R274.RootBlocks
+✔ [2820/2832] Built R274.TerminalBlock
+✔ [2822/2832] Built R274.CoreBounds
+✔ [2826/2832] Built R274.Entropy
+✔ [2827/2832] Built R274.Main
+✔ [2828/2832] Built R274.ActualPolynomial
+✔ [2829/2832] Built R274.ActualPublicV2
+⚠ [2830/2832] Built R274.ActualEquations
+warning: <workspace>/root-audit-R274-0911/R274/ActualEquations.lean:122:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2831/2832] Built R274
+Build completed successfully.
+real 56.46
+user 93.89
+sys 8.37
+          2744385536  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2648789  page reclaims
+                1377  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                7032  voluntary context switches
+              497055  involuntary context switches
+         11881716311  instructions retired
+          4868344562  cycles elapsed
+           122287168  peak memory footprint
+BUILD_EXIT=0
