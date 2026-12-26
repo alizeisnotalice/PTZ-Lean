@@ -1,0 +1,11 @@
+Delta exact order: ['EndpointDigitLaw', 'EndpointMissingChild', 'EndpointScaleBudget', 'EndpointBranching', 'ManuscriptLemma31', 'FullOriginalPaper']
+Manifest and 335 byte-identical + six exact new modules PASS; waiting root main acceptance
+PASS 1/8 EndpointDigitLaw 17.93s
+PASS 2/8 EndpointMissingChild 12.72s
+PASS 3/8 EndpointScaleBudget 9.63s
+PASS 4/8 EndpointBranching 11.98s
+PASS 5/8 ManuscriptLemma31 6.95s
+PASS 6/8 FullOriginalPaper 17.49s
+PASS 7/8 AuditLemma31 43.28s
+PASS 8/8 ExactLemma31 10.67s
+FULL ORIGINAL V2 ROOT INDEPENDENT PASS, 341 source modules 120 direct standard-only checks

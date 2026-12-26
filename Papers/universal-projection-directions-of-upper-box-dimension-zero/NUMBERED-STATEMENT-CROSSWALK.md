@@ -1,0 +1,25 @@
+# Exact public v2 numbered statement crosswalk
+
+Public source: Hexagon 2612.07287v2, *Universal Projection Directions of Upper Box Dimension Zero*, canonical public file lock inspected on Mac mini, unchanged. 
+- main-public.tex SHA256 80479bf29be9842eeb433405b9506a1cf16dd37cf50ed5da811e7041b33975d0
+- preview-v2.pdf SHA256 9dbab9167dffeacc123cb85634691be30b31fe69579e38e3b8ab075f62deb827
+
+The source contains exactly two numbered theorem/lemma statements.
+
+**Theorem 1.1 (lines 82–89).** 
+`R339.CSWZ.actual_grassmann_full_law`, in ActualProjectionTheorem.lean, for all natural k,m>0 (d=k+m). Genuine probability on the Grassmannian represented as rank-k symmetric orthogonal projector matrices, non-atomic, true compact support of upper box dimension zero. The actual Hausdorff dimension equality for each fixed analytic E and actual lower measure-dimension equality for each fixed finite nonzero positive Borel σ hold ν-a.e.; exceptional sets source-specific as printed. No extra external theorem input. See ExactStatements.log.
+
+§2 previously named CSWZ finite projection input: actual affine-plane point-dependent shadings, all geometric projections/grid counts, original subcritical Frostman parameters. Actual positive-chart critical and KT estimate improvement applied to sticky/high and genuine nonsticky small/large-drop branches. Both uniform-gain declarations choose ε and positive gain BEFORE arbitrary macro-block B; B-specific depth thresholds follow, and only afterwards can uniform extraction choose a large B. Every arbitrary physical dyadic depth handled by exact bounded depth coarsening and true shading/Frostman transfers. Actual prior critical exponent, not assumed zero, is improved with genuine strict decrease; trivial exponent k and sInf-closedness prove actual exponent zero. Exact reverse reflection and strict cube boundary removal, ordinary-to-all B reblock. `actual_critical_zero`, `actual_affine_furstenberg`; actual analytic-set Frostman from compact capacity approximation `actual_analytic_frostman`; both discharged inside final main theorem. No unexplained source theorem is treated as a proved axiom. A sufficient positive-gain form is independently proved where the exact printed numerical CSWZ auxiliary coefficient is not needed; not a claim of formalizing all of the external CSWZ papers.
+
+§3–§6 main existence construction: true independent compact digit law, branching mass and stage spacing, mass bins and actual finite exclusion, measure/analytic-set transfer and actual Grassmann chart. Theorem 1.1 is existential, so using the verified alternative interior-digit witness 1,b−2 with suitable smaller constants and base-block resolutions does not change the stated conclusion. The literal separate Lemma 3.1 is now proved as well, not inferred from that alternative.
+
+**Lemma 3.1 (lines 114–116).**
+`R339.Actual.manuscript_lemma_3_1`, in ManuscriptLemma31.lean, exact original endpoint law, and `literal_finite_branching` strengthens by allowing any Borel Θ, not only subsets of the support.
+
+- EndpointDigitLaw.lean: actual independent uniform product path measure, digitNat values 0,b−1, actual point map `sum' a, digit·b^{-n a}` with inactive digits zero. Positive strictly increasing arbitrary sequence of active levels. True law is the measure map and actual topological support equals compact range (`endpoint_lawSupport_eq`). No assumption of a support equality, or of boundary-nullness.
+- Ordinary integer dyadic depth j, not just j=BN; N=⌊j/B⌋. Exact finite block hypothesis `∀a,a+M≤j/B→∃i,a<n i∧n i≤a+M`, i.e. every consecutive M-level block through N has an active level. D,M>0 (the manuscript's dimension/positive block convention); b=2^B≥32√D, no extra scale cutoff.
+- Actual Euclidean open ball (via the verified Euclidean distance representation), arbitrary normalized Euclidean hyperplane normals and distance strip; true singular dyadic scale count over every i=0,…,j. This is the all-hyperplane condition permitted in v2 §2, so includes rank-one model normals.
+- Exactly the printed constants: `endpointK B M=M*(B+1)`; `endpointH D B M=B*(M+3)+ceil(log₂(2√D))+3`; `endpointC D=-log₂(1-2^{-D})`; `endpointBeta D B M=min(b^{-M}/(32√D),min(c/K,1/2))`; `endpointConst D B M=2^{β_M H}`. The result is actual measure `μ(Θ)≤ofReal(C_M * 2^{-β_M ℓ})`.
+- Real endpoint missing-child geometry uses an actual positive ball-interior margin from the selected level and full endpoint tail side length; the chosen auxiliary integer rounding h=floor((i+ceil(log₂(2√D)))/B)+1 is an alternative valid proof choice, bounded by the same H and K. Exact Borel mass via retained prefix cylinders on the original independent product path space avoids relying on dyadic boundary choices. No weaker constants, generic digit replacement, or base-scale restriction.
+
+Both numbered statements independently kernel checked in the isolated Lean 4.20.0 cloud source development, including exact statements and transitive axioms audits. An independent clean source-only replay of all 341 local modules and all 120 direct axiom queries succeeded on December 26, 2026; see verification/ROOT-RESULT.json.

@@ -1,0 +1,91 @@
+R339.CSWZ.actual_grassmann_full_law (k m : ℕ) (hk : 0 < k) (hm : 0 < m) :
+  ∃ ν,
+    R339.Actual.GrassmannLawSupport k m ν ∧
+      R339.Actual.UniversalMeasureProperty k m ν ∧ R339.Actual.UniversalAnalyticSetProperty k m ν
+R339.CSWZ.actual_affine_furstenberg (B k m : ℕ) (hB : 0 < B) (hk : 0 < k) (hm : 0 < m) :
+  R339.CSWZ.LiteralAffineFurstenbergInput B k m
+R339.CSWZ.actual_critical_zero {B k m : ℕ} (hB : 0 < B) (hk : 0 < k) (hm : 0 < m) {s : ℝ} (hs : 0 < s) (hs1 : s ≤ 1) :
+  R339.CSWZ.CriticalFurst B k m s 0
+R339.CSWZ.actual_uniform_nonsticky_gain {k m : ℕ} (hk : 0 < k) (hm : 0 < m) {s η ξ : ℝ} (hs : 0 < s) (hs1 : s ≤ 1)
+  (hη : 0 < η) (hξ : 0 < ξ) (hCrit : R339.CSWZ.PositiveCriticalFurst 1 k m s η)
+  (hKT : R339.CSWZ.PositiveKTFurst 1 k m s η) :
+  ∃ μ ε ω,
+    0 < μ ∧
+      μ < η ∧
+        0 < ε ∧
+          0 < ω ∧
+            ∀ (B : ℕ),
+              0 < B →
+                ∃ J0,
+                  ∀ j ≥ J0,
+                    ∀ (U : Finset (R339.Actual.Param (k + m))),
+                      R339.CSWZ.GridPoints (R339.Actual.baseScale B j) U →
+                        R339.CSWZ.CubeUniform B j U →
+                          (∀ p ∈ U, ∀ (i : Fin (k + m)), 0 ≤ p i ∧ p i < 1) →
+                            (∀ i ≤ j, ↑k * ↑i - ε * ↑j ≤ R339.CSWZ.cubeBranchLog B U i) →
+                              R339.CSWZ.cubeBranchLog B U j ≤ (↑k + ω) * ↑j →
+                                (∃ n ≤ j, ↑k * ↑n + ξ * ↑j ≤ R339.CSWZ.cubeBranchLog B U n) →
+                                  ∀ (M : ℕ),
+                                    0 < M →
+                                      ∀ (S : R339.Actual.Param (k + m) → Finset (R339.Actual.Lattice (k * m))),
+                                        (∀ p ∈ U, (S p).card = M) →
+                                          (∀ p ∈ U, ∀ g ∈ S p, R339.CSWZ.StrictGridDirection (B * j) g) →
+                                            (∀ p ∈ U,
+                                                R339.CSWZ.directionGridSpread (B * j) (S p) s
+                                                  (R339.Actual.baseScale B j ^ (-ε))) →
+                                              R339.Actual.baseScale B j ^ (η - ↑k - μ) * ↑M ≤
+                                                ↑(R339.CSWZ.affineGridFamily (B * j) U S).card
+R339.CSWZ.actual_uniform_critical_gain_allB {k m : ℕ} (hk : 0 < k) (hm : 0 < m) {s η : ℝ} (hs : 0 < s) (hs1 : s ≤ 1)
+  (hη : 0 < η) (hCrit : R339.CSWZ.PositiveCriticalFurst 1 k m s η) (hKT : R339.CSWZ.PositiveKTFurst 1 k m s η) :
+  ∃ e r,
+    0 < e ∧
+      0 < r ∧
+        r < η ∧
+          ∀ (B : ℕ),
+            0 < B →
+              ∃ J,
+                ∀ j ≥ J,
+                  ∀ (U : Finset (R339.Actual.Param (k + m))),
+                    R339.CSWZ.GridPoints (R339.Actual.baseScale B j) U →
+                      R339.CSWZ.CubeUniform B j U →
+                        (∀ p ∈ U, ∀ (i : Fin (k + m)), 0 ≤ p i ∧ p i < 1) →
+                          (∀ i ≤ j, ↑k * ↑i - e * ↑j ≤ R339.CSWZ.cubeBranchLog B U i) →
+                            ∀ (M : ℕ),
+                              0 < M →
+                                ∀ (S : R339.Actual.Param (k + m) → Finset (R339.Actual.Lattice (k * m))),
+                                  (∀ p ∈ U, (S p).card = M) →
+                                    (∀ p ∈ U, ∀ g ∈ S p, R339.CSWZ.StrictGridDirection (B * j) g) →
+                                      (∀ p ∈ U,
+                                          R339.CSWZ.directionGridSpread (B * j) (S p) s
+                                            (R339.Actual.baseScale B j ^ (-e))) →
+                                        R339.Actual.baseScale B j ^ (η - ↑k - r) * ↑M ≤
+                                          ↑(R339.CSWZ.affineGridFamily (B * j) U S).card
+R339.CSWZ.actual_positive_critical_improvement {k m : ℕ} (hk : 0 < k) (hm : 0 < m) {s η : ℝ} (hs : 0 < s) (hs1 : s ≤ 1)
+  (hη : 0 < η) (hηk : η ≤ ↑k) (hCrit : R339.CSWZ.PositiveCriticalFurst 1 k m s η)
+  (hKT : R339.CSWZ.PositiveKTFurst 1 k m s η) : ∃ η', 0 ≤ η' ∧ η' < η ∧ R339.CSWZ.PositiveCriticalFurst 1 k m s η'
+R339.CSWZ.actual_critical_selfImprovement (k m : ℕ) (hk : 0 < k) (hm : 0 < m) {s : ℝ} (hs : 0 < s) (hs1 : s ≤ 1)
+  (η : ℝ) :
+  0 < η → η ≤ ↑k → R339.CSWZ.CriticalFurst 1 k m s η → ∃ η', 0 ≤ η' ∧ η' < η ∧ R339.CSWZ.CriticalFurst 1 k m s η'
+def R339.Actual.GrassmannLawSupport : (k m : ℕ) →
+  MeasureTheory.Measure (R339.Actual.Param ((k + m) * (k + m))) → Prop :=
+fun k m ν =>
+  MeasureTheory.IsProbabilityMeasure ν ∧
+    (∀ (x : R339.Actual.Param ((k + m) * (k + m))), ν {x} = 0) ∧
+      IsCompact (R339.Actual.lawSupport ν) ∧
+        R339.Actual.UpperBoxZero (R339.Actual.lawSupport ν) ∧
+          R339.Actual.lawSupport ν ⊆ R339.Actual.GrassmannMatrices k m ∧ ν (R339.Actual.lawSupport ν) = 1
+def R339.Actual.UniversalMeasureProperty : (k m : ℕ) →
+  MeasureTheory.Measure (R339.Actual.Param ((k + m) * (k + m))) → Prop :=
+fun k m ν =>
+  ∀ (σ : MeasureTheory.Measure (R339.Actual.Param (k + m))),
+    MeasureTheory.IsFiniteMeasure σ →
+      0 < σ Set.univ →
+        ∀ᵐ (p : R339.Actual.Param ((k + m) * (k + m))) ∂ν,
+          R339.Actual.lowerMeasureDim (MeasureTheory.Measure.map (R339.Actual.orthogonalAction p) σ) =
+            min (↑k) (R339.Actual.lowerMeasureDim σ)
+def R339.Actual.UniversalAnalyticSetProperty : (k m : ℕ) →
+  MeasureTheory.Measure (R339.Actual.Param ((k + m) * (k + m))) → Prop :=
+fun k m ν =>
+  ∀ (E : Set (R339.Actual.Param (k + m))),
+    MeasureTheory.AnalyticSet E →
+      ∀ᵐ (p : R339.Actual.Param ((k + m) * (k + m))) ∂ν, dimH (R339.Actual.orthogonalAction p '' E) = min (↑k) (dimH E)

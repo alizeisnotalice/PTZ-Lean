@@ -1,0 +1,3 @@
+Raw token candidates (comments included): 1
+('CSWZGaussianMoments.lean', 71, 'constant is deliberately not optimized for the inverse theorem. -/')
+No actual author-added axioms or bare proof placeholders; any listed sentence is a comment. Final transitive axioms verify this independently of token scanning.

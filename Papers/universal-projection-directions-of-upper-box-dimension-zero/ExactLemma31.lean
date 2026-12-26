@@ -1,0 +1,17 @@
+import R339.FullOriginalPaper
+#print R339.Actual.endpointDigitNat
+#print R339.Actual.endpointPoint
+#print R339.Actual.endpointLaw
+#print R339.Actual.endpointSingular
+#print R339.Actual.endpointSingularScales
+#print R339.Actual.endpointOffset
+#print R339.Actual.endpointH
+#print R339.Actual.endpointK
+#print R339.Actual.endpointC
+#print R339.Actual.endpointGeomBeta
+#print R339.Actual.endpointBeta
+#print R339.Actual.endpointConst
+#check R339.Actual.manuscript_lemma_3_1
+#check R339.Actual.literal_finite_branching
+#check R339.Actual.endpoint_lawSupport_eq
+#check R339.CSWZ.actual_grassmann_full_law

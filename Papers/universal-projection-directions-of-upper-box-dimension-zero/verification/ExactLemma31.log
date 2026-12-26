@@ -1,0 +1,46 @@
+def R339.Actual.endpointDigitNat : ℕ → Bool → ℕ :=
+fun b v => if v = true then b - 1 else 0
+def R339.Actual.endpointPoint : {D : ℕ} → ℕ → (ℕ → ℕ) → R339.Actual.Paths D → R339.Actual.Param D :=
+fun {D} b n ω i => ∑' (a : ℕ), R339.Actual.endpointTerm b n ω i a
+def R339.Actual.endpointLaw : {D : ℕ} → ℕ → (ℕ → ℕ) → MeasureTheory.Measure (R339.Actual.Param D) :=
+fun {D} b n => MeasureTheory.Measure.map (R339.Actual.endpointPoint b n) (R339.Actual.pathMeasure D)
+def R339.Actual.endpointSingular : {D : ℕ} → Set (R339.Actual.Param D) → R339.Actual.Param D → ℝ → ℝ → Prop :=
+fun {D} Θ x r β =>
+  ∃ v u,
+    R339.CSWZ.euclideanDist v 0 = 1 ∧ ∀ y ∈ Θ, R339.CSWZ.euclideanDist y x < r → |R339.Actual.scalarDot v y - u| ≤ β * r
+def R339.Actual.endpointSingularScales : {D : ℕ} → Set (R339.Actual.Param D) → R339.Actual.Param D → ℕ → ℝ → Finset ℕ :=
+fun {D} Θ x j β => {i ∈ Finset.range (j + 1) | R339.Actual.endpointSingular Θ x (R339.Actual.dyScale i) β}
+def R339.Actual.endpointOffset : ℕ → ℕ :=
+fun D => ⌈Real.log (2 * √↑D) / Real.log 2⌉₊
+def R339.Actual.endpointH : ℕ → ℕ → ℕ → ℕ :=
+fun D B M => B * (M + 3) + R339.Actual.endpointOffset D + 3
+def R339.Actual.endpointK : ℕ → ℕ → ℕ :=
+fun B M => M * (B + 1)
+def R339.Actual.endpointC : ℕ → ℝ :=
+fun D => -Real.log (1 - (2 ^ D)⁻¹) / Real.log 2
+def R339.Actual.endpointGeomBeta : ℕ → ℕ → ℕ → ℝ :=
+fun D B M => R339.Actual.baseInv (2 ^ B) ^ M / (32 * √↑D)
+def R339.Actual.endpointBeta : ℕ → ℕ → ℕ → ℝ :=
+fun D B M =>
+  min (R339.Actual.endpointGeomBeta D B M) (min (R339.Actual.endpointC D / ↑(R339.Actual.endpointK B M)) (1 / 2))
+def R339.Actual.endpointConst : ℕ → ℕ → ℕ → ℝ :=
+fun D B M => 2 ^ (R339.Actual.endpointBeta D B M * ↑(R339.Actual.endpointH D B M))
+R339.Actual.manuscript_lemma_3_1 {D B M j : ℕ} (hD : 0 < D) (hM : 0 < M) (hb : 32 * √↑D ≤ ↑(2 ^ B)) (n : ℕ → ℕ)
+  (hn : StrictMono n) (hn0 : 0 < n 0) (hGap : ∀ (a : ℕ), a + M ≤ j / B → ∃ i, a < n i ∧ n i ≤ a + M) (ℓ : ℕ)
+  (Θ : Set (R339.Actual.Param D)) (hΘ : MeasurableSet Θ)
+  (hSupp : Θ ⊆ R339.Actual.lawSupport (R339.Actual.endpointLaw (2 ^ B) n))
+  (hSing : ∀ x ∈ Θ, ℓ ≤ (R339.Actual.endpointSingularScales Θ x j (R339.Actual.endpointBeta D B M)).card) :
+  (R339.Actual.endpointLaw (2 ^ B) n) Θ ≤
+    ENNReal.ofReal (R339.Actual.endpointConst D B M * 2 ^ (-R339.Actual.endpointBeta D B M * ↑ℓ))
+R339.Actual.literal_finite_branching {D B M j : ℕ} (hD : 0 < D) (hM : 0 < M) (hb : 32 * √↑D ≤ ↑(2 ^ B)) (n : ℕ → ℕ)
+  (hn : StrictMono n) (hn0 : 0 < n 0) (hGap : ∀ (a : ℕ), a + M ≤ j / B → ∃ i, a < n i ∧ n i ≤ a + M) (ℓ : ℕ)
+  (Θ : Set (R339.Actual.Param D)) (hΘ : MeasurableSet Θ)
+  (hSing : ∀ x ∈ Θ, ℓ ≤ (R339.Actual.endpointSingularScales Θ x j (R339.Actual.endpointBeta D B M)).card) :
+  (R339.Actual.endpointLaw (2 ^ B) n) Θ ≤
+    ENNReal.ofReal (R339.Actual.endpointConst D B M * 2 ^ (-R339.Actual.endpointBeta D B M * ↑ℓ))
+R339.Actual.endpoint_lawSupport_eq {D b : ℕ} (hb : 4 ≤ b) (n : ℕ → ℕ) (hn : StrictMono n) :
+  R339.Actual.lawSupport (R339.Actual.endpointLaw b n) = R339.Actual.endpointSupport b n
+R339.CSWZ.actual_grassmann_full_law (k m : ℕ) (hk : 0 < k) (hm : 0 < m) :
+  ∃ ν,
+    R339.Actual.GrassmannLawSupport k m ν ∧
+      R339.Actual.UniversalMeasureProperty k m ν ∧ R339.Actual.UniversalAnalyticSetProperty k m ν

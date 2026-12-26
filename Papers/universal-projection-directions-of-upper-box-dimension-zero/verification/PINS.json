@@ -1,0 +1,11 @@
+{
+  "mathlib": "c211948581bde9846a99e32d97a03f0d5307c31e",
+  "plausible": "2ac43674e92a695e96caac19f4002b25434636da",
+  "LeanSearchClient": "6c62474116f525d2814f0157bb468bf3a4f9f120",
+  "importGraph": "a11bcb5238149ae5d8a0aa5e2f8eddf8a3a9b27d",
+  "proofwidgets": "21e6a0522cd2ae6cf88e9da99a1dd010408ab306",
+  "aesop": "ddfca7829bf8aa4083cdf9633935dddbb28b7b2a",
+  "Qq": "2865ea099ab1dd8d6fc93381d77a4ac87a85527a",
+  "batteries": "7a0d63fbf8fd350e891868a06d9927efa545ac1e",
+  "Cli": "f9e25dcbed001489c53bceeb1f1d50bbaf7451d4"
+}

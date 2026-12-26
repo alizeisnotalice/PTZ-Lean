@@ -1,0 +1,969 @@
+{
+  "status": "PASS_FULL_ORIGINAL_V2",
+  "local_modules": 341,
+  "main": {
+    "status": "PASS_MAIN_ONLY",
+    "local_modules": 335,
+    "additional_modules": 3,
+    "direct_axioms": {
+      "R339.CSWZ.pair_fiber_partition": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_pair_fiber_comparable": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_joint_pair_regularize": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.slabletPointLabel_same": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_slablet_incidence_union": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_slablet_direction_weight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_protected_slablet_union": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.dyScale_neg_depth_mono": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.dyScale_neg_pow_nat": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_finite_positive_budget": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_depth_threshold": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_nonsticky_loss_powers": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actualIncidence_point_sum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.PreparedNonsticky": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_nonsticky_prepare": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.fineAffineOnPair_subset": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_nonsticky_small_assembly": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.largeObservationNatType": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.largeObservationNat": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.largeObservationType": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.largeObservation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actualFiberImage_compare_of_instances": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.LargeRefined": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_point_count_upper": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_mid_slablet_fiber_card": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_large_refinement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_point_coarse_image": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_point_coarse_child_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_nonsticky_large_assembly": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_uniform_nonsticky_gain": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_uniform_critical_gain_allB": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.StrictCriticalFurst": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.critical_to_strict": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_strict_cube_frostman": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.strict_to_critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.intDirection_literalSpread": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.coordinateProjection_halfReflect": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.reflected_positive_affine_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.PositiveCriticalFurst_strict": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.PositiveCriticalFurst_to_actual": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.baseScale_one_mul": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.baseCell_reblock": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.cellUnion_reblock": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.literalSpread_reblock": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.affineCellCount_reblock": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_critical_reblock": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.PositiveKTFurst_reblock": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.PositiveCriticalFurst_reblock": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_positive_critical_improvement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_critical_selfImprovement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_critical_zero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_affine_furstenberg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_grassmann_full_law": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.Actual.GrassmannLawSupport": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.Actual.UniversalMeasureProperty": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.Actual.UniversalAnalyticSetProperty": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.Actual.actual_analytic_frostman": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.Actual.actual_grassmann_full_law_of_CSWZ": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.Actual.actual_grassmann_full_law_of_CSWZ_Frostman": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.actual_grassmann_law_of_affine_furstenberg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.literalAffine_of_critical_zero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "R339.CSWZ.criticalFurst_zero_of_selfImprovement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "exact_source_manifest": "8ceb90a6d9572a5d06bcd6324203d57194e63e693939ef44ae6adc2656684bd9",
+    "pins": {
+      "mathlib": "c211948581bde9846a99e32d97a03f0d5307c31e",
+      "plausible": "2ac43674e92a695e96caac19f4002b25434636da",
+      "LeanSearchClient": "6c62474116f525d2814f0157bb468bf3a4f9f120",
+      "importGraph": "a11bcb5238149ae5d8a0aa5e2f8eddf8a3a9b27d",
+      "proofwidgets": "21e6a0522cd2ae6cf88e9da99a1dd010408ab306",
+      "aesop": "ddfca7829bf8aa4083cdf9633935dddbb28b7b2a",
+      "Qq": "2865ea099ab1dd8d6fc93381d77a4ac87a85527a",
+      "batteries": "7a0d63fbf8fd350e891868a06d9927efa545ac1e",
+      "Cli": "f9e25dcbed001489c53bceeb1f1d50bbaf7451d4"
+    },
+    "times_seconds": {
+      "CSWZFiniteChernoff": 10.560445054999946,
+      "CSWZTranslateCollision": 12.62951551399965,
+      "CSWZUniformTree": 10.358989241998643,
+      "ActualDigitCore": 12.74448876399947,
+      "ActualDigitSupport": 13.658956158000365,
+      "Branching": 11.672883281000395,
+      "BoxDim": 15.14937781700064,
+      "ActualUpperBox": 10.446578539000257,
+      "ActualBaseCells": 10.41213070899903,
+      "ActualBranchTree": 10.168486521999512,
+      "ActualMissingChild": 8.241684590999284,
+      "ActualScaleCount": 7.565851170000315,
+      "ActualRetained": 5.0118547059992125,
+      "ActualSpread": 5.367327741001645,
+      "ActualSpreadMass": 12.396753699998953,
+      "ActualSpreadSubfamily": 8.761504921998494,
+      "ActualHighMass": 5.654081999000482,
+      "ActualHighMassDim": 6.255721554000047,
+      "ActualRestriction": 7.495032142000127,
+      "ActualMeasureTransfer": 5.892183481999382,
+      "ActualGrid": 6.570572366999841,
+      "ActualCoordinateProjection": 6.444485078000071,
+      "ActualMassBins": 5.787318998998671,
+      "ActualBadEvents": 6.513810063999699,
+      "ActualBinExtraction": 7.106654590999824,
+      "ActualSelectedGeometry": 6.71948652699939,
+      "ActualHausdorffGridCover": 11.716478681000808,
+      "ActualScaleGridCover": 8.43800470899987,
+      "ActualBadLimsup": 10.102641941999536,
+      "ExternalCSWZInput": 5.809005467999668,
+      "CSWZLiteralGeometry": 8.406464091998714,
+      "CSWZLiteralProjection": 10.74775225600024,
+      "FrostmanTreeCore": 7.485004387999652,
+      "FrostmanCapacitySubmodular": 6.712247639999987,
+      "FrostmanCylinderReplacement": 5.359411809999074,
+      "FrostmanOpenCapacity": 6.796055510998485,
+      "FrostmanChoquetCapacity": 6.467281252998873,
+      "FrostmanAnalyticPruning": 6.397682560998874,
+      "FrostmanAnalyticCompact": 6.328201080999861,
+      "FrostmanFlow": 7.126288227000259,
+      "FrostmanBinaryCoding": 9.847575465000773,
+      "FrostmanPositiveCapacity": 11.31581136800014,
+      "FrostmanClopenMass": 8.026098430000275,
+      "FrostmanTreeMeasure": 6.774153935999493,
+      "FrostmanEuclideanMeasure": 9.930894048000482,
+      "CSWZSnapGeometry": 6.760379155999544,
+      "CSWZCubeEncoding": 7.959617496999272,
+      "CSWZCubeUniform": 7.798531119999097,
+      "CSWZCubeHierarchy": 10.439544971999567,
+      "CSWZDescendantCounts": 7.125713950999852,
+      "CSWZActualRegular": 7.8095140009991155,
+      "CSWZRegularInterpolation": 10.32323409700075,
+      "CSWZThinning": 7.611163563999071,
+      "CSWZKatzTaoThinning": 16.30999005999911,
+      "CSWZTranslateGrid": 7.197554598000352,
+      "CSWZTranslateSelect": 9.323649930998727,
+      "CSWZTranslateAsymptotic": 11.055033329999787,
+      "CSWZCentralTranslation": 14.907411956999567,
+      "CSWZBSGUnitLocalization": 11.762100010999347,
+      "CSWZLindebergTaylor": 11.43166741999994,
+      "CSWZLindebergStep": 10.4591032240005,
+      "CSWZLindebergSum": 16.346527349998723,
+      "CSWZFiniteCovariance": 9.178601009998602,
+      "CSWZFiniteLaws": 6.0781424319993675,
+      "CSWZGaussianMatch": 9.011065665001297,
+      "CSWZGaussianMoments": 8.030210861999876,
+      "CSWZGaussianQuadratic": 8.893555676000688,
+      "CSWZGaussianArray": 11.322856802000388,
+      "CSWZGaussianSpectral": 11.218270389999816,
+      "CSWZGaussianProduct": 7.69756481100012,
+      "CSWZFiniteEntropy": 10.364851588999954,
+      "CSWZEntropyComponents": 8.049234150999837,
+      "CSWZEntropyIncrement": 8.086754878999272,
+      "CSWZMeasurePartition": 6.563439415000175,
+      "CSWZGaussianCellBounds": 9.582500452999739,
+      "CSWZGridPartition": 10.507571447000373,
+      "CSWZGaussianGridEntropy": 10.170633830000952,
+      "CSWZSmoothCellTests": 7.533780152998588,
+      "CSWZSmoothRectApprox": 8.085680259999208,
+      "CSWZRectProbability": 6.557024174000617,
+      "CSWZArrayEntropyClose": 25.39102393199937,
+      "CSWZGaussianTail": 8.792122237000513,
+      "CSWZCovarianceRank": 7.709172128999853,
+      "CSWZFiniteLawConvolution": 7.544307439000477,
+      "CSWZEntropyTruncation": 5.1145262959998945,
+      "CSWZFinitePartitionEntropy": 4.5702490379990195,
+      "CSWZRotatedGridEntropy": 7.867503383999065,
+      "CSWZActualGridTruncation": 8.437327237001227,
+      "CSWZDependentChoice": 18.94312450000143,
+      "CSWZSymmetryEnergy": 8.04103234700051,
+      "CSWZEnergyPopular": 6.15743444400141,
+      "CSWZBSGPaths": 5.5053863110006205,
+      "CSWZSymmetricBSG": 9.14117353399888,
+      "CSWZProtectedRefinement": 8.382142264999857,
+      "CSWZJointFiberPigeonhole": 6.8737861159988825,
+      "CSWZDifferenceRegular": 13.661764178999874,
+      "CSWZDifferenceTransfer": 11.295942501999889,
+      "CSWZBSGChain": 8.966510833999564,
+      "CSWZSymmetryCover": 7.395321439000327,
+      "CSWZBSGSumsetReceiver": 10.653478960999564,
+      "CSWZBSGChainReceiver": 11.714660577999894,
+      "CSWZBSGAsymptotic": 51.547531501000776,
+      "CSWZCommonGridParams": 21.76520893000088,
+      "CSWZLocalEntropyGain": 29.588074063000022,
+      "CSWZConditionalConcavity": 6.9427018239985046,
+      "CSWZFiniteMixture": 7.309802933001265,
+      "CSWZFiniteAffineLaw": 7.205288758999814,
+      "CSWZRepeatedMixture": 8.414956409000297,
+      "CSWZUniformConditioning": 9.729649906999839,
+      "CSWZUniformSumEntropy": 5.846872706000795,
+      "CSWZUniformRankIncrement": 8.201800934000858,
+      "CSWZMultiscaleRankEntropy": 13.284309893000682,
+      "CSWZTubePacking": 11.336514996000915,
+      "CSWZLabelUniformTree": 7.20977110900094,
+      "CSWZDigitRank": 10.377638683999976,
+      "CSWZRankTreeGeometry": 9.702541998000015,
+      "CSWZRankTreeEntropyInput": 10.040659263000634,
+      "CSWZRankTreeExtraction": 10.563046016000953,
+      "CSWZRankDeficitBudget": 10.365645157000472,
+      "CSWZUniformCollapse": 6.683240693000698,
+      "CSWZRankTreeCollapse": 7.444325058999311,
+      "CSWZSmallDoublingRank": 40.24032294999961,
+      "CSWZProjectionPacking": 12.51542015099949,
+      "CSWZSeparatedSumTree": 8.707960496998567,
+      "CSWZLocalSumPacking": 7.86349141699975,
+      "CSWZMaxBranchSum": 7.6944185929987725,
+      "CSWZProjectionTransport": 8.981975495998995,
+      "CSWZPackLabelTree": 8.441683101998933,
+      "CSWZProjectionBranchSum": 8.71900536800058,
+      "CSWZUniformBranchPruning": 5.524783631999526,
+      "CSWZExactHyperplanePruning": 17.299625630001174,
+      "CSWZPackPlanePrune": 13.111123384000166,
+      "CSWZPairBudgets": 15.62545397499889,
+      "CSWZPairGeometry": 45.81252646900066,
+      "CSWZFiniteConvolution": 13.749591662999592,
+      "CSWZConvolutionEnergy": 10.980544848000136,
+      "CSWZWeightedBinPair": 10.495146405999549,
+      "CSWZWeightedBinDyadic": 14.581512105000002,
+      "CSWZBSGLocalized": 10.190167226000995,
+      "CSWZBSGLocalizedDyadic": 80.83865936499933,
+      "CSWZPairActual": 19.179362565999327,
+      "CSWZPairSingularScales": 11.488666557001125,
+      "CSWZCentralFlattening": 12.989683681000315,
+      "CSWZAffineFiniteConvolution": 8.97220810500039,
+      "CSWZAffineSpread": 10.352459460998944,
+      "CSWZAllDyadicFlattening": 10.189050661001602,
+      "CSWZMatrixSpreadGeometry": 8.61873992800065,
+      "CSWZMatrixSpreadScales": 16.262462308999602,
+      "CSWZIndexedMatrixGeometry": 7.255383330000768,
+      "CSWZMatrixProjectionSpread": 11.973207403998458,
+      "CSWZIndexedMatrixSpread": 8.175529565000033,
+      "CSWZWeightedIndexedSpread": 12.859524434999912,
+      "CSWZActualMatrixFlattening": 13.718729677999363,
+      "CSWZIndexedMatrixFlattening": 10.074543945000187,
+      "CSWZWeightedIndexedFlattening": 9.379445939001016,
+      "CSWZFiniteRelationEnergy": 6.79661127899999,
+      "CSWZDirectionEnergy": 10.041557249998732,
+      "CSWZABCFirstMoment": 12.690552591999221,
+      "CSWZIndexedFirstMoment": 19.0558341570013,
+      "CSWZWeightedIndexedFirstMoment": 15.98963496000033,
+      "CSWZABCCollision": 11.782286319999912,
+      "CSWZIndexedABCCollision": 8.412917809999271,
+      "CSWZWeightedIndexedCollision": 5.3179606850007985,
+      "CSWZActualABC": 20.49926518400025,
+      "CSWZActualIndexedABC": 18.718675460999293,
+      "CSWZActualWeightedABC": 13.450655177999579,
+      "CSWZIndexedMatrixEnergy": 5.610511007998866,
+      "CSWZSignedSourceTheorems": 9.167319545000282,
+      "CSWZSignedABCUniform": 8.567905546000475,
+      "CSWZWeightedSpreadZoom": 5.942923504999271,
+      "CSWZWeightedCluster": 12.142914527001267,
+      "CSWZWeightedClusterActual": 8.514177274999383,
+      "CSWZStickyIntersections": 10.785515227998985,
+      "CSWZStickyFiberGeometry": 9.258928540000852,
+      "CSWZStickyFiberCount": 12.027576025000599,
+      "CSWZStickyRegular": 9.913397751999582,
+      "CSWZStickySparseSlices": 11.866245858000184,
+      "CSWZStickyScale": 9.51688977699996,
+      "CSWZStickyWindow": 10.968047280000974,
+      "CSWZStickyAverage": 6.65058650300125,
+      "CSWZStickyLocalAverage": 13.596597319001376,
+      "CSWZStickyLocalBad": 6.382614544998432,
+      "CSWZStickyEndpoint": 5.8986091620008665,
+      "CSWZStickyGoodFamily": 6.430547617999764,
+      "CSWZStickyReference": 8.099440301999493,
+      "CSWZStickyRectangles": 7.283458419000453,
+      "CSWZStickyHeavyRectangles": 6.366040444001555,
+      "CSWZStickyVertical": 12.633983976998934,
+      "CSWZStickyGraph": 8.145427404999282,
+      "CSWZStickyGraphProjection": 7.715256886000134,
+      "CSWZStickySlabBudget": 9.00699231300132,
+      "CSWZStickyABCReceiver": 15.51783397500003,
+      "CSWZStickyHalfScale": 10.423475383999175,
+      "CSWZStickyBudgetGeometry": 25.292121837001105,
+      "CSWZStickyNumericBudgets": 18.436277417000383,
+      "CSWZStickyImprove": 35.60249752699929,
+      "CSWZStickyInduction": 15.354119922998507,
+      "CSWZStickyProjectionConsequence": 19.241660947000128,
+      "CSWZFurstAlmostCover": 11.083881013000791,
+      "CSWZFurstGridGeometry": 9.819378983000206,
+      "CSWZFurstIncidenceCount": 6.372043974000917,
+      "CSWZFurstSelection": 12.80341765600133,
+      "CSWZFurstPopular": 10.780188647000614,
+      "CSWZFurstCoarseSelect": 12.362366497998664,
+      "CSWZFurstFineRefine": 12.709960329999376,
+      "CSWZFurstMultiscaleSplit": 13.386705226999766,
+      "CSWZFurstRegularGeometry": 8.0766228650009,
+      "CSWZUniformZoom": 9.570389597998656,
+      "CSWZFurstCommonDirections": 9.381697556998915,
+      "CSWZFurstRegularRefine": 9.072684303999267,
+      "CSWZFurstRegularStep": 19.640543968000202,
+      "CSWZFurstDensitySplit": 13.912006294998719,
+      "CSWZFurstRecursiveScalar": 9.549710706000042,
+      "CSWZFurstPathState": 8.489650265999444,
+      "CSWZBranchLinearInterpolation": 12.66376186100024,
+      "CSWZBranchAffineInterpolation": 8.755383574000007,
+      "CSWZActualBranchProfile": 6.841064692000145,
+      "CSWZFurstGainArithmetic": 7.8374527169999055,
+      "CSWZGridDirectionStrict": 5.985387116999846,
+      "CSWZFurstDensityGain": 11.775007280000864,
+      "CSWZTranslateEnrich": 12.686410324000462,
+      "CSWZTranslateNormalize": 8.069456422001167,
+      "CSWZDoubleCount": 8.372971425000287,
+      "CSWZFurstNormalization": 8.211103879999428,
+      "CSWZProjectionFromFurst": 12.199098948998653,
+      "CSWZReflectionGeometry": 9.559137508998901,
+      "CSWZLiteralAffine": 7.728893657998924,
+      "ActualDirectionCells": 7.3862052189997485,
+      "ActualOneScaleExclusion": 23.34119917800126,
+      "BorelCantelli": 11.386350298000252,
+      "ActualThresholdSchedule": 8.767216039999767,
+      "ActualExclusionBudgets": 17.908622058999754,
+      "ActualUniversalLaw": 8.733217289000095,
+      "ActualAffineNormalization": 12.525365888001033,
+      "ActualLawTransfer": 11.088713895000183,
+      "Grassmann": 7.764623245000621,
+      "ActualGrassmannChart": 7.025140527999611,
+      "ActualOrthogonalAction": 8.536714473999382,
+      "ActualSupportTransport": 14.19235068999842,
+      "ActualFinalReceiver": 8.428286172998924,
+      "ActualAnalyticFrostman": 11.774425319001239,
+      "CSWZAffineNormalization": 14.800966273000085,
+      "CSWZCriticalExponent": 6.392352127999402,
+      "CSWZTranslateFurstCount": 7.070762807999927,
+      "CSWZCriticalToKT": 11.408752883000489,
+      "CSWZHalfReflectGrid": 8.002018347999183,
+      "CSWZNatDirectionTransfer": 8.215872311000567,
+      "CSWZPositiveKTTransfer": 9.293238586998996,
+      "CSWZBranchProfileTailGeometry": 7.99072304999936,
+      "CSWZBranchProfileLocalGeometry": 6.306196494000687,
+      "CSWZFurstLocalGain": 8.982664991001002,
+      "CSWZFurstStickyPath": 19.20897095300097,
+      "CSWZFurstSubexponential": 11.778575468999406,
+      "CSWZFurstStickyComplete": 17.481132742999762,
+      "CSWZFurstUniformExponent": 9.209633434998977,
+      "CSWZFurstLocalBranchGain": 8.009734715000377,
+      "CSWZBranchContact": 7.009594328001185,
+      "CSWZBranchGapCover": 6.334331132000443,
+      "CSWZBranchLinear": 9.525093127000218,
+      "CSWZBranchScheduleBudget": 7.640349532999608,
+      "CSWZUniformZoomProfile": 6.740020916000503,
+      "CSWZUniformBranchGain": 10.924604227999225,
+      "CSWZBranchSchedule": 8.15053648600042,
+      "CSWZFurstDensitySchedule": 8.269484650998493,
+      "CSWZFurstIntervalGain": 5.991513510000004,
+      "CSWZBranchContactMesh": 6.11016852099965,
+      "CSWZBranchDecomposition": 7.060128422997877,
+      "CSWZBranchStable": 8.348406755001633,
+      "CSWZBranchCompact": 10.841053300999192,
+      "CSWZBranchRounding": 18.968612641998334,
+      "CSWZBranchGridComplete": 16.34874258000127,
+      "CSWZBranchIntegerComplete": 12.53691797799911,
+      "CSWZBranchGainBudget": 13.607708688999992,
+      "CSWZBranchReflection": 12.533827777002443,
+      "CSWZBranchSparseDecomposition": 10.927826453000307,
+      "CSWZBranchGainAggregate": 10.89918748099808,
+      "CSWZUniformSparseGain": 12.961955463997583,
+      "CSWZUniformBranchGainAllB": 10.065514953003003,
+      "CSWZUniformSparseGainAllB": 14.134476602001087,
+      "CSWZMacroExtractionBudget": 6.934883824000281,
+      "CSWZDepthCoarsen": 10.338911533999635,
+      "CSWZDepthShadingCoarsen": 8.042648233000364,
+      "CSWZBranchHighDecomposition": 15.326800094000646,
+      "CSWZUniformHighGain": 20.522642079002253,
+      "CSWZUniformHighGainAllB": 21.216312702999858,
+      "CSWZTreeDescendantUniform": 9.999756502998935,
+      "CSWZSlabletGeometry": 9.7193986079983,
+      "CSWZSlabletDoubleCount": 9.097119308000401,
+      "CSWZSlabletPhysicalRecovery": 13.251815979001549,
+      "CSWZSlabletAffineNeighborhood": 9.83746243600035,
+      "CSWZGoodDirectionFibers": 8.496087065999745,
+      "CSWZTreeBranching": 9.140935931998683,
+      "CSWZJointTreeRegularization": 16.835687392002,
+      "CSWZSlabletIncidences": 10.826828561999719,
+      "CSWZSlabletMidGeometry": 9.918832690000272,
+      "CSWZSlabletInitialRefine": 17.67466196500027,
+      "CSWZSparseCriticalScale": 13.523870647000876,
+      "CSWZActualSparseCellProfile": 11.145754838002176,
+      "CSWZJointHeterogeneousTrees": 8.892070712001441,
+      "CSWZSlabletRegularization": 9.00052813900038,
+      "CSWZSlabletPrepared": 13.31380835100208,
+      "CSWZSlabletCoarseDirections": 23.461840862000827,
+      "CSWZBoundedUnitCharts": 13.025838641999144,
+      "CSWZSlabletLocalShadings": 6.123625487001846,
+      "CSWZArbitrarySparseGain": 22.162490673999855,
+      "CSWZPositiveCriticalTransfer": 5.7005553410017455,
+      "CSWZBoundedLocalGains": 9.211460652000824,
+      "CSWZSlabletUnionShadings": 7.093290930999501,
+      "CSWZTreeLossBudget": 9.419272089002334,
+      "CSWZNonstickyPrep": 25.85744844099827,
+      "CSWZSlabletGainProduct": 7.805081620997953,
+      "CSWZSlabletSmallDrop": 6.252800496000418,
+      "CSWZSlabletCoarseGain": 7.461490017001779,
+      "CSWZNonstickySmallAssembly": 24.034248980002303,
+      "CSWZProtectedDirectionUnion": 9.374021845000243,
+      "CSWZPairFiberRegularization": 6.863729912998679,
+      "CSWZProtectedSlabletUnion": 7.833364073001576,
+      "CSWZPhysicalZoomKT": 10.509698660996946,
+      "CSWZPhysicalBucketSum": 12.183995076000429,
+      "CSWZLargeRefinement": 19.25675659099943,
+      "CSWZSlabletPhysicalUpper": 13.263910115998442,
+      "CSWZLargeAssembly": 18.20642897899961,
+      "CSWZNonstickyScalar": 14.301266450002004,
+      "CSWZNonstickyLossPowers": 13.216047949998028,
+      "CSWZSlabletCriticalScale": 9.698019483999815,
+      "CSWZUniformNonsticky": 67.42183755099904,
+      "CSWZUniformCriticalImprove": 23.778386501999194,
+      "CSWZCriticalStrictCube": 10.844141360001231,
+      "CSWZCriticalReflectionReverse": 7.766890988998057,
+      "CSWZActualCriticalImprove": 10.365481172997534,
+      "CSWZCriticalReblock": 5.400430643003347,
+      "CSWZFrostmanSample": 12.965493863997835,
+      "CSWZFurstRestrict": 9.134699329999421,
+      "CSWZCriticalToGeneral": 11.349655047000851,
+      "ActualProjectionTheorem": 4.896348353002395,
+      "R339": 6.090489381000225,
+      "AuditFinal": 101.014413435998,
+      "ExactStatements": 12.243715753000288
+    }
+  },
+  "delta": {
+    "R339.Actual.endpointTerm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointPoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointDigit_cast_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointTerm_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointTerm_summable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointTerm_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointPoint_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointLaw": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointSupport": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointLaw_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointSupport_compact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointTail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointPrefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointPoint_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointTail_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointTail_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointTail_le_depth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointPrefix_eq_of_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_coord_diff_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointSingular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointSingularScales": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointL1Norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointL1_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_unitL2_L1_ge_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_euclidean_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_dot_error_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointChildBase": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointPrefix_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_child_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_corner_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_missing_child": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointOffset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointDepth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointH": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointC": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointGeomBeta": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointBeta": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointConst": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_offset_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_offset_inside": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_beta_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_beta_child": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_depth_fiber_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_depth_late_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_nextActive_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointRetained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointRetained_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointRetained_mark": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointRetained_measure_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_scale_marks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_mass_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.literal_finite_branching": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointSupport_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointPoint_dist_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpoint_lawSupport_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.manuscript_lemma_3_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R339.Actual.endpointDigitNat": [],
+    "R339.Actual.endpointK": []
+  },
+  "full_manifest": "fd7a30c9b8fad8c146623d639971a5661261ec5a67adced6f39ce1135cc49648",
+  "delta_manifest": "20c106dcde41c3e9c7a7f91d330833d4f0b095c641eb5e52e11dbca8c675cdae",
+  "timings": {
+    "EndpointDigitLaw": 17.93407235399718,
+    "EndpointMissingChild": 12.724116310000682,
+    "EndpointScaleBudget": 9.628965132000303,
+    "EndpointBranching": 11.976783862002776,
+    "ManuscriptLemma31": 6.9458561160026875,
+    "FullOriginalPaper": 17.490846256001532,
+    "AuditLemma31": 43.28465141900233,
+    "ExactLemma31": 10.666355523000675
+  }
+}
