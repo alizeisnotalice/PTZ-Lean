@@ -19,8 +19,10 @@ The common projection telescope used in the paper is implemented through
 `R411.lemma_3_1_telescope`, `R411.actual_physical_telescope` and
 `R411.actual_prefix_edge_energy`, with actual local operator bounds and
 synchronous global crossing counts in the theorem assembly. The unnumbered
-Section 8 fixed-offset/common BV-symbol additional extensions are **not**
-claimed as full actual-operator endpoints in this package.
+Section 8 extensions are also now independently source-verified:
+
+- `R411.actualFixedHalfspace_section8_bound`: a common fixed offset for arbitrary labelled directions, uniformly in the real offset; no supremum over offsets is taken.
+- `R411.actual_commonBV_section8`: actual common complex right-continuous bounded-variation multiplier, controlled by the left endpoint limit plus total variation times the sharp cardinality power. The proof uses actual spectral step approximations and strong L² convergence.
 
 ## Actual Chan construction (newly discharged geometry)
 
@@ -47,9 +49,10 @@ lake exe cache get
 lake build R411
 lake env lean AuditR411ChanFinal.lean
 lake env lean R411/VerifiedTheorems.lean
+lake env lean AuditSection8.lean
 ```
 
 The sources are self-contained apart from pinned mathlib dependencies. Use
 `shasum -a 256 -c SHA256SUMS` to verify the frozen source and audit files.
 
-Independent clean replay in a separate source-only checkout: build completed 6969 targets; all 228 audited declarations (225 standard-dependent and 3 verified endpoints) are standard-axiom-only; see audit logs. Section 8 unnumbered extensions are not claimed.
+Independent clean replay in a separate source-only checkout: build completed 6969 targets; all 228 audited declarations (225 standard-dependent and 3 verified endpoints) are standard-axiom-only; see audit logs. The subsequent Section 8 extension was independently rebuilt from source: 194 umbrella components and the direct audit, 63 standard-only axiom guards; see `audit/section8-verification.md` and the accompanying logs. All 187 original dependency/configuration files remain byte-identical.
