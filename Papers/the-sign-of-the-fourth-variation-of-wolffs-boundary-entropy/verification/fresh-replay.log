@@ -1,0 +1,32 @@
+PLAN 24 ['WolffQuartic.Exact', 'WolffQuartic.Periodic', 'WolffQuartic.Density', 'WolffQuartic.Parity', 'WolffQuartic.Profile', 'WolffQuartic.PoissonTail', 'WolffQuartic.CompactFeedback', 'WolffQuartic.CompactPairing', 'WolffQuartic.PoissonFourier', 'WolffQuartic.Localization', 'WolffQuartic.Symbol', 'WolffQuartic.PhysicalVariation', 'WolffQuartic.PoissonMultiplier', 'WolffQuartic.FirstConjecture', 'WolffQuartic.RadialFeedback', 'WolffQuartic.Embedding', 'WolffQuartic.Transfer', 'WolffQuartic.WindowProfile', 'WolffQuartic.Counterexample', 'WolffQuartic.Variation', 'WolffQuartic.Laplacian', 'WolffQuartic.SecondConjecture', 'WolffQuartic.Primary', 'WolffQuartic'] pins {'mathlib': 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842', 'plausible': '054b228ce0ac61d767c6e71ba73a24728f191b72', 'LeanSearchClient': '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9', 'importGraph': '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0', 'proofwidgets': '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203', 'aesop': '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a', 'Qq': 'ff055a2fcc835935e0ae607339b455a5f5896b4b', 'batteries': 'b4b25a3886a16daacaf6615c2eea7170a6e8f458', 'Cli': '50810f72af7618bee62fe9800dc26e806c188703'}
+PASS WolffQuartic.Exact 12.036309666000307
+PASS WolffQuartic.Periodic 4.014304541007732
+PASS WolffQuartic.Density 4.013390917010838
+PASS WolffQuartic.Parity 4.012248083003215
+PASS WolffQuartic.Profile 4.013005000000703
+PASS WolffQuartic.PoissonTail 4.0102182919945335
+PASS WolffQuartic.CompactFeedback 8.030447625002125
+PASS WolffQuartic.CompactPairing 4.01243849999446
+PASS WolffQuartic.PoissonFourier 4.012828124992666
+PASS WolffQuartic.Localization 8.025816082998062
+PASS WolffQuartic.Symbol 4.013747000004514
+PASS WolffQuartic.PhysicalVariation 4.013149874997907
+PASS WolffQuartic.PoissonMultiplier 4.012738374993205
+PASS WolffQuartic.FirstConjecture 4.01259204201051
+PASS WolffQuartic.RadialFeedback 4.0128175410063704
+PASS WolffQuartic.Embedding 4.013789415999781
+PASS WolffQuartic.Transfer 4.020873375004157
+PASS WolffQuartic.WindowProfile 4.015658999996958
+PASS WolffQuartic.Counterexample 4.012316874999669
+PASS WolffQuartic.Variation 4.014257041999372
+PASS WolffQuartic.Laplacian 4.015067416999955
+PASS WolffQuartic.SecondConjecture 4.017055334014003
+PASS WolffQuartic.Primary 4.0117435839929385
+PASS WolffQuartic 12.04253858300217
+PASS Axioms 4.014152917006868
+PASS Table 4.01638941699639
+PASS LeanTheoremAudit 4.01388825000322
+PASS PaperCheck 8.026178000000073
+AXIOMS 39 and statement/table check accepted
+leanchecker fresh EXIT0 260.84550220800156
+FULL source independent replay PASS

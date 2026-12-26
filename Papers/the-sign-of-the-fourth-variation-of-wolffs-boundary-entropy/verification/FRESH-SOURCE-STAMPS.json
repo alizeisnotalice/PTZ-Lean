@@ -1,0 +1,142 @@
+{
+  "WolffQuartic.Exact": {
+    "source": "1b669f3e9ae3aeead5d8d3a41c84e5fe89f96fa4c32c304046d1a026828e0d2a",
+    "object": "7794dc7fc1c10ca7c11b7ffc2e8f100aa6a803c7b4ff3341a72893fd0448cc91",
+    "seconds": 12.036309666000307
+  },
+  "WolffQuartic.Periodic": {
+    "source": "5546028a00936017b6990d4a6760020eed0fa9b2e1f1f63e159ec46c2cf826c7",
+    "object": "eff4cd732e5ad390c3308448b7b90c714a932f79c41a35584fdb8bd348b20976",
+    "seconds": 4.014304541007732
+  },
+  "WolffQuartic.Density": {
+    "source": "eaa729d05b11e42b76aec551eb23afb561c754989dbf12e9ea3a681127ece541",
+    "object": "0ab12e8505c906c6b263be1de14dfb1f64b8d76b28178d496d5faa9344f66532",
+    "seconds": 4.013390917010838
+  },
+  "WolffQuartic.Parity": {
+    "source": "47d27956d6285f2b6802ef98bd34be7417e6e7063b298df359bfa0c0db155fe6",
+    "object": "ec77d3c97fa3b296f71cb02b50c50d3d17de22217f7abf12ec0bf5d8868772e0",
+    "seconds": 4.012248083003215
+  },
+  "WolffQuartic.Profile": {
+    "source": "e78aef807f9881e3f05c8eac001bc47859ca17bae139da0a7a7c6e781db77bce",
+    "object": "ab72baa5a23e046d70f31475babd28569a20cec5277572f8cc9dba48c3f3d85b",
+    "seconds": 4.013005000000703
+  },
+  "WolffQuartic.PoissonTail": {
+    "source": "c65bb05246c257b14a9b885439f6c281ed1f960136f696026f8089268e4752d6",
+    "object": "2fba13596f9281734f85dc6789c98b77dce75007284be68d9ea88de291edf582",
+    "seconds": 4.0102182919945335
+  },
+  "WolffQuartic.CompactFeedback": {
+    "source": "44c39a0fb88d0467fb0f7f2ecc85cd12753a36361840f59bfeb68896e2a174c3",
+    "object": "12b7bdbceed153570a6bd4c4fdcb62f3cf1977e49354f8e0755e43487295d102",
+    "seconds": 8.030447625002125
+  },
+  "WolffQuartic.CompactPairing": {
+    "source": "fc8262b33a78fca6572cabe7d007ad0e0ba7c22a62525154fb59d4dba3201757",
+    "object": "cb7bb639c5f79fdff565e02df838f956c5798ea82010d63bf750c6a9d8261fe0",
+    "seconds": 4.01243849999446
+  },
+  "WolffQuartic.PoissonFourier": {
+    "source": "0c749367cd3b9413f2e65070f600cff94b74f0028efa3112bc827af49c6f5a5f",
+    "object": "2580eb7a5505b3b67160b950e1b86a09f4127903d145383755819fdb84f48a69",
+    "seconds": 4.012828124992666
+  },
+  "WolffQuartic.Localization": {
+    "source": "a55827351c3f48b4929696fd2b5fcaeaf7ce78154ace99907cd5b6cb074f7986",
+    "object": "3764ea73ee38d7bdf65853f8895d7e99793e9ad612873952e0f4ab8d3e22c881",
+    "seconds": 8.025816082998062
+  },
+  "WolffQuartic.Symbol": {
+    "source": "a0f29d945818d9129952e93cbec6c0f7d40c39443a3c5eaac3926799aa31da74",
+    "object": "3593c757747bc9de5fa148e58e6ca5ea5eb0d96d8680e69c2c31b887aed77bb3",
+    "seconds": 4.013747000004514
+  },
+  "WolffQuartic.PhysicalVariation": {
+    "source": "ba326fb64007e2b7b0bb609835ae71385f578c8ada4f860ae5d3562f55049a77",
+    "object": "01de3298e17fbaea70851158aa83e851213015caf1e3d9491314e964520a2293",
+    "seconds": 4.013149874997907
+  },
+  "WolffQuartic.PoissonMultiplier": {
+    "source": "a36e01ed01df644c81fc8f7b7c2aca52b8598b225cce571fe8d6ec427ebeceef",
+    "object": "8dfcf98d745cd4a77f8cdc4213c887c100736825b0c93e0e75d9f79450d84880",
+    "seconds": 4.012738374993205
+  },
+  "WolffQuartic.FirstConjecture": {
+    "source": "f91ef2a522080c50df20439afdb43693c093dc2da9c02765421500a17774cb17",
+    "object": "b2caa91e575c50a0ec5ecbf2d7d3a66e652e7fbca408515110e974575108cbce",
+    "seconds": 4.01259204201051
+  },
+  "WolffQuartic.RadialFeedback": {
+    "source": "9b9ecba6c51d4f30dce2ca53bf1d840eea1ebe4b85bb84e50c92292dbdafb727",
+    "object": "360e18e93da8b5e5fd53b5d07c90827488f03ca45823c9886fda3db78ccd168e",
+    "seconds": 4.0128175410063704
+  },
+  "WolffQuartic.Embedding": {
+    "source": "d8532571f1cd3e82e626a4b529cbdc48f61c0f00e616b816fd087d677461594a",
+    "object": "607c185088861ef56771a24df2f12d487abdbca369ea34379c9c25f6cebfb255",
+    "seconds": 4.013789415999781
+  },
+  "WolffQuartic.Transfer": {
+    "source": "77b27c3dd9248afda336e755f1ac63938c84de5de71a671b185bf70d775efdff",
+    "object": "7610aceca227e652fb3ee9dd605d8cce8b89c7843ed85ea630408d185ed7ad87",
+    "seconds": 4.020873375004157
+  },
+  "WolffQuartic.WindowProfile": {
+    "source": "2535784785b6da594008f65e9d6dc8c60cca82ddc3096fe570694230cefaf982",
+    "object": "31c7e783d8bbf5cb08264e264da88efa711fe7f870e4e715e6327b5007331e39",
+    "seconds": 4.015658999996958
+  },
+  "WolffQuartic.Counterexample": {
+    "source": "536037fbea3f7d5ef4e0995c0cf35973a4d208d78f241cb5f835317c72efd520",
+    "object": "5c406437c5ef66efb9c73260c78e9c0acb88f05d037823c94beb0d8739b1bf0b",
+    "seconds": 4.012316874999669
+  },
+  "WolffQuartic.Variation": {
+    "source": "8c414e596b365f073fc8f5511ef24886802a1c346b5b983d6dc216d736201d74",
+    "object": "8bf2dfeae8b37181bcd2bac763a5099fec24675d52ca5f30200962d40f31e38f",
+    "seconds": 4.014257041999372
+  },
+  "WolffQuartic.Laplacian": {
+    "source": "9c94bc0981e1716507d9ed5775f6353b578818c6948b9c2b2f97b0faca948194",
+    "object": "7d6d520162606e05ab20f6a5edabf3b41e446d20eab4f72da8d9f9ff6e09096f",
+    "seconds": 4.015067416999955
+  },
+  "WolffQuartic.SecondConjecture": {
+    "source": "3f8ed2087bc2b78cac8377a6b7eba1d17e58b7862c6d282061ddeb27618b2216",
+    "object": "6a3420ff839efde034a4ffa40fbf937b9a57a471b57bdc1e5220a6dcaebd0710",
+    "seconds": 4.017055334014003
+  },
+  "WolffQuartic.Primary": {
+    "source": "f4f5c4bba6b179611b9a3af0a19a5be0f2f7bcd4fd54f8eeb049411d6176b4ac",
+    "object": "5a5e2847da545e3404dc549e02063bbafb5dc51829c547d0109ab4e9872a815d",
+    "seconds": 4.0117435839929385
+  },
+  "WolffQuartic": {
+    "source": "16cab57f7db52378a949c3434bc41156238bdb1f971180bb8c2fd0073bb11363",
+    "object": "2d8587f57f4f8e15d6fbf5e3c10c92ce434e2891ddd865bae98e3c2352febd8d",
+    "seconds": 12.04253858300217
+  },
+  "Axioms": {
+    "source": "20ee81e59d29fc4b5763ac196184b51f04926575d50f61aab3a57935737e67b7",
+    "object": "08c2307712184472e79a21551db551cce640e9c9758f71ceae2c70aeebe1057d",
+    "seconds": 4.014152917006868
+  },
+  "Table": {
+    "source": "0dd0561e2f2267c435e952c1db94791a64879a67861ef57df434b3b2e0a8001e",
+    "object": "5df106e69409541dd7552f2038b5c4cf01ebeae97ab595ddd9b25068161ccf36",
+    "seconds": 4.01638941699639
+  },
+  "LeanTheoremAudit": {
+    "source": "4ebf9b694e330faa2ce02aebaab0d0c210e617e52e52db3f4fba9198d03cc5ce",
+    "object": "c97a78439b66cd0d5ceb15250732da6a54082018c00d5b2e267b96e8b25a0b93",
+    "seconds": 4.01388825000322
+  },
+  "PaperCheck": {
+    "source": "29ff396aa9613a085a6648ff358f0b5589a458904e3a7e9f8285b5c814070925",
+    "object": "64c177aa2079e2b659627c0e2a29c0300be487f41adf314deb0c417108be017b",
+    "seconds": 8.026178000000073
+  }
+}
