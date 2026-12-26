@@ -1,0 +1,21 @@
+import GridSqrt.Scalar
+#print axioms GridSqrt.ell_bounds
+#print axioms GridSqrt.ell_pos
+#print axioms GridSqrt.ell_lt_one
+#print axioms GridSqrt.ell_inv_lt_three_half
+#print axioms GridSqrt.ell_inv_gt_one
+#print axioms GridSqrt.a_ge
+#print axioms GridSqrt.a_lt_one
+#print axioms GridSqrt.P_pos
+#print axioms GridSqrt.P_lt_one
+#print axioms GridSqrt.limitP_pos
+#print axioms GridSqrt.limitP_lt_one
+#print axioms GridSqrt.P4_gt_rational
+#print axioms GridSqrt.limitP_gt_rational
+#print axioms GridSqrt.powTwo_chord
+#print axioms GridSqrt.powTwo_chord_strict
+#print axioms GridSqrt.rho_bounds
+#print axioms GridSqrt.Z_bounds
+#print axioms GridSqrt.F_upper
+#print axioms GridSqrt.secant_bound
+#print axioms GridSqrt.F_quadratic

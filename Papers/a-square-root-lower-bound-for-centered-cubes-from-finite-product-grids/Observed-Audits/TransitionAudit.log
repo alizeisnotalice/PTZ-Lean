@@ -1,0 +1,3 @@
+'GridSqrt.conditional_newCount_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSqrt.paper_lemma_3_1_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSqrt.paper_lemma_3_1_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,19 @@
+{
+  "verified_by": "sequential direct Lean checks in isolated proof lane",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "proof_modules": 28,
+  "umbrella_modules": 1,
+  "audit_modules": 6,
+  "local_source_modules": 35,
+  "distinct_direct_axiom_checks": 97,
+  "observed_axiom_check_lines": 112,
+  "expected_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "all_local_proof_source_and_dependency_hashes_verified": true,
+  "contains_old_project_artifacts": false,
+  "independent_clean_source_replay": "pending parent independent review"
+}

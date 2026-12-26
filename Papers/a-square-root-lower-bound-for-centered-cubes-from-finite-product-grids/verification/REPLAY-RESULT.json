@@ -1,0 +1,682 @@
+{
+  "status": "PASS",
+  "toolchain": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": [
+    "GridSqrt.Defs",
+    "GridSqrt.ComplexScope",
+    "GridSqrt.Scalar",
+    "GridSqrt.FiniteCycle",
+    "GridSqrt.Numerical",
+    "GridSqrt.GridGeometry",
+    "GridSqrt.CoordinateGeometry",
+    "GridSqrt.Spacing",
+    "GridSqrt.FiniteArrival",
+    "GridSqrt.FiniteMoments",
+    "GridSqrt.Transfer",
+    "GridSqrt.Ballot",
+    "GridSqrt.CoordinateLaw",
+    "GridSqrt.TransitionLaw",
+    "GridSqrt.ProductEvents",
+    "GridSqrt.ConditionalGrid",
+    "GridSqrt.BinomialTail",
+    "GridSqrt.ArrivalRanks",
+    "GridSqrt.UniformBallot",
+    "GridSqrt.ActualTransfer",
+    "GridSqrt.GridSampling",
+    "GridSqrt.LastLevelLower",
+    "GridSqrt.StirlingActual",
+    "GridSqrt.MainLimit",
+    "GridSqrt.TransitionMain",
+    "GridSqrt.ActualGridFinite",
+    "GridSqrt.WeakFinite",
+    "GridSqrt.RealScope",
+    "GridSqrt",
+    "Audit",
+    "MainReceiversAudit",
+    "ProbabilityAudit",
+    "ScalarAudit",
+    "ShortAudit",
+    "TransitionAudit"
+  ],
+  "source_hashes": {
+    "GridSqrt.Defs": "33b9646997524e81fbaefb2acdd8a7f1c9aefaf9845a1c7ccd7a43f2823b78d9",
+    "GridSqrt.ComplexScope": "b771bd00e2edb49f1beb00336749acf53c6555aac69b156b72f6ed1e995ce61f",
+    "GridSqrt.Scalar": "2379d4b9827618f80eccdb009712235c761cd85901788100e8f9c292ff4c15dc",
+    "GridSqrt.FiniteCycle": "ff5aff865f09409df28bbe79b4ac75e44bc8850aa4cf7954fe4e2d307233ecca",
+    "GridSqrt.Numerical": "308638a5617e72b9d82aa0681ca5e3fdd2a1a72f58530efca76b81374298882a",
+    "GridSqrt.GridGeometry": "1c949c073b40e8e855820a84f1dab3824e6ea336fa605519603cad638e3ac9fb",
+    "GridSqrt.CoordinateGeometry": "5e3080ac68f0ce676cb41d06286fd62476159f24ff95bb5c02ac5cdf0290426a",
+    "GridSqrt.Spacing": "e06d289f8452c472e49ca680d9d75b89c0d2c447f07f5c5eb5b4903e7a3a1f5f",
+    "GridSqrt.FiniteArrival": "a579d50a0739ee1bc47ea5140a7d7cbaeffca30450c32f9bee5a8283e8fce75b",
+    "GridSqrt.FiniteMoments": "cc42a0bd1ecbfc943507daeecc9ece3e080f05814c1f226f120bcf2ef82bc721",
+    "GridSqrt.Transfer": "ff9e1f0e21a63bf70acff89cd5c3484e013b0cba3d9c7db239a1881272f269d0",
+    "GridSqrt.Ballot": "c61e0ec9fa64b1f4552291eef24627800d2c1979ece1cc845a0d7d15654a4702",
+    "GridSqrt.CoordinateLaw": "7e606f4aa8057016e1f55625acdd9712b8a5e2084e5bdc1091756ccd2b8c90fd",
+    "GridSqrt.TransitionLaw": "0bf91a4b212c86dd382d186c7ee5605744be040cf3a139529ebf03fd3006b278",
+    "GridSqrt.ProductEvents": "2673b8ade2b45921c08c15e69dd9768de197b150af7a77f1b4a3e30f6dc2c4cf",
+    "GridSqrt.ConditionalGrid": "a552e823396ae7d926f9d737f3ffcb1ec08dbf7725c5f39da27242749813ac7d",
+    "GridSqrt.BinomialTail": "3fe1cf88f1cc3b42d023235ed66dd7d21c009f267f5a6d43d1e50f311f01c9b9",
+    "GridSqrt.ArrivalRanks": "361cfa01b8280298b2e276bc2e60debc948a1e06d661eb7c64e03adab6d65a83",
+    "GridSqrt.UniformBallot": "cae1c1e6d832cf1100615e298e49d407557b79591ed5ded80a42b48e1044d15f",
+    "GridSqrt.ActualTransfer": "928e21fdc9ee479f7898cf780a5619362911bced5ed3aff0fe6cccb9a6f285d1",
+    "GridSqrt.GridSampling": "436190aac193562aa2d5c7847b9a2b4ecaab5c00aa21dd05f29ca6f1794037c0",
+    "GridSqrt.LastLevelLower": "7db4eea161628fea9dff9f53113a65e4a74fd94f5b90152d05ab7a08d10b8ed5",
+    "GridSqrt.StirlingActual": "7cebf63d8e42ca492cbe17d648f96eb655eef8686a000a374e828d06241f7beb",
+    "GridSqrt.MainLimit": "01db8e83c3ef95584073ada384bf06d7d2dd1b7d5bd611e457db2e34863ababb",
+    "GridSqrt.TransitionMain": "a37c38544e402e60440d06a8fbac8b5f2292b2122e237cf4e04fbbaa52f775b9",
+    "GridSqrt.ActualGridFinite": "edd63d976997aa42195d65f897cad7ffad55961ec67bea326b5990778f1ba952",
+    "GridSqrt.WeakFinite": "e50802acf00db15e461d9d0bad34926efaabe2c77da18cfda361286464aaf295",
+    "GridSqrt.RealScope": "4fe139ff1c09e63b3bc4f50dae7a508b2a6360b12456614b05e0af03adbd4220",
+    "GridSqrt": "b1f8c873decbd21f74cea778c683940db5ef116a8b2c869514106e8f256ac952",
+    "Audit": "3919d9b9967b7fd7642bc6be98db0f9b48e75a41220cbf9048a8b6d296495922",
+    "MainReceiversAudit": "5cbef7d2030945a3246e56ea80ad5b08ac8262f03d5aeac2d0ab3ded3978d9dc",
+    "ProbabilityAudit": "45281f6f0c57a46dc55503a74c49ca89fa103a25acc5d57a3624ca0819f918b5",
+    "ScalarAudit": "c3141b28341140a40d5188c1cfd948a226ed418efb463e1804e10cbaee4631fb",
+    "ShortAudit": "6cd17b5856ab4e629bed64e140132fcc0be953751bb1bd704f05b1528667f7e9",
+    "TransitionAudit": "b8217b18cd29a3dc85f70402f056d25cf3a32bd1b4b4a15087c2946f772ac31c"
+  },
+  "direct_axioms": {
+    "GridSqrt.paper_theorem_1_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.paper_theorem_1_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.paper_lemma_3_1_transition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.paper_lemma_3_1_conditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.paper_lemma_3_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.paper_lemma_3_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.actual_grid_liminf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.best_ge_grid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.jointLate_volume_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.gridBest_ge_jointLate_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.jointLate_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.conditioned_grid_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.conditioned_newCount_binomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.conditional_newCount_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.selected_rank_tensor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.heightGood_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.raney_height_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.auxiliary_ballot_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.conditional_newCount_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.short_range_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.binWeight_stirling_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.binWeight_local_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.stepSum_integral_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.stepSum_pointwise_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.lowerDensity_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.L_P4_gt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.L_limitP_gt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.weakAdmissible_four_pow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.ofReal_realBest_eq_positiveDim": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.paper_main_realBest_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.ofReal_realGridBest_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.paper_grid_real_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.complexWeakAdmissible_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.complexBest_eq_best": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.best_weakAdmissible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.realBest_isLeast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.finiteDirac_prod_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.fixed_grid_sample_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.actualLate_iff_conditional_returns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.conditional_late_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.gridBest_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.best_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.scaledGridReal_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.paper_main_real_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.primitive_deriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.integrand_integrable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.L_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.arcPoly_le_arcsin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.smoothGrid_L1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.ae_awayBoundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.smoothGrid_eventual_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.gridLevel_eventual_super": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.weak_bound_grid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.fixed_spacing_double_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.fixed_spacing_transition_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.raw_double_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.raw_transition_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.conditional_pi_rectangle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.exactPattern_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.occurrenceCount_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.conditional_single_future": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.double_count_binomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.conditioned_pattern_ae": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.product_arrival_domination": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.eventCount_exp_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.finite_chernoff_rho": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.count_good_rotations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.auxArrival_expectation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.conditional_mean_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.conditional_long_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.ell_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.ell_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.ell_lt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.ell_inv_lt_three_half": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.ell_inv_gt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.a_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.a_lt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.P_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.P_lt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.limitP_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.limitP_lt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.P4_gt_rational": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.limitP_gt_rational": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.powTwo_chord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.powTwo_chord_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.rho_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.Z_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.F_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.secant_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.F_quadratic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.rankFin_lt_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.finiteLaw_of_measure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.actualArrival_CDF": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.auxFinLaw_cdf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.auxFin_ballot_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.shortEvent_eq_finiteLaw": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GridSqrt.uniform_ballot_parameters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "pins": {
+    "version": "1.3.0",
+    "packagesDir": ".lake/packages",
+    "packages": [
+      {
+        "url": "https://github.com/leanprover-community/mathlib4.git",
+        "type": "git",
+        "subDir": null,
+        "scope": "",
+        "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "name": "mathlib",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "inherited": false,
+        "configFile": "lakefile.lean"
+      },
+      {
+        "url": "https://github.com/leanprover-community/plausible",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+        "name": "plausible",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/LeanSearchClient",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+        "name": "LeanSearchClient",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/import-graph",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+        "name": "importGraph",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/ProofWidgets4",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+        "name": "proofwidgets",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.lean"
+      },
+      {
+        "url": "https://github.com/leanprover-community/aesop",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+        "name": "aesop",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "master",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/quote4",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+        "name": "Qq",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "master",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/batteries",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+        "name": "batteries",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover/lean4-cli",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover",
+        "rev": "50810f72af7618bee62fe9800dc26e806c188703",
+        "name": "Cli",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "v4.36.0",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      }
+    ],
+    "name": "GridSqrt",
+    "lakeDir": ".lake",
+    "fixedToolchain": false
+  }
+}

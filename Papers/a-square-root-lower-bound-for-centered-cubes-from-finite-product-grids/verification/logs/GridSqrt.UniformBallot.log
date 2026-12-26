@@ -1,0 +1,15 @@
+source/GridSqrt/UniformBallot.lean:72:25: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+source/GridSqrt/UniformBallot.lean:72:29: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+source/GridSqrt/UniformBallot.lean:72:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+source/GridSqrt/UniformBallot.lean:90:29: warning: Variable name `hαβ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hαβ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

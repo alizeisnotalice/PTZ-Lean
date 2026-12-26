@@ -1,0 +1,4 @@
+import GridSqrt.TransitionMain
+#print axioms GridSqrt.conditional_newCount_mean
+#print axioms GridSqrt.paper_lemma_3_1_transition
+#print axioms GridSqrt.paper_lemma_3_1_conditional
