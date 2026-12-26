@@ -1,0 +1,108 @@
+✔ [6784/6814] Built R363.Overlap
+✔ [6785/6814] Built R363.ActualCoordLaw
+⚠ [6786/6814] Built R363.Occupation
+info: ./R363/Occupation.lean:284:36: Try this: ring_nf
+warning: ./R363/Occupation.lean:373:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [6787/6814] Built R363.ActualCoordMeasure
+⚠ [6788/6814] Built R363.DerivativeBound
+warning: ./R363/DerivativeBound.lean:27:43: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R363/DerivativeBound.lean:27:56: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6789/6814] Built R363.ActualPrimitive
+warning: ./R363/ActualPrimitive.lean:9:12: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6790/6814] Built R363.ActualProductLaw
+⚠ [6791/6814] Built R363.MainTheorem
+warning: ./R363/MainTheorem.lean:260:18: unused variable `l`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R363/MainTheorem.lean:263:17: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6792/6814] Built R363.ActualPrimitiveCalc
+warning: ./R363/ActualPrimitiveCalc.lean:32:2: 'change (∫ x, a x * g (f x) ∂μ) = ∫ x, g (f x) ∂ν' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R363/ActualPrimitiveCalc.lean:55:43: unused variable `u`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R363/ActualPrimitiveCalc.lean:55:45: unused variable `v`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6793/6814] Built R363.ActualMixture
+warning: ./R363/ActualMixture.lean:65:37: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6794/6814] Built R363.ActualPrimitiveProduct
+warning: ./R363/ActualPrimitiveProduct.lean:113:25: `Finset.not_mem_mono` has been deprecated: use `Finset.notMem_mono` instead
+✔ [6795/6814] Built R363.ActualExpExpectation
+⚠ [6796/6814] Built R363.ActualChain
+warning: ./R363/ActualChain.lean:83:16: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ./R363/ActualChain.lean:105:192: Try this: ring_nf
+warning: ./R363/ActualChain.lean:132:88: unused variable `v`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6797/6814] Built R363.ActualPhysicalExpectation
+✔ [6798/6814] Built R363.ActualExpInsertion
+⚠ [6799/6814] Built R363.ActualAERate
+info: ./R363/ActualAERate.lean:24:16: Try this: ring_nf
+info: ./R363/ActualAERate.lean:26:16: Try this: ring_nf
+warning: ./R363/ActualAERate.lean:24:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R363/ActualAERate.lean:26:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R363/ActualAERate.lean:24:4: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ./R363/ActualAERate.lean:26:4: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6800/6814] Built R363.ActualRawDerivative
+warning: ./R363/ActualRawDerivative.lean:25:29: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R363/ActualRawDerivative.lean:25:38: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R363/ActualRawDerivative.lean:47:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R363/ActualRawDerivative.lean:99:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R363/ActualRawDerivative.lean:99:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6801/6814] Built R363.ActualMixRates
+✔ [6802/6814] Built R363.ActualRawIncrement
+⚠ [6803/6814] Built R363.ActualMixAlgebra
+warning: ./R363/ActualMixAlgebra.lean:42:49: `Finset.not_mem_erase` has been deprecated: use `Finset.notMem_erase` instead
+✔ [6804/6814] Built R363.ActualPathBand
+✔ [6805/6814] Built R363.ActualOccupationPrimitive
+⚠ [6806/6814] Built R363.ActualOccupationLimits
+warning: ./R363/ActualOccupationLimits.lean:64:46: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R363/ActualOccupationLimits.lean:99:13: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ./R363/ActualOccupationLimits.lean:99:31: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6807/6814] Built R363.ActualOccupationMeasure
+✔ [6808/6814] Built R363.ActualMeasureDomination
+✔ [6809/6814] Built R363.ActualOccupationBand
+✔ [6810/6814] Built R363.ActualBoxGeometry
+⚠ [6811/6814] Built R363.ActualPaper
+warning: ./R363/ActualPaper.lean:88:78: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ./R363/ActualPaper.lean:88:87: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6812/6814] Built R363.ActualJointLaw
+✔ [6813/6814] Built R363
+Build completed successfully.
+       90.89 real        75.26 user        24.48 sys
+          4451155968  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            10058691  page reclaims
+                4420  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               26267  voluntary context switches
+              327349  involuntary context switches
+         24709737257  instructions retired
+          9230485661  cycles elapsed
+           138163168  peak memory footprint
+BUILD_EXIT=0
