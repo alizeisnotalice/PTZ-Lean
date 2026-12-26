@@ -1,0 +1,134 @@
+R256.Actual.actual_R256_growth_weighted.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [SeparableSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) {p r : ℝ} (hp : 1 < p)
+  (hr : 2 < r) (w : Ω → ℝ≥0∞) (hw : AEMeasurable w μ) (hwp : ∀ᵐ (x : Ω) ∂μ, 0 < w x ∧ w x ≠ ⊤)
+  (hAp : actualAp p μ filt w ≠ ⊤) (f : Ω → H) (hf : Integrable f μ)
+  (hfLp : ∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w ≠ ⊤) :
+  (positiveStrongNorm p (μ.withDensity w) fun x => variationR r (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (allGrowthC * growthA r) *
+      (ENNReal.ofReal (actualR256Cp p) * actualAp p μ filt w ^ gammaP p *
+        (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w) ^ (1 / p))
+R256.Actual.actual_R256_growth_weak.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [SeparableSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H)
+  (hf : Integrable f μ) {r : ℝ} (hr : 2 < r) :
+  (positiveWeakOne μ fun x => variationR r (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (actualCriticalWeakC * allGrowthC * growthA r) * eLpNorm f 1 μ
+R256.Actual.actual_R256_complex_growth_weighted.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [SeparableSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) {p r : ℝ} (hp : 1 < p)
+  (hr : 2 < r) (w : Ω → ℝ≥0∞) (hw : AEMeasurable w μ) (hwp : ∀ᵐ (x : Ω) ∂μ, 0 < w x ∧ w x ≠ ⊤)
+  (hAp : actualAp p μ filt w ≠ ⊤) (f : Ω → H) (hf : Integrable f μ)
+  (hfLp : ∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w ≠ ⊤) :
+  (positiveStrongNorm p (μ.withDensity w) fun x => variationR r (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (allGrowthC * growthA r) *
+      (ENNReal.ofReal (actualR256Cp p) * actualAp p μ filt w ^ gammaP p *
+        (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w) ^ (1 / p))
+R256.Actual.actual_R256_complex_growth_weak.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [SeparableSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H)
+  (hf : Integrable f μ) {r : ℝ} (hr : 2 < r) :
+  (positiveWeakOne μ fun x => variationR r (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (actualCriticalWeakC * allGrowthC * growthA r) * eLpNorm f 1 μ
+R256.Actual.actual_R256_endpoint_weighted.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [SeparableSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) {p : ℝ} (hp : 1 < p)
+  (w : Ω → ℝ≥0∞) (hw : AEMeasurable w μ) (hwp : ∀ᵐ (x : Ω) ∂μ, 0 < w x ∧ w x ≠ ⊤) (hAp : actualAp p μ filt w ≠ ⊤)
+  (f : Ω → H) (hf : Integrable f μ) (hfLp : ∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w ≠ ⊤) :
+  (positiveStrongNorm p (μ.withDensity w) fun x => variationLux orliczPsi (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (actualR256Cp p) * actualAp p μ filt w ^ gammaP p *
+      (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w) ^ (1 / p)
+R256.Actual.actual_R256_endpoint_weak.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [SeparableSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H)
+  (hf : Integrable f μ) :
+  (positiveWeakOne μ fun x => variationLux orliczPsi (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal actualCriticalWeakC * eLpNorm f 1 μ
+R256.Actual.actual_R256_complex_endpoint_weighted.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [SeparableSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) {p : ℝ} (hp : 1 < p)
+  (w : Ω → ℝ≥0∞) (hw : AEMeasurable w μ) (hwp : ∀ᵐ (x : Ω) ∂μ, 0 < w x ∧ w x ≠ ⊤) (hAp : actualAp p μ filt w ≠ ⊤)
+  (f : Ω → H) (hf : Integrable f μ) (hfLp : ∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w ≠ ⊤) :
+  (positiveStrongNorm p (μ.withDensity w) fun x => variationLux orliczPsi (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (actualR256Cp p) * actualAp p μ filt w ^ gammaP p *
+      (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w) ^ (1 / p)
+R256.Actual.actual_R256_complex_endpoint_weak.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [SeparableSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H)
+  (hf : Integrable f μ) :
+  (positiveWeakOne μ fun x => variationLux orliczPsi (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal actualCriticalWeakC * eLpNorm f 1 μ
+R256.Actual.actual_public_growth_lower (r p : ℝ) (hr : 2 < r) (hp : 1 < p) (hnear : Real.exp 16 + 201 ≤ 1 / (r - 2)) :
+  let N := 2 ^ ⌊1 / (r - 2)⌋₊;
+  0 < N ∧
+    0 < eLpNorm (gPartial N N) (ENNReal.ofReal p) (gMeasure N 1) ∧
+      eLpNorm (gPartial N N) (ENNReal.ofReal p) (gMeasure N 1) ≠ ⊤ ∧
+        0 < eLpNorm (gPartial N N) 1 (gMeasure N 1) ∧
+          eLpNorm (gPartial N N) 1 (gMeasure N 1) ≠ ⊤ ∧
+            (ENNReal.ofReal (gaussianGrowthLowerC p * growthA r) *
+                  eLpNorm (gPartial N N) (ENNReal.ofReal p) (gMeasure N 1) ≤
+                positiveStrongNorm p (gMeasure N 1) fun x =>
+                  variationR r (actualConditionalPath (gMeasure N 1) (gFiltration N) (gPartial N N) x)) ∧
+              ENNReal.ofReal (gaussianGrowthLowerC 1 * growthA r) * eLpNorm (gPartial N N) 1 (gMeasure N 1) ≤
+                positiveWeakOne (gMeasure N 1) fun x =>
+                  variationR r (actualConditionalPath (gMeasure N 1) (gFiltration N) (gPartial N N) x)
+R256.Actual.actual_gaussian_orlicz_norm_failure (α : ℝ) (hα : 0 ≤ α) (hα1 : α < 1) (p : ℝ) (hp : 1 ≤ p) (K : ℝ≥0∞)
+  (hK : K ≠ ⊤) :
+  ∃ N,
+    0 < N ∧
+      (K * eLpNorm (gPartial N N) (ENNReal.ofReal p) (gMeasure N 1) <
+          positiveStrongNorm p (gMeasure N 1) fun x =>
+            variationLux (orliczPsiAlpha α) (actualConditionalPath (gMeasure N 1) (gFiltration N) (gPartial N N) x)) ∧
+        K * eLpNorm (gPartial N N) 1 (gMeasure N 1) <
+          positiveWeakOne (gMeasure N 1) fun x =>
+            variationLux (orliczPsiAlpha α) (actualConditionalPath (gMeasure N 1) (gFiltration N) (gPartial N N) x)
+'R256.Actual.actual_R256_growth_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_R256_growth_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_R256_complex_growth_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_R256_complex_growth_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_R256_endpoint_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_R256_endpoint_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_R256_complex_endpoint_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_R256_complex_endpoint_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_public_growth_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_R256_endpoint_unweighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_R256_growth_unweighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.standardGaussian_eLpNorm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.gaussian_terminal_eLpNorm_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.gaussian_terminal_eLpNorm_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_gaussian_growth_norm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_gaussian_orlicz_norm_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_R256_input_LpNorm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_R256_L1_norm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.g_coordinates_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.g_coordinate_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.g_partial_condExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actualAp_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.orliczPsi_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.orliczPsi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.psiAlpha_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_critical_strong2_finite_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_critical_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_weighted_critical_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_weighted_r_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 26.51
+user 25.32
+sys 1.02
+          4459937792  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              395208  page reclaims
+                 664  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 164  voluntary context switches
+               18715  involuntary context switches
+          2515502016  instructions retired
+           922704109  cycles elapsed
+            98333448  peak memory footprint
+AUDIT_EXIT=0

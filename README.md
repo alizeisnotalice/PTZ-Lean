@@ -15,7 +15,7 @@ The directory names follow the paper titles. The original Lean module names are 
 | Endpoint Bounds for Regular Polygon Multipliers | [Verified source and audit](Papers/endpoint-bounds-for-regular-polygon-multipliers/) |
 | Aperture Thresholds for Gaussian Heat Square Functions | [Verified source and audit](Papers/aperture-thresholds-for-gaussian-heat-square-functions/) |
 | Riesz Transforms in Ball and Cube BMO | [Verified source and audit](Papers/riesz-transforms-in-ball-and-cube-bmo/) |
-| Sharp Growth and the Orlicz Endpoint in L\'epingle's Inequality | [Source](Papers/sharp-growth-and-the-orlicz-endpoint-in-l-epingle-s-inequality/) |
+| Sharp Growth and the Orlicz Endpoint in L\'epingle's Inequality | [Verified source and audit](Papers/sharp-growth-and-the-orlicz-endpoint-in-l-epingle-s-inequality/) |
 | The Critical Aperture for Poisson Maximal Functions | [Verified source and audit](Papers/the-critical-aperture-for-poisson-maximal-functions/) |
 | Sharp Exponential Concentration on the Boolean Cube | [Source](Papers/sharp-exponential-concentration-on-the-boolean-cube/) |
 | Dimension-Free Variation and Jumps for Rough Singular Integrals | [Source](Papers/dimension-free-variation-and-jumps-for-rough-singular-integrals/) |

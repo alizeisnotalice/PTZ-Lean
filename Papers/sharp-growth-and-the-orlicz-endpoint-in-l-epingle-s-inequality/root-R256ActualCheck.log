@@ -1,0 +1,2017 @@
+'R256.Actual.actual_gaussian_lower_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.gaussian_terminal_eLpNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_gaussian_orlicz_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_gaussian_orlicz_norm_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.g_partial_condExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.g_coordinates_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.g_sum_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.gauss_tree_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.lower_variation_from_goodCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.length_all_partitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.luxPartition_eq_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.measurable_variationLux_PsiAlpha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_endpoint_controls_all_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.positiveCondExp_setLIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actualAp_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.lengthPhi_all_partitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_orlicz_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_continuousLux_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.windowSq_joint_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.lintegral_le_tsum_integer_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.low_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.high_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actual_window_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.actualWindowSecondMomentBound_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.psi_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R256.Actual.psi_modular_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.intervalLux_mono.{u_1} {H : Type u_1} [NormedAddCommGroup H] (Φ : ℝ → ℝ) (m : ℝ → H) {a b c d : ℝ}
+  (h : Icc a b ⊆ Icc c d) : intervalLux Φ m a b ≤ intervalLux Φ m c d
+'R256.Actual.intervalLux_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.psi_modular_nonstrict_of_intervalLux_lt.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℝ → H) {a b t : ℝ}
+  (hm : ContinuousOn m (Icc a b)) (hab : a ≤ b) (ht : 0 < t) {n : ℕ} (π : Fin (n + 1) → ℝ) (hπ : Monotone π)
+  (hmem : ∀ (i : Fin (n + 1)), π i ∈ Icc a b) (h : intervalLux orliczPsi m a b < ENNReal.ofReal t) :
+  ∑ i, orliczPsi (‖m (π i.succ) - m (π i.castSucc)‖ / t) ≤ 1
+'R256.Actual.psi_modular_nonstrict_of_intervalLux_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.clamped_increment_split.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℝ → H) (b s t : ℝ) (hst : s ≤ t) :
+  m t - m s = m (min t b) - m (min s b) + (m (max t b) - m (max s b))
+'R256.Actual.clamped_increment_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.intervalLux_subadditive.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℝ → H) {a b c : ℝ} (hab : a ≤ b)
+  (hbc : b ≤ c) (hm : ContinuousOn m (Icc a c)) :
+  intervalLux orliczPsi m a c ≤ intervalLux orliczPsi m a b + intervalLux orliczPsi m b c
+'R256.Actual.intervalLux_subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.psi_all_scale (t : ℝ) (ht : 0 < t) : ∃ K, 1 ≤ K ∧ ∀ u ≥ 0, orliczPsi (u / t) ≤ K * orliczPsi u
+'R256.Actual.psi_all_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_lintegral_small_set.{u_2} {Ω : Type u_2} [MeasurableSpace Ω] (μ : Measure Ω) (f : Ω → ℝ≥0∞)
+  (hf : Measurable f) (hfin : ∫⁻ (x : Ω), f x ∂μ ≠ ⊤) (ε : ℝ) (hε : 0 < ε) :
+  ∃ δ, 0 < δ ∧ ∀ (S : Set Ω), μ S ≤ ENNReal.ofReal δ → ∫⁻ (x : Ω) in S, f x ∂μ ≤ ENNReal.ofReal ε
+'R256.Actual.actual_lintegral_small_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_short_intervalLux.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℝ → H)
+  (hfin : ∫⁻ (x : ℝ) in Icc 0 1, allocationPhi orliczPsi m x ≠ ⊤) (t : ℝ) :
+  t > 0 → ∃ δ > 0, ∀ (a b : ℝ), 0 ≤ a → a ≤ b → b ≤ 1 → b - a ≤ δ → intervalLux orliczPsi m a b ≤ ENNReal.ofReal t
+'R256.Actual.actual_short_intervalLux' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_accumulated_intervalLux_continuous.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℝ → H)
+  (hm : ContinuousOn m (Icc 0 1)) (hfin : ∫⁻ (x : ℝ) in Icc 0 1, allocationPhi orliczPsi m x ≠ ⊤) :
+  (∀ t ∈ Icc 0 1, intervalLux orliczPsi m 0 t ≠ ⊤) ∧
+    UniformContinuousOn (fun t => (intervalLux orliczPsi m 0 t).toReal) (Icc 0 1)
+'R256.Actual.actual_accumulated_intervalLux_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.intervalLux_eq_rational.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℝ → H) {a b : ℝ} (hab : a < b)
+  (hm : ContinuousOn m (Icc a b)) : intervalLux orliczPsi m a b = rationalIntervalLux orliczPsi m a b
+'R256.Actual.intervalLux_eq_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.measurable_intervalLux_psi.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] {Ω : Type u_2}
+  [MeasurableSpace Ω] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (m : ℝ → Ω → H) (a b : ℝ)
+  (hm : ∀ (r : ℚ), ↑r ∈ Icc a b → Measurable (m ↑r)) (hc : ∀ (ω : Ω), ContinuousOn (fun t => m t ω) (Icc a b)) :
+  Measurable fun ω => intervalLux orliczPsi (fun t => m t ω) a b
+'R256.Actual.measurable_intervalLux_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.firstCrossing_le_iff {U : ℝ → ℝ} (hU : ContinuousOn U (Icc 0 1)) (hm : MonotoneOn U (Icc 0 1)) (lam : ℝ)
+  {t : ℝ} (ht : t ∈ Icc 0 1) : firstCrossing U lam ≤ t ↔ lam ≤ U t
+'R256.Actual.firstCrossing_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.firstCrossing_eq_level {U : ℝ → ℝ} (hU : ContinuousOn U (Icc 0 1)) {lam : ℝ} (h0 : U 0 < lam)
+  (hne : (crossingSet U lam).Nonempty) : firstCrossing U lam ∈ Icc 0 1 ∧ U (firstCrossing U lam) = lam
+'R256.Actual.firstCrossing_eq_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.isStoppingTime_firstCrossing.{u_1} {Ω : Type u_1} {m : MeasurableSpace Ω} (f : Filtration ℝ m)
+  (U : ℝ → Ω → ℝ) (hM : ∀ t ∈ Icc 0 1, Measurable (U t)) (hC : ∀ (ω : Ω), ContinuousOn (fun t => U t ω) (Icc 0 1))
+  (hMono : ∀ (ω : Ω), MonotoneOn (fun t => U t ω) (Icc 0 1)) (lam : ℝ) :
+  IsStoppingTime f fun ω => firstCrossing (fun t => U t ω) lam
+'R256.Actual.isStoppingTime_firstCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_lux_crossing_tail.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℝ → H)
+  (hm : ContinuousOn m (Icc 0 1)) (hfin : ∫⁻ (x : ℝ) in Icc 0 1, allocationPhi orliczPsi m x ≠ ⊤) {lam τ : ℝ}
+  (hlam : 0 < lam) (hτ : τ ∈ Icc 0 1) (h : 2 * lam < accumulatedLux m τ) :
+  let σ := firstCrossing (accumulatedLux m) lam;
+  σ ≤ τ ∧ σ ∈ Icc 0 1 ∧ accumulatedLux m σ = lam ∧ lam < (intervalLux orliczPsi m σ τ).toReal
+'R256.Actual.actual_lux_crossing_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_lux_firstCrossing_isStoppingTime.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] {Ω : Type u_2}
+  {mspace : MeasurableSpace Ω} [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (f : Filtration ℝ mspace)
+  (m : ℝ → Ω → H) (hM : ∀ (t : ℝ), Measurable (m t)) (hC : ∀ (ω : Ω), ContinuousOn (fun t => m t ω) (Icc 0 1))
+  (hfin : ∀ (ω : Ω), ∫⁻ (x : ℝ) in Icc 0 1, allocationPhi orliczPsi (fun t => m t ω) x ≠ ⊤) (lam : ℝ) :
+  IsStoppingTime f fun ω => firstCrossing (accumulatedLux fun s => m s ω) lam
+'R256.Actual.actual_lux_firstCrossing_isStoppingTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_goodLambda_integrated.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω) (U V : Ω → ℝ)
+  (hU : ∀ (x : Ω), 0 ≤ U x) (hV : ∀ (x : Ω), 0 ≤ V x) (hUm : Measurable U) (hVm : Measurable V) {p δ a : ℝ} (hp : 0 < p)
+  (hδ : 0 < δ) (ha : 0 ≤ a)
+  (hgood : ∀ s > 0, μ {x | 2 * s < U x} ≤ μ {x | δ * s < V x} + ENNReal.ofReal a * μ {x | s ≤ U x}) :
+  ENNReal.ofReal (2 ^ p)⁻¹ * ∫⁻ (x : Ω), ENNReal.ofReal (U x ^ p) ∂μ ≤
+    ENNReal.ofReal (δ ^ p)⁻¹ * ∫⁻ (x : Ω), ENNReal.ofReal (V x ^ p) ∂μ +
+      ENNReal.ofReal a * ∫⁻ (x : Ω), ENNReal.ofReal (U x ^ p) ∂μ
+'R256.Actual.actual_goodLambda_integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_goodLambda_moment.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω) (U V : Ω → ℝ)
+  (hU : ∀ (x : Ω), 0 ≤ U x) (hV : ∀ (x : Ω), 0 ≤ V x) (hUm : Measurable U) (hVm : Measurable V) {p δ a : ℝ} (hp : 0 < p)
+  (hδ : 0 < δ) (ha : 0 ≤ a) (ha' : a < (2 ^ p)⁻¹) (hfinite : ∫⁻ (x : Ω), ENNReal.ofReal (U x ^ p) ∂μ ≠ ⊤)
+  (hgood : ∀ s > 0, μ {x | 2 * s < U x} ≤ μ {x | δ * s < V x} + ENNReal.ofReal a * μ {x | s ≤ U x}) :
+  ∫⁻ (x : Ω), ENNReal.ofReal (U x ^ p) ∂μ ≤
+    ENNReal.ofReal ((δ ^ p)⁻¹ / ((2 ^ p)⁻¹ - a)) * ∫⁻ (x : Ω), ENNReal.ofReal (V x ^ p) ∂μ
+'R256.Actual.actual_goodLambda_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.measurable_intervalLux_random.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] {Ω : Type u_2}
+  [MeasurableSpace Ω] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (m : ℝ → Ω → H) (a b : Ω → ℝ)
+  (ha : Measurable a) (hb : Measurable b) (hm : ∀ (r : ℚ), Measurable (m ↑r))
+  (hC : ∀ (ω : Ω), ContinuousOn (fun t => m t ω) (Icc (a ω) (b ω))) :
+  Measurable fun ω => intervalLux orliczPsi (fun t => m t ω) (a ω) (b ω)
+'R256.Actual.measurable_intervalLux_random' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.measurable_stopped_accumulatedLux.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] {Ω : Type u_2}
+  {mspace : MeasurableSpace Ω} [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (f : Filtration ℝ mspace)
+  (m : ℝ → Ω → H) (hM : ∀ (t : ℝ), Measurable (m t)) (hC : ∀ (ω : Ω), ContinuousOn (fun t => m t ω) (Icc 0 1))
+  (τ : Ω → ℝ) (hτ : IsStoppingTime f τ) (hτI : ∀ (ω : Ω), τ ω ∈ Icc 0 1) :
+  Measurable fun ω => accumulatedLux (fun t => m t ω) (τ ω)
+'R256.Actual.measurable_stopped_accumulatedLux' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_stoppedLux_goodLambda.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] {Ω : Type u_2}
+  {mspace : MeasurableSpace Ω} [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω)
+  (f : Filtration ℝ mspace) (m : ℝ → Ω → H) (hM : ∀ (t : ℝ), Measurable (m t))
+  (hC : ∀ (ω : Ω), ContinuousOn (fun t => m t ω) (Icc 0 1))
+  (hfin : ∀ (ω : Ω), ∫⁻ (x : ℝ) in Icc 0 1, allocationPhi orliczPsi (fun t => m t ω) x ≠ ⊤) (τ : Ω → ℝ)
+  (hτ : IsStoppingTime f τ) (hτI : ∀ (ω : Ω), τ ω ∈ Icc 0 1) {δ lam A : ℝ} (hδ : 0 < δ) (hlam : 0 < lam)
+  (hwindow :
+    let σ := fun ω => firstCrossing (accumulatedLux fun t => m t ω) lam;
+    let hσ := ⋯;
+    ∀ (D : Set Ω), MeasurableSet D → μ (D ∩ luxWindowTail m σ (δ ^ 2 * lam ^ 2) lam) ≤ ENNReal.ofReal A * μ D) :
+  μ {ω | 2 * lam < accumulatedLux (fun t => m t ω) (τ ω)} ≤
+    μ {ω | δ * lam < √(τ ω)} + ENNReal.ofReal A * μ {ω | lam ≤ accumulatedLux (fun t => m t ω) (τ ω)}
+'R256.Actual.actual_stoppedLux_goodLambda' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_stoppedLux_moment_from_conditional_windows.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H]
+  {Ω : Type u_2} {mspace : MeasurableSpace Ω} [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H]
+  (μ : Measure Ω) (f : Filtration ℝ mspace) (m : ℝ → Ω → H) (hM : ∀ (t : ℝ), Measurable (m t))
+  (hC : ∀ (ω : Ω), ContinuousOn (fun t => m t ω) (Icc 0 1))
+  (hfin : ∀ (ω : Ω), ∫⁻ (x : ℝ) in Icc 0 1, allocationPhi orliczPsi (fun t => m t ω) x ≠ ⊤) (τ : Ω → ℝ)
+  (hτ : IsStoppingTime f τ) (hτI : ∀ (ω : Ω), τ ω ∈ Icc 0 1) {p δ A : ℝ} (hp : 0 < p) (hδ : 0 < δ) (hA : 0 ≤ A)
+  (hA' : A < (2 ^ p)⁻¹) (hmoment : ∫⁻ (ω : Ω), ENNReal.ofReal (accumulatedLux (fun t => m t ω) (τ ω) ^ p) ∂μ ≠ ⊤)
+  (hwindow :
+    ∀ lam > 0,
+      let σ := fun ω => firstCrossing (accumulatedLux fun t => m t ω) lam;
+      let hσ := ⋯;
+      ∀ (D : Set Ω), MeasurableSet D → μ (D ∩ luxWindowTail m σ (δ ^ 2 * lam ^ 2) lam) ≤ ENNReal.ofReal A * μ D) :
+  ∫⁻ (ω : Ω), ENNReal.ofReal (accumulatedLux (fun t => m t ω) (τ ω) ^ p) ∂μ ≤
+    ENNReal.ofReal ((δ ^ p)⁻¹ / ((2 ^ p)⁻¹ - A)) * ∫⁻ (ω : Ω), ENNReal.ofReal (√(τ ω) ^ p) ∂μ
+'R256.Actual.actual_stoppedLux_moment_from_conditional_windows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R256.Actual.monotone_partition_remove_repetitions.{u_2} {α : Type u_2} [LinearOrder α] {n : ℕ} (π : Fin (n + 1) → α)
+  (hπ : Monotone π) :
+  ∃ k ψ,
+    StrictMono ψ ∧
+      ψ 0 = π 0 ∧
+        ψ (Fin.last k) = π (Fin.last n) ∧
+          ∀ (C : α → α → ℝ),
+            (∀ (x : α), C x x = 0) → ∑ i, C (π i.castSucc) (π i.succ) = ∑ i, C (ψ i.castSucc) (ψ i.succ)
+'R256.Actual.monotone_partition_remove_repetitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_mono.{u_1} {H : Type u_1} [NormedAddCommGroup H] (Φ : ℝ → ℝ) (m : ℕ → H) {a b c d : ℕ}
+  (h : Icc a b ⊆ Icc c d) : discreteIntervalLux Φ m a b ≤ discreteIntervalLux Φ m c d
+'R256.Actual.discreteIntervalLux_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_mono_modular.{u_1} {H : Type u_1} [NormedAddCommGroup H] {Φ : ℝ → ℝ}
+  (hΦ : MonotoneOn Φ (Ici 0)) (hzero : Φ 0 = 0) (m : ℕ → H) {a b : ℕ} {t : ℝ} (ht : 0 < t) {n : ℕ} (π : Fin (n + 1) → ℕ)
+  (hπ : Monotone π) (hI : ∀ (i : Fin (n + 1)), π i ∈ Icc a b) (h : discreteIntervalLux Φ m a b < ENNReal.ofReal t) :
+  modular Φ m π t ≤ 1
+'R256.Actual.discreteIntervalLux_mono_modular' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_le_of_modular.{u_1} {H : Type u_1} [NormedAddCommGroup H] (Φ : ℝ → ℝ) (m : ℕ → H)
+  {a b : ℕ} {t : ℝ} (ht : 0 < t)
+  (h : ∀ (n : ℕ) (π : Fin (n + 1) → ℕ), StrictMono π → (∀ (i : Fin (n + 1)), π i ∈ Icc a b) → modular Φ m π t ≤ 1) :
+  discreteIntervalLux Φ m a b ≤ ENNReal.ofReal t
+'R256.Actual.discreteIntervalLux_le_of_modular' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_subadditive.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) {a b c : ℕ}
+  (hab : a ≤ b) (hbc : b ≤ c) :
+  discreteIntervalLux orliczPsi m a c ≤ discreteIntervalLux orliczPsi m a b + discreteIntervalLux orliczPsi m b c
+'R256.Actual.discreteIntervalLux_subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_same.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (a : ℕ) :
+  discreteIntervalLux orliczPsi m a a = 0
+'R256.Actual.discreteIntervalLux_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.psi_one_le : orliczPsi 1 ≤ 1
+'R256.Actual.psi_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_adjacent_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (a : ℕ) :
+  discreteIntervalLux orliczPsi m a (a + 1) ≤ ENNReal.ofReal ‖m (a + 1) - m a‖
+'R256.Actual.discreteIntervalLux_adjacent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_sum_blocks.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) {n : ℕ}
+  (s : Fin (n + 1) → ℕ) (hs : Monotone s) :
+  discreteIntervalLux orliczPsi m (s 0) (s (Fin.last n)) ≤
+    ∑ i, discreteIntervalLux orliczPsi m (s i.castSucc) (s i.succ)
+'R256.Actual.discreteIntervalLux_sum_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_path_bound.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (F : ℕ → ℝ)
+  (hF : ∀ (n : ℕ), 0 ≤ F n) (hMF : ∀ (n : ℕ), ‖m n‖ ≤ F n) {K : ℝ} (hK : 0 ≤ K) {N k : ℕ} (s : Fin (k + 1) → ℕ)
+  (hs : StrictMono s) (h0 : s 0 = 0) (hN : s (Fin.last k) ≤ N)
+  (hpre :
+    ∀ (i : Fin k),
+      discreteIntervalLux orliczPsi m (s i.castSucc) (s i.succ - 1) ≤ ENNReal.ofReal (K * F (s i.castSucc)))
+  (hmax : ∀ (i : Fin k), F (s i.succ - 1) ≤ K * F (s i.castSucc))
+  (hlast : discreteIntervalLux orliczPsi m (s (Fin.last k)) N ≤ ENNReal.ofReal (K * F (s (Fin.last k)))) :
+  discreteIntervalLux orliczPsi m 0 N ≤ ENNReal.ofReal ((2 * K + 1) * ∑ i, F (s i))
+'R256.Actual.actual_sparse_path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseNext_le_sentinel.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (F : ℕ → ℝ) (K : ℝ)
+  (N s : ℕ) : sparseNext m F K N s ≤ N + 1
+'R256.Actual.sparseNext_le_sentinel' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseNext_gt_of_active.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (F : ℕ → ℝ) (K : ℝ)
+  {N s : ℕ} (hs : s ≤ N) : s < sparseNext m F K N s
+'R256.Actual.sparseNext_gt_of_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseNext_sentinel_fixed.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (F : ℕ → ℝ) (K : ℝ)
+  (N : ℕ) : sparseNext m F K N (N + 1) = N + 1
+'R256.Actual.sparseNext_sentinel_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseNext_le_iff.{u_1} {H : Type u_1} [NormedAddCommGroup H] {m : ℕ → H} {F : ℕ → ℝ} {K : ℝ} {N s r : ℕ}
+  (hr : r ≤ N) : sparseNext m F K N s ≤ r ↔ ∃ n ≤ r, s < n ∧ n ≤ N ∧ sparseCrossing m F K s n
+'R256.Actual.sparseNext_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseStop_le_sentinel.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (F : ℕ → ℝ) (K : ℝ)
+  (N j : ℕ) : sparseStop m F K N j ≤ N + 1
+'R256.Actual.sparseStop_le_sentinel' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseStop_succ_gt_of_active.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (F : ℕ → ℝ) (K : ℝ)
+  (N j : ℕ) (h : sparseStop m F K N j ≤ N) : sparseStop m F K N j < sparseStop m F K N (j + 1)
+'R256.Actual.sparseStop_succ_gt_of_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseStop_ge_index.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (F : ℕ → ℝ) (K : ℝ) (N j : ℕ)
+  (hj : j ≤ N + 1) : j ≤ sparseStop m F K N j
+'R256.Actual.sparseStop_ge_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseStop_sentinel.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (F : ℕ → ℝ) (K : ℝ) (N : ℕ) :
+  sparseStop m F K N (N + 1) = N + 1
+'R256.Actual.sparseStop_sentinel' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_zero_path.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) {a b : ℕ}
+  (h : ∀ n ∈ Icc a b, m n = 0) : discreteIntervalLux orliczPsi m a b = 0
+'R256.Actual.discreteIntervalLux_zero_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparse_next_prebound.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (F : ℕ → ℝ)
+  (hF : ∀ (n : ℕ), 0 ≤ F n) (hMF : ∀ (n : ℕ), ‖m n‖ ≤ F n) {K : ℝ} (hK : 1 ≤ K) {N s n : ℕ}
+  (hzero : F s = 0 → ∀ j ∈ Icc s N, F j = 0) (hsn : s ≤ n) (hnN : n ≤ N) (hn : n < sparseNext m F K N s) :
+  discreteIntervalLux orliczPsi m s n ≤ ENNReal.ofReal (K * F s) ∧ F n ≤ K * F s
+'R256.Actual.sparse_next_prebound' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_measurable_at.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] {Ω : Type u_2}
+  {mspace : MeasurableSpace Ω} [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (f : Filtration ℕ mspace)
+  (m : ℕ → Ω → H) (hM : ∀ (n : ℕ), Measurable (m n)) {a b r : ℕ} (hb : b ≤ r) :
+  Measurable fun ω => discreteIntervalLux orliczPsi (fun t => m t ω) a b
+'R256.Actual.discreteIntervalLux_measurable_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseCrossing_measurable_at.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] {Ω : Type u_2}
+  {mspace : MeasurableSpace Ω} [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (f : Filtration ℕ mspace)
+  (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ) (hM : ∀ (n : ℕ), Measurable (m n)) (hF : ∀ (n : ℕ), Measurable (F n)) (K : ℝ)
+  {s n r : ℕ} (hs : s ≤ r) (hn : n ≤ r) : MeasurableSet {ω | sparseCrossing (fun t => m t ω) (fun t => F t ω) K s n}
+'R256.Actual.sparseCrossing_measurable_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseNext_isStoppingTime.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] {Ω : Type u_2}
+  {mspace : MeasurableSpace Ω} [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (f : Filtration ℕ mspace)
+  (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ) (hM : ∀ (n : ℕ), Measurable (m n)) (hF : ∀ (n : ℕ), Measurable (F n)) (K : ℝ) (N : ℕ)
+  (σ : Ω → ℕ) (hσ : IsStoppingTime f σ) :
+  IsStoppingTime f fun ω => sparseNext (fun t => m t ω) (fun t => F t ω) K N (σ ω)
+'R256.Actual.sparseNext_isStoppingTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseStop_isStoppingTime.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] {Ω : Type u_2}
+  {mspace : MeasurableSpace Ω} [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (f : Filtration ℕ mspace)
+  (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ) (hM : ∀ (n : ℕ), Measurable (m n)) (hF : ∀ (n : ℕ), Measurable (F n)) (K : ℝ)
+  (N j : ℕ) : IsStoppingTime f fun ω => sparseStop (fun t => m t ω) (fun t => F t ω) K N j
+'R256.Actual.sparseStop_isStoppingTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparseDomination_path.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (F : ℕ → ℝ)
+  (hF : ∀ (n : ℕ), 0 ≤ F n) (hMF : ∀ (n : ℕ), ‖m n‖ ≤ F n) {K : ℝ} (hK : 1 ≤ K) (N : ℕ)
+  (hzero : ∀ s ≤ N, F s = 0 → ∀ j ∈ Icc s N, F j = 0) :
+  discreteIntervalLux orliczPsi m 0 N ≤ ENNReal.ofReal ((2 * K + 1) * sparseNodeMass m F K N)
+'R256.Actual.actual_sparseDomination_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_variationLux_eq_iSup_interval.{u_1} {H : Type u_1} [NormedAddCommGroup H] (Φ : ℝ → ℝ) (m : ℕ → H) :
+  variationLux Φ m = ⨆ N, discreteIntervalLux Φ m 0 N
+'R256.Actual.actual_variationLux_eq_iSup_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseActive_succ_subset.{u_1, u_2} {Ω : Type u_1} {H : Type u_2} [NormedAddCommGroup H] (m : ℕ → Ω → H)
+  (F : ℕ → Ω → ℝ) (K : ℝ) (N j : ℕ) : sparseActive m F K N (j + 1) ⊆ sparseActive m F K N j
+'R256.Actual.sparseActive_succ_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseActive_antitone.{u_1, u_2} {Ω : Type u_1} {H : Type u_2} [NormedAddCommGroup H] (m : ℕ → Ω → H)
+  (F : ℕ → Ω → ℝ) (K : ℝ) (N : ℕ) : Antitone (sparseActive m F K N)
+'R256.Actual.sparseActive_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseGood_pairwiseDisjoint.{u_1, u_2} {Ω : Type u_1} {H : Type u_2} [NormedAddCommGroup H] (m : ℕ → Ω → H)
+  (F : ℕ → Ω → ℝ) (K : ℝ) (N : ℕ) : Pairwise (Function.onFun Disjoint (sparseGood m F K N))
+'R256.Actual.sparseGood_pairwiseDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparse_random_conditional_budget.{u_1, u_2} {Ω : Type u_1} {H : Type u_2} {mspace : MeasurableSpace Ω}
+  [NormedAddCommGroup H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω)
+  (f : Filtration ℕ mspace) (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ) (hM : ∀ (n : ℕ), Measurable (m n))
+  (hF : ∀ (n : ℕ), Measurable (F n)) (K : ℝ) (N j : ℕ) (q : ℝ≥0∞)
+  (hlocal :
+    ∀ s ≤ N,
+      ∀ (D : Set Ω), MeasurableSet D → μ (D ∩ {ω | sparseNext (fun t => m t ω) (fun t => F t ω) K N s ≤ N}) ≤ q * μ D)
+  (D : Set Ω) (hD : MeasurableSet D) : μ (D ∩ sparseActive m F K N (j + 1)) ≤ q * μ (D ∩ sparseActive m F K N j)
+'R256.Actual.sparse_random_conditional_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparse_good_conditional_budget.{u_1, u_2} {Ω : Type u_1} {H : Type u_2} {mspace : MeasurableSpace Ω}
+  [NormedAddCommGroup H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (f : Filtration ℕ mspace) (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ) (hM : ∀ (n : ℕ), Measurable (m n))
+  (hF : ∀ (n : ℕ), Measurable (F n)) (K : ℝ) (N j : ℕ) (q : ℝ≥0∞) (hq : q ≤ 1)
+  (hlocal :
+    ∀ s ≤ N,
+      ∀ (D : Set Ω), MeasurableSet D → μ (D ∩ {ω | sparseNext (fun t => m t ω) (fun t => F t ω) K N s ≤ N}) ≤ q * μ D)
+  (D : Set Ω) (hD : MeasurableSet D) : (1 - q) * μ (D ∩ sparseActive m F K N j) ≤ μ (D ∩ sparseGood m F K N j)
+'R256.Actual.sparse_good_conditional_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_doob_condExp_weak.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (f : Filtration ℕ inst✝) (g : Ω → ℝ) (hg : Integrable g μ) (hn : ∀ (x : Ω), 0 ≤ g x) (N : ℕ) {v : ℝ} (hv : 0 < v) :
+  μ {ω | ∃ n ≤ N, v < μ[g|↑f n] ω} ≤ ENNReal.ofReal ((∫ (x : Ω), g x ∂μ) / v)
+'R256.Actual.actual_doob_condExp_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_congr_on.{u_2} {H : Type u_2} [NormedAddCommGroup H] [NormedSpace ℝ H] [CompleteSpace H]
+  (Φ : ℝ → ℝ) (m m' : ℕ → H) {a b : ℕ} (h : ∀ t ∈ Icc a b, m t = m' t) :
+  discreteIntervalLux Φ m a b = discreteIntervalLux Φ m' a b
+'R256.Actual.discreteIntervalLux_congr_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_le_all.{u_2} {H : Type u_2} [NormedAddCommGroup H] [NormedSpace ℝ H] [CompleteSpace H]
+  (Φ : ℝ → ℝ) (m : ℕ → H) (a b : ℕ) : discreteIntervalLux Φ m a b ≤ variationLux Φ m
+'R256.Actual.discreteIntervalLux_le_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_local_bin.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [NormedSpace ℝ H] [CompleteSpace H] {mspace : MeasurableSpace Ω} (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ mspace) (f : Ω → H) (hf : Integrable f μ) (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ)
+  (hm : ∀ (n : ℕ), m n =ᶠ[ae μ] μ[f|↑filt n]) (hF : ∀ (n : ℕ), F n =ᶠ[ae μ] μ[fun ω => ‖f ω‖|↑filt n]) {C K b : ℝ}
+  (hC : 0 ≤ C) (hK : 0 < K) (hb : 0 < b)
+  (hweak :
+    ∀ (g : Ω → H),
+      Integrable g μ →
+        ∀ v > 0,
+          μ {ω | ENNReal.ofReal v < variationLux orliczPsi fun n => μ[g|↑filt n] ω} ≤
+            ENNReal.ofReal ((C * ∫ (x : Ω), ‖g x‖ ∂μ) / v))
+  (N s : ℕ) (D : Set Ω) (hD : MeasurableSet D) (hband : ∀ ω ∈ D, b < F s ω ∧ F s ω ≤ 2 * b) :
+  μ (D ∩ {ω | sparseNext (fun t => m t ω) (fun t => F t ω) K N s ≤ N}) ≤ ENNReal.ofReal (2 * (C + 1) / K) * μ D
+'R256.Actual.actual_sparse_local_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_local_weak.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [NormedSpace ℝ H] [CompleteSpace H] {mspace : MeasurableSpace Ω} (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ mspace) (f : Ω → H) (hf : Integrable f μ) (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ)
+  (hm : ∀ (n : ℕ), m n =ᶠ[ae μ] μ[f|↑filt n]) (hF : ∀ (n : ℕ), F n =ᶠ[ae μ] μ[fun ω => ‖f ω‖|↑filt n]) {C K : ℝ}
+  (hC : 0 ≤ C) (hK : 0 < K)
+  (hweak :
+    ∀ (g : Ω → H),
+      Integrable g μ →
+        ∀ v > 0,
+          μ {ω | ENNReal.ofReal v < variationLux orliczPsi fun n => μ[g|↑filt n] ω} ≤
+            ENNReal.ofReal ((C * ∫ (x : Ω), ‖g x‖ ∂μ) / v))
+  (N s : ℕ) (D : Set Ω) (hD : MeasurableSet D) (hFm : Measurable (F s)) :
+  μ (D ∩ {ω | sparseNext (fun t => m t ω) (fun t => F t ω) K N s ≤ N}) ≤ ENNReal.ofReal (2 * (C + 1) / K) * μ D
+'R256.Actual.actual_sparse_local_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_clm.{u_1, u_2, u_3} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} {H : Type u_2} {H' : Type u_3}
+  [NormedAddCommGroup H] [NormedSpace ℝ H] [CompleteSpace H] [NormedAddCommGroup H'] [NormedSpace ℝ H']
+  [CompleteSpace H'] (μ : Measure Ω) [IsFiniteMeasure μ] (hm : m ≤ m0) (f : Ω → H) (hf : Integrable f μ)
+  (L : H →L[ℝ] H') : (fun ω => L (μ[f|m] ω)) =ᶠ[ae μ] μ[fun ω => L (f ω)|m]
+'R256.Actual.actual_condExp_clm' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_hilbert_condExp_norm_le.{u_1, u_4} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} {E : Type u_4}
+  [NormedAddCommGroup E] [InnerProductSpace ℝ E] [CompleteSpace E] [TopologicalSpace.SeparableSpace E] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (hm : m ≤ m0) (f : Ω → E) (hf : Integrable f μ) :
+  ∀ᵐ (ω : Ω) ∂μ, ‖μ[f|m] ω‖ ≤ μ[fun ω => ‖f ω‖|m] ω
+'R256.Actual.actual_hilbert_condExp_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_norm_zero_future.{u_1, u_2} {Ω : Type u_1} {m0 : MeasurableSpace Ω} {H : Type u_2}
+  [NormedAddCommGroup H] [NormedSpace ℝ H] [CompleteSpace H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) (s n : ℕ) (hsn : s ≤ n) :
+  ∀ᵐ (ω : Ω) ∂μ, μ[fun ω => ‖f ω‖|↑filt s] ω = 0 → μ[fun ω => ‖f ω‖|↑filt n] ω = 0
+'R256.Actual.actual_condExp_norm_zero_future' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparseDomination_condExp.{u_1, u_4} {Ω : Type u_1} {m0 : MeasurableSpace Ω} {E : Type u_4}
+  [NormedAddCommGroup E] [InnerProductSpace ℝ E] [CompleteSpace E] [TopologicalSpace.SeparableSpace E] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → E) (hf : Integrable f μ) {K : ℝ} (hK : 1 ≤ K) (N : ℕ) :
+  ∀ᵐ (ω : Ω) ∂μ,
+    discreteIntervalLux orliczPsi (fun n => μ[f|↑filt n] ω) 0 N ≤
+      ENNReal.ofReal ((2 * K + 1) * sparseNodeMass (fun n => μ[f|↑filt n] ω) (fun n => μ[fun x => ‖f x‖|↑filt n] ω) K N)
+'R256.Actual.actual_sparseDomination_condExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparseGood_condExp.{u_1, u_4} {Ω : Type u_1} {m0 : MeasurableSpace Ω} {E : Type u_4}
+  [NormedAddCommGroup E] [InnerProductSpace ℝ E] [CompleteSpace E] [MeasurableSpace E] [BorelSpace E]
+  [SecondCountableTopology E] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → E)
+  (hf : Integrable f μ) {C K : ℝ} (hC : 0 ≤ C) (hK : 0 < K) (hKC : 4 * (C + 1) ≤ K) (N j : ℕ)
+  (hweak :
+    ∀ (g : Ω → E),
+      Integrable g μ →
+        ∀ v > 0,
+          μ {ω | ENNReal.ofReal v < variationLux orliczPsi fun n => μ[g|↑filt n] ω} ≤
+            ENNReal.ofReal ((C * ∫ (x : Ω), ‖g x‖ ∂μ) / v))
+  (D : Set Ω) (hD : MeasurableSet D) :
+  1 / 2 * μ (D ∩ sparseActive (fun n => μ[f|↑filt n]) (fun n => μ[fun x => ‖f x‖|↑filt n]) K N j) ≤
+    μ (D ∩ sparseGood (fun n => μ[f|↑filt n]) (fun n => μ[fun x => ‖f x‖|↑filt n]) K N j)
+'R256.Actual.actual_sparseGood_condExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_density_prod.{u_1} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} (μ : Measure Ω)
+  [IsFiniteMeasure μ] (hm : m ≤ m0) (w : Ω → ℝ≥0) (hw : Measurable w) (hwi : Integrable (fun x => ↑(w x)) μ)
+  [IsFiniteMeasure (μ.withDensity fun x => ↑(w x))] (f : Ω → ℝ) (hf : Integrable f (μ.withDensity fun x => ↑(w x))) :
+  μ[fun x => ↑(w x) * f x|m] =ᶠ[ae μ] fun x => μ[fun x => ↑(w x)|m] x * (μ.withDensity fun x => ↑(w x))[f|m] x
+'R256.Actual.actual_condExp_density_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_convexOn_negative_rpow {q : ℝ} (hq : q ≤ 0) : ConvexOn ℝ (Ioi 0) fun t => t ^ q
+'R256.Actual.actual_convexOn_negative_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_negative_rpow_tangent {q t x : ℝ} (hq : q ≤ 0) (ht : 0 < t) (hx : 0 < x) :
+  t ^ q + q * t ^ (q - 1) * (x - t) ≤ x ^ q
+'R256.Actual.actual_negative_rpow_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_masked_negpow.{u_1} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} (μ : Measure Ω)
+  [IsFiniteMeasure μ] (hm : m ≤ m0) (E : Set Ω) (hE : MeasurableSet E) (w : Ω → ℝ) (hw : ∀ (x : Ω), 0 < w x)
+  (hwi : Integrable w μ) {q : ℝ} (hq : q ≤ 0) (hqi : Integrable (fun x => w x ^ q) μ) :
+  ∀ᵐ (x : Ω) ∂μ,
+    0 < μ[E.indicator fun x => 1|m] x →
+      0 < μ[E.indicator w|m] x →
+        μ[E.indicator fun x => 1|m] x * (μ[E.indicator w|m] x / μ[E.indicator fun x => 1|m] x) ^ q ≤
+          μ[E.indicator fun x => w x ^ q|m] x
+'R256.Actual.actual_condExp_masked_negpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_masked_pos.{u_1} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} (μ : Measure Ω)
+  [IsFiniteMeasure μ] (hm : m ≤ m0) (E : Set Ω) (hE : MeasurableSet E) (w : Ω → ℝ) (hw : ∀ (x : Ω), 0 < w x)
+  (hwi : Integrable w μ) : ∀ᵐ (x : Ω) ∂μ, 0 < μ[E.indicator fun x => 1|m] x → 0 < μ[E.indicator w|m] x
+'R256.Actual.actual_condExp_masked_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_negpow_half.{u_1} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} (μ : Measure Ω)
+  [IsFiniteMeasure μ] (hm : m ≤ m0) (E : Set Ω) (hE : MeasurableSet E) (w : Ω → ℝ) (hw : ∀ (x : Ω), 0 < w x)
+  (hwi : Integrable w μ) {q : ℝ} (hq : q ≤ 0) (hqi : Integrable (fun x => w x ^ q) μ) :
+  ∀ᵐ (x : Ω) ∂μ,
+    1 / 2 ≤ μ[E.indicator fun x => 1|m] x → (1 / 2) ^ (1 - q) * μ[w|m] x ^ q ≤ μ[E.indicator fun x => w x ^ q|m] x
+'R256.Actual.actual_sparse_negpow_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_half_of_budget.{u_1} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} (μ : Measure Ω)
+  [IsFiniteMeasure μ] (hm : m ≤ m0) (A E : Set Ω) (hA : MeasurableSet A) (hE : MeasurableSet E)
+  (hbudget : ∀ (D : Set Ω), MeasurableSet D → 1 / 2 * μ (D ∩ A) ≤ μ (D ∩ E)) :
+  ∀ᵐ (x : Ω) ∂μ, x ∈ A → 1 / 2 ≤ μ[E.indicator fun x => 1|m] x
+'R256.Actual.actual_condExp_half_of_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weighted_condExp_bdd.{u_1} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} (μ : Measure Ω) (hm : m ≤ m0)
+  (w : Ω → ℝ≥0) (hw : Measurable w) (hwp : ∀ (x : Ω), 0 < w x) [IsFiniteMeasure (μ.withDensity fun x => ↑(w x))]
+  (F : Ω → ℝ) {T : ℝ} (hF : Integrable F (μ.withDensity fun x => ↑(w x))) (hFn : ∀ (x : Ω), 0 ≤ F x)
+  (hFb : ∀ (x : Ω), F x ≤ T) :
+  ∀ᵐ (x : Ω) ∂μ, 0 ≤ (μ.withDensity fun x => ↑(w x))[F|m] x ∧ (μ.withDensity fun x => ↑(w x))[F|m] x ≤ T
+'R256.Actual.actual_weighted_condExp_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_weighted_node.{u_1} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} (μ : Measure Ω)
+  [IsFiniteMeasure μ] (hm : m ≤ m0) (A E : Set Ω) (hA : MeasurableSet A) (hE : MeasurableSet E) (hEA : E ⊆ A)
+  (hbudget : ∀ (D : Set Ω), MeasurableSet D → 1 / 2 * μ (D ∩ A) ≤ μ (D ∩ E)) (σ w : Ω → ℝ≥0) (hσ : Measurable σ)
+  (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x) (hσi : Integrable (fun x => ↑(σ x)) μ)
+  (hwi : Integrable (fun x => ↑(w x)) μ) [IsFiniteMeasure (μ.withDensity fun x => ↑(σ x))]
+  [IsFiniteMeasure (μ.withDensity fun x => ↑(w x))] {p Q T : ℝ} (hp : 2 ≤ p) (hQ : 0 ≤ Q) (hT : 0 ≤ T)
+  (hpow : Integrable (fun x => ↑(σ x) ^ (2 - p)) μ)
+  (hAp : ∀ᵐ (x : Ω) ∂μ, μ[fun x => ↑(w x)|m] x * μ[fun x => ↑(σ x)|m] x ^ (p - 1) ≤ Q) (F G : Ω → ℝ)
+  (hF : Integrable F (μ.withDensity fun x => ↑(σ x))) (hG : Integrable G (μ.withDensity fun x => ↑(w x)))
+  (hFn : ∀ (x : Ω), 0 ≤ F x) (hGn : ∀ (x : Ω), 0 ≤ G x) (hFb : ∀ (x : Ω), F x ≤ T) (hGb : ∀ (x : Ω), G x ≤ T) :
+  IntegrableOn (fun x => μ[fun x => ↑(σ x) * F x|m] x * μ[fun x => ↑(w x) * G x|m] x) A μ ∧
+    ∫ (x : Ω) in A, μ[fun x => ↑(σ x) * F x|m] x * μ[fun x => ↑(w x) * G x|m] x ∂μ ≤
+      2 ^ (p - 1) * Q *
+        ∫ (x : Ω) in E,
+          (μ.withDensity fun x => ↑(σ x))[F|m] x * (μ.withDensity fun x => ↑(w x))[G|m] x * ↑(σ x) ^ (2 - p) ∂μ
+'R256.Actual.actual_sparse_weighted_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualDoobMax_nonneg.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω) (filt : Filtration ℕ inst✝)
+  (f : Ω → ℝ) (N : ℕ) (x : Ω) : 0 ≤ actualDoobMax μ filt f N x
+'R256.Actual.actualDoobMax_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualDoobMax_measurable.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω)
+  (filt : Filtration ℕ inst✝) (f : Ω → ℝ) (N : ℕ) : Measurable (actualDoobMax μ filt f N)
+'R256.Actual.actualDoobMax_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualDoobMax_ge.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω) (filt : Filtration ℕ inst✝)
+  (f : Ω → ℝ) (N n : ℕ) (hn : n ≤ N) (x : Ω) : μ[f|↑filt n] x ≤ actualDoobMax μ filt f N x
+'R256.Actual.actualDoobMax_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualDoobMax_tail.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω) (filt : Filtration ℕ inst✝)
+  (f : Ω → ℝ) (N : ℕ) {t : ℝ} (ht : 0 < t) : {x | t < actualDoobMax μ filt f N x} = {x | ∃ n ≤ N, t < μ[f|↑filt n] x}
+'R256.Actual.actualDoobMax_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualDoobMax_trunc_weak.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ inst✝) (f : Ω → ℝ) (hf : Integrable f μ) (hfm : Measurable f) (hfn : ∀ (x : Ω), 0 ≤ f x) (N : ℕ)
+  {t : ℝ} (ht : 0 < t) :
+  ENNReal.ofReal (t / 2) * μ {x | t < actualDoobMax μ filt f N x} ≤
+    (μ.withDensity fun x => ENNReal.ofReal (f x)) {x | t < 2 * f x}
+'R256.Actual.actualDoobMax_trunc_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_power_layercake.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω) (g : Ω → ℝ)
+  (hgm : Measurable g) (hgn : ∀ (x : Ω), 0 ≤ g x) {r : ℝ} (hr : 0 < r) :
+  ∫⁻ (x : Ω), ENNReal.ofReal (g x ^ r) ∂μ = ∫⁻ (t : ℝ) in Ioi 0, μ {x | t < g x} * ENNReal.ofReal (r * t ^ (r - 1))
+'R256.Actual.actual_power_layercake' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_doob_strong_rpow.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ inst✝) (f : Ω → ℝ) (hf : Integrable f μ) (hfm : Measurable f) (hfn : ∀ (x : Ω), 0 ≤ f x) (N : ℕ)
+  {p : ℝ} (hp : 1 < p) :
+  ∫⁻ (x : Ω), ENNReal.ofReal (actualDoobMax μ filt f N x ^ p) ∂μ ≤
+    ENNReal.ofReal (2 ^ p * p / (p - 1)) * ∫⁻ (x : Ω), ENNReal.ofReal (f x ^ p) ∂μ
+'R256.Actual.actual_doob_strong_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weighted_doob_holder.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ inst✝) (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x)
+  (hwp : ∀ (x : Ω), 0 < w x) [IsFiniteMeasure (μ.withDensity fun x => ↑(σ x))]
+  [IsFiniteMeasure (μ.withDensity fun x => ↑(w x))] {p : ℝ} (hp : 1 < p) (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p))
+  (F G : Ω → ℝ) (hFm : Measurable F) (hGm : Measurable G) (hF : Integrable F (μ.withDensity fun x => ↑(σ x)))
+  (hG : Integrable G (μ.withDensity fun x => ↑(w x))) (hFn : ∀ (x : Ω), 0 ≤ F x) (hGn : ∀ (x : Ω), 0 ≤ G x) (N : ℕ) :
+  ∫⁻ (x : Ω),
+      ENNReal.ofReal
+        (actualDoobMax (μ.withDensity fun x => ↑(σ x)) filt F N x *
+            actualDoobMax (μ.withDensity fun x => ↑(w x)) filt G N x *
+          ↑(σ x) ^ (2 - p)) ∂μ ≤
+    (ENNReal.ofReal (actualDoobFactor p) * ∫⁻ (x : Ω), ENNReal.ofReal (F x ^ p) ∂μ.withDensity fun x => ↑(σ x)) ^
+        (1 / p) *
+      (ENNReal.ofReal (actualDoobFactor (p / (p - 1))) *
+          ∫⁻ (x : Ω), ENNReal.ofReal (G x ^ (p / (p - 1))) ∂μ.withDensity fun x => ↑(w x)) ^
+        (1 / (p / (p - 1)))
+'R256.Actual.actual_weighted_doob_holder' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_nonneg_pullout.{u_1} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} (μ : Measure Ω)
+  [IsFiniteMeasure μ] (hm : m ≤ m0) (u g : Ω → ℝ) (hum : Measurable u) (hun : ∀ (x : Ω), 0 ≤ u x) (hgi : Integrable g μ)
+  (hgn : ∀ (x : Ω), 0 ≤ g x) :
+  ∫⁻ (x : Ω), ENNReal.ofReal (u x * μ[g|m] x) ∂μ = ∫⁻ (x : Ω), ENNReal.ofReal (u x * g x) ∂μ
+'R256.Actual.actual_condExp_nonneg_pullout' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_node_pairing.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
+  {m : MeasurableSpace Ω} (hm : m ≤ m0) (A : Set Ω) (hA : MeasurableSet A) (f g : Ω → ℝ) (hfi : Integrable f μ)
+  (hgi : Integrable g μ) (hfn : ∀ (x : Ω), 0 ≤ f x) (hgn : ∀ (x : Ω), 0 ≤ g x) :
+  ∫⁻ (x : Ω) in A, ENNReal.ofReal (μ[f|m] x * g x) ∂μ = ∫⁻ (x : Ω) in A, ENNReal.ofReal (μ[f|m] x * μ[g|m] x) ∂μ
+'R256.Actual.actual_sparse_node_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_weighted_family_pge2.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2}
+  [Fintype ι] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (N : ℕ) (n : ι → ℕ) (hn : ∀ (j : ι), n j ≤ N)
+  (A E : ι → Set Ω) (hA : ∀ (j : ι), MeasurableSet (A j)) (hE : ∀ (j : ι), MeasurableSet (E j))
+  (hEA : ∀ (j : ι), E j ⊆ A j) (hd : Pairwise (Function.onFun Disjoint E))
+  (hbudget : ∀ (j : ι) (D : Set Ω), MeasurableSet D → 1 / 2 * μ (D ∩ A j) ≤ μ (D ∩ E j)) (σ w : Ω → ℝ≥0)
+  (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hσi : Integrable (fun x => ↑(σ x)) μ) (hwi : Integrable (fun x => ↑(w x)) μ)
+  [IsFiniteMeasure (μ.withDensity fun x => ↑(σ x))] [IsFiniteMeasure (μ.withDensity fun x => ↑(w x))] {p Q T : ℝ}
+  (hp : 2 ≤ p) (hQ : 0 ≤ Q) (hT : 0 ≤ T) (hpow : Integrable (fun x => ↑(σ x) ^ (2 - p)) μ)
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p))
+  (hAp : ∀ k ≤ N, ∀ᵐ (x : Ω) ∂μ, μ[fun x => ↑(w x)|↑filt k] x * μ[fun x => ↑(σ x)|↑filt k] x ^ (p - 1) ≤ Q)
+  (F G : Ω → ℝ) (hFm : Measurable F) (hGm : Measurable G) (hF : Integrable F (μ.withDensity fun x => ↑(σ x)))
+  (hG : Integrable G (μ.withDensity fun x => ↑(w x))) (hFn : ∀ (x : Ω), 0 ≤ F x) (hGn : ∀ (x : Ω), 0 ≤ G x)
+  (hFb : ∀ (x : Ω), F x ≤ T) (hGb : ∀ (x : Ω), G x ≤ T) :
+  ∫⁻ (x : Ω), ENNReal.ofReal (actualSparseAveraging μ filt n A (fun x => ↑(σ x) * F x) x * (↑(w x) * G x)) ∂μ ≤
+    ENNReal.ofReal (2 ^ (p - 1) * Q) *
+      ((ENNReal.ofReal (actualDoobFactor p) * ∫⁻ (x : Ω), ENNReal.ofReal (F x ^ p) ∂μ.withDensity fun x => ↑(σ x)) ^
+          (1 / p) *
+        (ENNReal.ofReal (actualDoobFactor (p / (p - 1))) *
+            ∫⁻ (x : Ω), ENNReal.ofReal (G x ^ (p / (p - 1))) ∂μ.withDensity fun x => ↑(w x)) ^
+          (1 / (p / (p - 1))))
+'R256.Actual.actual_sparse_weighted_family_pge2' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_positive_Lp_from_pairing.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (S : Ω → ℝ) (hSm : Measurable S) (hSn : ∀ (x : Ω), 0 ≤ S x) {p r : ℝ} (hpq : p.HolderConjugate r) (B : ℝ≥0∞)
+  (hpair :
+    ∀ (G : Ω → ℝ),
+      Measurable G →
+        (∀ (x : Ω), 0 ≤ G x) →
+          (∃ T, ∀ (x : Ω), G x ≤ T) →
+            ∫⁻ (x : Ω), ENNReal.ofReal (S x * G x) ∂μ ≤ B * (∫⁻ (x : Ω), ENNReal.ofReal (G x ^ r) ∂μ) ^ (1 / r)) :
+  (∫⁻ (x : Ω), ENNReal.ofReal (S x ^ p) ∂μ) ^ (1 / p) ≤ B
+'R256.Actual.actual_positive_Lp_from_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sigma_negative_power_integrable.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hσp : ∀ (x : Ω), 0 < σ x)
+  (hwi : Integrable (fun x => ↑(w x)) μ) {p : ℝ} (hp : 2 ≤ p) (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) :
+  Integrable (fun x => ↑(σ x) ^ (2 - p)) μ
+'R256.Actual.actual_sigma_negative_power_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualSparseAveraging_measurable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2}
+  [Fintype ι] (μ : Measure Ω) (filt : Filtration ℕ m0) (n : ι → ℕ) (A : ι → Set Ω) (hA : ∀ (j : ι), MeasurableSet (A j))
+  (f : Ω → ℝ) : Measurable (actualSparseAveraging μ filt n A f)
+'R256.Actual.actualSparseAveraging_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualSparseAveraging_nonneg_ae.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2}
+  [Fintype ι] (μ : Measure Ω) (filt : Filtration ℕ m0) (n : ι → ℕ) (A : ι → Set Ω) (f : Ω → ℝ)
+  (hn : ∀ (x : Ω), 0 ≤ f x) : 0 ≤ᶠ[ae μ] actualSparseAveraging μ filt n A f
+'R256.Actual.actualSparseAveraging_nonneg_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_nonneg_weighted_pair.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω) (w : Ω → ℝ≥0)
+  (hw : Measurable w) (S G : Ω → ℝ) (hSm : Measurable S) (hGm : Measurable G) (hGn : ∀ (x : Ω), 0 ≤ G x) :
+  (∫⁻ (x : Ω), ENNReal.ofReal (max 0 (S x) * G x) ∂μ.withDensity fun x => ↑(w x)) =
+    ∫⁻ (x : Ω), ENNReal.ofReal (S x * (↑(w x) * G x)) ∂μ
+'R256.Actual.actual_nonneg_weighted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_weighted_norm_pge2_bounded.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2}
+  [Fintype ι] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (N : ℕ) (n : ι → ℕ) (hn : ∀ (j : ι), n j ≤ N)
+  (A E : ι → Set Ω) (hA : ∀ (j : ι), MeasurableSet (A j)) (hE : ∀ (j : ι), MeasurableSet (E j))
+  (hEA : ∀ (j : ι), E j ⊆ A j) (hd : Pairwise (Function.onFun Disjoint E))
+  (hbudget : ∀ (j : ι) (D : Set Ω), MeasurableSet D → 1 / 2 * μ (D ∩ A j) ≤ μ (D ∩ E j)) (σ w : Ω → ℝ≥0)
+  (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hσi : Integrable (fun x => ↑(σ x)) μ) (hwi : Integrable (fun x => ↑(w x)) μ)
+  [IsFiniteMeasure (μ.withDensity fun x => ↑(σ x))] [IsFiniteMeasure (μ.withDensity fun x => ↑(w x))] {p Q T : ℝ}
+  (hp : 2 ≤ p) (hQ : 0 ≤ Q) (hT : 0 ≤ T) (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p))
+  (hAp : ∀ k ≤ N, ∀ᵐ (x : Ω) ∂μ, μ[fun x => ↑(w x)|↑filt k] x * μ[fun x => ↑(σ x)|↑filt k] x ^ (p - 1) ≤ Q) (F : Ω → ℝ)
+  (hFm : Measurable F) (hF : Integrable F (μ.withDensity fun x => ↑(σ x))) (hFn : ∀ (x : Ω), 0 ≤ F x)
+  (hFb : ∀ (x : Ω), F x ≤ T) :
+  (∫⁻ (x : Ω),
+        ENNReal.ofReal
+          (max 0 (actualSparseAveraging μ filt n A (fun x => ↑(σ x) * F x) x) ^ p) ∂μ.withDensity fun x => ↑(w x)) ^
+      (1 / p) ≤
+    ENNReal.ofReal (2 ^ (p - 1) * Q) *
+        (ENNReal.ofReal (actualDoobFactor p) * ∫⁻ (x : Ω), ENNReal.ofReal (F x ^ p) ∂μ.withDensity fun x => ↑(σ x)) ^
+          (1 / p) *
+      ENNReal.ofReal (actualDoobFactor (p / (p - 1))) ^ (1 / (p / (p - 1)))
+'R256.Actual.actual_sparse_weighted_norm_pge2_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_pairing_sum.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2} [Fintype ι]
+  (μ : Measure Ω) (filt : Filtration ℕ m0) (n : ι → ℕ) (A : ι → Set Ω) (hA : ∀ (j : ι), MeasurableSet (A j))
+  (f g : Ω → ℝ) (hgm : AEMeasurable g μ) (hfn : ∀ (x : Ω), 0 ≤ f x) (hgn : ∀ (x : Ω), 0 ≤ g x) :
+  ∫⁻ (x : Ω), ENNReal.ofReal (actualSparseAveraging μ filt n A f x * g x) ∂μ =
+    ∑ j, ∫⁻ (x : Ω) in A j, ENNReal.ofReal (μ[f|↑filt (n j)] x * g x) ∂μ
+'R256.Actual.actual_sparse_pairing_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_pairing_symm.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2} [Fintype ι]
+  (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (n : ι → ℕ) (A : ι → Set Ω)
+  (hA : ∀ (j : ι), MeasurableSet (A j)) (f g : Ω → ℝ) (hfi : Integrable f μ) (hgi : Integrable g μ)
+  (hfn : ∀ (x : Ω), 0 ≤ f x) (hgn : ∀ (x : Ω), 0 ≤ g x) :
+  ∫⁻ (x : Ω), ENNReal.ofReal (actualSparseAveraging μ filt n A f x * g x) ∂μ =
+    ∫⁻ (x : Ω), ENNReal.ofReal (actualSparseAveraging μ filt n A g x * f x) ∂μ
+'R256.Actual.actual_sparse_pairing_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_dual_power_weight {p : ℝ} (hp : 1 < p) {σ w : ℝ} (hσ : 0 < σ) (hdual : w = σ ^ (1 - p)) :
+  σ = w ^ (1 - p / (p - 1))
+'R256.Actual.actual_dual_power_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_Ap_dual_receiver.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (σ w : Ω → ℝ≥0) (hσi : Integrable (fun x => ↑(σ x)) μ) (hwi : Integrable (fun x => ↑(w x)) μ)
+  {p Q : ℝ} (hp : 1 < p) (hQ : 0 ≤ Q) (k : ℕ)
+  (hAp : ∀ᵐ (x : Ω) ∂μ, μ[fun x => ↑(w x)|↑filt k] x * μ[fun x => ↑(σ x)|↑filt k] x ^ (p - 1) ≤ Q) :
+  ∀ᵐ (x : Ω) ∂μ, μ[fun x => ↑(σ x)|↑filt k] x * μ[fun x => ↑(w x)|↑filt k] x ^ (p / (p - 1) - 1) ≤ Q ^ (1 / (p - 1))
+'R256.Actual.actual_Ap_dual_receiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_weighted_norm_plt2_bounded.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2}
+  [Fintype ι] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (N : ℕ) (n : ι → ℕ) (hn : ∀ (j : ι), n j ≤ N)
+  (A E : ι → Set Ω) (hA : ∀ (j : ι), MeasurableSet (A j)) (hE : ∀ (j : ι), MeasurableSet (E j))
+  (hEA : ∀ (j : ι), E j ⊆ A j) (hd : Pairwise (Function.onFun Disjoint E))
+  (hbudget : ∀ (j : ι) (D : Set Ω), MeasurableSet D → 1 / 2 * μ (D ∩ A j) ≤ μ (D ∩ E j)) (σ w : Ω → ℝ≥0)
+  (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hσi : Integrable (fun x => ↑(σ x)) μ) (hwi : Integrable (fun x => ↑(w x)) μ)
+  [IsFiniteMeasure (μ.withDensity fun x => ↑(σ x))] [IsFiniteMeasure (μ.withDensity fun x => ↑(w x))] {p Q T : ℝ}
+  (hp1 : 1 < p) (hp2 : p < 2) (hQ : 0 ≤ Q) (hT : 0 ≤ T) (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p))
+  (hAp : ∀ k ≤ N, ∀ᵐ (x : Ω) ∂μ, μ[fun x => ↑(w x)|↑filt k] x * μ[fun x => ↑(σ x)|↑filt k] x ^ (p - 1) ≤ Q) (F : Ω → ℝ)
+  (hFm : Measurable F) (hF : Integrable F (μ.withDensity fun x => ↑(σ x))) (hFn : ∀ (x : Ω), 0 ≤ F x)
+  (hFb : ∀ (x : Ω), F x ≤ T) :
+  (∫⁻ (x : Ω),
+        ENNReal.ofReal
+          (max 0 (actualSparseAveraging μ filt n A (fun x => ↑(σ x) * F x) x) ^ p) ∂μ.withDensity fun x => ↑(w x)) ^
+      (1 / p) ≤
+    ENNReal.ofReal (2 ^ (p / (p - 1) - 1) * Q ^ (1 / (p - 1))) *
+        (ENNReal.ofReal (actualDoobFactor p) * ∫⁻ (x : Ω), ENNReal.ofReal (F x ^ p) ∂μ.withDensity fun x => ↑(σ x)) ^
+          (1 / p) *
+      ENNReal.ofReal (actualDoobFactor (p / (p - 1))) ^ (1 / (p / (p - 1)))
+'R256.Actual.actual_sparse_weighted_norm_plt2_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_pos_mono_limit.{u_1} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} (μ : Measure Ω)
+  [IsFiniteMeasure μ] (hm : m ≤ m0) (f : ℕ → Ω → ℝ) (g : Ω → ℝ) (hfi : ∀ (n : ℕ), Integrable (f n) μ)
+  (hgi : Integrable g μ) (hfn : ∀ (n : ℕ) (x : Ω), 0 ≤ f n x) (hgn : ∀ (x : Ω), 0 ≤ g x)
+  (hfmono : ∀ (x : Ω), Monotone fun n => f n x) (hfle : ∀ (n : ℕ) (x : Ω), f n x ≤ g x)
+  (hflim : ∀ᵐ (x : Ω) ∂μ, ⨆ n, ENNReal.ofReal (f n x) = ENNReal.ofReal (g x)) :
+  (fun x => ⨆ n, ENNReal.ofReal (μ[f n|m] x)) =ᶠ[ae μ] fun x => ENNReal.ofReal (μ[g|m] x)
+'R256.Actual.actual_condExp_pos_mono_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparseAveraging_mono_limit.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2}
+  [Fintype ι] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (n : ι → ℕ) (A : ι → Set Ω) (f : ℕ → Ω → ℝ)
+  (g : Ω → ℝ) (hfi : ∀ (k : ℕ), Integrable (f k) μ) (hgi : Integrable g μ) (hfn : ∀ (k : ℕ) (x : Ω), 0 ≤ f k x)
+  (hgn : ∀ (x : Ω), 0 ≤ g x) (hfmono : ∀ (x : Ω), Monotone fun k => f k x) (hfle : ∀ (k : ℕ) (x : Ω), f k x ≤ g x)
+  (hflim : ∀ᵐ (x : Ω) ∂μ, ⨆ k, ENNReal.ofReal (f k x) = ENNReal.ofReal (g x)) :
+  ∀ᵐ (x : Ω) ∂μ,
+    (Monotone fun k => ENNReal.ofReal (actualSparseAveraging μ filt n A (f k) x)) ∧
+      ⨆ k, ENNReal.ofReal (actualSparseAveraging μ filt n A (f k) x) =
+        ENNReal.ofReal (actualSparseAveraging μ filt n A g x)
+'R256.Actual.actual_sparseAveraging_mono_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_ennreal_rpow_iSup_pos (f : ℕ → ℝ≥0∞) {p : ℝ} (hp : 0 < p) : (⨆ k, f k) ^ p = ⨆ k, f k ^ p
+'R256.Actual.actual_ennreal_rpow_iSup_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparseAveraging_moment_limit.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2}
+  [Fintype ι] (μ : Measure Ω) [IsFiniteMeasure μ] (ν : Measure Ω) (hν : ν ≪ μ) (filt : Filtration ℕ m0) (n : ι → ℕ)
+  (A : ι → Set Ω) (hA : ∀ (j : ι), MeasurableSet (A j)) (f : ℕ → Ω → ℝ) (g : Ω → ℝ)
+  (hfi : ∀ (k : ℕ), Integrable (f k) μ) (hgi : Integrable g μ) (hfn : ∀ (k : ℕ) (x : Ω), 0 ≤ f k x)
+  (hgn : ∀ (x : Ω), 0 ≤ g x) (hfmono : ∀ (x : Ω), Monotone fun k => f k x) (hfle : ∀ (k : ℕ) (x : Ω), f k x ≤ g x)
+  (hflim : ∀ᵐ (x : Ω) ∂μ, ⨆ k, ENNReal.ofReal (f k x) = ENNReal.ofReal (g x)) {p : ℝ} (hp : 0 < p) :
+  ∫⁻ (x : Ω), ENNReal.ofReal (max 0 (actualSparseAveraging μ filt n A g x) ^ p) ∂ν =
+    ⨆ k, ∫⁻ (x : Ω), ENNReal.ofReal (max 0 (actualSparseAveraging μ filt n A (f k) x) ^ p) ∂ν
+'R256.Actual.actual_sparseAveraging_moment_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_relative_trunc_extend.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2}
+  [Fintype ι] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (n : ι → ℕ) (A : ι → Set Ω)
+  (hA : ∀ (j : ι), MeasurableSet (A j)) (σ w : Ω → ℝ≥0) (hσ : Measurable σ) {p : ℝ} (hp : 0 < p) (C : ℝ≥0∞)
+  (hbounded :
+    ∀ (F : Ω → ℝ),
+      Measurable F →
+        Integrable F (μ.withDensity fun x => ↑(σ x)) →
+          (∀ (x : Ω), 0 ≤ F x) →
+            (∃ T, 0 ≤ T ∧ ∀ (x : Ω), F x ≤ T) →
+              (∫⁻ (x : Ω),
+                    ENNReal.ofReal
+                      (max 0 (actualSparseAveraging μ filt n A (fun x => ↑(σ x) * F x) x) ^
+                        p) ∂μ.withDensity fun x => ↑(w x)) ^
+                  (1 / p) ≤
+                C * (∫⁻ (x : Ω), ENNReal.ofReal (F x ^ p) ∂μ.withDensity fun x => ↑(σ x)) ^ (1 / p))
+  (F : Ω → ℝ) (hFm : Measurable F) (hF : Integrable F (μ.withDensity fun x => ↑(σ x))) (hFn : ∀ (x : Ω), 0 ≤ F x) :
+  (∫⁻ (x : Ω),
+        ENNReal.ofReal
+          (max 0 (actualSparseAveraging μ filt n A (fun x => ↑(σ x) * F x) x) ^ p) ∂μ.withDensity fun x => ↑(w x)) ^
+      (1 / p) ≤
+    C * (∫⁻ (x : Ω), ENNReal.ofReal (F x ^ p) ∂μ.withDensity fun x => ↑(σ x)) ^ (1 / p)
+'R256.Actual.actual_sparse_relative_trunc_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_weighted_norm_finite.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2}
+  [Fintype ι] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (N : ℕ) (n : ι → ℕ) (hn : ∀ (j : ι), n j ≤ N)
+  (A E : ι → Set Ω) (hA : ∀ (j : ι), MeasurableSet (A j)) (hE : ∀ (j : ι), MeasurableSet (E j))
+  (hEA : ∀ (j : ι), E j ⊆ A j) (hd : Pairwise (Function.onFun Disjoint E))
+  (hbudget : ∀ (j : ι) (D : Set Ω), MeasurableSet D → 1 / 2 * μ (D ∩ A j) ≤ μ (D ∩ E j)) (σ w : Ω → ℝ≥0)
+  (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hσi : Integrable (fun x => ↑(σ x)) μ) (hwi : Integrable (fun x => ↑(w x)) μ)
+  [IsFiniteMeasure (μ.withDensity fun x => ↑(σ x))] [IsFiniteMeasure (μ.withDensity fun x => ↑(w x))] {p Q : ℝ}
+  (hp : 1 < p) (hQ : 0 ≤ Q) (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p))
+  (hAp : ∀ k ≤ N, ∀ᵐ (x : Ω) ∂μ, μ[fun x => ↑(w x)|↑filt k] x * μ[fun x => ↑(σ x)|↑filt k] x ^ (p - 1) ≤ Q) (F : Ω → ℝ)
+  (hFm : Measurable F) (hF : Integrable F (μ.withDensity fun x => ↑(σ x))) (hFn : ∀ (x : Ω), 0 ≤ F x) :
+  (∫⁻ (x : Ω),
+        ENNReal.ofReal
+          (max 0 (actualSparseAveraging μ filt n A (fun x => ↑(σ x) * F x) x) ^ p) ∂μ.withDensity fun x => ↑(w x)) ^
+      (1 / p) ≤
+    actualSparseFactor p Q * (∫⁻ (x : Ω), ENNReal.ofReal (F x ^ p) ∂μ.withDensity fun x => ↑(σ x)) ^ (1 / p)
+'R256.Actual.actual_sparse_weighted_norm_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_positiveCondExp_finite_eq.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω)
+  [IsFiniteMeasure μ] {m : MeasurableSpace Ω} (hm : m ≤ m0) (w : Ω → ℝ≥0) (hw : Measurable w)
+  (hwi : Integrable (fun x => ↑(w x)) μ) :
+  (positiveCondExp μ m fun x => ↑(w x)) =ᶠ[ae μ] fun x => ENNReal.ofReal (μ[fun x => ↑(w x)|m] x)
+'R256.Actual.actual_positiveCondExp_finite_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_dualWeight_finite_eq.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (p : ℝ) (hp : 1 < p)
+  (σ w : Ω → ℝ≥0) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x) (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) :
+  (dualWeight p fun x => ↑(w x)) = fun x => ↑(σ x)
+'R256.Actual.actual_dualWeight_finite_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_Ap_finite_conditional.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w)
+  (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x) (hσi : Integrable (fun x => ↑(σ x)) μ)
+  (hwi : Integrable (fun x => ↑(w x)) μ) {p Q : ℝ} (hp : 1 < p) (hQ : 0 ≤ Q)
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q)
+  (k : ℕ) : ∀ᵐ (x : Ω) ∂μ, μ[fun x => ↑(w x)|↑filt k] x * μ[fun x => ↑(σ x)|↑filt k] x ^ (p - 1) ≤ Q
+'R256.Actual.actual_Ap_finite_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_relative_weight_moment.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω) (σ w : Ω → ℝ≥0)
+  (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) {p : ℝ}
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) (f : Ω → ℝ) (hfm : Measurable f) (hfn : ∀ (x : Ω), 0 ≤ f x) :
+  (∫⁻ (x : Ω), ENNReal.ofReal ((f x / ↑(σ x)) ^ p) ∂μ.withDensity fun x => ↑(σ x)) =
+    ∫⁻ (x : Ω), ENNReal.ofReal (f x ^ p) ∂μ.withDensity fun x => ↑(w x)
+'R256.Actual.actual_relative_weight_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_nonneg_integrable_of_moment.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (ν : Measure Ω)
+  [IsFiniteMeasure ν] (F : Ω → ℝ) (hFm : Measurable F) (hFn : ∀ (x : Ω), 0 ≤ F x) {p : ℝ} (hp : 1 < p)
+  (hI : ∫⁻ (x : Ω), ENNReal.ofReal (F x ^ p) ∂ν ≠ ⊤) : Integrable F ν
+'R256.Actual.actual_nonneg_integrable_of_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_weighted_norm_physical.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {ι : Type u_2}
+  [Fintype ι] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (N : ℕ) (n : ι → ℕ) (hn : ∀ (j : ι), n j ≤ N)
+  (A E : ι → Set Ω) (hA : ∀ (j : ι), MeasurableSet (A j)) (hE : ∀ (j : ι), MeasurableSet (E j))
+  (hEA : ∀ (j : ι), E j ⊆ A j) (hd : Pairwise (Function.onFun Disjoint E))
+  (hbudget : ∀ (j : ι) (D : Set Ω), MeasurableSet D → 1 / 2 * μ (D ∩ A j) ≤ μ (D ∩ E j)) (σ w : Ω → ℝ≥0)
+  (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hσi : Integrable (fun x => ↑(σ x)) μ) (hwi : Integrable (fun x => ↑(w x)) μ) {p Q : ℝ} (hp : 1 < p) (hQ : 0 ≤ Q)
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q)
+  (f : Ω → ℝ) (hfm : Measurable f) (hfn : ∀ (x : Ω), 0 ≤ f x)
+  (hf : (∫⁻ (x : Ω), ENNReal.ofReal (f x ^ p) ∂μ.withDensity fun x => ↑(w x)) ≠ ⊤) :
+  (∫⁻ (x : Ω), ENNReal.ofReal (max 0 (actualSparseAveraging μ filt n A f x) ^ p) ∂μ.withDensity fun x => ↑(w x)) ^
+      (1 / p) ≤
+    actualSparseFactor p Q * (∫⁻ (x : Ω), ENNReal.ofReal (f x ^ p) ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p)
+'R256.Actual.actual_sparse_weighted_norm_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseLabelA_subset_active.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ) (K : ℝ) (N : ℕ) (i : SparseLabel N) :
+  sparseLabelA m F K N i ⊆ sparseActive m F K N ↑i.1
+'R256.Actual.sparseLabelA_subset_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseLabelE_pairwiseDisjoint.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ) (K : ℝ) (N : ℕ) :
+  Pairwise (Function.onFun Disjoint (sparseLabelE m F K N))
+'R256.Actual.sparseLabelE_pairwiseDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseLabelA_measurable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (filt : Filtration ℕ m0)
+  (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ) (hm : ∀ (n : ℕ), Measurable (m n)) (hF : ∀ (n : ℕ), Measurable (F n)) (K : ℝ) (N : ℕ)
+  (i : SparseLabel N) : MeasurableSet (sparseLabelA m F K N i)
+'R256.Actual.sparseLabelA_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseLabelE_measurable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (filt : Filtration ℕ m0)
+  (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ) (hm : ∀ (n : ℕ), Measurable (m n)) (hF : ∀ (n : ℕ), Measurable (F n)) (K : ℝ) (N : ℕ)
+  (i : SparseLabel N) : MeasurableSet (sparseLabelE m F K N i)
+'R256.Actual.sparseLabelE_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.sparseLabel_half_budget.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (m : ℕ → Ω → H) (F : ℕ → Ω → ℝ) (hm : ∀ (n : ℕ), Measurable (m n))
+  (hF : ∀ (n : ℕ), Measurable (F n)) (K : ℝ) (N : ℕ)
+  (hlocal :
+    ∀ s ≤ N,
+      ∀ (D : Set Ω),
+        MeasurableSet D → μ (D ∩ {x | sparseNext (fun t => m t x) (fun t => F t x) K N s ≤ N}) ≤ 1 / 2 * μ D)
+  (i : SparseLabel N) (D : Set Ω) (hD : MeasurableSet D) :
+  1 / 2 * μ (D ∩ sparseLabelA m F K N i) ≤ μ (D ∩ sparseLabelE m F K N i)
+'R256.Actual.sparseLabel_half_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sparse_label_sum.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] (μ : Measure Ω) (filt : Filtration ℕ m0) (m : ℕ → Ω → H) (g : Ω → ℝ) (K : ℝ) (N : ℕ) (x : Ω) :
+  actualSparseAveraging μ filt (fun i => ↑i.2) (sparseLabelA m (fun t => μ[g|↑filt t]) K N) g x =
+    sparseNodeMass (fun t => m t x) (fun t => μ[g|↑filt t] x) K N
+'R256.Actual.actual_sparse_label_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weightedCritical_finite.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) {C K p Q : ℝ} (hC : 0 ≤ C)
+  (hK : 1 ≤ K) (hKC : 4 * (C + 1) ≤ K) (hp : 1 < p) (hQ : 0 ≤ Q)
+  (hweak :
+    ∀ (g : Ω → H),
+      Integrable g μ →
+        ∀ v > 0,
+          μ {x | ENNReal.ofReal v < variationLux orliczPsi fun n => μ[g|↑filt n] x} ≤
+            ENNReal.ofReal ((C * ∫ (x : Ω), ‖g x‖ ∂μ) / v))
+  (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hσi : Integrable (fun x => ↑(σ x)) μ) (hwi : Integrable (fun x => ↑(w x)) μ)
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q)
+  (f : Ω → H) (hfm : Measurable f) (hf : Integrable f μ)
+  (hfLp : (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ≠ ⊤) (N : ℕ) :
+  (∫⁻ (x : Ω), discreteIntervalLux orliczPsi (fun t => μ[f|↑filt t] x) 0 N ^ p ∂μ.withDensity fun x => ↑(w x)) ^
+      (1 / p) ≤
+    ENNReal.ofReal (2 * K + 1) * actualSparseFactor p Q *
+      (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p)
+'R256.Actual.actual_weightedCritical_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weightedCritical_all_horizons.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) {C K p Q : ℝ} (hC : 0 ≤ C)
+  (hK : 1 ≤ K) (hKC : 4 * (C + 1) ≤ K) (hp : 1 < p) (hQ : 0 ≤ Q)
+  (hweak :
+    ∀ (g : Ω → H),
+      Integrable g μ →
+        ∀ v > 0,
+          μ {x | ENNReal.ofReal v < variationLux orliczPsi fun n => μ[g|↑filt n] x} ≤
+            ENNReal.ofReal ((C * ∫ (x : Ω), ‖g x‖ ∂μ) / v))
+  (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hσi : Integrable (fun x => ↑(σ x)) μ) (hwi : Integrable (fun x => ↑(w x)) μ)
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q)
+  (f : Ω → H) (hfm : Measurable f) (hf : Integrable f μ)
+  (hfLp : (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ≠ ⊤) :
+  (∫⁻ (x : Ω), (variationLux orliczPsi fun t => μ[f|↑filt t] x) ^ p ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p) ≤
+    ENNReal.ofReal (2 * K + 1) * actualSparseFactor p Q *
+      (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p)
+'R256.Actual.actual_weightedCritical_all_horizons' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_positiveCondExp_strict_pos.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω)
+  [IsFiniteMeasure μ] {m : MeasurableSpace Ω} (hm : m ≤ m0) (w : Ω → ℝ≥0) (hw : Measurable w)
+  (hwp : ∀ (x : Ω), 0 < w x) : ∀ᵐ (x : Ω) ∂μ, 0 < positiveCondExp μ m (fun x => ↑(w x)) x
+'R256.Actual.actual_positiveCondExp_strict_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_Ap_finite_means.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x)
+  (hwp : ∀ (x : Ω), 0 < w x) {p Q : ℝ} (hp : 1 < p) (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p))
+  (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q) (k : ℕ) :
+  ∀ᵐ (x : Ω) ∂μ,
+    positiveCondExp μ (↑filt k) (fun x => ↑(w x)) x ≠ ⊤ ∧ positiveCondExp μ (↑filt k) (fun x => ↑(σ x)) x ≠ ⊤
+'R256.Actual.actual_Ap_finite_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualWeightGate_measurable.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (σ w : Ω → ℝ≥0) (N : ℕ) : MeasurableSet (actualWeightGate μ filt σ w N)
+'R256.Actual.actualWeightGate_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualWeightGate_mono.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω) (filt : Filtration ℕ m0)
+  (σ w : Ω → ℝ≥0) : Monotone (actualWeightGate μ filt σ w)
+'R256.Actual.actualWeightGate_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualWeightGate_ae_cover.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x)
+  (hwp : ∀ (x : Ω), 0 < w x) {p Q : ℝ} (hp : 1 < p) (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p))
+  (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q) : ∀ᵐ (x : Ω) ∂μ, ∃ N, x ∈ actualWeightGate μ filt σ w N
+'R256.Actual.actualWeightGate_ae_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_integrable_weight_on_gate.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω)
+  [IsFiniteMeasure μ] {m : MeasurableSpace Ω} (hm : m ≤ m0) (A : Set Ω) (hA : MeasurableSet A) (w : Ω → ℝ≥0)
+  (hw : Measurable w) (N : ℕ) (hgate : ∀ x ∈ A, positiveCondExp μ m (fun x => ↑(w x)) x ≤ ↑N) :
+  Integrable (fun x => ↑(w x)) (μ.restrict A)
+'R256.Actual.actual_integrable_weight_on_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_positiveCondExp_restrict.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω)
+  [IsFiniteMeasure μ] {m : MeasurableSpace Ω} (hm : m ≤ m0) (A : Set Ω) (hA : MeasurableSet A) (w : Ω → ℝ≥0∞)
+  (hw : Measurable w) : positiveCondExp (μ.restrict A) m w =ᶠ[ae (μ.restrict A)] positiveCondExp μ m w
+'R256.Actual.actual_positiveCondExp_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_Ap_restrict_le.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (A : Set Ω) (hA : MeasurableSet A) (w : Ω → ℝ≥0∞) (hw : Measurable w) (p : ℝ) :
+  actualAp p (μ.restrict A) filt w ≤ actualAp p μ filt w
+'R256.Actual.actual_Ap_restrict_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualWeightGateIndex_le.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (σ w : Ω → ℝ≥0) (x : Ω) {N : ℕ} (hx : x ∈ actualWeightGate μ filt σ w N) :
+  actualWeightGateIndex μ filt σ w x ≤ N
+'R256.Actual.actualWeightGateIndex_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualWeightGateIndex_mem.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (σ w : Ω → ℝ≥0) (x : Ω) (hx : ∃ N, x ∈ actualWeightGate μ filt σ w N) :
+  x ∈ actualWeightGate μ filt σ w (actualWeightGateIndex μ filt σ w x)
+'R256.Actual.actualWeightGateIndex_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualWeightGateIndex_measurable.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (σ w : Ω → ℝ≥0) : Measurable (actualWeightGateIndex μ filt σ w)
+'R256.Actual.actualWeightGateIndex_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.measurable_select_nat_value.{u_1, u_3} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {E : Type u_3}
+  [MeasurableSpace E] (I : Ω → ℕ) (hI : Measurable I) (v : ℕ → Ω → E) (hv : ∀ (n : ℕ), Measurable (v n)) :
+  Measurable fun x => v (I x) x
+'R256.Actual.measurable_select_nat_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualLocalCondExp_measurable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [NormedSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (σ w : Ω → ℝ≥0) (f : Ω → H) (t : ℕ) : Measurable (actualLocalCondExp μ filt σ w f t)
+'R256.Actual.actualLocalCondExp_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualLocalCondExp_agrees_gate.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [NormedSpace ℝ H] [CompleteSpace H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (σ w : Ω → ℝ≥0) (f : Ω → H) (N t : ℕ)
+  (hf : Integrable f (μ.restrict (actualWeightGate μ filt σ w N))) :
+  actualLocalCondExp μ filt σ w f t =ᶠ[ae (μ.restrict (actualWeightGate μ filt σ w N))]
+    (μ.restrict (actualWeightGate μ filt σ w N))[f|↑filt t]
+'R256.Actual.actualLocalCondExp_agrees_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_hilbert_integrable_of_weightMoment.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w)
+  (hσp : ∀ (x : Ω), 0 < σ x) (hσi : Integrable (fun x => ↑(σ x)) μ) {p : ℝ} (hp : 1 < p)
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) (f : Ω → H) (hfm : Measurable f)
+  (hfLp : (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ≠ ⊤) : Integrable f μ
+'R256.Actual.actual_hilbert_integrable_of_weightMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weightedCritical_generalWeights.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) {C K p Q : ℝ} (hC : 0 ≤ C)
+  (hK : 1 ≤ K) (hKC : 4 * (C + 1) ≤ K) (hp : 1 < p) (hQ : 0 ≤ Q)
+  (hweak :
+    ∀ (ν : Measure Ω),
+      IsFiniteMeasure ν →
+        ∀ (g : Ω → H),
+          Integrable g ν →
+            ∀ v > 0,
+              ν {x | ENNReal.ofReal v < variationLux orliczPsi fun n => ν[g|↑filt n] x} ≤
+                ENNReal.ofReal ((C * ∫ (x : Ω), ‖g x‖ ∂ν) / v))
+  (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q)
+  (f : Ω → H) (hfm : Measurable f)
+  (hfLp : (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ≠ ⊤) :
+  (∫⁻ (x : Ω),
+        (variationLux orliczPsi fun t => actualLocalCondExp μ filt σ w f t x) ^ p ∂μ.withDensity fun x => ↑(w x)) ^
+      (1 / p) ≤
+    ENNReal.ofReal (2 * K + 1) * actualSparseFactor p Q *
+      (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p)
+'R256.Actual.actual_weightedCritical_generalWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weightedR_generalWeights.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) {C K p Q r : ℝ} (hr : 2 < r)
+  (hC : 0 ≤ C) (hK : 1 ≤ K) (hKC : 4 * (C + 1) ≤ K) (hp : 1 < p) (hQ : 0 ≤ Q)
+  (hweak :
+    ∀ (ν : Measure Ω),
+      IsFiniteMeasure ν →
+        ∀ (g : Ω → H),
+          Integrable g ν →
+            ∀ v > 0,
+              ν {x | ENNReal.ofReal v < variationLux orliczPsi fun n => ν[g|↑filt n] x} ≤
+                ENNReal.ofReal ((C * ∫ (x : Ω), ‖g x‖ ∂ν) / v))
+  (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q)
+  (f : Ω → H) (hfm : Measurable f)
+  (hfLp : (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ≠ ⊤) :
+  (∫⁻ (x : Ω), (variationR r fun t => actualLocalCondExp μ filt σ w f t x) ^ p ∂μ.withDensity fun x => ↑(w x)) ^
+      (1 / p) ≤
+    ENNReal.ofReal (allGrowthC * growthA r) *
+      (ENNReal.ofReal (2 * K + 1) * actualSparseFactor p Q *
+        (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p))
+'R256.Actual.actual_weightedR_generalWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualLocalCondExp_agrees_global.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [NormedSpace ℝ H] [CompleteSpace H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (σ w : Ω → ℝ≥0) (f : Ω → H) (hf : Integrable f μ) (t : ℕ)
+  (hcover : ∀ᵐ (x : Ω) ∂μ, ∃ N, x ∈ actualWeightGate μ filt σ w N) :
+  actualLocalCondExp μ filt σ w f t =ᶠ[ae μ] μ[f|↑filt t]
+'R256.Actual.actualLocalCondExp_agrees_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_add_paths.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m z : ℕ → H) (a b : ℕ) :
+  discreteIntervalLux orliczPsi (fun t => m t + z t) a b ≤
+    discreteIntervalLux orliczPsi m a b + discreteIntervalLux orliczPsi z a b
+'R256.Actual.discreteIntervalLux_add_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_translate.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (c : H) (a b : ℕ) :
+  discreteIntervalLux orliczPsi (fun t => m t + c) a b = discreteIntervalLux orliczPsi m a b
+'R256.Actual.discreteIntervalLux_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_le_totalVariation.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (N : ℕ) :
+  discreteIntervalLux orliczPsi m 0 N ≤ ENNReal.ofReal (∑ n ∈ Finset.range N, ‖m (n + 1) - m n‖)
+'R256.Actual.discreteIntervalLux_le_totalVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyGood_measurable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (k : ℕ) : MeasurableSet (gundyGood μ filt f a k)
+'R256.Actual.gundyGood_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyGood_antitone.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω) (filt : Filtration ℕ m0)
+  (f : Ω → H) (a : ℝ) : Antitone (gundyGood μ filt f a)
+'R256.Actual.gundyGood_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyCross_measurable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (k : ℕ) : MeasurableSet (gundyCross μ filt f a k)
+'R256.Actual.gundyCross_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyCross_pairwiseDisjoint.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) : Pairwise (Function.onFun Disjoint (gundyCross μ filt f a))
+'R256.Actual.gundyCross_pairwiseDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyCross_subset_bad.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) {N k : ℕ} (hk : k < N) :
+  gundyCross μ filt f a k ⊆ (gundyGood μ filt f a N)ᶜ
+'R256.Actual.gundyCross_subset_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyBad_weak.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 < a) (N : ℕ) :
+  μ (gundyGood μ filt f a N)ᶜ ≤ ENNReal.ofReal ((∫ (x : Ω), ‖f x‖ ∂μ) / a)
+'R256.Actual.gundyBad_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyBad_real_measure.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 < a) (N : ℕ) :
+  a * (μ (gundyGood μ filt f a N)ᶜ).toReal ≤ ∫ (x : Ω), ‖f x‖ ∂μ
+'R256.Actual.gundyBad_real_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyCross_jump_budget.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 < a) (N : ℕ) :
+  ∑ k ∈ Finset.range N, ∫ (x : Ω) in gundyCross μ filt f a k, ‖μ[f|↑filt (k + 1)] x - μ[f|↑filt k] x‖ ∂μ ≤
+    2 * ∫ (x : Ω), ‖f x‖ ∂μ
+'R256.Actual.gundyCross_jump_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_inner_integrable_bdd.{u_1, u_2} {Ω : Type u_1} {m0 : MeasurableSpace Ω} {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω) (v g : Ω → H)
+  (hv : AEStronglyMeasurable v μ) (hg : Integrable g μ) {B : ℝ} (hB : ∀ᵐ (x : Ω) ∂μ, ‖v x‖ ≤ B) :
+  Integrable (fun x => inner ℝ (v x) (g x)) μ
+'R256.Actual.actual_inner_integrable_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_integral_inner_simple.{u_1, u_2} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω) [IsFiniteMeasure μ] (hm : m ≤ m0)
+  (v : SimpleFunc Ω H) (g : Ω → H) (hg : Integrable g μ) :
+  ∫ (x : Ω), inner ℝ (v x) (μ[g|m] x) ∂μ = ∫ (x : Ω), inner ℝ (v x) (g x) ∂μ
+'R256.Actual.actual_condExp_integral_inner_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_integral_inner_bdd.{u_1, u_2} {Ω : Type u_1} {m m0 : MeasurableSpace Ω} {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω) [IsFiniteMeasure μ] (hm : m ≤ m0)
+  (v g : Ω → H) (hv : StronglyMeasurable v) (hg : Integrable g μ) {B : ℝ} (hB : 0 ≤ B)
+  (hvb : ∀ᵐ (x : Ω) ∂μ, ‖v x‖ ≤ B) : ∫ (x : Ω), inner ℝ (v x) (μ[g|m] x) ∂μ = ∫ (x : Ω), inner ℝ (v x) (g x) ∂μ
+'R256.Actual.actual_condExp_integral_inner_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyDiff_integrable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (k : ℕ) : Integrable (gundyDiff μ filt f k) μ
+'R256.Actual.gundyDiff_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyDiff_condExp_zero.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (k : ℕ) : μ[gundyDiff μ filt f k|↑filt k] =ᶠ[ae μ] 0
+'R256.Actual.gundyDiff_condExp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyClipped_integrable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (k : ℕ) : Integrable (gundyClipped μ filt f a k) μ
+'R256.Actual.gundyClipped_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyClipped_stronglyMeasurable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (k : ℕ) : StronglyMeasurable (gundyClipped μ filt f a k)
+'R256.Actual.gundyClipped_stronglyMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyClipped_ae_bdd.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 ≤ a) (k : ℕ) :
+  ∀ᵐ (x : Ω) ∂μ, ‖gundyClipped μ filt f a k x‖ ≤ 2 * a
+'R256.Actual.gundyClipped_ae_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyComp_ae_bdd.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 ≤ a) (k : ℕ) :
+  ∀ᵐ (x : Ω) ∂μ, ‖gundyComp μ filt f a k x‖ ≤ 2 * a
+'R256.Actual.gundyComp_ae_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyGoodInc_condExp_zero.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (k : ℕ) :
+  μ[gundyGoodInc μ filt f a k|↑filt k] =ᶠ[ae μ] 0
+'R256.Actual.gundyGoodInc_condExp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyGoodInc_integrable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (k : ℕ) : Integrable (gundyGoodInc μ filt f a k) μ
+'R256.Actual.gundyGoodInc_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyGoodInc_stronglyMeasurable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (k : ℕ) : StronglyMeasurable (gundyGoodInc μ filt f a k)
+'R256.Actual.gundyGoodInc_stronglyMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyGoodInc_ae_bdd.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 ≤ a) (k : ℕ) :
+  ∀ᵐ (x : Ω) ∂μ, ‖gundyGoodInc μ filt f a k x‖ ≤ 4 * a
+'R256.Actual.gundyGoodInc_ae_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyComp_eq_neg_cross.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (k : ℕ) :
+  gundyComp μ filt f a k =ᶠ[ae μ] fun x => -μ[(gundyCross μ filt f a k).indicator (gundyDiff μ filt f k)|↑filt k] x
+'R256.Actual.gundyComp_eq_neg_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyComp_L1_budget.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 < a) (N : ℕ) :
+  ∑ k ∈ Finset.range N, ∫ (x : Ω), ‖gundyComp μ filt f a k x‖ ∂μ ≤ 2 * ∫ (x : Ω), ‖f x‖ ∂μ
+'R256.Actual.gundyComp_L1_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_sq_integrable_bdd.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (v : Ω → H) (hv : AEStronglyMeasurable v μ) {a : ℝ} (hB : ∀ᵐ (x : Ω) ∂μ, ‖v x‖ ≤ a) :
+  Integrable (fun x => ‖v x‖ ^ 2) μ
+'R256.Actual.actual_sq_integrable_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyBoundedValue_stronglyMeasurable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (k : ℕ) : StronglyMeasurable (gundyBoundedValue μ filt f a k)
+'R256.Actual.gundyBoundedValue_stronglyMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyBoundedValue_ae_bdd.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 ≤ a) (k : ℕ) :
+  ∀ᵐ (x : Ω) ∂μ, ‖gundyBoundedValue μ filt f a k x‖ ≤ a
+'R256.Actual.gundyBoundedValue_ae_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyClipped_energy_step.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 ≤ a) (k : ℕ) :
+  ∫ (x : Ω), ‖gundyClipped μ filt f a k x‖ ^ 2 ∂μ ≤
+    ∫ (x : Ω), ‖gundyBoundedValue μ filt f a (k + 1) x‖ ^ 2 ∂μ - ∫ (x : Ω), ‖gundyBoundedValue μ filt f a k x‖ ^ 2 ∂μ +
+        a ^ 2 * (μ (gundyCross μ filt f a k)).toReal +
+      2 * a * ∫ (x : Ω) in gundyCross μ filt f a k, ‖gundyDiff μ filt f k x‖ ∂μ
+'R256.Actual.gundyClipped_energy_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyComp_corrected_energy.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 ≤ a) (k : ℕ) :
+  ∫ (x : Ω), ‖gundyGoodInc μ filt f a k x‖ ^ 2 ∂μ ≤ ∫ (x : Ω), ‖gundyClipped μ filt f a k x‖ ^ 2 ∂μ
+'R256.Actual.gundyComp_corrected_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_gundy_good_energy.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 < a) (N : ℕ) :
+  ∑ k ∈ Finset.range N, ∫ (x : Ω), ‖gundyGoodInc μ filt f a k x‖ ^ 2 ∂μ ≤ 6 * a * ∫ (x : Ω), ‖f x‖ ∂μ
+'R256.Actual.actual_gundy_good_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyGoodPath_integrable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (t : ℕ) : Integrable (gundyGoodPath μ filt f a t) μ
+'R256.Actual.gundyGoodPath_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyGoodPath_stronglyMeasurable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (t : ℕ) : StronglyMeasurable (gundyGoodPath μ filt f a t)
+'R256.Actual.gundyGoodPath_stronglyMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyGoodPath_ae_bdd.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 ≤ a) (t : ℕ) :
+  ∀ᵐ (x : Ω) ∂μ, ‖gundyGoodPath μ filt f a t x‖ ≤ ↑t * (4 * a)
+'R256.Actual.gundyGoodPath_ae_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyGoodPath_energy_identity.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 ≤ a) (N : ℕ) :
+  ∫ (x : Ω), ‖gundyGoodPath μ filt f a N x‖ ^ 2 ∂μ =
+    ∑ k ∈ Finset.range N, ∫ (x : Ω), ‖gundyGoodInc μ filt f a k x‖ ^ 2 ∂μ
+'R256.Actual.gundyGoodPath_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyGoodPath_condExp_terminal.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) {N t : ℕ} (ht : t ≤ N) :
+  μ[gundyGoodPath μ filt f a N|↑filt t] =ᶠ[ae μ] gundyGoodPath μ filt f a t
+'R256.Actual.gundyGoodPath_condExp_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyPath_identity_good.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) {N : ℕ} (x : Ω) (hx : x ∈ gundyGood μ filt f a N) {t : ℕ} (ht : t ≤ N) :
+  μ[f|↑filt t] x = gundyGoodPath μ filt f a t x + gundyCompPath μ filt f a t x + μ[f|↑filt 0] x
+'R256.Actual.gundyPath_identity_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gundyPath_variation_good.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (f : Ω → H) (a : ℝ) (N : ℕ) (x : Ω) (hx : x ∈ gundyGood μ filt f a N) :
+  discreteIntervalLux orliczPsi (fun t => μ[f|↑filt t] x) 0 N ≤
+    discreteIntervalLux orliczPsi (fun t => gundyGoodPath μ filt f a t x) 0 N +
+      ENNReal.ofReal (∑ k ∈ Finset.range N, ‖gundyComp μ filt f a k x‖)
+'R256.Actual.gundyPath_variation_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_gundy_weak_finite.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {D : ℝ} (hD : 0 ≤ D)
+  (hL2 :
+    ∀ (g : Ω → H),
+      Integrable g μ →
+        Integrable (fun x => ‖g x‖ ^ 2) μ →
+          ∫⁻ (x : Ω), (variationLux orliczPsi fun n => μ[g|↑filt n] x) ^ 2 ∂μ ≤
+            ENNReal.ofReal (D * ∫ (x : Ω), ‖g x‖ ^ 2 ∂μ))
+  (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 < a) (N : ℕ) :
+  μ {x | ENNReal.ofReal a < discreteIntervalLux orliczPsi (fun t => μ[f|↑filt t] x) 0 N} ≤
+    ENNReal.ofReal (((5 + 24 * D) * ∫ (x : Ω), ‖f x‖ ∂μ) / a)
+'R256.Actual.actual_gundy_weak_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_gundy_weak_all.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {D : ℝ} (hD : 0 ≤ D)
+  (hL2 :
+    ∀ (g : Ω → H),
+      Integrable g μ →
+        Integrable (fun x => ‖g x‖ ^ 2) μ →
+          ∫⁻ (x : Ω), (variationLux orliczPsi fun n => μ[g|↑filt n] x) ^ 2 ∂μ ≤
+            ENNReal.ofReal (D * ∫ (x : Ω), ‖g x‖ ^ 2 ∂μ))
+  (f : Ω → H) (hf : Integrable f μ) {a : ℝ} (ha : 0 < a) :
+  μ {x | ENNReal.ofReal a < variationLux orliczPsi fun t => μ[f|↑filt t] x} ≤
+    ENNReal.ofReal (((5 + 24 * D) * ∫ (x : Ω), ‖f x‖ ∂μ) / a)
+'R256.Actual.actual_gundy_weak_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weightedCritical_generalWeights_from_strong2.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω]
+  {H : Type u_2} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {D p Q : ℝ} (hD : 0 ≤ D) (hp : 1 < p) (hQ : 0 ≤ Q)
+  (hL2 :
+    ∀ (ν : Measure Ω),
+      IsFiniteMeasure ν →
+        ∀ (g : Ω → H),
+          Integrable g ν →
+            Integrable (fun x => ‖g x‖ ^ 2) ν →
+              ∫⁻ (x : Ω), (variationLux orliczPsi fun n => ν[g|↑filt n] x) ^ 2 ∂ν ≤
+                ENNReal.ofReal (D * ∫ (x : Ω), ‖g x‖ ^ 2 ∂ν))
+  (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q)
+  (f : Ω → H) (hfm : Measurable f)
+  (hfLp : (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ≠ ⊤) :
+  (∫⁻ (x : Ω),
+        (variationLux orliczPsi fun t => actualLocalCondExp μ filt σ w f t x) ^ p ∂μ.withDensity fun x => ↑(w x)) ^
+      (1 / p) ≤
+    ENNReal.ofReal (2 * (4 * (5 + 24 * D + 1)) + 1) * actualSparseFactor p Q *
+      (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p)
+'R256.Actual.actual_weightedCritical_generalWeights_from_strong2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+R256.Actual.actual_weightedR_generalWeights_from_strong2.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω]
+  {H : Type u_2} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {D p Q r : ℝ} (hr : 2 < r) (hD : 0 ≤ D) (hp : 1 < p) (hQ : 0 ≤ Q)
+  (hL2 :
+    ∀ (ν : Measure Ω),
+      IsFiniteMeasure ν →
+        ∀ (g : Ω → H),
+          Integrable g ν →
+            Integrable (fun x => ‖g x‖ ^ 2) ν →
+              ∫⁻ (x : Ω), (variationLux orliczPsi fun n => ν[g|↑filt n] x) ^ 2 ∂ν ≤
+                ENNReal.ofReal (D * ∫ (x : Ω), ‖g x‖ ^ 2 ∂ν))
+  (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q)
+  (f : Ω → H) (hfm : Measurable f)
+  (hfLp : (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ≠ ⊤) :
+  (∫⁻ (x : Ω), (variationR r fun t => actualLocalCondExp μ filt σ w f t x) ^ p ∂μ.withDensity fun x => ↑(w x)) ^
+      (1 / p) ≤
+    ENNReal.ofReal (allGrowthC * growthA r) *
+      (ENNReal.ofReal (2 * (4 * (5 + 24 * D + 1)) + 1) * actualSparseFactor p Q *
+        (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p))
+'R256.Actual.actual_weightedR_generalWeights_from_strong2' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_cosh_sqrt_convex : ConvexOn ℝ (Ici 0) fun s => Real.cosh √s
+'R256.Actual.actual_cosh_sqrt_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_hilbert_cosh_binary_one.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  (x v : H) : (Real.cosh ‖x + v‖ + Real.cosh ‖x - v‖) / 2 ≤ Real.cosh ‖x‖ * Real.cosh ‖v‖
+'R256.Actual.actual_hilbert_cosh_binary_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_hilbert_cosh_binary.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (x v : H)
+  {l : ℝ} (hl : 0 ≤ l) :
+  (Real.cosh (l * ‖x + v‖) + Real.cosh (l * ‖x - v‖)) / 2 ≤ Real.cosh (l * ‖x‖) * Real.exp (l ^ 2 * ‖v‖ ^ 2 / 2)
+'R256.Actual.actual_hilbert_cosh_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryAverage_const (n : ℕ) (c : ℝ) : (binaryAverage n fun x => c) = c
+'R256.Actual.binaryAverage_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryAverage_congr (n : ℕ) (F G : List Bool → ℝ) (h : ∀ (p : List Bool), p.length = n → F p = G p) :
+  binaryAverage n F = binaryAverage n G
+'R256.Actual.binaryAverage_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryAverage_mono (n : ℕ) (F G : List Bool → ℝ) (h : ∀ (p : List Bool), p.length = n → F p ≤ G p) :
+  binaryAverage n F ≤ binaryAverage n G
+'R256.Actual.binaryAverage_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryProbability_nonneg (n : ℕ) (E : List Bool → Prop) : 0 ≤ binaryProbability n E
+'R256.Actual.binaryProbability_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryProbability_le_one (n : ℕ) (E : List Bool → Prop) : binaryProbability n E ≤ 1
+'R256.Actual.binaryProbability_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryProbability_congr (n : ℕ) (E F : List Bool → Prop)
+  (h : ∀ (p : List Bool), p.length = n → (E p ↔ F p)) : binaryProbability n E = binaryProbability n F
+'R256.Actual.binaryProbability_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryProbability_const (n : ℕ) (P : Prop) : (binaryProbability n fun x => P) = if P then 1 else 0
+'R256.Actual.binaryProbability_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryProbability_succ (n : ℕ) (E : List Bool → Prop) :
+  binaryProbability (n + 1) E =
+    ((binaryProbability n fun p => E (false :: p)) + binaryProbability n fun p => E (true :: p)) / 2
+'R256.Actual.binaryProbability_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryEnergy_nonneg.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (v : List Bool → H)
+  (w p : List Bool) : 0 ≤ binaryEnergy v w p
+'R256.Actual.binaryEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryHits_iff.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (v : List Bool → H)
+  (r : ℝ) (w : List Bool) (x : H) {B : ℝ} (hB : 0 ≤ B) (p : List Bool) :
+  binaryHits v r w x B p ↔ ∃ a b, p = a ++ b ∧ binaryEnergy v w a ≤ B ∧ r ≤ ‖binaryWalk v w x a‖
+'R256.Actual.binaryHits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryHitsProbability_of_hit.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (n : ℕ)
+  (v : List Bool → H) (r B : ℝ) (w : List Bool) (x : H) (h : r ≤ ‖x‖) : binaryProbability n (binaryHits v r w x B) = 1
+'R256.Actual.binaryHitsProbability_of_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryHitsProbability_zero.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  (v : List Bool → H) (r B : ℝ) (w : List Bool) (x : H) (h : ¬r ≤ ‖x‖) : binaryProbability 0 (binaryHits v r w x B) = 0
+'R256.Actual.binaryHitsProbability_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryHitsProbability_succ_of_budget.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  (n : ℕ) (v : List Bool → H) (r B : ℝ) (w : List Bool) (x : H) (hn : ¬r ≤ ‖x‖) (hB : ‖v w‖ ^ 2 ≤ B) :
+  binaryProbability (n + 1) (binaryHits v r w x B) =
+    (binaryProbability n (binaryHits v r (w ++ [false]) (x - v w) (B - ‖v w‖ ^ 2)) +
+        binaryProbability n (binaryHits v r (w ++ [true]) (x + v w) (B - ‖v w‖ ^ 2))) /
+      2
+'R256.Actual.binaryHitsProbability_succ_of_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryHitsProbability_succ_over_budget.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  (n : ℕ) (v : List Bool → H) (r B : ℝ) (w : List Bool) (x : H) (hn : ¬r ≤ ‖x‖) (hB : ¬‖v w‖ ^ 2 ≤ B) :
+  binaryProbability (n + 1) (binaryHits v r w x B) = 0
+'R256.Actual.binaryHitsProbability_succ_over_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_cosh_hitting.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (n : ℕ)
+  (v : List Bool → H) (r l B : ℝ) (w : List Bool) (x : H) (hl : 0 ≤ l) (hB : 0 ≤ B) :
+  binaryProbability n (binaryHits v r w x B) ≤ R256.Actual.binaryPotential✝ r l B x
+'R256.Actual.actual_binary_cosh_hitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_clock_tail.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (n : ℕ)
+  (v : List Bool → H) {r B : ℝ} (w : List Bool) (hr : 0 ≤ r) (hB : 0 < B) :
+  (binaryProbability n fun p => ∃ a b, p = a ++ b ∧ binaryEnergy v w a ≤ B ∧ r ≤ ‖binaryWalk v w 0 a‖) ≤
+    2 * Real.exp (-r ^ 2 / (2 * B))
+'R256.Actual.actual_binary_clock_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryStep_norm.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (x : H) (b : Bool) :
+  ‖binaryStep x b‖ = ‖x‖
+'R256.Actual.binaryStep_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryWalk_translate.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (v : List Bool → H)
+  (w p : List Bool) (x : H) : binaryWalk v w x p = x + binaryWalk v w 0 p
+'R256.Actual.binaryWalk_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryClockClip_nonpos {c t : ℝ} (hc : 0 ≤ c) (ht : t ≤ 0) : binaryClockClip c t = 0
+'R256.Actual.binaryClockClip_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryClockClip_before {c t : ℝ} (hc : 0 ≤ c) (ht : 0 ≤ t) (htc : t ≤ c) : binaryClockClip c t = t / c
+'R256.Actual.binaryClockClip_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryClockClip_after {c t : ℝ} (hc : 0 < c) (ht : c ≤ t) : binaryClockClip c t = 1
+'R256.Actual.binaryClockClip_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryInterp_continuous.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  (v : List Bool → H) (w p : List Bool) : Continuous (binaryInterp v w p)
+'R256.Actual.binaryInterp_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryInterp_nonpos.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (v : List Bool → H)
+  (w p : List Bool) {t : ℝ} (ht : t ≤ 0) : binaryInterp v w p t = 0
+'R256.Actual.binaryInterp_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryInterp_before.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (v : List Bool → H)
+  (w p : List Bool) (b : Bool) {t : ℝ} (ht : 0 ≤ t) (hc : t ≤ ‖v w‖ ^ 2) :
+  binaryInterp v w (b :: p) t = (t / ‖v w‖ ^ 2) • binaryStep (v w) b
+'R256.Actual.binaryInterp_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryInterp_after.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (v : List Bool → H)
+  (w p : List Bool) (b : Bool) {t : ℝ} (hc : ‖v w‖ ^ 2 ≤ t) :
+  binaryInterp v w (b :: p) t = binaryStep (v w) b + binaryInterp v (w ++ [b]) p (t - ‖v w‖ ^ 2)
+'R256.Actual.binaryInterp_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryInterp_endpoint.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  (v : List Bool → H) (w a b : List Bool) : binaryInterp v w (a ++ b) (binaryEnergy v w a) = binaryWalk v w 0 a
+'R256.Actual.binaryInterp_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryInterp_short_first_dist.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  (v : List Bool → H) (w p : List Bool) (b : Bool) {s t : ℝ} (hs : 0 ≤ s) (hst : s ≤ t) (ht : t ≤ ‖v w‖ ^ 2) :
+  ‖binaryInterp v w (b :: p) t - binaryInterp v w (b :: p) s‖ ≤ √(t - s)
+'R256.Actual.binaryInterp_short_first_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryInterp_prefix_approx.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  (v : List Bool → H) (w p : List Bool) {t : ℝ} (ht : 0 ≤ t) :
+  ∃ a b, p = a ++ b ∧ binaryEnergy v w a ≤ t ∧ ‖binaryInterp v w p t - binaryWalk v w 0 a‖ ≤ √t
+'R256.Actual.binaryInterp_prefix_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryProbability_mono (n : ℕ) (E F : List Bool → Prop) (h : ∀ (p : List Bool), p.length = n → E p → F p) :
+  binaryProbability n E ≤ binaryProbability n F
+'R256.Actual.binaryProbability_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryWindowEvent_shift.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  (v : List Bool → H) (w p : List Bool) (b : Bool) {a B R : ℝ} (ha : ‖v w‖ ^ 2 ≤ a) :
+  binaryWindowEvent v w a B R (b :: p) → binaryWindowEvent v (w ++ [b]) (a - ‖v w‖ ^ 2) B R p
+'R256.Actual.binaryWindowEvent_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryWindowEvent_boundary_to_hit.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  (v : List Bool → H) (w p : List Bool) (b : Bool) {a B R : ℝ} (ha : 0 ≤ a) (hB : 0 < B) (hR : 4 * √B ≤ R)
+  (hc : a < ‖v w‖ ^ 2) :
+  binaryWindowEvent v w a B R (b :: p) →
+    ∃ d e, p = d ++ e ∧ binaryEnergy v (w ++ [b]) d ≤ B ∧ R / 4 ≤ ‖binaryWalk v (w ++ [b]) 0 d‖
+'R256.Actual.binaryWindowEvent_boundary_to_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_window_tail_large.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (n : ℕ)
+  (v : List Bool → H) (w : List Bool) {a B R : ℝ} (ha : 0 ≤ a) (hB : 0 < B) (hR : 4 * √B ≤ R) :
+  binaryProbability n (binaryWindowEvent v w a B R) ≤ 2 * Real.exp (-R ^ 2 / (32 * B))
+'R256.Actual.actual_binary_window_tail_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_window_tail.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (n : ℕ)
+  (v : List Bool → H) (w : List Bool) {a B R : ℝ} (ha : 0 ≤ a) (hB : 0 < B) (hR : 0 ≤ R) :
+  binaryProbability n (binaryWindowEvent v w a B R) ≤ 2 * Real.exp 1 * Real.exp (-R ^ 2 / (32 * B))
+'R256.Actual.actual_binary_window_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryAverage_eq_sum (n : ℕ) (F : List Bool → ℝ) : binaryAverage n F = (∑ p, F ↑p) / 2 ^ n
+'R256.Actual.binaryAverage_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryLeafMeasure_event (n : ℕ) (E : List Bool → Prop) :
+  (binaryLeafMeasure n) {p | E ↑p} = ENNReal.ofReal (binaryProbability n E)
+'R256.Actual.binaryLeafMeasure_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_windowSq_tail.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (n : ℕ) (v : List Bool → H) (w : List Bool) (k : ℕ)
+  (x : ℝ) (hx : x ∈ Icc 0 1) {u : ℝ} (hu : 0 ≤ u) :
+  (binaryLeafMeasure n) {p | ENNReal.ofReal u < windowSq (binaryInterp v w ↑p) k x} ≤
+    ENNReal.ofReal (2 * Real.exp 1 * Real.exp (-(1 / 64) * u))
+'R256.Actual.actual_binary_windowSq_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_unit_window_L2.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (n : ℕ) (v : List Bool → H) (w : List Bool) :
+  ∫⁻ (p : BinaryLeaf n), continuousLux orliczPsi (binaryInterp v w ↑p) ^ 2 ∂binaryLeafMeasure n ≤
+    actualWindowSecondMomentBound (2 * Real.exp 1) (1 / 64)
+'R256.Actual.actual_binary_unit_window_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryWalk_append.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (v : List Bool → H) (w a b : List Bool) (x : H) :
+  binaryWalk v w x (a ++ b) = binaryWalk v (w ++ a) (binaryWalk v w x a) b
+'R256.Actual.binaryWalk_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryEnergy_append.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (v : List Bool → H) (w a b : List Bool) : binaryEnergy v w (a ++ b) = binaryEnergy v w a + binaryEnergy v (w ++ a) b
+'R256.Actual.binaryEnergy_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryEnergy_take_mono.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (v : List Bool → H) (w p : List Bool) : Monotone fun k => binaryEnergy v w (List.take k p)
+'R256.Actual.binaryEnergy_take_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryEnergy_take_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (v : List Bool → H) (w p : List Bool) (k : ℕ) : binaryEnergy v w (List.take k p) ≤ binaryEnergy v w p
+'R256.Actual.binaryEnergy_take_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryPath_interp.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (v : List Bool → H) (w p : List Bool) (k : ℕ) :
+  binaryPath v w p k = binaryInterp v w p (binaryEnergy v w (List.take k p))
+'R256.Actual.binaryPath_interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryPath_prefix.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (v : List Bool → H) (w a b : List Bool) {k : ℕ} (hk : k ≤ a.length) : binaryPath v w (a ++ b) k = binaryPath v w a k
+'R256.Actual.binaryPath_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryPath_suffix.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (v : List Bool → H) (w a b : List Bool) (k : ℕ) :
+  binaryPath v w (a ++ b) (a.length + k) = binaryPath v (w ++ a) b k + binaryWalk v w 0 a
+'R256.Actual.binaryPath_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVariation_empty.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (v : List Bool → H) (w : List Bool) : binaryVariation v w [] = 0
+'R256.Actual.binaryVariation_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVariation_prefix_mono.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (v : List Bool → H) (w a b : List Bool) : binaryVariation v w a ≤ binaryVariation v w (a ++ b)
+'R256.Actual.binaryVariation_prefix_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.discreteIntervalLux_shift_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (m : ℕ → H) (a N : ℕ) :
+  discreteIntervalLux orliczPsi m a (a + N) ≤ discreteIntervalLux orliczPsi (fun k => m (a + k)) 0 N
+'R256.Actual.discreteIntervalLux_shift_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVariation_append_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (v : List Bool → H) (w a b : List Bool) :
+  binaryVariation v w (a ++ b) ≤ binaryVariation v w a + binaryVariation v (w ++ a) b
+'R256.Actual.binaryVariation_append_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVariation_single_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (v : List Bool → H) (w : List Bool) (b : Bool) : binaryVariation v w [b] ≤ ENNReal.ofReal ‖v w‖
+'R256.Actual.binaryVariation_single_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVariation_lt_top.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (v : List Bool → H) (w p : List Bool) : binaryVariation v w p < ⊤
+'R256.Actual.binaryVariation_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVariation_le_continuous_unit.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (v : List Bool → H) (w p : List Bool) (h : binaryEnergy v w p ≤ 1) :
+  binaryVariation v w p ≤ continuousLux orliczPsi (binaryInterp v w p)
+'R256.Actual.binaryVariation_le_continuous_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryStep_smul.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (c : ℝ) (v : H) (b : Bool) : binaryStep (c • v) b = c • binaryStep v b
+'R256.Actual.binaryStep_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryWalk_smul.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (c : ℝ) (v : List Bool → H) (w p : List Bool) (x : H) :
+  binaryWalk (fun a => c • v a) w (c • x) p = c • binaryWalk v w x p
+'R256.Actual.binaryWalk_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryEnergy_smul.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (c : ℝ) (hc : 0 ≤ c) (v : List Bool → H) (w p : List Bool) :
+  binaryEnergy (fun a => c • v a) w p = c ^ 2 * binaryEnergy v w p
+'R256.Actual.binaryEnergy_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryPath_smul.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (c : ℝ) (v : List Bool → H) (w p : List Bool) (k : ℕ) : binaryPath (fun a => c • v a) w p k = c • binaryPath v w p k
+'R256.Actual.binaryPath_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_discreteLux_smul_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (c : ℝ) (hc : 0 < c) (m : ℕ → H) (N : ℕ) :
+  discreteIntervalLux orliczPsi (fun k => c • m k) 0 N ≤ ENNReal.ofReal c * discreteIntervalLux orliczPsi m 0 N
+'R256.Actual.actual_discreteLux_smul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVariation_smul_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (c : ℝ) (hc : 0 < c) (v : List Bool → H) (w p : List Bool) :
+  binaryVariation (fun a => c • v a) w p ≤ ENNReal.ofReal c * binaryVariation v w p
+'R256.Actual.binaryVariation_smul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryWindowD_nonneg : 0 ≤ binaryWindowD
+'R256.Actual.binaryWindowD_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryWindowD_eq : ENNReal.ofReal binaryWindowD = actualWindowSecondMomentBound (2 * Real.exp 1) (1 / 64)
+'R256.Actual.binaryWindowD_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_energy_variation_tail.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (n : ℕ) (v : List Bool → H)
+  (w : List Bool) {B r : ℝ} (hB : 0 < B) (hr : 0 < r) :
+  (binaryProbability n fun p => binaryEnergy v w p ≤ B ∧ ENNReal.ofReal r < binaryVariation v w p) ≤
+    binaryWindowD * B / r ^ 2
+'R256.Actual.actual_binary_energy_variation_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryProbability_first_crossing (P E : List Bool → Prop) {e : ℝ} (he : 0 ≤ e)
+  (hEnd : ∀ (a : List Bool), E a → P a) (hPersist : ∀ (a b : List Bool), P a → P (a ++ b))
+  (hLocal :
+    ∀ (a : List Bool) (b : Bool) (m : ℕ), ¬P a → P (a ++ [b]) → (binaryProbability m fun p => E (a ++ [b] ++ p)) ≤ e)
+  (n : ℕ) (w : List Bool) (hw : ¬P w) :
+  (binaryProbability n fun p => E (w ++ p)) ≤ e * binaryProbability n fun p => P (w ++ p)
+'R256.Actual.binaryProbability_first_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVariation_crossing_local.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (v : List Bool → H) (w a : List Bool)
+  (b : Bool) {ell δ : ℝ} (hell : 0 < ell) (hδ : 0 < δ) (hδ2 : δ ≤ 1 / 2)
+  (hn : ¬ENNReal.ofReal ell < binaryVariation v w a) (m : ℕ) :
+  (binaryProbability m fun p =>
+      binaryEnergy v w (a ++ [b] ++ p) ≤ (δ * ell) ^ 2 ∧
+        ENNReal.ofReal (2 * ell) < binaryVariation v w (a ++ [b] ++ p)) ≤
+    4 * binaryWindowD * δ ^ 2
+'R256.Actual.binaryVariation_crossing_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_goodLambda_probability.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (n : ℕ) (v : List Bool → H)
+  (w : List Bool) {ell δ : ℝ} (hell : 0 < ell) (hδ : 0 < δ) (hδ2 : δ ≤ 1 / 2) :
+  (binaryProbability n fun p => binaryEnergy v w p ≤ (δ * ell) ^ 2 ∧ ENNReal.ofReal (2 * ell) < binaryVariation v w p) ≤
+    4 * binaryWindowD * δ ^ 2 * binaryProbability n fun p => ENNReal.ofReal ell < binaryVariation v w p
+'R256.Actual.actual_binary_goodLambda_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_goodLambda_distribution.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (n : ℕ) (v : List Bool → H)
+  (w : List Bool) {ell δ : ℝ} (hell : 0 < ell) (hδ : 0 < δ) (hδ2 : δ ≤ 1 / 2) :
+  (binaryLeafMeasure n) {p | 2 * ell < (binaryVariation v w ↑p).toReal} ≤
+    (binaryLeafMeasure n) {p | δ * ell < √(binaryEnergy v w ↑p)} +
+      ENNReal.ofReal (4 * binaryWindowD * δ ^ 2) * (binaryLeafMeasure n) {p | ell ≤ (binaryVariation v w ↑p).toReal}
+'R256.Actual.actual_binary_goodLambda_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryAverage_add (n : ℕ) (F G : List Bool → ℝ) :
+  (binaryAverage n fun p => F p + G p) = binaryAverage n F + binaryAverage n G
+'R256.Actual.binaryAverage_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryAverage_const_add (n : ℕ) (c : ℝ) (F : List Bool → ℝ) :
+  (binaryAverage n fun p => c + F p) = c + binaryAverage n F
+'R256.Actual.binaryAverage_const_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryLeafMeasure_singleton (n : ℕ) (p : BinaryLeaf n) : (binaryLeafMeasure n) {p} = (2 ^ n)⁻¹
+'R256.Actual.binaryLeafMeasure_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binaryAverage_lintegral (n : ℕ) (F : List Bool → ℝ) (hF : ∀ (p : List Bool), 0 ≤ F p) :
+  ∫⁻ (p : BinaryLeaf n), ENNReal.ofReal (F ↑p) ∂binaryLeafMeasure n = ENNReal.ofReal (binaryAverage n F)
+'R256.Actual.actual_binaryAverage_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryAverage_energy_identity.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (n : ℕ) (v : List Bool → H) (w : List Bool) (x : H) :
+  (binaryAverage n fun p => ‖binaryWalk v w x p‖ ^ 2) = ‖x‖ ^ 2 + binaryAverage n (binaryEnergy v w)
+'R256.Actual.binaryAverage_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_energy_lintegral.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (n : ℕ) (v : List Bool → H) (w : List Bool) :
+  ∫⁻ (p : BinaryLeaf n), ENNReal.ofReal (binaryEnergy v w ↑p) ∂binaryLeafMeasure n =
+    ∫⁻ (p : BinaryLeaf n), ENNReal.ofReal (‖binaryWalk v w 0 ↑p‖ ^ 2) ∂binaryLeafMeasure n
+'R256.Actual.actual_binary_energy_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryGoodDelta_pos : 0 < binaryGoodDelta
+'R256.Actual.binaryGoodDelta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryGoodDelta_le : binaryGoodDelta ≤ 1 / 8
+'R256.Actual.binaryGoodDelta_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryGoodA_nonneg : 0 ≤ binaryGoodA
+'R256.Actual.binaryGoodA_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryGoodA_small : binaryGoodA ≤ 1 / 16
+'R256.Actual.binaryGoodA_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryCriticalD_nonneg : 0 ≤ binaryCriticalD
+'R256.Actual.binaryCriticalD_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_critical_strong2.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (n : ℕ) (v : List Bool → H)
+  (w : List Bool) :
+  ∫⁻ (p : BinaryLeaf n), binaryVariation v w ↑p ^ 2 ∂binaryLeafMeasure n ≤
+    ENNReal.ofReal binaryCriticalD *
+      ∫⁻ (p : BinaryLeaf n), ENNReal.ofReal (‖binaryWalk v w 0 ↑p‖ ^ 2) ∂binaryLeafMeasure n
+'R256.Actual.actual_binary_critical_strong2' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryNodeMean_terminal.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (N : ℕ) (F : List Bool → H) (w : List Bool) (hw : w.length = N) : binaryNodeMean N F w = F w
+'R256.Actual.binaryNodeMean_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryNodeMean_children.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (N : ℕ) (F : List Bool → H) (w : List Bool) (hw : w.length < N) :
+  binaryNodeMean N F w = (1 / 2) • (binaryNodeMean N F (w ++ [false]) + binaryNodeMean N F (w ++ [true]))
+'R256.Actual.binaryNodeMean_children' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryNodeMean_step.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (N : ℕ) (F : List Bool → H) (w : List Bool) (hw : w.length < N) (b : Bool) :
+  binaryNodeMean N F w + binaryStep (binaryNodeInc N F w) b = binaryNodeMean N F (w ++ [b])
+'R256.Actual.binaryNodeMean_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryWalk_mean.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (N : ℕ) (F : List Bool → H) (w p : List Bool) (h : w.length + p.length ≤ N) :
+  binaryWalk (binaryNodeInc N F) w (binaryNodeMean N F w) p = binaryNodeMean N F (w ++ p)
+'R256.Actual.binaryWalk_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryPath_mean.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (N : ℕ) (F : List Bool → H) (p : List Bool) (k : ℕ) (hp : p.length ≤ N) :
+  binaryPath (binaryNodeInc N F) [] p k + binaryNodeMean N F [] = binaryNodeMean N F (List.take k p)
+'R256.Actual.binaryPath_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryTerminalVariation_eq.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (N : ℕ) (F : List Bool → H) (p : List Bool) (hp : p.length = N) :
+  binaryTerminalVariation N F p = binaryVariation (binaryNodeInc N F) [] p
+'R256.Actual.binaryTerminalVariation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_terminal_energy.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (N : ℕ) (F : List Bool → H) :
+  ∫⁻ (p : BinaryLeaf N), ENNReal.ofReal (‖binaryWalk (binaryNodeInc N F) [] 0 ↑p‖ ^ 2) ∂binaryLeafMeasure N ≤
+    ∫⁻ (p : BinaryLeaf N), ENNReal.ofReal (‖F ↑p‖ ^ 2) ∂binaryLeafMeasure N
+'R256.Actual.actual_binary_terminal_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_terminal_strong2.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (N : ℕ) (F : List Bool → H) :
+  ∫⁻ (p : BinaryLeaf N), binaryTerminalVariation N F ↑p ^ 2 ∂binaryLeafMeasure N ≤
+    ENNReal.ofReal binaryCriticalD * ∫⁻ (p : BinaryLeaf N), ENNReal.ofReal (‖F ↑p‖ ^ 2) ∂binaryLeafMeasure N
+'R256.Actual.actual_binary_terminal_strong2' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVectorAverage_congr.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (n : ℕ) (F G : List Bool → H) (h : ∀ (p : List Bool), p.length = n → F p = G p) :
+  binaryVectorAverage n F = binaryVectorAverage n G
+'R256.Actual.binaryVectorAverage_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVectorAverage_add.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (n : ℕ) (F G : List Bool → H) :
+  (binaryVectorAverage n fun p => F p + G p) = binaryVectorAverage n F + binaryVectorAverage n G
+'R256.Actual.binaryVectorAverage_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVectorAverage_zero.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (n : ℕ) : (binaryVectorAverage n fun x => 0) = 0
+'R256.Actual.binaryVectorAverage_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVectorAverage_sum.{u_1, u_3} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] {ι : Type u_3} (n : ℕ) (s : Finset ι) (F : ι → List Bool → H) :
+  (binaryVectorAverage n fun p => ∑ i ∈ s, F i p) = ∑ i ∈ s, binaryVectorAverage n (F i)
+'R256.Actual.binaryVectorAverage_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVectorAverage_indicator.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (n : ℕ) (P : List Bool → Prop) (x : H) :
+  (binaryVectorAverage n fun p => if P p then x else 0) = binaryProbability n P • x
+'R256.Actual.binaryVectorAverage_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVectorAverage_real (n : ℕ) (F : List Bool → ℝ) : binaryVectorAverage n F = binaryAverage n F
+'R256.Actual.binaryVectorAverage_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVectorAverage_block.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (a b : ℕ) (F : List Bool → H) :
+  binaryVectorAverage (a + b) F = binaryVectorAverage a fun p => binaryVectorAverage b fun q => F (p ++ q)
+'R256.Actual.binaryVectorAverage_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryVectorAverage_decode.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] {α : Type u_2} [Fintype α] [DecidableEq α] (L : ℕ) (d : List α → List Bool → α) (w : List α)
+  (g : α → H) : (binaryVectorAverage L fun p => g (d w p)) = ∑ a, binaryKernel L d w a • g a
+'R256.Actual.binaryVectorAverage_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.decodeBlocks_append.{u_2} {α : Type u_2} [Fintype α] [DecidableEq α] (L : ℕ) (d : List α → List Bool → α)
+  (n : ℕ) (w : List α) (p : List Bool) : ∃ a, decodeBlocks L d n w p = w ++ a ∧ a.length = n
+'R256.Actual.decodeBlocks_append' depends on axioms: [propext, Quot.sound]
+R256.Actual.decodeBlocks_length.{u_2} {α : Type u_2} [Fintype α] [DecidableEq α] (L : ℕ) (d : List α → List Bool → α)
+  (n : ℕ) (w : List α) (p : List Bool) : (decodeBlocks L d n w p).length = w.length + n
+'R256.Actual.decodeBlocks_length' depends on axioms: [propext, Quot.sound]
+R256.Actual.decodeBlocks_concat.{u_2} {α : Type u_2} [Fintype α] [DecidableEq α] (L : ℕ) (d : List α → List Bool → α)
+  (n m : ℕ) (w : List α) (a b : List Bool) (ha : a.length = n * L) :
+  decodeBlocks L d (n + m) w (a ++ b) = decodeBlocks L d m (decodeBlocks L d n w a) b
+'R256.Actual.decodeBlocks_concat' depends on axioms: [propext, Quot.sound]
+R256.Actual.kernelAverage_binary_blocks.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] {α : Type u_2} [Fintype α] [DecidableEq α] (L : ℕ) (d : List α → List Bool → α) (n : ℕ) (w : List α)
+  (F : List α → H) :
+  (binaryVectorAverage (n * L) fun p => F (decodeBlocks L d n w p)) = kernelAverage (binaryKernel L d) n w F
+'R256.Actual.kernelAverage_binary_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.kernelTerminalVariation_lt_top.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] {α : Type u_2} [Fintype α] [DecidableEq α] (q : List α → α → ℝ) (N : ℕ) (F : List α → H)
+  (p : List α) : kernelTerminalVariation q N F p < ⊤
+'R256.Actual.kernelTerminalVariation_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.binaryTerminalVariation_lt_top.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (N : ℕ) (F : List Bool → H) (p : List Bool) : binaryTerminalVariation N F p < ⊤
+'R256.Actual.binaryTerminalVariation_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.decodeBlocks_prefix.{u_2} {α : Type u_2} [Fintype α] [DecidableEq α] (L : ℕ) (d : List α → List Bool → α)
+  (N k : ℕ) (p : List Bool) (hp : p.length = N * L) (hk : k ≤ N) :
+  List.take k (decodeBlocks L d N [] p) = decodeBlocks L d k [] (List.take (k * L) p)
+'R256.Actual.decodeBlocks_prefix' depends on axioms: [propext, Quot.sound]
+R256.Actual.binaryNodeMean_block.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] {α : Type u_2} [Fintype α] [DecidableEq α] (L : ℕ) (d : List α → List Bool → α) (N k : ℕ)
+  (F : List α → H) (p : List Bool) (hp : p.length = N * L) (hk : k ≤ N) :
+  binaryNodeMean (N * L) (fun r => F (decodeBlocks L d N [] r)) (List.take (k * L) p) =
+    kernelNodeMean (binaryKernel L d) N F (List.take k (decodeBlocks L d N [] p))
+'R256.Actual.binaryNodeMean_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_discreteLux_subsequence_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (m z : ℕ → H) (τ : ℕ → ℕ) (N M : ℕ) (hτ : StrictMono τ) (hM : ∀ k ≤ N, τ k ≤ M)
+  (hz : ∀ k ≤ N, m k = z (τ k)) : discreteIntervalLux orliczPsi m 0 N ≤ discreteIntervalLux orliczPsi z 0 M
+'R256.Actual.actual_discreteLux_subsequence_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.kernelVariation_binary_block_le.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] {α : Type u_2} [Fintype α] [DecidableEq α] (L : ℕ) (hL : 0 < L) (d : List α → List Bool → α) (N : ℕ)
+  (F : List α → H) (p : List Bool) (hp : p.length = N * L) :
+  kernelTerminalVariation (binaryKernel L d) N F (decodeBlocks L d N [] p) ≤
+    binaryTerminalVariation (N * L) (fun r => F (decodeBlocks L d N [] r)) p
+'R256.Actual.kernelVariation_binary_block_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_kernel_dyadic_strong2.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] {α : Type u_2} [Fintype α] [DecidableEq α] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (L : ℕ) (hL : 0 < L) (d : List α → List Bool → α) (N : ℕ) (F : List α → H) :
+  (kernelAverage (binaryKernel L d) N [] fun p => (kernelTerminalVariation (binaryKernel L d) N F p).toReal ^ 2) ≤
+    binaryCriticalD * kernelAverage (binaryKernel L d) N [] fun p => ‖F p‖ ^ 2
+'R256.Actual.actual_kernel_dyadic_strong2' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.finiteLuxReal_nonneg.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (N : ℕ) : 0 ≤ finiteLuxReal m N
+'R256.Actual.finiteLuxReal_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.finiteLux_ne_top.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m : ℕ → H) (N : ℕ) :
+  discreteIntervalLux orliczPsi m 0 N ≠ ⊤
+'R256.Actual.finiteLux_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.finiteLuxReal_diff_one.{u_1} {H : Type u_1} [NormedAddCommGroup H] (m z : ℕ → H) (N : ℕ) :
+  finiteLuxReal m N ≤ finiteLuxReal z N + ∑ k ∈ Finset.range N, ‖m (k + 1) - z (k + 1) - (m k - z k)‖
+'R256.Actual.finiteLuxReal_diff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.finiteLuxReal_tendsto.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] {ι : Type u_2} {l : Filter ι}
+  (m : ι → ℕ → H) (z : ℕ → H) (N : ℕ) (h : ∀ k ≤ N, Filter.Tendsto (fun i => m i k) l (nhds (z k))) :
+  Filter.Tendsto (fun i => finiteLuxReal (m i) N) l (nhds (finiteLuxReal z N))
+'R256.Actual.finiteLuxReal_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_integer_probability_counts.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] (q : α → ℝ) (a0 : α)
+  (B : ℕ) (hB : 0 < B) (hq : ∀ (a : α), 0 ≤ q a) (hs : ∑ a, q a = 1) :
+  ∃ c, ∑ a, c a = B ∧ ∀ (a : α), |↑(c a) / ↑B - q a| ≤ ↑(Fintype.card α) / ↑B
+'R256.Actual.actual_integer_probability_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_decoder_counts.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] (L : ℕ) (c : α → ℕ) (a0 : α)
+  (hc : ∑ a, c a = 2 ^ L) : ∃ d, ∀ (a : α), (binaryProbability L fun p => d p = a) = ↑(c a) / 2 ^ L
+'R256.Actual.actual_binary_decoder_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_binary_kernel_approx.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] (q : List α → α → ℝ) (a0 : α)
+  (hq : ∀ (w : List α) (a : α), 0 ≤ q w a) (hs : ∀ (w : List α), ∑ a, q w a = 1) :
+  ∃ d, ∀ (w : List α) (a : α), Filter.Tendsto (fun L => binaryKernel (L + 1) (d L) w a) Filter.atTop (nhds (q w a))
+'R256.Actual.actual_binary_kernel_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.kernelAverage_tendsto.{u_1, u_2, u_3} {α : Type u_1} [Fintype α] [DecidableEq α] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] {ι : Type u_3} {l : Filter ι}
+  (Q : ι → List α → α → ℝ) (q : List α → α → ℝ) (F : ι → List α → H) (f : List α → H)
+  (hQ : ∀ (w : List α) (a : α), Filter.Tendsto (fun j => Q j w a) l (nhds (q w a)))
+  (hF : ∀ (w : List α), Filter.Tendsto (fun j => F j w) l (nhds (f w))) (n : ℕ) (w : List α) :
+  Filter.Tendsto (fun j => kernelAverage (Q j) n w (F j)) l (nhds (kernelAverage q n w f))
+'R256.Actual.kernelAverage_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.kernelNodeMean_tendsto.{u_1, u_2, u_3} {α : Type u_1} [Fintype α] [DecidableEq α] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] {ι : Type u_3} {l : Filter ι}
+  (Q : ι → List α → α → ℝ) (q : List α → α → ℝ) (F : ι → List α → H) (f : List α → H)
+  (hQ : ∀ (w : List α) (a : α), Filter.Tendsto (fun j => Q j w a) l (nhds (q w a)))
+  (hF : ∀ (w : List α), Filter.Tendsto (fun j => F j w) l (nhds (f w))) (N : ℕ) (w : List α) :
+  Filter.Tendsto (fun j => kernelNodeMean (Q j) N (F j) w) l (nhds (kernelNodeMean q N f w))
+'R256.Actual.kernelNodeMean_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.kernelTerminalVariation_tendsto.{u_1, u_2, u_3} {α : Type u_1} [Fintype α] [DecidableEq α] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] {ι : Type u_3} {l : Filter ι}
+  (Q : ι → List α → α → ℝ) (q : List α → α → ℝ) (F : ι → List α → H) (f : List α → H)
+  (hQ : ∀ (w : List α) (a : α), Filter.Tendsto (fun j => Q j w a) l (nhds (q w a)))
+  (hF : ∀ (w : List α), Filter.Tendsto (fun j => F j w) l (nhds (f w))) (N : ℕ) (p : List α) :
+  Filter.Tendsto (fun j => (kernelTerminalVariation (Q j) N (F j) p).toReal) l
+    (nhds (kernelTerminalVariation q N f p).toReal)
+'R256.Actual.kernelTerminalVariation_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_kernel_strong2.{u_1, u_2} {α : Type u_1} [Fintype α] [DecidableEq α] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (q : List α → α → ℝ) (a0 : α) (hq : ∀ (w : List α) (a : α), 0 ≤ q w a)
+  (hs : ∀ (w : List α), ∑ a, q w a = 1) (N : ℕ) (F : List α → H) :
+  (kernelAverage q N [] fun p => (kernelTerminalVariation q N F p).toReal ^ 2) ≤
+    binaryCriticalD * kernelAverage q N [] fun p => ‖F p‖ ^ 2
+'R256.Actual.actual_kernel_strong2' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtom_empty.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α] [DecidableEq α]
+  (p : Ω → List α) : actualAtom p [] = univ
+'R256.Actual.actualAtom_empty' depends on axioms: [propext, Quot.sound]
+R256.Actual.actualAtom_child_subset.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] (p : Ω → List α) (w : List α) (a : α) : actualAtom p (w ++ [a]) ⊆ actualAtom p w
+'R256.Actual.actualAtom_child_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtom_children_disjoint.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] (p : Ω → List α) (w : List α) :
+  Pairwise fun a b => Disjoint (actualAtom p (w ++ [a])) (actualAtom p (w ++ [b]))
+'R256.Actual.actualAtom_children_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtom_children_union.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] (p : Ω → List α) (N : ℕ) (hp : ∀ (x : Ω), (p x).length = N) (w : List α) (hw : w.length < N) :
+  actualAtom p w = ⋃ a, actualAtom p (w ++ [a])
+'R256.Actual.actualAtom_children_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomMass_nonneg.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] (μ : Measure Ω) (p : Ω → List α) (w : List α) : 0 ≤ actualAtomMass μ p w
+'R256.Actual.actualAtomMass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomMass_children_sum.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] (μ : Measure Ω) [IsFiniteMeasure μ] (p : Ω → List α) (N : ℕ) (hp : ∀ (x : Ω), (p x).length = N)
+  (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (w : List α) (hw : w.length < N) :
+  ∑ a, actualAtomMass μ p (w ++ [a]) = actualAtomMass μ p w
+'R256.Actual.actualAtomMass_children_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomIntegral_children_sum.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2}
+  [Fintype α] [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (μ : Measure Ω) (p : Ω → List α) (N : ℕ) (hp : ∀ (x : Ω), (p x).length = N)
+  (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (f : Ω → H) (hf : Integrable f μ) (w : List α)
+  (hw : w.length < N) : ∑ a, ∫ (x : Ω) in actualAtom p (w ++ [a]), f x ∂μ = ∫ (x : Ω) in actualAtom p w, f x ∂μ
+'R256.Actual.actualAtomIntegral_children_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomKernel_nonneg.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] (μ : Measure Ω) (p : Ω → List α) (N : ℕ) (a0 : α) (w : List α) (a : α) :
+  0 ≤ actualAtomKernel μ p N a0 w a
+'R256.Actual.actualAtomKernel_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomKernel_sum.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] (μ : Measure Ω) [IsFiniteMeasure μ] (p : Ω → List α) (N : ℕ) (hp : ∀ (x : Ω), (p x).length = N)
+  (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (a0 : α) (w : List α) : ∑ a, actualAtomKernel μ p N a0 w a = 1
+'R256.Actual.actualAtomKernel_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomMass_zero_measure.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] (μ : Measure Ω) [IsFiniteMeasure μ] (p : Ω → List α) (w : List α) (h : actualAtomMass μ p w = 0) :
+  μ (actualAtom p w) = 0
+'R256.Actual.actualAtomMass_zero_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomMean_mass.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (p : Ω → List α) (f : Ω → H) (w : List α) :
+  actualAtomMass μ p w • actualAtomMean μ p f w = ∫ (x : Ω) in actualAtom p w, f x ∂μ
+'R256.Actual.actualAtomMean_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomKernel_weighted_average_eq_integral.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω]
+  {α : Type u_2} [Fintype α] [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  [CompleteSpace H] (μ : Measure Ω) [IsFiniteMeasure μ] (p : Ω → List α) (N : ℕ) (hp : ∀ (x : Ω), (p x).length = N)
+  (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (a0 : α) (f : Ω → H) (hf : Integrable f μ) (F : List α → H)
+  (hF : ∀ (w : List α), w.length = N → actualAtomMass μ p w • F w = ∫ (x : Ω) in actualAtom p w, f x ∂μ) (n : ℕ)
+  (w : List α) (hw : w.length + n = N) :
+  actualAtomMass μ p w • kernelAverage (actualAtomKernel μ p N a0) n w F = ∫ (x : Ω) in actualAtom p w, f x ∂μ
+'R256.Actual.actualAtomKernel_weighted_average_eq_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomKernel_mean.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (p : Ω → List α) (N : ℕ) (hp : ∀ (x : Ω), (p x).length = N)
+  (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (a0 : α) (f : Ω → H) (hf : Integrable f μ) (w : List α)
+  (hw : w.length ≤ N) (hm : 0 < actualAtomMass μ p w) :
+  kernelNodeMean (actualAtomKernel μ p N a0) N (actualAtomMean μ p f) w = actualAtomMean μ p f w
+'R256.Actual.actualAtomKernel_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtom_prefix_partition.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] (p : Ω → List α) (k : ℕ) (hp : ∀ (x : Ω), k ≤ (p x).length) : ⋃ w, actualAtom p ↑w = univ
+'R256.Actual.actualAtom_prefix_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtom_prefix_disjoint.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] (p : Ω → List α) (k : ℕ) : Pairwise fun a b => Disjoint (actualAtom p ↑a) (actualAtom p ↑b)
+'R256.Actual.actualAtom_prefix_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtom_prefix_eq_sum.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (p : Ω → List α)
+  (k : ℕ) (hp : ∀ (x : Ω), k ≤ (p x).length) (F : List α → H) :
+  (fun x => F (List.take k (p x))) = fun x => ∑ w, (actualAtom p ↑w).indicator (fun x => F ↑w) x
+'R256.Actual.actualAtom_prefix_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtom_prefix_integrable.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (p : Ω → List α) (k : ℕ) (hp : ∀ (x : Ω), k ≤ (p x).length)
+  (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (F : List α → H) : Integrable (fun x => F (List.take k (p x))) μ
+'R256.Actual.actualAtom_prefix_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtom_prefix_integral.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (p : Ω → List α) (k : ℕ) (hp : ∀ (x : Ω), k ≤ (p x).length)
+  (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (F : List α → H) :
+  ∫ (x : Ω), F (List.take k (p x)) ∂μ = ∑ w, actualAtomMass μ p ↑w • F ↑w
+'R256.Actual.actualAtom_prefix_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtom_prefix_mass_pos_ae.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] (μ : Measure Ω) [IsFiniteMeasure μ] (p : Ω → List α) (k : ℕ) (hp : ∀ (x : Ω), k ≤ (p x).length) :
+  ∀ᵐ (x : Ω) ∂μ, 0 < actualAtomMass μ p (List.take k (p x))
+'R256.Actual.actualAtom_prefix_mass_pos_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomKernel_integral_label.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2}
+  [Fintype α] [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (μ : Measure Ω) [IsFiniteMeasure μ] (p : Ω → List α) (N : ℕ) (hp : ∀ (x : Ω), (p x).length = N)
+  (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (a0 : α) (F : List α → H) :
+  actualAtomMass μ p [] • kernelAverage (actualAtomKernel μ p N a0) N [] F = ∫ (x : Ω), F (p x) ∂μ
+'R256.Actual.actualAtomKernel_integral_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomMean_sq_weight_le.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (p : Ω → List α) (w : List α) (f : Ω → H) (hf : MemLp f 2 μ) :
+  actualAtomMass μ p w * ‖actualAtomMean μ p f w‖ ^ 2 ≤ ∫ (x : Ω) in actualAtom p w, ‖f x‖ ^ 2 ∂μ
+'R256.Actual.actualAtomMean_sq_weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomMean_sq_integral_le.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (p : Ω → List α) (k : ℕ) (hp : ∀ (x : Ω), k ≤ (p x).length)
+  (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (f : Ω → H) (hf : MemLp f 2 μ) :
+  ∫ (x : Ω), ‖actualAtomMean μ p f (List.take k (p x))‖ ^ 2 ∂μ ≤ ∫ (x : Ω), ‖f x‖ ^ 2 ∂μ
+'R256.Actual.actualAtomMean_sq_integral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_atom_strong2.{u_1, u_2, u_3} {Ω : Type u_1} [MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H]
+  [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (p : Ω → List α) (N : ℕ)
+  (hp : ∀ (x : Ω), (p x).length = N) (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (a0 : α) (f : Ω → H)
+  (hf : MemLp f 2 μ) :
+  ∫ (x : Ω), finiteLuxReal (fun k => actualAtomMean μ p f (List.take k (p x))) N ^ 2 ∂μ ≤
+    binaryCriticalD * ∫ (x : Ω), ‖f x‖ ^ 2 ∂μ
+'R256.Actual.actual_atom_strong2' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.simpleLabelPath_length.{u_1, u_2} {Ω : Type u_1} {H : Type u_2} {N : ℕ} {m : ℕ → MeasurableSpace Ω}
+  (g : (i : Fin (N + 1)) → SimpleFunc Ω H) (x : Ω) : (simpleLabelPath g x).length = N + 1
+'R256.Actual.simpleLabelPath_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.simpleLabelAt_value.{u_1, u_2} {Ω : Type u_1} {H : Type u_2} {N : ℕ} {m : ℕ → MeasurableSpace Ω}
+  (g : (i : Fin (N + 1)) → SimpleFunc Ω H) (i : Fin (N + 1)) (x : Ω) :
+  ↑(simpleLabelAt g i x).snd = adaptedSimpleValue g i x
+'R256.Actual.simpleLabelAt_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.simpleLabelAt_measurable_eq.{u_1, u_2} {Ω : Type u_1} {H : Type u_2} {N : ℕ} {m : ℕ → MeasurableSpace Ω}
+  (g : (i : Fin (N + 1)) → SimpleFunc Ω H) (i : Fin (N + 1)) (a : SimpleLabel g) :
+  MeasurableSet {x | simpleLabelAt g i x = a}
+'R256.Actual.simpleLabelAt_measurable_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.simpleLabelAtom_eq_iInter.{u_1, u_2} {Ω : Type u_1} {H : Type u_2} {N : ℕ} {m : ℕ → MeasurableSpace Ω}
+  (g : (i : Fin (N + 1)) → SimpleFunc Ω H) (w : List (SimpleLabel g)) (hw : w.length ≤ N + 1) :
+  actualAtom (simpleLabelPath g) w = ⋂ i, {x | simpleLabelAt g ⟨↑i, ⋯⟩ x = w.get i}
+'R256.Actual.simpleLabelAtom_eq_iInter' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.simpleLabelAtom_measurable.{u_1, u_2} {Ω : Type u_1} {H : Type u_2} {N : ℕ} {m : ℕ → MeasurableSpace Ω}
+  (g : (i : Fin (N + 1)) → SimpleFunc Ω H) (hm : Monotone m) (k : ℕ) (hk : k ≤ N) (w : List (SimpleLabel g))
+  (hw : w.length ≤ k + 1) : MeasurableSet (actualAtom (simpleLabelPath g) w)
+'R256.Actual.simpleLabelAtom_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.simpleLabelAt_constant_on_prefix.{u_1, u_2} {Ω : Type u_1} {H : Type u_2} {N : ℕ}
+  {m : ℕ → MeasurableSpace Ω} (g : (i : Fin (N + 1)) → SimpleFunc Ω H) (i : Fin (N + 1)) (x y : Ω)
+  (hy : y ∈ actualAtom (simpleLabelPath g) (List.take (↑i + 1) (simpleLabelPath g x))) :
+  adaptedSimpleValue g i y = adaptedSimpleValue g i x
+'R256.Actual.simpleLabelAt_constant_on_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_L2_lintegral.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω) (f : Ω → H) :
+  ∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ 2) ∂μ = eLpNorm f 2 μ ^ 2
+'R256.Actual.actual_L2_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_L2_square_integral.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω) (f : Ω → H) (hf : MemLp f 2 μ) :
+  ENNReal.ofReal (∫ (x : Ω), ‖f x‖ ^ 2 ∂μ) = eLpNorm f 2 μ ^ 2
+'R256.Actual.actual_L2_square_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_simple_L2_approx.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (m : MeasurableSpace Ω) (hm : m ≤ m0) (f : Ω → H) (hf : MemLp f 2 μ) {ε : ℝ} (hε : 0 < ε) :
+  ∃ g, MemLp g.toFun 2 μ ∧ ∫ (x : Ω), ‖μ[f|m] x - g.toFun x‖ ^ 2 ∂μ ≤ ε ^ 2
+'R256.Actual.actual_condExp_simple_L2_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomMean_memLp.{u_1, u_2, u_3} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω)
+  [IsFiniteMeasure μ] (p : Ω → List α) (k : ℕ) (hp : ∀ (x : Ω), k ≤ (p x).length)
+  (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (f : Ω → H) :
+  MemLp (fun x => actualAtomMean μ p f (List.take k (p x))) 2 μ
+'R256.Actual.actualAtomMean_memLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomMean_sub.{u_1, u_2, u_3} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {α : Type u_2} [Fintype α]
+  [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] (μ : Measure Ω)
+  (p : Ω → List α) (f g : Ω → H) (hf : Integrable f μ) (hg : Integrable g μ) (w : List α) :
+  actualAtomMean μ p (fun x => f x - g x) w = actualAtomMean μ p f w - actualAtomMean μ p g w
+'R256.Actual.actualAtomMean_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtomMean_of_constant.{u_1, u_2, u_3} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {α : Type u_2}
+  [Fintype α] [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (μ : Measure Ω) [IsFiniteMeasure μ] (p : Ω → List α) (w : List α) (hA : MeasurableSet (actualAtom p w)) (g : Ω → H)
+  (c : H) (h0 : 0 < actualAtomMass μ p w) (hc : ∀ y ∈ actualAtom p w, g y = c) : actualAtomMean μ p g w = c
+'R256.Actual.actualAtomMean_of_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_atom_projection_error.{u_1, u_2, u_3} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {α : Type u_2}
+  [Fintype α] [DecidableEq α] {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  (μ : Measure Ω) [IsFiniteMeasure μ] (p : Ω → List α) (k : ℕ) (hp : ∀ (x : Ω), k ≤ (p x).length)
+  (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (m : MeasurableSpace Ω) (hm : m ≤ m0)
+  (hAm : ∀ (x : Ω), MeasurableSet (actualAtom p (List.take k (p x)))) (f g : Ω → H) (hf : MemLp f 2 μ)
+  (hg : MemLp g 2 μ) (hconst : ∀ (x y : Ω), y ∈ actualAtom p (List.take k (p x)) → g y = g x) :
+  ∫ (x : Ω), ‖actualAtomMean μ p f (List.take k (p x)) - μ[f|m] x‖ ^ 2 ∂μ ≤ 4 * ∫ (x : Ω), ‖μ[f|m] x - g x‖ ^ 2 ∂μ
+'R256.Actual.actual_atom_projection_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.finiteLuxReal_measurable.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H]
+  (m : ℕ → Ω → H) (hm : ∀ (k : ℕ), Measurable (m k)) (N : ℕ) : Measurable fun x => finiteLuxReal (fun k => m k x) N
+'R256.Actual.finiteLuxReal_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.finiteLuxReal_le_total.{u_2} {H : Type u_2} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (m : ℕ → H) (N : ℕ) :
+  finiteLuxReal m N ≤ ∑ k ∈ Finset.range N, ‖m (k + 1) - m k‖
+'R256.Actual.finiteLuxReal_le_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.finiteLuxReal_memLp.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H]
+  (μ : Measure Ω) (m : ℕ → Ω → H) (N : ℕ) (hm : ∀ (k : ℕ), Measurable (m k)) (hLp : ∀ k ≤ N, MemLp (m k) 2 μ) :
+  MemLp (fun x => finiteLuxReal (fun k => m k x) N) 2 μ
+'R256.Actual.finiteLuxReal_memLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.finiteLuxReal_diff_sq_integral.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) (m z : ℕ → Ω → H) (N : ℕ) (hm : ∀ (k : ℕ), Measurable (m k))
+  (hz : ∀ (k : ℕ), Measurable (z k)) (hmLp : ∀ k ≤ N, MemLp (m k) 2 μ) (hzLp : ∀ k ≤ N, MemLp (z k) 2 μ) {e : ℝ}
+  (he : 0 ≤ e) (herror : ∀ k ≤ N, ∫ (x : Ω), ‖m k x - z k x‖ ^ 2 ∂μ ≤ e) :
+  ∫ (x : Ω), (finiteLuxReal (fun k => m k x) N - finiteLuxReal (fun k => z k x) N) ^ 2 ∂μ ≤ 4 * ↑N ^ 2 * e
+'R256.Actual.finiteLuxReal_diff_sq_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_square_with_error (x y η : ℝ) (hη : 0 < η) : x ^ 2 ≤ (1 + η) * y ^ 2 + (1 + η⁻¹) * (x - y) ^ 2
+'R256.Actual.actual_square_with_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_remove_two_error_parameters (U B C : ℝ)
+  (h : ∀ η > 0, ∀ ε > 0, U ≤ (1 + η) * B + (1 + η⁻¹) * C * ε ^ 2) : U ≤ B
+'R256.Actual.actual_remove_two_error_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAtom_prefix_measurable.{u_1, u_2, u_3} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] {α : Type u_3} [Fintype α] [DecidableEq α] (p : Ω → List α) (k : ℕ)
+  (hp : ∀ (x : Ω), k ≤ (p x).length) (hA : ∀ (w : List α), MeasurableSet (actualAtom p w)) (F : List α → H) :
+  Measurable fun x => F (List.take k (p x))
+'R256.Actual.actualAtom_prefix_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_condExp_finite_simple_receiver.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] [Nonempty Ω] (filt : Filtration ℕ m0) (f : Ω → H)
+  (hf : MemLp f 2 μ) (N : ℕ) {ε : ℝ} (hε : 0 < ε) :
+  ∃ z,
+    (∀ (k : ℕ), Measurable (z k)) ∧
+      (∀ k ≤ N, MemLp (z k) 2 μ) ∧
+        (∀ k ≤ N, ∫ (x : Ω), ‖μ[f|↑filt k] x - z k x‖ ^ 2 ∂μ ≤ 4 * ε ^ 2) ∧
+          ∫ (x : Ω), finiteLuxReal (fun k => z k x) N ^ 2 ∂μ ≤ binaryCriticalD * ∫ (x : Ω), ‖f x‖ ^ 2 ∂μ
+'R256.Actual.actual_condExp_finite_simple_receiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_critical_strong2_finite_real.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H)
+  (hf : MemLp f 2 μ) (N : ℕ) :
+  ∫ (x : Ω), finiteLuxReal (fun k => μ[f|↑filt k] x) N ^ 2 ∂μ ≤ binaryCriticalD * ∫ (x : Ω), ‖f x‖ ^ 2 ∂μ
+'R256.Actual.actual_critical_strong2_finite_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_critical_strong2_all.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) (hf2 : Integrable (fun x => ‖f x‖ ^ 2) μ) :
+  ∫⁻ (x : Ω), (variationLux orliczPsi fun k => μ[f|↑filt k] x) ^ 2 ∂μ ≤
+    ENNReal.ofReal (binaryCriticalD * ∫ (x : Ω), ‖f x‖ ^ 2 ∂μ)
+'R256.Actual.actual_critical_strong2_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_critical_weak.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {s : ℝ} (hs : 0 < s) :
+  μ {x | ENNReal.ofReal s < variationLux orliczPsi fun k => μ[f|↑filt k] x} ≤
+    ENNReal.ofReal ((actualCriticalWeakC * ∫ (x : Ω), ‖f x‖ ∂μ) / s)
+'R256.Actual.actual_critical_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_r_weak.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H)
+  (hf : Integrable f μ) {r s : ℝ} (hr : 2 < r) (hs : 0 < s) :
+  μ {x | ENNReal.ofReal s < variationR r fun k => μ[f|↑filt k] x} ≤
+    ENNReal.ofReal ((actualCriticalWeakC * allGrowthC * growthA r * ∫ (x : Ω), ‖f x‖ ∂μ) / s)
+'R256.Actual.actual_r_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weighted_critical_integrable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {p Q : ℝ} (hp : 1 < p) (hQ : 0 ≤ Q) (σ w : Ω → ℝ≥0) (hσ : Measurable σ) (hw : Measurable w)
+  (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x) (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p))
+  (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q) (f : Ω → H) (hf : Integrable f μ)
+  (hfLp : (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ≠ ⊤) :
+  (∫⁻ (x : Ω), (variationLux orliczPsi fun k => μ[f|↑filt k] x) ^ p ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p) ≤
+    actualCriticalStrongFactor p Q * (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p)
+'R256.Actual.actual_weighted_critical_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weighted_r_integrable.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {p Q r : ℝ} (hr : 2 < r) (hp : 1 < p) (hQ : 0 ≤ Q) (σ w : Ω → ℝ≥0) (hσ : Measurable σ)
+  (hw : Measurable w) (hσp : ∀ (x : Ω), 0 < σ x) (hwp : ∀ (x : Ω), 0 < w x)
+  (hdual : ∀ (x : Ω), ↑(w x) = ↑(σ x) ^ (1 - p)) (hAp : (actualAp p μ filt fun x => ↑(w x)) ≤ ENNReal.ofReal Q)
+  (f : Ω → H) (hf : Integrable f μ)
+  (hfLp : (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ≠ ⊤) :
+  (∫⁻ (x : Ω), (variationR r fun k => μ[f|↑filt k] x) ^ p ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p) ≤
+    ENNReal.ofReal (allGrowthC * growthA r) *
+      (actualCriticalStrongFactor p Q *
+        (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity fun x => ↑(w x)) ^ (1 / p))
+'R256.Actual.actual_weighted_r_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.positiveCondExp_congr_ae.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω)
+  (m : MeasurableSpace Ω) (v w : Ω → ℝ≥0∞) (h : v =ᶠ[ae μ] w) : positiveCondExp μ m v =ᶠ[ae μ] positiveCondExp μ m w
+'R256.Actual.positiveCondExp_congr_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualAp_congr_ae.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (p : ℝ) (μ : Measure Ω)
+  (filt : Filtration ℕ m0) (v w : Ω → ℝ≥0∞) (h : v =ᶠ[ae μ] w) : actualAp p μ filt v = actualAp p μ filt w
+'R256.Actual.actualAp_congr_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weight_representative.{u_1} {Ω : Type u_1} [m0 : MeasurableSpace Ω] (μ : Measure Ω) (w : Ω → ℝ≥0∞)
+  (hw : AEMeasurable w μ) (hpos : ∀ᵐ (x : Ω) ∂μ, 0 < w x ∧ w x ≠ ⊤) :
+  ∃ v, Measurable v ∧ (∀ (x : Ω), 0 < v x) ∧ (fun x => ↑(v x)) =ᶠ[ae μ] w
+'R256.Actual.actual_weight_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualSparseFactor_power (p Q : ℝ) (hp : 1 < p) (hQ : 0 ≤ Q) :
+  actualSparseFactor p Q = actualSparseFactor p 1 * ENNReal.ofReal (Q ^ gammaP p)
+'R256.Actual.actualSparseFactor_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualCriticalStrongFactor_power (p Q : ℝ) (hp : 1 < p) (hQ : 0 ≤ Q) :
+  actualCriticalStrongFactor p Q = actualCriticalStrongFactor p 1 * ENNReal.ofReal (Q ^ gammaP p)
+'R256.Actual.actualCriticalStrongFactor_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weighted_critical_ae.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {p Q : ℝ} (hp : 1 < p) (hQ : 0 ≤ Q) (w : Ω → ℝ≥0∞) (hw : AEMeasurable w μ)
+  (hwp : ∀ᵐ (x : Ω) ∂μ, 0 < w x ∧ w x ≠ ⊤) (hAp : actualAp p μ filt w ≤ ENNReal.ofReal Q) (f : Ω → H)
+  (hf : Integrable f μ) (hfLp : ∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w ≠ ⊤) :
+  (∫⁻ (x : Ω), (variationLux orliczPsi fun k => μ[f|↑filt k] x) ^ p ∂μ.withDensity w) ^ (1 / p) ≤
+    actualCriticalStrongFactor p 1 * ENNReal.ofReal (Q ^ gammaP p) *
+      (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w) ^ (1 / p)
+'R256.Actual.actual_weighted_critical_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_weighted_r_ae.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {p Q r : ℝ} (hr : 2 < r) (hp : 1 < p) (hQ : 0 ≤ Q) (w : Ω → ℝ≥0∞) (hw : AEMeasurable w μ)
+  (hwp : ∀ᵐ (x : Ω) ∂μ, 0 < w x ∧ w x ≠ ⊤) (hAp : actualAp p μ filt w ≤ ENNReal.ofReal Q) (f : Ω → H)
+  (hf : Integrable f μ) (hfLp : ∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w ≠ ⊤) :
+  (∫⁻ (x : Ω), (variationR r fun k => μ[f|↑filt k] x) ^ p ∂μ.withDensity w) ^ (1 / p) ≤
+    ENNReal.ofReal (allGrowthC * growthA r) *
+      (actualCriticalStrongFactor p 1 * ENNReal.ofReal (Q ^ gammaP p) *
+        (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w) ^ (1 / p))
+'R256.Actual.actual_weighted_r_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_critical_weakNorm.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) :
+  (positiveWeakOne μ fun x => variationLux orliczPsi fun k => μ[f|↑filt k] x) ≤
+    ENNReal.ofReal (actualCriticalWeakC * ∫ (x : Ω), ‖f x‖ ∂μ)
+'R256.Actual.actual_critical_weakNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_r_weakNorm.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H] [MeasurableSpace H] [BorelSpace H]
+  [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ] (filt : Filtration ℕ m0) (f : Ω → H)
+  (hf : Integrable f μ) {r : ℝ} (hr : 2 < r) :
+  (positiveWeakOne μ fun x => variationR r fun k => μ[f|↑filt k] x) ≤
+    ENNReal.ofReal (actualCriticalWeakC * allGrowthC * growthA r * ∫ (x : Ω), ‖f x‖ ∂μ)
+'R256.Actual.actual_r_weakNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.gaussianGrowthLowerC_pos (p : ℝ) : 0 < gaussianGrowthLowerC p
+'R256.Actual.gaussianGrowthLowerC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_gaussian_growth_scaled_input (N : ℕ) (p r : ℝ) (hr : 2 < r) :
+  ENNReal.ofReal (gaussianGrowthLowerC p * growthA r) * eLpNorm (gPartial N N) (ENNReal.ofReal p) (gMeasure N 1) ≤
+    ENNReal.ofReal (√↑N * growthA r / 64)
+'R256.Actual.actual_gaussian_growth_scaled_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_gaussian_growth_norm_lower (r p : ℝ) (hr : 2 < r) (hp : 1 ≤ p)
+  (hnear : Real.exp 16 + 201 ≤ 1 / (r - 2)) :
+  let J := ⌊1 / (r - 2)⌋₊;
+  let N := 2 ^ J;
+  (ENNReal.ofReal (gaussianGrowthLowerC p * growthA r) * eLpNorm (gPartial N N) (ENNReal.ofReal p) (gMeasure N 1) ≤
+      positiveStrongNorm p (gMeasure N 1) fun x =>
+        variationR r (actualConditionalPath (gMeasure N 1) (gFiltration N) (gPartial N N) x)) ∧
+    ENNReal.ofReal (gaussianGrowthLowerC 1 * growthA r) * eLpNorm (gPartial N N) 1 (gMeasure N 1) ≤
+      positiveWeakOne (gMeasure N 1) fun x =>
+        variationR r (actualConditionalPath (gMeasure N 1) (gFiltration N) (gPartial N N) x)
+'R256.Actual.actual_gaussian_growth_norm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualCriticalStrongFactor_finite (p : ℝ) (hp : 1 < p) : actualCriticalStrongFactor p 1 ≠ ⊤
+'R256.Actual.actualCriticalStrongFactor_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actualR256Cp_eq (p : ℝ) (hp : 1 < p) : ENNReal.ofReal (actualR256Cp p) = actualCriticalStrongFactor p 1
+'R256.Actual.actualR256Cp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_R256_input_LpNorm_eq.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] (μ : Measure Ω) (f : Ω → H) {p : ℝ} (hp : 0 < p) :
+  (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ) ^ (1 / p) = eLpNorm f (ENNReal.ofReal p) μ
+'R256.Actual.actual_R256_input_LpNorm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_R256_endpoint_weighted.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {p : ℝ} (hp : 1 < p) (w : Ω → ℝ≥0∞) (hw : AEMeasurable w μ)
+  (hwp : ∀ᵐ (x : Ω) ∂μ, 0 < w x ∧ w x ≠ ⊤) (hAp : actualAp p μ filt w ≠ ⊤) (f : Ω → H) (hf : Integrable f μ)
+  (hfLp : ∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w ≠ ⊤) :
+  (positiveStrongNorm p (μ.withDensity w) fun x => variationLux orliczPsi (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (actualR256Cp p) * actualAp p μ filt w ^ gammaP p *
+      (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w) ^ (1 / p)
+'R256.Actual.actual_R256_endpoint_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_R256_growth_weighted.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {p r : ℝ} (hp : 1 < p) (hr : 2 < r) (w : Ω → ℝ≥0∞) (hw : AEMeasurable w μ)
+  (hwp : ∀ᵐ (x : Ω) ∂μ, 0 < w x ∧ w x ≠ ⊤) (hAp : actualAp p μ filt w ≠ ⊤) (f : Ω → H) (hf : Integrable f μ)
+  (hfLp : ∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w ≠ ⊤) :
+  (positiveStrongNorm p (μ.withDensity w) fun x => variationR r (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (allGrowthC * growthA r) *
+      (ENNReal.ofReal (actualR256Cp p) * actualAp p μ filt w ^ gammaP p *
+        (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w) ^ (1 / p))
+'R256.Actual.actual_R256_growth_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_R256_L1_norm_eq.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) (f : Ω → H) (hf : Integrable f μ) :
+  ENNReal.ofReal (∫ (x : Ω), ‖f x‖ ∂μ) = eLpNorm f 1 μ
+'R256.Actual.actual_R256_L1_norm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_R256_endpoint_weak.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) :
+  (positiveWeakOne μ fun x => variationLux orliczPsi (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal actualCriticalWeakC * eLpNorm f 1 μ
+'R256.Actual.actual_R256_endpoint_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_R256_growth_weak.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {r : ℝ} (hr : 2 < r) :
+  (positiveWeakOne μ fun x => variationR r (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (actualCriticalWeakC * allGrowthC * growthA r) * eLpNorm f 1 μ
+'R256.Actual.actual_R256_growth_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_R256_complex_endpoint_weighted.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {p : ℝ} (hp : 1 < p) (w : Ω → ℝ≥0∞) (hw : AEMeasurable w μ)
+  (hwp : ∀ᵐ (x : Ω) ∂μ, 0 < w x ∧ w x ≠ ⊤) (hAp : actualAp p μ filt w ≠ ⊤) (f : Ω → H) (hf : Integrable f μ)
+  (hfLp : ∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w ≠ ⊤) :
+  (positiveStrongNorm p (μ.withDensity w) fun x => variationLux orliczPsi (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (actualR256Cp p) * actualAp p μ filt w ^ gammaP p *
+      (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w) ^ (1 / p)
+'R256.Actual.actual_R256_complex_endpoint_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_R256_complex_growth_weighted.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) {p r : ℝ} (hp : 1 < p) (hr : 2 < r) (w : Ω → ℝ≥0∞) (hw : AEMeasurable w μ)
+  (hwp : ∀ᵐ (x : Ω) ∂μ, 0 < w x ∧ w x ≠ ⊤) (hAp : actualAp p μ filt w ≠ ⊤) (f : Ω → H) (hf : Integrable f μ)
+  (hfLp : ∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w ≠ ⊤) :
+  (positiveStrongNorm p (μ.withDensity w) fun x => variationR r (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (allGrowthC * growthA r) *
+      (ENNReal.ofReal (actualR256Cp p) * actualAp p μ filt w ^ gammaP p *
+        (∫⁻ (x : Ω), ENNReal.ofReal (‖f x‖ ^ p) ∂μ.withDensity w) ^ (1 / p))
+'R256.Actual.actual_R256_complex_growth_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_R256_complex_endpoint_weak.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) :
+  (positiveWeakOne μ fun x => variationLux orliczPsi (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal actualCriticalWeakC * eLpNorm f 1 μ
+'R256.Actual.actual_R256_complex_endpoint_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+R256.Actual.actual_R256_complex_growth_weak.{u_1, u_2} {Ω : Type u_1} [m0 : MeasurableSpace Ω] {H : Type u_2}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
+  [MeasurableSpace H] [BorelSpace H] [SecondCountableTopology H] (μ : Measure Ω) [IsFiniteMeasure μ]
+  (filt : Filtration ℕ m0) (f : Ω → H) (hf : Integrable f μ) {r : ℝ} (hr : 2 < r) :
+  (positiveWeakOne μ fun x => variationR r (actualConditionalPath μ filt f x)) ≤
+    ENNReal.ofReal (actualCriticalWeakC * allGrowthC * growthA r) * eLpNorm f 1 μ
+'R256.Actual.actual_R256_complex_growth_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 173.35
+user 167.34
+sys 2.77
+          4431167488  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              434217  page reclaims
+               12107  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 807  voluntary context switches
+              462232  involuntary context switches
+          2428987496  instructions retired
+           958335604  cycles elapsed
+            99103424  peak memory footprint
+AUDIT_EXIT=0
