@@ -1,0 +1,953 @@
+## PlanarFourier.DyadicGrid (0 checks)
+## PlanarFourier.WhitneyClasses (0 checks)
+## PlanarFourier.OSTTreeGeometry (0 checks)
+## PlanarFourier.PhaseBasic (0 checks)
+## PlanarFourier.OSTModelRoot (0 checks)
+## PlanarFourier.OSTEnergyPackets (0 checks)
+## PlanarFourier.OSTPacketPhysical (0 checks)
+## PlanarFourier.OSTRealSchwartzPairing (0 checks)
+## PlanarFourier.DyadicNesting (0 checks)
+## PlanarFourier.OSTWhitneyPartitionSmooth (45 checks)
+'PlanarFourier.OST.leftGap_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.rightGap_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.leftGap_ne_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.rightGap_ne_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitneyGood_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.parentWhitney_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.lowerFinite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.lowerInfinite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.upperFinite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.upperInfinite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.classSelector_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.gapSelector_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitney_class_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitneyGood_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitneyGood_small_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.exists_good_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.ancestor_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.good_len_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.ancestor_eventually_notGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitney_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitney_cell_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.same_scale_of_subset_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.parent_subset_of_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitneyCells_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitney_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.predCell_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.predCell_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.pred_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.pred_parity_negative' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.OST.pred_parity_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitney_predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitneyClass_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitneyPred_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitneyPred_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitney_same_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitney_same_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitneyPred_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.edgeCorrection_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.correction_finite_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.rawWhitneyRoot_telescopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitneyWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.step_difference_is_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitneyWeight_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.whitneyWeight_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_whitney_weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.OSTSpectralFrequencyLimit (28 checks)
+'PlanarFourier.OST.fourierCis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.circleLift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.circleCoeff_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.liftCircleCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.circleBilinear_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.circleL2_inner_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.circleLift_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.circleLift_inner_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.timeLen_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.timePacket_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.timePacket_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.freqRoot_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.freqRoot_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.freqRoot_period_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.freqRoot_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.freqRoot_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cis_neg_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cis_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.packetCoefficient_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.tilePhysical_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.packet_series_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.frequencyBox_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.frequencyBox_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.frequencyBox_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.truncatedWhitney_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.truncatedWhitney_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.truncatedWhitney_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_frequency_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.OSTGreedyForest (0 checks)
+## PlanarFourier.OSTTreeFinite (0 checks)
+## PlanarFourier.OSTLocalGrid (0 checks)
+## PlanarFourier.OSTDensityGeometry (0 checks)
+## PlanarFourier.OSTDensityEnergyDefs (0 checks)
+## PlanarFourier.OSTSingletonEnergy (0 checks)
+## PlanarFourier.OSTSameTimeFactors (0 checks)
+## PlanarFourier.OSTPacketGramDecay (0 checks)
+## PlanarFourier.OSTTreeTileLocal (0 checks)
+## PlanarFourier.OSTSmallTile (0 checks)
+## PlanarFourier.OSTTreeSpatialRows (0 checks)
+## PlanarFourier.OSTShortSum (0 checks)
+## PlanarFourier.OSTLocalGridMass (0 checks)
+## PlanarFourier.OSTShortL1 (0 checks)
+## R256.ActualBinaryCosh (0 checks)
+## R256.ActualBinaryHitting (0 checks)
+## R256.ActualBinaryInterpolation (0 checks)
+## R256.ActualBinaryWindowTail (0 checks)
+## R256.ActualBinaryMeasure (0 checks)
+## R256.Basic (0 checks)
+## R256.Allocation (0 checks)
+## R256.Orlicz (0 checks)
+## R256.ActualVariation (0 checks)
+## R256.ActualLuxemburg (0 checks)
+## R256.ActualAllocation (0 checks)
+## R256.ActualModularAllocation (0 checks)
+## R256.ActualGaussian (0 checks)
+## R256.ActualGaussianBlocks (0 checks)
+## R256.ActualDyadicMesh (0 checks)
+## R256.ActualPacking (0 checks)
+## R256.ActualGaussianTree (0 checks)
+## R256.ActualGoodMesh (0 checks)
+## R256.ActualLowerMesh (0 checks)
+## R256.ActualGaussianTail (0 checks)
+## R256.ActualGaussianLower (0 checks)
+## R256.ActualLowerMain (0 checks)
+## R256.ActualOrliczLower (0 checks)
+## R256.ActualOrliczMain (0 checks)
+## R256.ActualNorms (0 checks)
+## R256.ActualEndpointGrowth (0 checks)
+## R256.ActualOrliczEnvelope (0 checks)
+## R256.ActualContinuousLux (0 checks)
+## R256.ActualWindowMeasurable (0 checks)
+## R256.ActualTailMoments (0 checks)
+## R256.ActualWindowBound (0 checks)
+## R256.ActualBinaryWindowMoment (0 checks)
+## R256.ActualGaugeGeometry (0 checks)
+## R256.ActualIntervalLux (0 checks)
+## R256.ActualShortLux (0 checks)
+## R256.ActualRationalLux (0 checks)
+## R256.ActualLuxCrossing (0 checks)
+## R256.ActualGoodLambdaMoment (0 checks)
+## R256.ActualRandomLuxWindow (0 checks)
+## R256.ActualDiscreteLuxSplit (0 checks)
+## R256.ActualSparsePath (0 checks)
+## R256.ActualSparseStops (0 checks)
+## R256.ActualSparseDomination (0 checks)
+## R256.ActualSparseConditional (0 checks)
+## R256.ActualLocalSparseWeak (0 checks)
+## R256.ActualConditionalNorm (0 checks)
+## R256.ActualWeightedBayes (0 checks)
+## R256.ActualMaskedJensen (0 checks)
+## R256.ActualSparseBilinear (0 checks)
+## R256.ActualDoobStrong (0 checks)
+## R256.ActualWeightedDoobHolder (0 checks)
+## R256.ActualPositivePullout (0 checks)
+## R256.ActualSparseWeightedFamily (0 checks)
+## R256.ActualPositiveDuality (0 checks)
+## R256.ActualSparseWeightedNorm (0 checks)
+## R256.ActualSparseDualExponent (0 checks)
+## R256.ActualCondExpMonotone (0 checks)
+## R256.ActualSparseMonotone (0 checks)
+## R256.ActualSparseFiniteWeight (0 checks)
+## R256.ActualWeights (0 checks)
+## R256.ActualApFiniteBridge (0 checks)
+## R256.ActualSparsePhysicalInput (0 checks)
+## R256.ActualSparseLabels (0 checks)
+## R256.ActualWeightedCritical (0 checks)
+## R256.ActualWeightExhaustion (0 checks)
+## R256.ActualLocalConditional (0 checks)
+## R256.ActualWeightedExhausted (0 checks)
+## R256.ActualLuxPathTriangle (0 checks)
+## R256.ActualBinaryPathLux (0 checks)
+## R256.ActualBinaryScale (0 checks)
+## R256.ActualBinaryGoodLambda (0 checks)
+## R256.ActualBinaryStrong2 (0 checks)
+## R256.ActualBinaryTerminal (0 checks)
+## R256.ActualBinaryBlock (0 checks)
+## R256.ActualKernelDyadic (0 checks)
+## R256.ActualDyadicKernelApprox (0 checks)
+## R256.ActualFiniteLuxContinuity (0 checks)
+## R256.ActualKernelStrong2 (0 checks)
+## R256.ActualAtomKernel (0 checks)
+## PlanarFourier.OSTDyadicAtoms (0 checks)
+## R256.ActualAtomAverage (0 checks)
+## R256.ActualAtomStrong2 (0 checks)
+## R256.ActualSimpleLabels (0 checks)
+## R256.ActualAtomProjectionError (0 checks)
+## R256.ActualCondExpSimple (0 checks)
+## R256.ActualFiniteLuxL2 (0 checks)
+## R256.ActualCriticalStrong2 (0 checks)
+## PlanarFourier.OSTSpectralBlockBounds (26 checks)
+'PlanarFourier.OST.atomVariationConstant_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.finite_variation_le_lux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadicVariationSq_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadicVariation_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadic_cells_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadic_cells_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_dyadic_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cell_difference_le_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cell_integral_norm_CS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadicMean_sub_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadicMean_low_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadicMean_low_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cell_endpoint_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadicMean_eq_antideriv_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadicMean_high_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadicMean_high_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.realSchwartz_energy_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.realSchwartz_inverse_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.inverse_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.spectralDerivative_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.spectralPrimitive_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.spectralPrimitive_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.inverse_primitive_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.spectralPrimitive_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_block_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_block_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.OSTEnergyGeometry (0 checks)
+## PlanarFourier.OSTTimeWeights (0 checks)
+## PlanarFourier.OSTDensityPigeonhole (0 checks)
+## PlanarFourier.OSTTimeWeightIntegral (0 checks)
+## PlanarFourier.OSTFrequencyModelAssembly (39 checks)
+'PlanarFourier.OST.offGridRound_offDyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.roundedCutoffs_offDyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.roundedCutoffs_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.roundedCutoffs_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.roundedCutoffs_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.roundedCutoffs_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.separationColor_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.separationColor_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.separated_color_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.color_model_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.full_model_from_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.finite_tiles_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_full_model_any_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.reflect_right_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.reflect_translate_exact' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.OST.reflected_cell_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.normalized_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.classCutoff_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.classDual_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.classCutoff_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.classDual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.reflection_lower_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.class_window_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.spectralInput_norm_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.rawFreqBox_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.timeIndexBox_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.realModelTile_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.normalizedJump_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.finite_model_time_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.fatou_complex_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.finiteTimeModel_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.finiteClassValue_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.class_value_L2_from_full_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.sum_rawFreqBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.rawJumpAny_wrongParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.rawClassWeight_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.weightedRaw_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.finite_aggregate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_dual_offgrid_from_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+## R493.FourierCore (0 checks)
+## R493.FourierInverse (0 checks)
+## R210.ActualMultiplier (0 checks)
+## R248.ActualRieszCore (0 checks)
+## R248.ActualFourierCompat (0 checks)
+## R248.ActualConvolution (0 checks)
+## R210.ActualSpectralSupport (0 checks)
+## PlanarFourier.Core (0 checks)
+## PlanarFourier.Grid (0 checks)
+## PlanarFourier.VariationStatement (0 checks)
+## PlanarFourier.OSTActualVariationReceiver (32 checks)
+'PlanarFourier.OST.flat_integrand_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.flat_joint_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.flat_along_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.volume_ae_not_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.flat_cutoff_continuous_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.flat_interval_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dualFourierOutput_eq_jumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dualFourierOutput_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_dual_from_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.candidateList_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.candidateList_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.candidateList_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.member_lt_dummyBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.paddedCutoff_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.activeJump_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.ost_list_two_step_induction' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.OST.jumpMass_map_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.jumpMass_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.jumpMass_eq_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.selectBest_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.selectBest_score_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.selectBest_measurable_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dualMass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.optimalDual_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.optimalDual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.optimalDual_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.optimalDual_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dualMass_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.optimalDual_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.spectralInput_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.variation_from_actual_full_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.OST_variation_of_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.OSTLongGeometry (0 checks)
+## PlanarFourier.OSTLongDensity (0 checks)
+## PlanarFourier.OSTLacunaryGeometry (0 checks)
+## PlanarFourier.OSTLacunaryL1 (0 checks)
+## PlanarFourier.OSTOverlapBlocks (0 checks)
+## PlanarFourier.OSTCutoffVariationL2 (40 checks)
+'PlanarFourier.OST.ost_realSchwartz_sum_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.demodTile_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.demodTile_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.demodTileFrequency_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.inverse_translate_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.demodTile_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.demodBlock_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.demodBlock_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.demodBlock_low_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.demodBlock_high_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.demodBlock_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.block_orthogonal_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.weighted_cauchy_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.block_same_scale_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_block_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.scale_partition_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.overlap_blocks_energy_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.scaleDecay_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.finiteScaleDecay_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.spectralBlockError_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_spectral_error_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadicMean_sum_schwartz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutoffBlockError_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.squareError_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_cutoff_square_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.ordered_sample_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.ordered_sample_succ_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.partition_square_sum_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.rpow_two_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.rPartition_square_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.finite_actual_variation_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.finite_variation_integrable_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutoffVariationReal_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutoffBlockSum_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.finiteCutoffVariation_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutoffVariationReal_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.finiteCutoffVariation_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutoffVariationReal_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.totalSpectrum_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_finite_cutoff_variation_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.OSTTreeDerivative (0 checks)
+## R136.Basic (0 checks)
+## R136.ActualBV (0 checks)
+## R136.ActualMaximal (0 checks)
+## R136.ActualWeakType (0 checks)
+## R136.StepGeometry (0 checks)
+## R136.AffineVolume (0 checks)
+## R136.StepVolume (0 checks)
+## R136.ActualStep (0 checks)
+## R136.ActualMaximalComparison (0 checks)
+## R136.ActualWeakAperture (0 checks)
+## R136.BVZeroDistribution (0 checks)
+## R136.BVMollificationGradient (0 checks)
+## R136.BVTranslation (0 checks)
+## R136.BVTranslationLimit (0 checks)
+## R136.BVApproximation (0 checks)
+## R136.BVStrongApproximation (0 checks)
+## R17.Foundations (0 checks)
+## R17.LayercakeStrong (0 checks)
+## R17.ActualMaxTail (0 checks)
+## R17.ActualStrongMax (0 checks)
+## PlanarFourier.OSTOverlapLocalL1 (38 checks)
+'PlanarFourier.OST.block_endpoints_no_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.disjoint_blocks_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutTiles_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.sameScale_select_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutTile_between_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutTime_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutTime_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutTile_exact_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.selected_time_bands_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.lowpassRaw_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.lowpassRaw_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.lowpassRaw_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.lowpassRaw_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.lowpass_scaled_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.lowpass_kernel_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.real_fourier_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.true_lowpass_reproduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.packetSpectrumSum_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutoffSpectrum_freq_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutoffSpectrum_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.cutoffSpectrum_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.longSelected_bandlimited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.selected_spectrum_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.hlChart_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.hlChart_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.hlChart_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.realHL_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.realHL_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.lineChart_norm_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.lineChart_ball_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.realHL_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.realHL_interval_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.dyadicKernel_shell_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.lowpass_maximal_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.longTileOutput_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.active_longMarginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.overlap_long_demod_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.overlap_long_dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.OSTLongGridBasic (0 checks)
+## PlanarFourier.OSTLacunaryGlobal (0 checks)
+## PlanarFourier.OSTTreeL1 (9 checks)
+'PlanarFourier.OST.overlap_interval_Cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.integrate_local_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.overlapLocal_average_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_overlap_long_tree_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_local_partition_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.modeTag_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.modeTag_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.offsetTag_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.OST_tree_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.OSTEnergySelection (0 checks)
+## PlanarFourier.OSTEnergyPairFamilies (0 checks)
+## PlanarFourier.OSTEnergyWeightSum (0 checks)
+## PlanarFourier.OSTFiniteGram (0 checks)
+## PlanarFourier.OSTGramAlgebra (0 checks)
+## PlanarFourier.OSTPacketAnalytic (0 checks)
+## PlanarFourier.OSTEnergyGram (0 checks)
+## PlanarFourier.OSTEnergyPacking (0 checks)
+## PlanarFourier.OSTDensityCluster (0 checks)
+## PlanarFourier.OSTDensityPacking (0 checks)
+## PlanarFourier.OSTDensitySelection (0 checks)
+## PlanarFourier.OSTStageOutput (0 checks)
+## PlanarFourier.OSTStageTotal (0 checks)
+## PlanarFourier.OSTFullMaximal (0 checks)
+## PlanarFourier.OSTGoodPartition (0 checks)
+## PlanarFourier.OSTOverlapBessel (0 checks)
+## PlanarFourier.OSTGoodWeightSchur (0 checks)
+## PlanarFourier.OSTGoodCancellation (0 checks)
+## PlanarFourier.OSTGoodCancellationSchur (0 checks)
+## PlanarFourier.OSTWeightedPackets (0 checks)
+## PlanarFourier.OSTWeightedBessel (0 checks)
+## PlanarFourier.OSTRestrictedInput (0 checks)
+## PlanarFourier.OSTGoodFar (0 checks)
+## PlanarFourier.OSTGoodThreePartition (0 checks)
+## PlanarFourier.OSTGoodNear (0 checks)
+## PlanarFourier.OSTGoodEnergy (0 checks)
+## PlanarFourier.OSTBadLayers (0 checks)
+## PlanarFourier.OSTBadLayerPacking (0 checks)
+## PlanarFourier.OSTBadCoefficients (0 checks)
+## PlanarFourier.OSTBadGlobal (0 checks)
+## PlanarFourier.OSTStrongActualModel (0 checks)
+## PlanarFourier.OSTVerifiedModelActual (3 checks)
+'PlanarFourier.OST.OST_tree_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.OST_actual_separated_model_L2_of_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.OST_actual_separated_model_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.OSTActualFinal (3 checks)
+'PlanarFourier.OST.OST_actual_separated_model_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actualSeparatedModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actualVariationCarleson' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.VariationSectorFrame (0 checks)
+## PlanarFourier.VariationFlatReceiver (0 checks)
+## PlanarFourier.OSTLemma22Actual (2 checks)
+'PlanarFourier.OST.actualVariationCarleson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptLemma22_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.VariationAngularDifferences (0 checks)
+## R210.Basic (0 checks)
+## R210.DyadicMax (0 checks)
+## R210.ActualDyadicMax (0 checks)
+## R210.ActualVariation (0 checks)
+## R210.ActualRotatingSymbols (0 checks)
+## R210.ActualBand (0 checks)
+## R210.ActualFourierDerivative (0 checks)
+## PlanarFourier.VariationLemma23 (0 checks)
+## PlanarFourier.VariationBlockPairing (0 checks)
+## PlanarFourier.VariationProp21 (0 checks)
+## PlanarFourier.OSTProp21Actual (2 checks)
+'PlanarFourier.manuscriptLemma22_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptProp21_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.MainStopping (58 checks)
+'PlanarFourier.winnerSet_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.winnerSet_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.winner_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.winner_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.winner_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.winnerSet_mem_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.winner_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.winner_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.meshRank_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.meshRank_zero' depends on axioms: [propext]
+'PlanarFourier.meshRank_self' depends on axioms: [propext]
+'PlanarFourier.meshRank_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.meshRank_child' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.meshRank_parity' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.rankSet_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.heavyLists_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.heavyLists_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.measurable_countable_predicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.measurable_nat_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.isHeavy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lastHeavy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lastHeavy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lastHeavy_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lastHeavy_chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lastHeavy_greater_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.mesh_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.mesh_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.leftRadius_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rightRadius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.tailSet_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.tailSet_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.tailSet_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.selectedMesh_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.tailIncrement_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.tailIncrement_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualBandInput_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualBandInput_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.oddBands_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualBandInput_sum_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.tailIncrement_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.goodPart_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.goodPart_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.goodPart_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.telescope_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.stopped_telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.norm_sq_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sum_norm_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.finalMesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.selected_winner_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.stopped_square_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.stopped_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.meshEndpoint_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.wholeMesh_bound_from_stopping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.stoppingK_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.stoppingK_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.stoppingK_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.stoppingK_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptThm11_of_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.TransverseOverlap (7 checks)
+'PlanarFourier.transverseOverlap_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.transverseSlab_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.transverse_first_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.transverse_pos_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.transverse_neg_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.transverse_slice_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.transverse_overlap_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.AngularTree (62 checks)
+'PlanarFourier.plane_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.dot_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.determinantPair_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.determinantPair_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.determinantPair_sub_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.determinantPair_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.determinantPair_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotated_squared_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotated_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.coord_abs_le_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.tac_abs_le_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotated_coord_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotated_tac_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotated_coord_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotated_tac_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotated_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotationLinear_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotationLinear_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotationLinear_measure_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotationPair_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.frequencyComplex_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotate_to_first_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotated_overlap_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.frequencyComplex_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.projectiveAngle_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.projectiveAngle_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.projectiveSign_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.projective_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.projective_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.projective_tac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.projectiveDistance_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.projectiveDistance_le_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.abs_sin_projectiveDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.projective_sin_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.projective_sin_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angularScale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angularRank_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angularRank_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angularSector_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angularSector_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angularSector_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rankGap_comm' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.rankGap_lt' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.circleGap_comm' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.rankGap_children_le' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.rankGap_children_ge' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.circleGap_children_le' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.angularNear_zero' depends on axioms: [propext]
+'PlanarFourier.firstSeparated_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angularScale_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angularScale_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angular_floor_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.circle_interval_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.near_child_parent' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.childParent_val' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.angularChildren_parent' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.angularNear_symm' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.firstSeparated_symm' depends on axioms: [propext, Quot.sound]
+'PlanarFourier.firstSeparated_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angularNear_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.symmetric_pair_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.neighbor_refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+## R210.ActualRotatingVariation (0 checks)
+## R210.ActualRotatingMax (0 checks)
+## R210.ActualKernelWeight (0 checks)
+## R210.BoundaryLayer (0 checks)
+## R210.ActualArcOverlap (0 checks)
+## R210.ActualArcCount (0 checks)
+## R210.ActualLpTools (0 checks)
+## R210.ActualSumSpectrum (0 checks)
+## PlanarFourier.SparseAveraging (49 checks)
+'PlanarFourier.rotRect_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotRect_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotRect_symm_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rotRect_center_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.grid_coord_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.grid_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.grid_meets_rotRect_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sparse_rotRect_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizationEta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizationBump_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizationMass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizationSpectrum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizationSpectrum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizationSpectrum_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizationInverse_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.inverseShift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.inverseShift_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizerRaw_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizerRaw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizerRaw_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizer_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.shift_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizerRaw_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizerRaw_inverse_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizer_inverse_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizer_inverse_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizer_inverse_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizer_energy_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizerMass2_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizer_inverse_center_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.spectrum_sq_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.spectrum_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lintegral_CS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.ofReal_norm_integral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.support_convolution_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.overlap_slice_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actual_overlap_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.eroot_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.eroot_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.eroot_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.eroot_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.eroot_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.ofReal_sq'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizer_inverse_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizedEnergy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localizedEnergy_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localPair_restrict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.centered_rectangle_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sparse_bilinear_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.AngularSpectrum (54 checks)
+'PlanarFourier.polarPoint_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.polarPoint_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.polarPoint_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.norm_polarPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.polarPoint_tac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.polarPoint_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.polarPoint_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.closedAngularSector_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.closedAngularSector_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sector_mem_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.closedSector_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.signed_polar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.signed_polar_tac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.signed_polar_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.supportBox_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.supportBox_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.thickAngularSector_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angularScale_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angular_arc_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.angularCenter_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.arc_distance_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sector_tac_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sector_det_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sector_norm_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.thick_shift_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.thick_radius_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.thick_det_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.deepWidth_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.deep_coord_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.deepestFrequency_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.deep_thick_support_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.grid_mesh_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.grid_rect_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localized_sector_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.spectralEnergyReal_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.spectrum_energy_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.eRoot_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.spectrum_root_product_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sectorBilinearConstant_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actual_sparse_separated_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.spectral_bound_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localized_single_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sectorSingleConstant_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actual_sparse_deep_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sectorSpectrum_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sectorSpectrum_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sectorSpectrum_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sectorSpectrum_energy_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.spectrum_sum_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.spectrum_sector_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sectorSpectrum_refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sectorInverse_refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.depth_uncertainty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.deepest_uncertainty' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.AngularActualL2 (21 checks)
+'PlanarFourier.neighborValue_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.neighborValue_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.neighbor_telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.pairAbsolute_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.pairAbsolute_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.pairAbs_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sectorTotalConstant_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.separated_scale_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.deepest_scale_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.sparse_spectrum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualBandRep_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualBandRep_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualBandRep_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualBandRep_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.boundedBandRep_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.boundedBandRep_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.boundedBandRep_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.boundedBandRep_inverse_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualBandRep_inverse_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.boundedBandRep_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptProp31' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.ManuscriptMainActual (1 checks)
+'PlanarFourier.manuscriptThm11' depends on axioms: [propext, Classical.choice, Quot.sound]
+## R210.ActualSpectrumConvolution (0 checks)
+## PlanarFourier.LocalCommutatorActual (28 checks)
+'PlanarFourier.physicalSchwartzMul_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.physicalSchwartzMul_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.chiFrequency_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.shiftedSpectrum_mem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.product_frequency_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actual_mixed_fourier_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.diskCommutator_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.cutoffDiff_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.count_nat_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.disk_difference_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.cutoffDiff_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.trueFourierRep_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.trueFourierRep_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.trueFourierRep_mem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.chiMass_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.chiMoment_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.commutator_trueRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.commutator_integrand_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.commutatorZWeight_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.commutator_weighted_CS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.commutator_l2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.commutator_inner_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.finite_iterated_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.commutator_finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.commutator_energy_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.T_zero_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.physicalMul_zero_of_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localized_zero_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.RadialBandIdentity (29 checks)
+'PlanarFourier.radialRoot_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialRoot_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialRoot_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialRoot_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialRoot_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialJac_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialJac_dominant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radial_substitute_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radial_substitute_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.positiveCone_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialProfile_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialSlice_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialProfile_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialProfile_memLp_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.pair_energy_Fubini' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.pair_memLp_two_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialProfile_slices_memLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialSlice_line_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialSlice_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.memLp2_of_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.energy_ne_top_of_mem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.box_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.integrable_of_box_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.pairRadius_eq_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.pairBand_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.bandPair_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialProfile_mem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.clippedProfile_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.bandPair_radialSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.UnitActual (41 checks)
+'PlanarFourier.bandPair_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.unitRadialEnergy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.unitInterval_CS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.unitIntervals_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialUnit_line_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radialUnit_strip_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.flipSecond_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.coneChart_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.coneChart_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.coneChart_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.coneTag_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.coneChart_own_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.conePart_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.coneInput_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.coneInput_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.conePart_mem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.coneInput_mem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.conePart_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.conePart_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.coneInput_energy_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.bandPair_cone_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.bandPair_four_cones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.norm_sum_four_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.unitRadialEnergy_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.pairBall_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.pairBall_in_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.cone_unit_ball_le_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.unitRadialEnergy_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.fourierPair_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.fourierPair_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.fourierPair_mem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.fourierPair_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.bandPair_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualUnitEnergy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualUnitEnergy_eq_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.continuous_le_unitRat_iSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.continuous_shifted_slice_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.unitRadiusPath_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualUnitEnergy_all_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualUnitEnergy_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lemma52_unit_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+## R210.ActualKernelDecay (0 checks)
+## R210.ActualKernelSobolev (0 checks)
+## R210.ActualKernelBessel (0 checks)
+## R210.ActualL2Convolution (0 checks)
+## PlanarFourier.ApproxIdentity (27 checks)
+'PlanarFourier.zeta_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.zeta_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.zeta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.zeta_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.baseKernel_is_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.baseKernel_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.scaledKernel_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.scaledKernel_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.baseKernel_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.scaledKernel_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.smoothDyadic_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.dyadicError_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.dyadicError_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.smoothDyadic_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.dyadic_errors_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.osc_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.osc_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.volumeReal_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.ae_osc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.osc_large_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.osc_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.kernel_ball_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.oscEnvelope_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.oscEnvelope_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.smoothDyadic_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.smoothDyadic_ae_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lemma51_dyadic_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.AllRealConvergence (30 checks)
+'PlanarFourier.plane_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.dilation_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.dilation_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.dilation_mem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.shellRaw_mem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.shellRaw_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rescaleRaw_mem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rescaleFreq_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rescaleFreq_annular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.shellFreq_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rescale_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.rescale_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.dyadicBlockEnergy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.mesh_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.dyadicBlock_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.globalMeshEnergy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.dyadicBlock_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.weight_lower_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.radial_dyadic_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.log_shell_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.dyadicBlock_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.ae_summable_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.nat_log_two_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.integer_in_dyadic_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.integerConvergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.ae_unit_energy_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.ae_unit_energy_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.floor_minus_one_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.allReal_of_integer_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.globalCor12_of_thm11' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.LocalConvergence (9 checks)
+'PlanarFourier.S_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localCutoffSchwartz_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localCutoffSchwartz_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localCutoffSchwartz_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localCutoffSchwartz_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.local_integer_on_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.local_integer_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localLogCondition_iff_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptCor12_of_thm11' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier.ManuscriptFull (13 checks)
+'PlanarFourier.OST.actualVariationCarleson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptLemma22_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscript_lemma23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptProp21_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptProp31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lemma51_dyadic_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lemma52_unit_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualUnitEnergy_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.globalCor12_of_thm11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptThm11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptCor12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localLogCondition_iff_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptCor12_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+## PlanarFourier (0 checks)
+## AuditFullPlanar (20 checks)
+'PlanarFourier.OST.actual_dyadic_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actual_finite_cutoff_variation_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.OST_tree_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.OST_actual_separated_model_L2_of_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.OST_actual_separated_model_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actualSeparatedModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.OST.actualVariationCarleson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptLemma22_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscript_lemma23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptProp21_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptProp31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lemma51_dyadic_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.lemma52_unit_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.actualUnitEnergy_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.globalCor12_of_thm11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localized_zero_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptThm11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptCor12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.localLogCondition_iff_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFourier.manuscriptCor12_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]

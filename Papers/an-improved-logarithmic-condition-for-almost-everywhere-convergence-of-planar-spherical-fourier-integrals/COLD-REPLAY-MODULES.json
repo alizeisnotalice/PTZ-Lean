@@ -1,0 +1,1661 @@
+[
+  {
+    "module": "PlanarFourier.DyadicGrid",
+    "source_hash": "d2d33aea76cf5691281c86be78aa76a09d8fc100b3ebd08b4fbc31191643168f",
+    "object_hash": "2e36f3929659df7f2fbdc18d69f2219699a80120d461f210a1340f219b3c4181",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.WhitneyClasses",
+    "source_hash": "4e87507fed62364255d66a936791bbc2186f712705fc6129afb763813ac01077",
+    "object_hash": "8f09182b6712bc6d8e3c56c51f9426cdcb58a94ba7f144c03783af6ac098468e",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTTreeGeometry",
+    "source_hash": "9cd7b23017e14c4e84a22a837c203c0c2e59f46537beb11b96ba55bf21454efb",
+    "object_hash": "df2631ce9d2c85148bf393086bd609d8cdd478e2cca18710c51fa65c1be3df56",
+    "log_hash": "3504aa0599f5716695370e09dca1c262034b4478fa99d4f62830c805f9408479",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.PhaseBasic",
+    "source_hash": "b15a96a574e3fb38fcb8a1648b8cbfe19d813038d15e1b06cd015ac8bd5f5c5b",
+    "object_hash": "dee460bceaa9c191d5c335e2901c087fac7b569447ab6ec711a6ab0319d8ec43",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTModelRoot",
+    "source_hash": "c98827dce17eb3aff37f7dd3d5cfe791d3be7d30f1b6f1a2224fb240781d44a8",
+    "object_hash": "f27a6fd70b80b9e409191970a7afba08a7e20343899d04e7d390f083c88ef59f",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTEnergyPackets",
+    "source_hash": "a47bb917c521e827ee4338214b6d4b537d37de03b7139ca0c7e07135fba67b27",
+    "object_hash": "fd92d0bcb476e4655ac87d0197ccd161a81f0cc435e4f46d16766f3effe514ec",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTPacketPhysical",
+    "source_hash": "92ced40c788cae5db1e60859a92969255a20778ceb21b3200b46078431dfe00a",
+    "object_hash": "7342270c988d56f21178ec6191075a8706e7d3114f2cc0742ac7b42ff6d94b22",
+    "log_hash": "9022da815be33ff32deb8c2183f637e5d809c5d7345301a53c0122c56a36e545",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTRealSchwartzPairing",
+    "source_hash": "337eb7c9f8ed191c6ddedb8ec449070adad65c27824d3ac99308637dff0855ec",
+    "object_hash": "a3af4e5e39aaafdf82bbf465df244c47706dd27b1b6e73e5bb0dca7b53111360",
+    "log_hash": "207e06bb82116028230bf29d89c02bc2a46d449f8844e03d380c3d75fbce0e79",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.DyadicNesting",
+    "source_hash": "5bdc145f41329059dde4ccfe390dfaf3474dec965963e0077bacf036f6bffc5f",
+    "object_hash": "4483653d0034718b88557111d9520a249e341b9ef4c21287e1c8eacf5ca7b268",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTWhitneyPartitionSmooth",
+    "source_hash": "abe85aa728d0430752e5a0be9629e06cc623f637c6269c636aff4c9005449f9b",
+    "object_hash": "bf1c4ff96cd5d5fec7003cddeb015964f126b5b1b269ed136bd886db6aa380e3",
+    "log_hash": "db2a6a2ee132581bed969b2cf1aa6c329a2a147b48668c9c680092c6bb5cbf19",
+    "guards": 45
+  },
+  {
+    "module": "PlanarFourier.OSTSpectralFrequencyLimit",
+    "source_hash": "698c02de8efcf2177e8c9c8827867211072217c1d6c2e3fb6c596c59491178fe",
+    "object_hash": "5d1a7a476a00d242ec1fd6ab0f59fccbc7f2fc357e50145d64cab7072e11bc4a",
+    "log_hash": "7fe7905bf84cafb2670e93c9766f441dddaa28eedfdd04cfde192c2242fc88f5",
+    "guards": 28
+  },
+  {
+    "module": "PlanarFourier.OSTGreedyForest",
+    "source_hash": "8a4fa2f3c355327b38eb2445b381e69d6bb57e99c8f19f9aaf4a9ff6c7300545",
+    "object_hash": "828b6fcabe2fcb886d21032281b02df663fc88edeb58e6c8fd104fed0aa53538",
+    "log_hash": "f68d451d990dcba49dd71b076f75d67b0988ac12d567f23b3835eb7807cab8b5",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTTreeFinite",
+    "source_hash": "3e0ba6b53598143d142549ec1bed10dcaeb447c801f59f65f9b16f86269dc6eb",
+    "object_hash": "062de28ca93df303bce62cc9ef6c140565e3a5f8ad2d48ea8972c47cd7c7f1a8",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTLocalGrid",
+    "source_hash": "dab5ab8521716c6a33cdba6dfbca9ce79dca3885969a05186a14343426601e34",
+    "object_hash": "27610675051fc5aacddd2978bb50bc2a6300badbe2918e5c3dd2e45e44979d6f",
+    "log_hash": "5e312c9eddc0c14f8296dd76ad6a0e7f3a68ea69f477f6defa116a4b17593a3f",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTDensityGeometry",
+    "source_hash": "57a0892c890935e0f4e35d8df8dd9661bc616c7ec01351cf2014250627f5c67b",
+    "object_hash": "950ee2cdc23a40dd61afae462cb69ce47d0a34f4cd4bc6ce118bff3970582cc4",
+    "log_hash": "6519ea5218b4831ed1dbe6518c0cac719ce31776c38ab8dca1c70bdd74ad1027",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTDensityEnergyDefs",
+    "source_hash": "16bcdb7a557ba68d627b31747bd11ffbd0e37199e657b3bc269f9d55303310d3",
+    "object_hash": "ccde17b161b4854b7566a885014623519255b628927e42320741bb01e1158815",
+    "log_hash": "ec66e3f1c9fcc192b49ce9c5ddf56345aee01ecea1ae1f5522cb0e1eeba672b7",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTSingletonEnergy",
+    "source_hash": "f153e7d10100d2580a759f165de35dc06f7bcd85147625b597faba4c01b1e1c2",
+    "object_hash": "f5ec74e17ccf573cbc4a1c7bb0e6dbaebcd38047a86d98a4377c054ed5b8cef5",
+    "log_hash": "bb742bfe343066acc92d808e23fcf58c9161e5d18d0b99c33806010df5858c4a",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTSameTimeFactors",
+    "source_hash": "5bdfcb7376858378ddc3d8d7ae0935116e456823a44b3e9fd4777fa1fd504a78",
+    "object_hash": "3e2f8074bd43d5341f80a14f53d1268d43c6375bc99d40580e2045cd24bff4a5",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTPacketGramDecay",
+    "source_hash": "e59be582750e510a0dadd7b014f1698abee96bac07fc6b329651655a65ffed10",
+    "object_hash": "5bf6567e846517bd8c8d5794d75dfdd60e7bb15a07f948a473efe06fe40c65a0",
+    "log_hash": "950c2d193537c0535d952d9508dfaf6d00532a45829b15ad35ec99e910224fd0",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTTreeTileLocal",
+    "source_hash": "2a2a6285756d3952a5fa3fa9dac826df2c2f811608e2438092cf1a0560320460",
+    "object_hash": "f3cfafc83189b306746d19cce0ae002ab62c0163e16e71ba4cccc26912090654",
+    "log_hash": "d48b7577435fa02d0fb4ef7bc81affaa6034da79989d42898ad140b3b32f409d",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTSmallTile",
+    "source_hash": "1700870033c76d9eb9015b161ba4f083b346f0352cfc12c39298b377ac133c87",
+    "object_hash": "bcba1c40808140d340330b590b9170a911e3a99ab91545be51376e878affb762",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTTreeSpatialRows",
+    "source_hash": "f95069f91a177a428a528ea0fd67dfcdf3a592067d72b5969bfeaac8da9c86d3",
+    "object_hash": "9dd21cb61ea7c6e5aa6773cadb4e82f0c37eab695278c2cd77f5221917e27e59",
+    "log_hash": "37a531576f502071952a54f701c0c61d1631e4bcd4855f9728f5c9ec46fdbe20",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTShortSum",
+    "source_hash": "87f6530be2a95e18fd765852f2655a2e67e06c466573faa15ddfd6ff8384c827",
+    "object_hash": "a717533c8513419d6ff44a36a89721e048ac77432de2e0f4421e354bb6ec220b",
+    "log_hash": "24691c09a0beccd813c991f8348df687e3b22dffb9661371d56ea8accb778f18",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTLocalGridMass",
+    "source_hash": "d2c9d2968a3d532695d53f3ab6f2e64aed88a8539dd8971ea5941922fa1e7353",
+    "object_hash": "c46bc92c5ca06b1f2a4f39dd0f04673796688f00796aa89a57ca278e33503233",
+    "log_hash": "696750ee1cca3f3fe3583894f79fc973afb430fc47959cd870ea4b710f1f904f",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTShortL1",
+    "source_hash": "de0b09ef39bed9251910cdaa32b79c724a7ef27fe0419948b1c64a1df0a755fd",
+    "object_hash": "64ff908f85a39dc2fc2586571513fa9a1d7585e1b17ff5f09b848ff5cca9cb41",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryCosh",
+    "source_hash": "31790def23508a73d5487e918b1c2b7f09bb0c5da90c3fc9888adf292e1b9495",
+    "object_hash": "d7ac24e9e2722eff7cb4a716275b7f7655f162334813b52b739999fd533e3114",
+    "log_hash": "477a53b7deb0c87f4c6667da92eb7da9c3b9b2080cc8e612d92e3b45c25808e2",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryHitting",
+    "source_hash": "d20cb8f5e1cfb5fc9ea6d85b75c685dc76aa6543fe4409aaa6a98c5ef4d2f4e2",
+    "object_hash": "8185fed15b8eca31fd8795a72cf94497d050c12cc33fc7ed7b1646a08db3d4d5",
+    "log_hash": "c5f5163e043f532a3cb90c9f430327ecd490b6262c2e6b63fbbd289c74d5878b",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryInterpolation",
+    "source_hash": "d7c9adf99e3b51e0b3f014e49b0f2d7a004b125daab6d77fd8008cb3606a558a",
+    "object_hash": "a218c49ec3fa954619f6b55727d6ca36fdf2cf39dd9d9ceeea6efed9c4f3424b",
+    "log_hash": "b6b3370c5a9fafef5dfce4d908ce938c75d5d4690af5615a508053d07f33e0b3",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryWindowTail",
+    "source_hash": "e41170cb5a656af9054d06c60ce21cc970d7ced5f2682ea15d3903181bf57678",
+    "object_hash": "a6923e62d857d61eb1c976978174a95f69cc7440be9179a0141f712613b0cea3",
+    "log_hash": "f80ee3b0519634e1093a54c3fdd32fa43eb6fc67913651320da1168e6331b52c",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryMeasure",
+    "source_hash": "082ad8c1bb60bd0ffd7ce3b61baba67406368b5e55e8e04e96ee1f9f22c6fc61",
+    "object_hash": "3858d90e103fa99e73b7b17d9d63747f909009b98190c082018422e45fc48ea2",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.Basic",
+    "source_hash": "7907d2552b8259dbb79bdd6cc7cf4c5cbc8be15c2af14d0a69bb1f9c315f864c",
+    "object_hash": "26f3ecd62bf09f0a8c5248f890cbed133a4e2b8b38c1b15893200e2b194f132f",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.Allocation",
+    "source_hash": "7c1fab91fb55bdfd6b14eed195ec0cc6d797eb388fcfc1a4205726badaa5106c",
+    "object_hash": "32837176674c097a10f8cd06466b3fdbfc438b6b7e51c40d88ca36a68f48e804",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.Orlicz",
+    "source_hash": "1c0a2c8929b1d3be1b792b52ba92f60bd06d5cee15b9fb4eb7eab2c813469db6",
+    "object_hash": "a824a2ea6271519f2483413081ecca65a193458d980ef31440950e8f2fc8eae8",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualVariation",
+    "source_hash": "890f76edf65ceef4e73f36acfabae18c44871bb4ff00afcdd6164c37984ec177",
+    "object_hash": "8823621c2d2f935f9da529f26bda1f30dd0ffdbb40e1550c76bb641fbde5e2d2",
+    "log_hash": "ba2fc3ee4a2a49a2e05011f38cc8dfdb6dc61420bb7dd46e34de1518b95a08b0",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualLuxemburg",
+    "source_hash": "4990874f00a8fe59eba118d6b03010c51c707f2a67b8c8db283493eaa0f88e91",
+    "object_hash": "6b5eecc86eb2931dea6358103622478c7014b982621ab1598154ca6a6418ea77",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualAllocation",
+    "source_hash": "a7a41c242b77647a14ea9f067561d3ccc2ecb69bcd344347642ca5317a3adf7d",
+    "object_hash": "17eb0b511ef64667aa398283f2d4436418d83c2333dfa7cd60167f299c5d4da3",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualModularAllocation",
+    "source_hash": "9967fce8454d3f9d610e18ea37f5a20e9e43680a2fb9a92b68dc7defed325be2",
+    "object_hash": "3f10fb3836c6fe8aeac12e6de0f9538bfac4ed1be4b6df8e9592235c6364c15e",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualGaussian",
+    "source_hash": "5eafbed6d73155bc41c5ee66c486095ea4ea393ac827bf138e97245533c23ef3",
+    "object_hash": "40cc974c7278f58648623944c66e8bb0a7c192596f136864c7602f4f56f193a9",
+    "log_hash": "674a49d174e5926dc57d2aa577cce910881e17aa00b902edd04b84748bdfa934",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualGaussianBlocks",
+    "source_hash": "645ea4ac0edd1d743b362d3e6ffe7b98bffdcf7120536dda76a692f1f2cbbc1e",
+    "object_hash": "ecbe4b64e8a5c9b7272d8acb2742f1442d8b400a267687c559154919b4beb5c4",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualDyadicMesh",
+    "source_hash": "e864f464d6601a3aa3c6595ab50570f9d4db5de5f6b06707794e7ba596d17471",
+    "object_hash": "867cd9377f39ae39a2ab315853e4dced7cdc8ad5a0d8bd9bf263abdba308f8db",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualPacking",
+    "source_hash": "355c0db705a2717856a240b81ded3eaf4eddd867977a80c243d0ecde40d1cc8c",
+    "object_hash": "2b33c4ca66fe047f3b839505201a8c8a630f981dadb309a309df9aff90253aaa",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualGaussianTree",
+    "source_hash": "c0d763f901246eee4b93a90c2655fe2f59696a1c1f37948801548b48fb6b91cf",
+    "object_hash": "5cb55f3411495b1dd3249ba8344f0f9d1d34bea6fef34c381ba5eb0c5c6c5884",
+    "log_hash": "058bb87007b64b088012bff3ce779c54afae1a43ca6af0e12e937415b7f0e124",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualGoodMesh",
+    "source_hash": "a5b91f35198b211514957ad1f3d1c0965ea218e9c4f137d49c5ddb1ef24c0f77",
+    "object_hash": "a54f22eed87be016977f0c327bc9b8a78d6b058ab08f4130f830e1ac242f4e5b",
+    "log_hash": "067d6e8457bcc2d044345d399b895c1e13bf6bb2c299a43d5c4de1c9aca5d420",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualLowerMesh",
+    "source_hash": "1aea0a30d959c41a67292f28a78150feea6313f040de90e6ae64dd81a980872b",
+    "object_hash": "1f000f5c553fa33a8677ea0b6e4ab3edfbda18e968934728ecf266b1e7a46042",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualGaussianTail",
+    "source_hash": "a32810862490d16a6ad8149bde88a58301e27912c28d7051db50cd72d48f4172",
+    "object_hash": "7e9e907e0cc34ba0f83e97f03beb1e1c9e820928a46a0bdb647b1cf22decf83a",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualGaussianLower",
+    "source_hash": "0d61ac1c437f3d2b3ce725c414fa8f956ef0d4dbce50cdf0c650b61ddbdcc0f0",
+    "object_hash": "b6e37991375e36baee7511b1d54f230cfca2855d4be8e96ad65e3c05a8a0759f",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualLowerMain",
+    "source_hash": "6827b151f0b4f3bb253fc7abaed6d33574ed6bfba0de8513f08dee97cfaac3bc",
+    "object_hash": "d6cebf785ec5e4da15bb8926ecb7cd237ec2cf2d6bb71a988528f1f074d86ad8",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualOrliczLower",
+    "source_hash": "0f46a2a9cd82b4320b36caf666e0322503200ba032125589654b6edd85320814",
+    "object_hash": "e5493d8682936ad4c0645eeb8c803f44c70869c1d4b446999ba37ae3610b43bb",
+    "log_hash": "4c07cc661f235f6af844cb2f50aa4fbb595aa3c5162b510a3479683e3b82afd7",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualOrliczMain",
+    "source_hash": "b83f9607f1036be18255a606711b70c8029bb2e9a5bc15c52eca650e8dde21b2",
+    "object_hash": "318d2d3a39f859cdb90f6d7b1585409ec7b24cf3594afe1d5121140a031e84bb",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualNorms",
+    "source_hash": "1111a4db82704b4dcdb9fb1dac86f91ff63b0884bf66377ec0856955821be687",
+    "object_hash": "0d35ba65be3ef4cfc62da41413fba202cd34e78f82f4324925fc94ca3a0d8e19",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualEndpointGrowth",
+    "source_hash": "862cc55bf6da3e8fe8fc25ce41968b0aed9295dcef0905750b02e1b419e0e059",
+    "object_hash": "2cbd0a9dde5128affbcae0f6e74cb494fa94672342286062f818ea8c226da459",
+    "log_hash": "0daaa6ab16ae44e413f02fa1e58398de1d702b68dd87ffc8a8b8f9fc3f6ff575",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualOrliczEnvelope",
+    "source_hash": "b8f09f3985fb27e93f7fabc6193f32186244e1837362069449cb1c305c9968cc",
+    "object_hash": "b128963ef2d63ebb1da940102da19a2304d0930cc83948a9198bdfd6ba6a0be7",
+    "log_hash": "51784a1f301eb2c6ad81b1f1a4d2d917e27a7f10e52d3d011888355907faf5c9",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualContinuousLux",
+    "source_hash": "59e2e7113c1c813a3c658becd4a0f4751ae4a243a956b69b93a6f8703d032281",
+    "object_hash": "35783937a72712c97371ffd97caf13a86d755de4a56c7584092dab4ad0632d4d",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualWindowMeasurable",
+    "source_hash": "d46983598aed529ce962f82143934ad48cf7527006a50316bb554a259663792c",
+    "object_hash": "f10c20429d00ef1129588f8074e53a85e981d0249a101f21c5e8e3bc09621f3c",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualTailMoments",
+    "source_hash": "ceb7597bede4f47e04955e87bcf6fb07d279b864b898ec737055b4919a0cbdc1",
+    "object_hash": "ad225e2a368f8886627285cf2b91d495095f5b6b3e9ca9807cd5f122c6a564a3",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualWindowBound",
+    "source_hash": "bf1f0a2ab6674d73cc9baa99bed3a365fe2f1e9f3fd0642d7791a61b10f4722e",
+    "object_hash": "0261a99ed26c56f9097dd59085c05110e18a122ecec54341c82a4eeb64dfe935",
+    "log_hash": "bfac6c0b88cec5cd7cbb1f638e7b06663b62992cf261820318472b8411ba9ddd",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryWindowMoment",
+    "source_hash": "bf65dd9876b9549f07add6e26c1545e50a5fcdc06edc782d9a7229f5f47f60fd",
+    "object_hash": "2ae49ce316d755c3ed5952cb10a4d5011f784f297fef79ba68c9be6dfd362670",
+    "log_hash": "5115d78cb6f53739f78b08e7ca2cbb7bcd4dc379456b0b851755e082ae06404c",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualGaugeGeometry",
+    "source_hash": "20408e82898814e987f505a8b57c115e6a6be9a86f122d255014096720d16d6a",
+    "object_hash": "e181db6223107231c02ece4a852965f0f7bd91d20b4305182552a85bf588f5ff",
+    "log_hash": "6518bb3c65d4020c7de6f88bd510660836e79e2da077660b9b5983aef80b06e8",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualIntervalLux",
+    "source_hash": "ab6452cd63b8c56e7e6e4c7e87164c4c13948391f11d9e0e312992272d8a2184",
+    "object_hash": "815e44caeb08228edf01035c8e903dc8b70909093011348a08c3bbdd56107c40",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualShortLux",
+    "source_hash": "5354256d79359bc69dddbf2318abfdc94a70500704111d773d996b75832a90df",
+    "object_hash": "d1e2aff7e88fea316cac001de2fd6f49c6d20a5da617de384a8b837742885507",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualRationalLux",
+    "source_hash": "87bbf6c76cee4fad8726576cf915b5e7aff0e0d7f1f8334f33aa145474e521d0",
+    "object_hash": "1c56241a4aca5524e7acb03b6c15e84a8fc2be50b2e8879a5801ec41fa89c98c",
+    "log_hash": "26cd0c4b25d15414c32eeb77a6c8d5df18adf9e66f6da74b52a8c6d959a22233",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualLuxCrossing",
+    "source_hash": "82c779b33ceffbdc63a0800d3f1df6e0d2d1f49d19ec25366a1a9ade60877a56",
+    "object_hash": "9e9e197c32074676d237f9654c04bcc9c504f5f0968deffc38c7573d7dd4d1e6",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualGoodLambdaMoment",
+    "source_hash": "a61df70305081e98e62e06e02536869caebee84d6ed454637d0e290f1caa80c8",
+    "object_hash": "8da5a40ab1420394e5bffd162bd1303b02122e6b99703f900685d72134720f36",
+    "log_hash": "ec2666678581eb1c79fe0f7b6dfc64eb91287800213e33cfeed1188abea515e0",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualRandomLuxWindow",
+    "source_hash": "683b87a357f7e61baf7894927bd902afe2b28279fc19e56807d394bf2635b203",
+    "object_hash": "f4cace9a8161d4558cdb0b372f739fbbf3f3f7b30a9ab68d1b82cbe004333788",
+    "log_hash": "44fb7d7935f1855ea7b95614d81da387bfa7e36bcfaf6893fb5590b4daa6bb8b",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualDiscreteLuxSplit",
+    "source_hash": "06ce1913f233a79661ad23399d0c6e8a361a52f196082ac8c8c95fb505366e9d",
+    "object_hash": "1bd645b3b8f5a0d713ab43efece4db7b0e708861a3ded7362493c76fb7a982c7",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparsePath",
+    "source_hash": "2f3916c2eb6c67838638a49ea6e4e13f69ed3911c2d54583169b5b71882c2402",
+    "object_hash": "73e7f0db79bf19f34b427718e523e68555b7012e3c63738513e49ab62d2460b4",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparseStops",
+    "source_hash": "bdd9b67594e41aa23449a075e03e7388f8ce8e42c66be1527a05fb287e2a4eff",
+    "object_hash": "f95df0b24c950db8faaa7a75594a51047e33bc8246747668acf967bcb50a31b7",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparseDomination",
+    "source_hash": "ecf27e7462bdda3d1af9f11d214cec59b79271dc647962ae02a9b6e0e319f36b",
+    "object_hash": "7800ed03dadbc48076fc53fe545d1664d901cf2abd6ce3956d5e267e3d289b80",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparseConditional",
+    "source_hash": "19c51ed1de575706d11cf0f37593ea7322f69887b9c4f5663fc353e5801a2928",
+    "object_hash": "215e46da53bc41c968028d6ea8d7f96ddcf8da6e72b907d82ec95c210c3668a5",
+    "log_hash": "fd2b92b2758e65ec6c9cfba58126e178a838f47a595eb92bbe330c31b9771d31",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualLocalSparseWeak",
+    "source_hash": "f661d5642dd0fcff1e9a4f1363aa2c270b18483c54941f7ddfd082f68ceef5b9",
+    "object_hash": "8a84cf0fb63bebcc772bf9e030e6d40740f6c42ee48961a652ee6ae1dd96e059",
+    "log_hash": "945431c41a4ef1795a05c2e459bad9b99506ba6b7a633fd60a19b24a6785c820",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualConditionalNorm",
+    "source_hash": "b3e85fb1c803af04b36f40f7dde304069994e85f373f75d1c196a73ce4f3d2dd",
+    "object_hash": "2136e42e98230f0a9cd823c6aeba3087ea413e1434d505103a4daf9f351d7607",
+    "log_hash": "bcc3adb424d5bac4f783440c2f8ba0e3d915b41ee27a6f803c1d42129a475b30",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualWeightedBayes",
+    "source_hash": "dbf9843fdb349778291199e35a6cddf9f3dc3955a0ad78e1750c62cfc2ecc339",
+    "object_hash": "614d9d247466b7376adf4420edf624cd8bfb6b56403a9086d7aef3ada3f93e8f",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualMaskedJensen",
+    "source_hash": "2a62cc4109ee39a2247c3cc36b4c607ed2d1c71734c6862c3b13ecba5a494894",
+    "object_hash": "101497b6e7b80396b2f6f1c9fa791761f3c2f71b5c23dca218c5e9d5ee1c0529",
+    "log_hash": "4b8285303e972513d26f011db004989b9ef0f694668e0732c9147739fddb59e1",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparseBilinear",
+    "source_hash": "74599200c2819a9a6286792c100bd18f8ff7e8f3b2f8acba9adddf260d239e73",
+    "object_hash": "9566813b2d4a49af93b6fdfcc201bd027b5ed6267bd7112534d269d0897ef921",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualDoobStrong",
+    "source_hash": "97a2930c05a3f0b90901353a9a7e2e7629ee92ebbeefd9a9df3d71331e419cd5",
+    "object_hash": "e719209b8d2d8ed1fc80912d3c9246cc219c1aaeb3d5982af359de6128a78f41",
+    "log_hash": "83656b3051cc7d8f330810f459ba2d27e3907fffd4ad015b301260752a18d4b0",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualWeightedDoobHolder",
+    "source_hash": "37421d5012c79e360eb43010153d2812497d5c2bd7b6adafc94f3746261b79ed",
+    "object_hash": "a1fa3ae71790b0e767ee3d5e5937b4f95f4a2d45267a8a9c390e64439e6dfc2f",
+    "log_hash": "bc5886b2db13e86a3363579bbfd6ad6db1420a18c69a4828cb2d24fa885bd7be",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualPositivePullout",
+    "source_hash": "4cbf2c94b1ec53ecb907d0ab05433a373109ccca32271fe5067cc4f3334b1053",
+    "object_hash": "b0523c93ecd0927eb822137bda4724a86495fcf593ae3509b85af1c96c882a6b",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparseWeightedFamily",
+    "source_hash": "e01fd386de67410c7a2bb8c179cc4720fa8db8f5650f8d093feba3aea1c66a96",
+    "object_hash": "68e10362e948278da7f7fb45188696d5242e0aaf3de79c38cfb4f812f9b97980",
+    "log_hash": "05b7a48def469437a9afa21c9e4a43c4651244198a08876e15931a271618378c",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualPositiveDuality",
+    "source_hash": "d9012f563e968c4eaa3e5ecf5a688afb0826fe1807bbe72df73c95d3133e05fd",
+    "object_hash": "1a195a9519318c6ec369ddbdb1c6e855be8e41e7885fd9e0a6bf55909ecb6aca",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparseWeightedNorm",
+    "source_hash": "52190a800d40c8224ed74ffad543ae6227e063472c44a99f1eab6ffa6f368a8c",
+    "object_hash": "d0b5be06780794621e8e4ada82bf7ed6980a5cffd38a92f9b505fb213c6b9933",
+    "log_hash": "45be09462284b1fc7f6157d070b21ee87b753b184539650e2a68ab50396e4839",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparseDualExponent",
+    "source_hash": "4d2bb59c0a1dde50e453149fc35e9f80c22d8d66b2e022d287138915720f6c9e",
+    "object_hash": "1216bc967450a05590bbbec32a312f381ffbd74920a6819e2ba48021928c1abe",
+    "log_hash": "385e9e251de69cf39087c760182fb729f5d263e843bcb98326b28dff3e0faa6e",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualCondExpMonotone",
+    "source_hash": "944f2cab746313f03ae6af6ce03696fb4260ddb7b3781d2d82b5967f4a21f7c0",
+    "object_hash": "692abc518d88e812bf57fd63d26512f1e103a963cebb3b14dd6c7ab2efc4d259",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparseMonotone",
+    "source_hash": "e795630e92adec520441096b2a1dad455ac33d4f56412d4a870efb6f2a8a320e",
+    "object_hash": "932cf12a97e5b02da0746e2570f924bb3c4a4d56fbd56c4f07b67ef29b153c3b",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparseFiniteWeight",
+    "source_hash": "43d74265caadcd705272961f171c9f26354d636b19feff1b903e555f562c7966",
+    "object_hash": "ac1466751aac0b79c809ab8bce65ecce98a304e07dfc964929f8a5826d535258",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualWeights",
+    "source_hash": "e66943a27467b43fe0f9c0cd1d843eefaeea0a880501dd4b3bbb03cb3d3a6612",
+    "object_hash": "e055c56a1da8321dedc751170494b17a39db212f41960e3225ae8be4f831d4c3",
+    "log_hash": "3ce505deda60c360caccd9b0d7f8dc5ed4368f9cb36a8110054b66577145e3bf",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualApFiniteBridge",
+    "source_hash": "e978527c2d72b5c578166fbaf63feee3a688c3f6f4ec8b76205a1708c1348189",
+    "object_hash": "5bcd77aee56b9baaf9e5bb6bc6787e7ee202405559d81355ee8f2478823c2d7b",
+    "log_hash": "f7a2693493aef6a6dc0825f0a72608e16d7efd056a53474ad93c3b6cd579257b",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparsePhysicalInput",
+    "source_hash": "a03fb5d8b6046fbfdfe0cc24d2b969ed1863e19921d7251b08d5de56af50a9cf",
+    "object_hash": "5a6fb1a63ea6d9f8148d46b0387423a7c9e639e999d4876f393452fb32977fd0",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSparseLabels",
+    "source_hash": "50c7041fc9d7496267622710102393160526f9a1aed864654b21e818037bd22b",
+    "object_hash": "9325a75756e083eb202bfd7c713cbfe59c878846f33051130a59c994bd045989",
+    "log_hash": "02cf0f38ed812b03c498fb5329c58455cb9b5776fb714ff70c0d3cf832aa54c9",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualWeightedCritical",
+    "source_hash": "420b6244e8537e40254fb28bdd2a42f6c259e9019bfe88201185e39002ea48eb",
+    "object_hash": "e9c4a0b9fdd22ee4ad3859d0b98c6d48738c2feba3cd18064e06598e38d09d80",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualWeightExhaustion",
+    "source_hash": "a4f256d56c3c989fd8b1133336387569b5de923f2872d7a9dc67fefc267f19bb",
+    "object_hash": "3b849b89d98618f724b3e6a001deb0867d0dacbdd33cb7425ecc7ba1b6494fd0",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualLocalConditional",
+    "source_hash": "96582fbf5bf7552f03db58fb2b96e4b6b8701e4bf83c740bb1b6d68f1a03a528",
+    "object_hash": "8095087511977d9e489e64ae30839843d65091dd968a71dc87f4349c81f24be9",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualWeightedExhausted",
+    "source_hash": "f652a67c34edec06be553a5f1b7b887afbac38025edafea43a20c20f04968e1e",
+    "object_hash": "d8c05367ce658ceb58c1d8084efe17078ce086282be97f599502e50e791bc524",
+    "log_hash": "105e9c3d68a50e8af5efcb88d0b5f22cdd2271429a24d491d6941d55cf1e9b42",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualLuxPathTriangle",
+    "source_hash": "639c175723fdc6795fa91b42a86f625dd1f08ba0bb46d33615a63fd8d88d439f",
+    "object_hash": "849924bacd33d2e1e1580e69994abd754375cbf30de1cd3b1bdc17d0846851f5",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryPathLux",
+    "source_hash": "73cb98f7ff31ea9dbcf6e073b279e09bf8cdc45bbf23fda7495f90ece735228f",
+    "object_hash": "f9bf6457ec8e24d66ed8371007d23ef6f6d62520eca31679328d159c36a3bb92",
+    "log_hash": "72ba3b38ff2075e73231a39877a6f6f6b53988af4dad06312442e73131c99892",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryScale",
+    "source_hash": "f298c018dd78c3ae60d4518419119fda574754c74ce67e6fed2681706d7ad025",
+    "object_hash": "f278b9f69380bf7b44e618233a0a8cabda73a7ffb0f599f235001ca69d1f6cfe",
+    "log_hash": "1e0566feaed81fe53e52473024adf4bae2b012d4ccd7e409fe90f01867a315be",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryGoodLambda",
+    "source_hash": "df0e5dc6a560776dc4c20a9056a4549c49905f0332ec4dc5dfdc6c94c49c0b1f",
+    "object_hash": "3ddd4780861ddc6a9ac52bbc9b9abc0d1ea1897d95f5699a83610c49e24a8bd8",
+    "log_hash": "511c33f2a89e22a515ab5ec8706b73bc36edf5fcb3f9c12fe0e30bc51ac9c7c8",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryStrong2",
+    "source_hash": "c842af7e5c59696e8516f208d1b1ef158e802fc922a6794ffef707e6e32df328",
+    "object_hash": "5c9df614d9ed136f6f7ba98c03ade36b3f9d51c9db270ca2073ebd46c83bc236",
+    "log_hash": "f6fdbae8764456d1125662098022c3d76764b88ef9b9bc5e5c21d1471fc3f10c",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryTerminal",
+    "source_hash": "d7c66af6063cef384068ef19fdf0b2da7a253b6a49b58b01d9fd9850f7852e18",
+    "object_hash": "622860d85dc6baac3d8bc11241388a000191e0b4696cb10fc0af21dd6910bff1",
+    "log_hash": "9a9ed4db65d192a3c4e26a37378958fa2a94efb8e7be75ef94f1ef8b9a21a585",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualBinaryBlock",
+    "source_hash": "02eb6ae4d797cddd099a12a0ef0d02baa9953a46da46764f5f526804174f4d26",
+    "object_hash": "ccf42f21667676370d508706db3460c8905c515e9c26e2fddea5022414cf87cb",
+    "log_hash": "4152b2fdd9d3e6f883d9bfb504b4536a1136f236ff8d95c9605bfbbe7b9f115f",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualKernelDyadic",
+    "source_hash": "49196f1345c62412b145a5d69c0b20fd481bbe54c7a76b3536e69586d8422c02",
+    "object_hash": "2da490c495b449b13542f03c7446b55b45e3a5417a6e10ee7346e42e60bbb57d",
+    "log_hash": "0953996e00df7c617ceaab2631681214a3f78f0bef48c42c34e816160c9db330",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualDyadicKernelApprox",
+    "source_hash": "ce0d7bdf5b9aeac02978eed5b7d9c6dfc3ef9307eca3e81748f8ae4abc151fa0",
+    "object_hash": "58a24464068a157d707a5226208c8ba9a143adf549b4b7243323cb16d14208db",
+    "log_hash": "2abdfe3e41585519ef66c6210283ff2d7fd58abcbb37f555ff89b4028cd3a1ea",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualFiniteLuxContinuity",
+    "source_hash": "ac38aa5a3e9da7d10e41fc2886179fc454a86672300a3771a7ec11752c39934c",
+    "object_hash": "71f897aa89e4719c176220a79d00822fde777be3c0affb79988c22c3b2ea10be",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualKernelStrong2",
+    "source_hash": "73c82c53f1344461b7b4f14124b5bedd1c2de9294409db08f033b7e0fd4e18bc",
+    "object_hash": "1f62f124ef1c222b86fa6eaff6215654063eb9f5ead1c17c05d27624ea495962",
+    "log_hash": "558ec42839f146e7395c3524d880dd1588793c0e603da56342881423ab761d48",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualAtomKernel",
+    "source_hash": "6c1a07413140efd85ca7a799fe084448b1e9bdb0af1d676a3045abbd027cc032",
+    "object_hash": "b79ea33ba3a9c64b95486558b6e51d218c601dd600fbf5c32a0a5807accfd72a",
+    "log_hash": "db3ce46202212879205248c42f0f85dbfa45c95cdac9cf0704678796897225cb",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTDyadicAtoms",
+    "source_hash": "dfd6a8b0783b46228655f667225a0efbf1f9697ec69b2c1b6dc706cd36b6bf4e",
+    "object_hash": "1d557e4c5522e14f0f10aaaef9d92cea7efa5a24ab3c7f7649defdf36edd2386",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualAtomAverage",
+    "source_hash": "f0dfabdf64fdab6eb928a938e99351d4b2cd9cbc8ce51dbca790ece99dccf05b",
+    "object_hash": "7bb7aa0513098a77639d13db92990942a027a3d8630e4bad2af9d42b05400464",
+    "log_hash": "30e88303bd458c39198e7877815b830747a59a6a4ee0af2cbc7bdb482eba778e",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualAtomStrong2",
+    "source_hash": "fe126b4cdf95cf494d4cc761fe909beaa185396938808b3bf7291434911dc6e9",
+    "object_hash": "b792e22b7bac7a0a527b27a24ddf658ddc1c0a4306e08712e4ef48897c75ed27",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualSimpleLabels",
+    "source_hash": "2f5e3dc632176fbdeaf634d0b1c739f3406a703eeb74fcc6701bc467ec59d7f9",
+    "object_hash": "4306bf8f529eb78c7c75927796d29227e7a9d1aee31995c15493578f2091c1bb",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualAtomProjectionError",
+    "source_hash": "6c62bde0e8b5273364a64210b53986c286910ffb639ce78aa9bdaa5187d5b83b",
+    "object_hash": "e1481da70d74d941cc7aac42045c1094a79080dbc44dd564485cb62e019c00c6",
+    "log_hash": "c0b2585b3ce327d77ec5c3ee1b0dbc53268afa9f561800212bddc9f5477a67b1",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualCondExpSimple",
+    "source_hash": "6fcd72c2c1e85f678e658434ba02398bc949b0b724d4d36540e8adf59f750c46",
+    "object_hash": "eb0c219ae64d9ad42e9de5d282d9275fdc39a4aa892b2e3e63931821eb94f663",
+    "log_hash": "c6f952a0853652e0e63720bf7f383914590147beae5776838e3c32d7ff4dbfe4",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualFiniteLuxL2",
+    "source_hash": "2e7293fa7a2c14888dc3956daf7ed3d6b17d3bfc1beb69137e9642912fbdbae9",
+    "object_hash": "6d41cbb91c0b66b7db1415ffdfe56cdd6a44a4cae8faab25c1868fc184b74733",
+    "log_hash": "7b290235b45b1bf54cb772993f026288e3488fd151be9c4991965b52624619ab",
+    "guards": 0
+  },
+  {
+    "module": "R256.ActualCriticalStrong2",
+    "source_hash": "2fb3d41e768fcc3b1a956eaaa6f71506d41be5ff991ac11f30028a632ab46310",
+    "object_hash": "b74baff046235d84c46ca3b8fb8e92da4cccc2d5c096ef1e048637d4386e7164",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTSpectralBlockBounds",
+    "source_hash": "ea20cffd0aed24efe2c2fd8b005ae0d7675e589a5b843e0190d86f25770d7474",
+    "object_hash": "d2e7f435ed3e19facfb90e96f1f97777b07da730b924a951d81fc1aced8e8e8f",
+    "log_hash": "f1b584e675630ff048cab2ba828928f79d4d176e7196480763022d9719a084e0",
+    "guards": 26
+  },
+  {
+    "module": "PlanarFourier.OSTEnergyGeometry",
+    "source_hash": "d3749b67d4648a412c7f7e3e5f6131054a9c3d096ce6a6c2ef82bf912b271ab5",
+    "object_hash": "358ecc11be68c3e4ed58f1f2e59431d0a0fdb2873419f2e8c78a77ec8cf9f93b",
+    "log_hash": "0ab767f75966201e6145402432b2d0a37f1d9d3eb0ebd90c883f5cff53848b0e",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTTimeWeights",
+    "source_hash": "0a498c167ee694b13fc3472b209225ffa904776eb153ecaea1043e55005288e3",
+    "object_hash": "46fe73b271f1f53a4d6930f4fd1557d259eaa36122856c09faeaabf94363df72",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTDensityPigeonhole",
+    "source_hash": "4194ed77dc5c5efb1f3dd58a14504a6460ef0a8b51af0fbe52d20819fd3c2080",
+    "object_hash": "a4591bb94239364b37405354b03d3bde67abe45cc48322b5d3ad334a27ece5d9",
+    "log_hash": "7f97b6158b705c97e09249767f1d470c83855f7e0fda77048f1d5367a46cde7a",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTTimeWeightIntegral",
+    "source_hash": "9c4a733d83a0902811a0275ee739c21af1229278d3dbe5b214bd17a932aaef73",
+    "object_hash": "1450342e3a83b307f44f91d46e3eb98bb2d08d59166745476c7cb1eb52fe59de",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTFrequencyModelAssembly",
+    "source_hash": "76b66bfc9fa3e2eb5875310220f28903a11c94dbd9636173e4ba31b574ace100",
+    "object_hash": "0509bdcec1cf8b3b66ef9ba4a46008955ffbf8016d52bf8fb54a1d279aaa22c3",
+    "log_hash": "4101d7732d8f914d9e957337b37aa9c0c8367dc07f13cf28344a2217cc5abb3e",
+    "guards": 39
+  },
+  {
+    "module": "R493.FourierCore",
+    "source_hash": "197a48a45d9c1a24e211b015d3060f49d7cd29c933c9d0a50c33c57e5c002e0c",
+    "object_hash": "ec700cf27a91b2c19ba743e54b59cc2f063143c88458a29d0e834a41971fd967",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R493.FourierInverse",
+    "source_hash": "87dff61ee342b7373855832d270befb70db68f048ce273ff1fae9c7acecfc7b4",
+    "object_hash": "ad4979eeb58bffd7674ee66882c62acd9bf6645599dd546dfd0ccc1da69e1af4",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualMultiplier",
+    "source_hash": "5cfb5d9c0ef4f5ebd2f7c2e0dc899bbb6ce172dcb770cadd3acfb7116db360d4",
+    "object_hash": "d5f258bd88703544a6475a03f9891d2afcb12a9869ecdd880c153a4e66fbfe52",
+    "log_hash": "1354979468397a7363ae90568f22c67b3d084031456c1bbfb0312e783e146c7e",
+    "guards": 0
+  },
+  {
+    "module": "R248.ActualRieszCore",
+    "source_hash": "db1401095d5029894f5643876923c980950c44ea74de40e45f166a85875eefdb",
+    "object_hash": "157276ba0434cccc4787a29fad59ab134d236360539cade0709250fc0f4d8db4",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R248.ActualFourierCompat",
+    "source_hash": "e355be162171c3e0d548378214fe34901ddf5812a7b21141c60823b8d3b0ac31",
+    "object_hash": "d4162bc9c4a6f04a36dc2a273bd79aa5a3b3781b6256cae5e36284e7e01c2436",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R248.ActualConvolution",
+    "source_hash": "937ba2ff6b8de65ff3a6a2f7c14942d3f2b641c548830ea2eef3f82e153859f4",
+    "object_hash": "d47834b5cfffc58016c18e4b47ad2f26c1a4dcd0e15b927beef21a44ad14cd55",
+    "log_hash": "acef0e3ce2dde50e9481207ecd226d2dcbfa34a02ef56f3ab0e2b6aeaf086378",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualSpectralSupport",
+    "source_hash": "43a246ca844c0ee76b992a75f0ae186aba6827f27d55a296d3e272dbb20be82a",
+    "object_hash": "49eaab85829544848e0a2b63095f6c521668079b2187f146ca381ea2511a101b",
+    "log_hash": "dec54ff81ed0be78bae890fd716687c27d96bd63fdd7bf0d8c3b43623e9a39d7",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.Core",
+    "source_hash": "3259cd9ed4693a736c4dd3152688b10febca82498c7f975a014c2efb533a72e5",
+    "object_hash": "53cfb16b5ccff20569fec5e0498809b7c65d87133a935225a9ad6cda819e8561",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.Grid",
+    "source_hash": "bb62a9814b21bdef4d08a86baa4a82c4894ca14ed6284902e5cdf286786326c0",
+    "object_hash": "b00883abb24d320b6b4795bf749d9545359bde2bb3198f0bceff6e5b847fdcd7",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.VariationStatement",
+    "source_hash": "11493319d2a80a8e9b8011629418092e7fcc738904e6df88c2f5498e80f88cbc",
+    "object_hash": "b608caf830885023e8f16c590419277ec0d7c37600f67a3e7256de7158b22587",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTActualVariationReceiver",
+    "source_hash": "c595cf7eeb996e8981d9fc311147c3d9f4e7a096ffc76a727957e2e575004758",
+    "object_hash": "9f93644a74cf1ba284e6cbc06e94d231c469e37bdf32496c7c4bde1b45e7d21f",
+    "log_hash": "53f7119ea54cd6ec128f5e10a5dc34a4cb0134af78a7f35d1c6c8eff6686590a",
+    "guards": 32
+  },
+  {
+    "module": "PlanarFourier.OSTLongGeometry",
+    "source_hash": "6bab0dc965d86b670445cf8d153c9815c95b6685e6591445c84a80928fb4d593",
+    "object_hash": "ada90e0e20fed7b8315f7b156d5bed04b0a0f187e2ddb72d5183f5a5a8c218cf",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTLongDensity",
+    "source_hash": "454488d0dfb33e7b2fd3b69c89cd2b77d10b9d92f88aa23387205e87619cc19c",
+    "object_hash": "5bb69459206aeeac25d620efeee744864929b8c03e99c09fef46ba1ce9fd3a82",
+    "log_hash": "2174161a2a17c9a11adb90d05e9f04f028d87c210e9cec4bb411f70af3ecc3be",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTLacunaryGeometry",
+    "source_hash": "d705910b3649259ff8ef8ae5aa6873bf727fbc42cdc33b7ab020276970ad449d",
+    "object_hash": "bbca1b3380e019c077813f110a1f240a95c4525ee907d2f12bb8bb137fab574d",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTLacunaryL1",
+    "source_hash": "9b91752ff48d0af657eebfc2cac2667fd605cb04620c94831230b9da13911261",
+    "object_hash": "334ff0894d65e58ae4d8471fd301694beb98e3e74929008a260ea0952f1672fd",
+    "log_hash": "d8a2fad1d1f1a82d36110d3f0bfb376a0487bfb36b87970d18b022b21ed1ef8a",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTOverlapBlocks",
+    "source_hash": "fbcfb02ba488833114cda8b7acf8f1da3eaa29471d6bd8ba899cf37f6ee9cb61",
+    "object_hash": "234b384cbf3ec4eb98dbe0d978647470a91cccc6bca7b45761579e4a7469a92e",
+    "log_hash": "72b961875ce53751eb4539b77a52fc63fe55af5805fc40aa26ae1b1e6705500a",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTCutoffVariationL2",
+    "source_hash": "cf06cec06a4e437b74a205f1daedd40fe6574c811b1179a5112010d0b1fa7755",
+    "object_hash": "0f3d993bbfae33a9de87440e815fc03a8dde4710aef7cf9e45b83a381a0c918e",
+    "log_hash": "16876207beaa6aa47082f7ad9fe5055d3ff5301671ee3e30e3b2b36af5c065bf",
+    "guards": 40
+  },
+  {
+    "module": "PlanarFourier.OSTTreeDerivative",
+    "source_hash": "0166c83ff2a833a7204dd876ea6a6295b87b2de66fa1609d43c104bb5715643b",
+    "object_hash": "a93e126c82c9e5c95ce4dd674682e6dfe755925167c6c97600c668bf1a527c73",
+    "log_hash": "cd57f81f0593d4da50ae6380a9704b53d59474b4aa6b8fc6f2e823bfaa86ab67",
+    "guards": 0
+  },
+  {
+    "module": "R136.Basic",
+    "source_hash": "49d76b981a1f36f97125eb51e5ba9132593579df322e7e2079721d4dbfc2e508",
+    "object_hash": "646a43712be543196ed00fdf988f3146e5d75f70eb2831f2b77841ff128d715f",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.ActualBV",
+    "source_hash": "4f46b571d0ab55c28efddb07b345af37403aaa2ac62cde7cbdd18fd153f1195b",
+    "object_hash": "c635a72db6638b22dfa18bcec6f7cf2be4ffd21a508a1b24bad98a2021c5a8c9",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.ActualMaximal",
+    "source_hash": "7ad8c748553f683bf2e0502d812f8ae456382299f5485301e091e72b674c032d",
+    "object_hash": "45c93536dfecf88b6dee4b92d84384cc0235a05bf309e7896e403c4bc3fc6d23",
+    "log_hash": "ec0ea9477062729092990188e0f7c79e420faf7e3edbd082ade603a2ec0f4824",
+    "guards": 0
+  },
+  {
+    "module": "R136.ActualWeakType",
+    "source_hash": "1eba2b47e58b8d60bff2188b5aa55ce00dfb6ae61fe2127896ee4478c2315044",
+    "object_hash": "147494835abbc5f436f425dd45f4ab4a5397f22ef70691ac2c0bcbdf56f97019",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.StepGeometry",
+    "source_hash": "8f1742e591967d287c327b62b5ad7bfb5161e2675668db0c825243ade7974eab",
+    "object_hash": "8550352dcc7123a135bb0c2709142598aa038cc1cead1710fa91a8775c3fab5f",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.AffineVolume",
+    "source_hash": "a2f4755157ab2ada1a0c0d3481209604ca364f4a606263a9f0901409739ac1ba",
+    "object_hash": "bd6af74c4dcdf443705ca8b7fa823865a4b02ce9cfaa623ea6b087a63b2550aa",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.StepVolume",
+    "source_hash": "96b5a95e70e21ecb13ccede616194746ef479b6a3de9ab708cfab813559a326f",
+    "object_hash": "0b54af107caaa54f9034b3dd1c0a2306f067cb01ab9d8a04b3284267a395ece3",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.ActualStep",
+    "source_hash": "9de80556fb8ab4727194dca0aafa621adf731046787da9ce28e8af6cef81c9ee",
+    "object_hash": "b162ea845be1d2249366009268812c5140f9802328f9bc12ccd0151dc0ad936e",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.ActualMaximalComparison",
+    "source_hash": "4b4568bb81a055ce848ad34c2f5868444e5fde21512fc506a30328726a230b5d",
+    "object_hash": "31b4be3ec7b8efe11a84fc814949fcfb35d7f097894501aae50e602a2cf993bf",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.ActualWeakAperture",
+    "source_hash": "b44c6595d04b6b418fcf104d6d37159ae675e621d42aa200a62e8fcf1718946c",
+    "object_hash": "8423aed559bb34a090e549e96acf4fe3967022d389aa17808b83b5e9754fde6b",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.BVZeroDistribution",
+    "source_hash": "4acef2725af1a4c8bbf3310ff19d9fa89c99b705e5be8f04f1228af03c955c29",
+    "object_hash": "c18490d7c5f2b5e564e923b6ad2f68ffc0751a207eb96a18f489098e4703cd0b",
+    "log_hash": "723a8bdd7f0b42e577e15fb6a4c84647752fd9990db87ef59fa8a8f0ee78b28c",
+    "guards": 0
+  },
+  {
+    "module": "R136.BVMollificationGradient",
+    "source_hash": "11ae212f7164716f2cc982d35a0f9b0d5bcbf780d0d749d888a305b502122f57",
+    "object_hash": "944530e4614f49eb9ffb9cd96a40fb79e78e60f7b36b9490f1d824de2831cfcc",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.BVTranslation",
+    "source_hash": "f6c9d4ac38bc9af5c9ded0fc6e1a8df269236c38d4e73f14265c435315e5213c",
+    "object_hash": "e70846317e1d434dd237f8f6a7a836a74f6adab37a31e7129cbdd718bc0b7068",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.BVTranslationLimit",
+    "source_hash": "2ad2ceac352d112bfbb980aa7e2b3b4a7d6fd4e3c2cb0c221916c676336ee7db",
+    "object_hash": "3e74a60fa2cb0f54cc68a0825f527d77c90d92bc408f5a7578eaf240af523fb0",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R136.BVApproximation",
+    "source_hash": "9c4cd1518e2ecff060f821bd6043080ddf0ba91d155875a22ee82de098c31598",
+    "object_hash": "5140a6ac1bdab98457db0a04de9f52e130d9d87b0883a658691b351739c4394b",
+    "log_hash": "df17a87663b82dfa72725a7cafbb6a3789bc7dc5227013eb3e30dd11894e528d",
+    "guards": 0
+  },
+  {
+    "module": "R136.BVStrongApproximation",
+    "source_hash": "dc31c7d371b0dc068d86f8e440bad0461e3726daaf7ef5ce326a3646e8216fa8",
+    "object_hash": "b0048ce81f1e77eedc4aa570463bc5a7f3a43b8970a9f38ce8f181138d597c62",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R17.Foundations",
+    "source_hash": "6831f99c01c0f5fe19488cf977ceefbb653f161b2c4a15a9dbe1330f00ce5c2b",
+    "object_hash": "015707bc28e3db6209919746b34063110cb19ee7eba8d6c35d25e0529f85089a",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R17.LayercakeStrong",
+    "source_hash": "7dd39389728618d340f1b411f309ff2764abe02f3ab7a176edcb91ab0db29064",
+    "object_hash": "f2a06aa3cbaf6dde857f751c7447b33fe7cc29bef37bbe898291933395cd6ab4",
+    "log_hash": "67905a49d8bbc9e76341ed127b728a0927c4cf466ab8b4b0f9d6908c92733f14",
+    "guards": 0
+  },
+  {
+    "module": "R17.ActualMaxTail",
+    "source_hash": "017a5dcef93f0f83ad82c7240a8c33df89d1d136e991688ab759497cdec0cb5c",
+    "object_hash": "8084c6b71b32486cbf1ed3dccd5e191a08c1d042aa5baf61cb6cafd2d9a95148",
+    "log_hash": "7387d560febce000aeda4c8ceb84e5a8a08fb028324466edea23331ce5697ebb",
+    "guards": 0
+  },
+  {
+    "module": "R17.ActualStrongMax",
+    "source_hash": "1de0306a440c08a6127dffa1bca15dc50d3367c452c95c17ae655a44769c6583",
+    "object_hash": "217679fd4cf12d71867f3fd4267c6b84131da84d9bafdd99d04be4a803c9efac",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTOverlapLocalL1",
+    "source_hash": "91d10c3a5b3418381da01528b5c4e7eb5bb1e6549ab6876371a5cffa46de5082",
+    "object_hash": "fc7d743ce4b0fa96556cf233f38ac23c07672ec0a2fa926bd6cf0353f9271189",
+    "log_hash": "c194881f00e936c3f6da7ac5a8501468dad943c4be1e88e3fbcfe81b6847ecea",
+    "guards": 38
+  },
+  {
+    "module": "PlanarFourier.OSTLongGridBasic",
+    "source_hash": "4c0719206b77dbb0adc37b6397273e751abd2d5002e60bacc111c992a411dedd",
+    "object_hash": "c498d5f9ba5cd80c2748c3dd01305534925e56c7f62076ed38a19b9d4a704770",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTLacunaryGlobal",
+    "source_hash": "84df00614c9fc43012000817ac1bd0b388b1365b41dcd1591f91077ac27008f9",
+    "object_hash": "1ee4c81c4a0131ec01b5d247377553ab9a29a1100b671020a5c6db8307598016",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTTreeL1",
+    "source_hash": "82dc335c18c0bf958c0f5c1a963d7dba6b82e4ca8f0a9a89659ccc30fcb08de0",
+    "object_hash": "ee7e8a62d6be2349402a112a7bf0e94f28fdfa598f6a952d545264b501bf3689",
+    "log_hash": "67d93d6d74c9a2ca9c5875b39f24b338a3036bb72c2c99e208e8077fed79fe76",
+    "guards": 9
+  },
+  {
+    "module": "PlanarFourier.OSTEnergySelection",
+    "source_hash": "e59687219e96fcc4fc2bd9c1a0fa6ef03f448211b3c652404fc31ef7eec022d0",
+    "object_hash": "b1cf1a049483008aa52040104b44fd4f4349e134e1c62add9d04131f436f8533",
+    "log_hash": "358bf98f37c014409cc9b6b7f08b725537d368640af44a4212adf86d2bd6d986",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTEnergyPairFamilies",
+    "source_hash": "3dc85395188b473ac13735870cbf1cc2e256235d04d4ffdae07d7fba7b003ca6",
+    "object_hash": "fbb7ab8909217c5f99a077c75596360fa472ddd681dda3a2c55a09c9f99a2af3",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTEnergyWeightSum",
+    "source_hash": "8546869b606e5cf6d653f4ed60db6b783543fe238f688412651cd5ce49572a3b",
+    "object_hash": "963d8bf700d78711d79f7e27af70beda684deddec86f6aa503c274d577c01970",
+    "log_hash": "08f63e1a43770352dab77a8836410f8a5f5c0dbb0dbf42a63453c68259aa1c1a",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTFiniteGram",
+    "source_hash": "ade0fe2ca0a320cd50c90cd3affd453c30a65d8bf8b9db607119128976ba1505",
+    "object_hash": "c215b5aec04be251d8773708109e3a7bda1a6b526aa18cb04fc5c0533e407d90",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTGramAlgebra",
+    "source_hash": "e8aadc8d19d39d036a811958545bc9e3e3a06e31bd85cfac991dac73d9718e47",
+    "object_hash": "c2fe2c1442e11efed422723cb91719ff8f2a46ad9bba6479f31fc6207443dd6e",
+    "log_hash": "95b1e2befa361c86aaaca44744beedf2d248780250cc7de89a26b082964c9a99",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTPacketAnalytic",
+    "source_hash": "369dfe9c472dadfb1430dff630a303370cf2106cca734a5277f025b5d0e86c2e",
+    "object_hash": "3692b3ff591c89117a6b7efcc491f4b219e27d5a7d4368f4cd33563a48f8b6c0",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTEnergyGram",
+    "source_hash": "0ffe2bbd76a04753646c2469ea638cb3542188d229af045bfc4a6ca34d528674",
+    "object_hash": "7a33562c2ab5a6e47322e1310a04cc57211d873ec22dc98863d713ae247399b4",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTEnergyPacking",
+    "source_hash": "90a6e9d1834c82c14df02613a238caf9be111eb397bbb5bf9a18ef8503830e43",
+    "object_hash": "0e94d1c4bdaf24209117944a82ea66aeca37e01cc269e27dcf031d598e1f1337",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTDensityCluster",
+    "source_hash": "38e5fdcefed5bbb757c06dc52852191e6a9ab6f504c2064ba74fa6608d059873",
+    "object_hash": "71323c0b58a54ee15e20671627c2c173d2fb1c95ac3cb807378e2c0b84794a0b",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTDensityPacking",
+    "source_hash": "53ca81c701278326264ece69e2ca69daf975a4020a6b6da2439da091a52e438f",
+    "object_hash": "0693d9a28725518e767f215e241b6b7f6ffe588e5bac380b7793d4f20aa29cce",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTDensitySelection",
+    "source_hash": "9005120066370825bad2a583deda56d75e6e20a99807b9cd794fddf8161d244d",
+    "object_hash": "52e6a43deac4d982187dbfd1345d080eae5d8ca1b06bb5bd8fd4afda29e9a141",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTStageOutput",
+    "source_hash": "3dedf35c61f0de29dee062f287d602cb78f60abb3812a0fa0adbe3b6ceb83b73",
+    "object_hash": "14e790022bd4296468cf7762332835e1f10ea9a694b436dfea4f023b25b4da5a",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTStageTotal",
+    "source_hash": "5b8391a9d4b3e28baa629bbfa3a38441c7e593ec634dbd9b2d1ba0d0ed42abf9",
+    "object_hash": "c3cf739b7a2ede9e3f486f8a1b03cea7381268bd6fe538e21dea96b4cf4e6728",
+    "log_hash": "ee2dc6b6aeb9144c7363ce175f655d56cf84befb3f4d7f325309c9668c012e83",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTFullMaximal",
+    "source_hash": "dd222347d9e02a329d1ce7ceaa70fbc671ff17bf979af183a4d07192e15f9635",
+    "object_hash": "adbb6d94f8e7c977ca6f702467421aabd7499e16bcb441d3c27a73ded9e539fc",
+    "log_hash": "958cd708b78c1e4061247f3140b13fbe22a1e34a3efc3141b13867e7f4e7f294",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTGoodPartition",
+    "source_hash": "5a368f0becd1cd26f648239f528b2300084232696654fa776c4a274655720665",
+    "object_hash": "bfb3231a55e04a3169de3dc1a93214b6c8fad974ac3d947c3235cf39711239ce",
+    "log_hash": "f0d4112a0ed713722f98722f58b23c2b750da4fb3b2c5c5711d131195c699180",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTOverlapBessel",
+    "source_hash": "0bd4b51cafaa312d3d131051646760c3f9afc395faf344ebe7939d2d8816f7c6",
+    "object_hash": "b3f1f2b4e5a13fae08d101de3073b31b33c09d53d57d34069cdb8406d81b5143",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTGoodWeightSchur",
+    "source_hash": "31ad2a4bc3f79404b5fe7ae172d40757e113f1a27e6dda72861772d5a5fd0f99",
+    "object_hash": "12a3e4750472c0f01527ce4d54dcae61c5488ebb4cd75004b736d80bcd1ffcbd",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTGoodCancellation",
+    "source_hash": "3a22dd2e548d32e84dcfeefc692f547e0c0d6f9989464054db2eccf3c642a399",
+    "object_hash": "53258272b3f09276b4e609aa434522fd466843e68dc36123d4b464e4c656d514",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTGoodCancellationSchur",
+    "source_hash": "a48b0efbfd656465207e0767063f4c3b518ae773fc1e4633e7bbd9d793b250a8",
+    "object_hash": "6ac8b2e7b185ecdaa63ade71a0a6bbb38f10058d00380f36099ef0dccf677f9f",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTWeightedPackets",
+    "source_hash": "15b4104fe8bfead8ba322b443a434ba7f40f0fa2ebb975904b19babb18c11e00",
+    "object_hash": "61e164f18a32ae2e962d05812edec9b9f97fd78863d86ac60b607b3ca31e10c6",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTWeightedBessel",
+    "source_hash": "097477d1282089bff095eae077debc9a21f7c43d6e04fd395b048d63b5e0ae06",
+    "object_hash": "53ee67d979d28c10d8256d00ff59be5fe3f86db08bee6ddfd265d4c33028c8fb",
+    "log_hash": "3f6077207c7a9a22f9e71d10060cd304cc94d20c1356828a1a03f30b887b4164",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTRestrictedInput",
+    "source_hash": "da000c8c0b866dc2195abe67759e8e909e7c71098702303119b455ff618dbe2d",
+    "object_hash": "d5488f45f7f5d7431bffcc9c8f88755333e80a64b12cbf75675455422a9d38e1",
+    "log_hash": "bb25b56ebbceed295d71d192da7f8949ec81cbef573e98ea4860c27ed9c6b377",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTGoodFar",
+    "source_hash": "a02bdb1e159819bff2a91a9841e7e6fa41349f16dd12f7a9fc8c9163c18aa13f",
+    "object_hash": "e5626475f3fdf1fe2807a6b6c84804a23928298f6919dff684de3f8b7b35ab20",
+    "log_hash": "24971f3b32a1bc178815cab1575570524973a5dded23d58d7afeeb0f33c50f45",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTGoodThreePartition",
+    "source_hash": "a42be201800c3f6ee42dabcfe51df7392888a5314e347cfe442471d8aa652731",
+    "object_hash": "20601907be14989c7f8246b77418b19c4d28baa0b8adceb9b9fe694024f6f2b5",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTGoodNear",
+    "source_hash": "b30b5bc2459442628aae972cdd7620b11ffa63f14df67c82ed0f0b46092075e8",
+    "object_hash": "b52a753cbac24244ce1d3f358801ef5ab9ebd8f575c81df95cc7139cf793dc84",
+    "log_hash": "a669ca60bf999abad63afdebc72355beba7cfc46f3abf0686ea4e2a7c05cced0",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTGoodEnergy",
+    "source_hash": "e89e5a9db623d7a7c07963c2d44899fe1a6c5d22d4abc4201c4e54f7653469b9",
+    "object_hash": "fe155734abc831614669d843b218bfa5e3bdf36db3f983136b83ec99440c1817",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTBadLayers",
+    "source_hash": "2cf7132c18d4f53d28c39c0c234715a40b870cee7ff3843c908bcd2421c24593",
+    "object_hash": "55ccaa087bdc1f3c2929a2b060ef8242bba8eeb1304060daffb8e15fe1719a3e",
+    "log_hash": "87f0f78f58f6b45fc47b1f14e680d15c2e53d28c6f3d69fb625000e4e0d940bc",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTBadLayerPacking",
+    "source_hash": "f88c9a5d26f48e4c3bfb511f5c5c7073147de66c992d3d200b08cadd49e63476",
+    "object_hash": "7734a3d8eda48b21e4efd4fbf466dc9f694cc5bc0083dfefbd708210648c5125",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTBadCoefficients",
+    "source_hash": "515d7827cc969d6894f9656668499c64055f82abe3151c04a57f7871f0004476",
+    "object_hash": "0de08477135d849474121196fc0ada0fdab261b283890b8f40d3e377bcd23bdf",
+    "log_hash": "d811271f486948b3f48b209a62e156cdf765464283c2552d5e948d746957eac4",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTBadGlobal",
+    "source_hash": "2d5cfa9948b513472081f3890eca741652059f561b1d1a2ac7524ffa17d736a3",
+    "object_hash": "566a20d8029966c2fec8c9235e032ea349050bd9978ff7dafe45f4154b10748a",
+    "log_hash": "87616bde6d6a7b1cf92d722b4b4cdba17c26f052a05fdb2fcd67588163d9867b",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTStrongActualModel",
+    "source_hash": "4589e82433a5ef82459cd4938b2c38d05c9162294a50d2471fdd143806e97791",
+    "object_hash": "91b981d07312bd06e58d0a8fa9d95e85e1908d0fb428c3057041b87db9960c12",
+    "log_hash": "95433b0ac7c770daff68df71bc494a23847ac64cb9e87ba6ea7ed4256eef5698",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTVerifiedModelActual",
+    "source_hash": "df6896a964027733a798951602393625650fee45f16995be8a832a168216aaa7",
+    "object_hash": "ab8a58700addea90004e2c0e8cf4d98e6c9a070986f52804b6fd0e3d14593cd5",
+    "log_hash": "432ff9e3ada7fd9df6e8c1c14ad19711fd8778876a9d9a161b6b8ff1586924ad",
+    "guards": 3
+  },
+  {
+    "module": "PlanarFourier.OSTActualFinal",
+    "source_hash": "01ba56b626058183b636b08d43e95bdb428eb15e2a5f703649b8b65f7be8bcaf",
+    "object_hash": "16e57e203c5a042ad731efa5d72e80b8a92936bcb17c0c80b5bfd8d48831299b",
+    "log_hash": "ec38c995fafe2b810fa887503d98f2a8bb4349de74c7fe39378020ce8ccfab7c",
+    "guards": 3
+  },
+  {
+    "module": "PlanarFourier.VariationSectorFrame",
+    "source_hash": "50dedbf72c19bb6ae4f599a2227d4e26ac62a8ba55ce9aa6b26fc54865f7c6e9",
+    "object_hash": "1c17304df50ffb452d368d61deb57e6c0dd3bc5aaa69fc734f9da67639a6d6da",
+    "log_hash": "d7acb03aaf2071fea4c83436426ca2c05419fbc69405cb28052a2126e7192c4a",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.VariationFlatReceiver",
+    "source_hash": "7b0e858281ad7934fa244b392521f8c5a5421a5d2f31efeeda847c02588719c8",
+    "object_hash": "9f2c598c3da49d8f30e243d86ec82dcbddbe63d2f34e9cbfbb06e4b741413389",
+    "log_hash": "2acdbec7304cd2101217283933a1db105f77aff91391481a89122603b8836fc3",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTLemma22Actual",
+    "source_hash": "f5bf0b3fc7c2fc46cc1b437e431743e15f7fe77f93429dfdacb71088d361f973",
+    "object_hash": "f6af334be7a2a6930f8e7c19314b20b123c3356140ae48ff3e6dbc959eca1bb4",
+    "log_hash": "3916ae0fe577d614d03ea08bb0a90127a89e2118578abac287349033a88db7fa",
+    "guards": 2
+  },
+  {
+    "module": "PlanarFourier.VariationAngularDifferences",
+    "source_hash": "84bd9ccd008d6a32d625b4e492ca15d4c665502655ae8167e5a9204afca1f167",
+    "object_hash": "7970003d6c93d3eb757f8e6c0d75e3e12f2596fd8eb67caa48cfb7557510e74b",
+    "log_hash": "69c3eae4836159f44c324c1fa175ec8b43a475933a827f3188d3a5cc27e55607",
+    "guards": 0
+  },
+  {
+    "module": "R210.Basic",
+    "source_hash": "18c227c223682143779874337d47c3be2780c003359f11e5851cb7fbd3fce524",
+    "object_hash": "32cdfa7be8bcdc28c11af6826471f3c097465e7fdadade116370284adf9cf79f",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R210.DyadicMax",
+    "source_hash": "193291eb618e31686f5adb57fd30e447868209f8e258dabfc8721540d4ed3edb",
+    "object_hash": "bb5786b8e5d5a79d8dccbda3357b8ee231117e0795444a405d74a767302029ea",
+    "log_hash": "33cf19a37939620873ff0c8da5c4a44c53ab8aa72d4842132c7f17961d62ea8a",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualDyadicMax",
+    "source_hash": "6646b169a9a6829eee10ae4574436fc014a9eb7da21948595ff5ba599abe12a9",
+    "object_hash": "163c2e0d66da00fd5afa0c641dcb799ddddaeaeb24bfd8002dea83982cb1f61a",
+    "log_hash": "f69ca1bbcbc877dc935762ec65f28fbabd9acdc4b7e15d14e36eb50b5433b5df",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualVariation",
+    "source_hash": "20bcf00e44916bf5734363acc90e5e95401ac60be30a83a482f76194088f4ea8",
+    "object_hash": "061ee7bd92bf70ee8b5a71480001e6137c44ebbab0fede54c0ba1cb9506b893d",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualRotatingSymbols",
+    "source_hash": "03b7126e98ae92fe6b2bb5be358c6505231184856f0d831130162d0fa6aaf811",
+    "object_hash": "5ff2bf2a6307e7fa4d3c89336db5740791a261c5f6e9de13c6a5f1ac4c6bbd42",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualBand",
+    "source_hash": "6d5566c0674155dac3278787d4257f1ab8da4349d1f9a9f52a6c9d7876afc594",
+    "object_hash": "dd44fe2420cec9a2c844724dde37a52faa4c2f252a68f8e7b53ae4f1ab710e1d",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualFourierDerivative",
+    "source_hash": "cd0863967b8caaf7881e19a3e3571a4132f4240356f43f14257b5f9929f0c102",
+    "object_hash": "73709312cd0fcce7bebb885c879d7c8fe7f54817e66ccb7c36e935a3dd86f26c",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.VariationLemma23",
+    "source_hash": "6e5d4a73f4bb762877cf6902ba804708b91099890e33c28edea81d463458d9ca",
+    "object_hash": "4e1ac93e36c7ceff677d08bf4f1b6af999983485d656dea8cdfa60a98cfcfbc9",
+    "log_hash": "aa55ccd0d17057660d01f6c48688965eaa1fb970fecff8e951656aec40bd8939",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.VariationBlockPairing",
+    "source_hash": "9a1e5ce1ab58ddc78a46efbfb8e74c04357a141e79091ec42758549562db3da0",
+    "object_hash": "15b9dfed92bd634bb92ca6d39dc439352878e246dac65f5ba4f59b7075d45a67",
+    "log_hash": "4e9a07a21b0d60cd3cc8cb9ccb0623c2bc663358b4ff192d41df3a9dd37fcdfb",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.VariationProp21",
+    "source_hash": "2307b16ce46f15ca123ad7b9a783f0af3c9f6d98636f32762ca0e5c1c0e42828",
+    "object_hash": "0115b005d12dcfd93f365947bbb5a10142f7ca415745f1c2c23e595bb1eb56eb",
+    "log_hash": "27415eb401d7e4fa0db84c64c735ce408734ae758480de25a476b4eaad0b110b",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.OSTProp21Actual",
+    "source_hash": "b84059f6e65ef1da375a43b168dac248613b8c56d698a09033defbb4eb847e35",
+    "object_hash": "83d6383574afce57db328f4ce61c02091cd70af754149ddab218ee924064c1fe",
+    "log_hash": "492be84c78de42c7632a7cde89dbf138a1ec1760bc4bf2940d304084e8f5ea6c",
+    "guards": 2
+  },
+  {
+    "module": "PlanarFourier.MainStopping",
+    "source_hash": "9ddf97bb5a84c4ede1c87fa41d1300d7b9421af6c14888d34520fc69652f2a78",
+    "object_hash": "a2d6ff08256d0dadac1e58a80e94d69592810797d4aa64478b7e26cd58977b5a",
+    "log_hash": "a7523119acc1705c31cffebd57a704fda99be501a35c86a7ee7e5da6a24b4df3",
+    "guards": 58
+  },
+  {
+    "module": "PlanarFourier.TransverseOverlap",
+    "source_hash": "4126ed2d5fda480b1f2000b6ed34b298b32586b27d434e745e7c7db0f8e728ed",
+    "object_hash": "c48f5e1972ada774fd6c716e7fc484b26da24582eedf7900640482e94290b795",
+    "log_hash": "3443438d32d96691389ecc928d7733ecbfb576756f8cda0ad9866899684d1e5f",
+    "guards": 7
+  },
+  {
+    "module": "PlanarFourier.AngularTree",
+    "source_hash": "44442babe299852b8f88cb6f67bf31145069d06f3f28801172fa9f432a74ead0",
+    "object_hash": "a1b6cec6adc153d8056578ec66f6127c5d73e9ca9a9640bb54c223623a6abbbc",
+    "log_hash": "06ae0b0b4dd7c472a36ee238265aec798e8df22791512e14fb3c737f867210b6",
+    "guards": 62
+  },
+  {
+    "module": "R210.ActualRotatingVariation",
+    "source_hash": "c2340413e5b36b71ad0dbe1ac6d9be5341291f613f71cfa80030121235f4af6e",
+    "object_hash": "180cb4d28fc5978095838958be37bbe62b2c5df0aaa99b008b4131edb93445a4",
+    "log_hash": "3310fd66cd8fe046b8ce1755e4b8eec569f3b4c9139d627032050910d09b9f11",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualRotatingMax",
+    "source_hash": "3fa619002ac4b9b483ab63bfe52b49d66d970eab717512e57170aa7aa0eeaebf",
+    "object_hash": "85d0ba874d4c9f9b1036f9e8ddecf6760349124b470d4b77f112463d971c1033",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualKernelWeight",
+    "source_hash": "590ba4af70b16a51b15cf37607e04fbb0ee3bdcf85f1739fa9a7eade2ac6761b",
+    "object_hash": "3767e6c6f161f9aa432d324b47617d6b3da9a077a4b5e4d006b7e48fe403428b",
+    "log_hash": "9d096a287f99267a4506b28ffa670c6bbbb10f5b43f62e7c61bc913486f70c7d",
+    "guards": 0
+  },
+  {
+    "module": "R210.BoundaryLayer",
+    "source_hash": "c3cee70eea84ec4ab5479ad5bbd7ef9bb23ac74076d9b403e3310ca545fbefb3",
+    "object_hash": "0ea0be6303065f63a3ed8aec7556221bff54f8ddaa9274b891a9f5c3ae5508ca",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualArcOverlap",
+    "source_hash": "fccf6b9da4c4c626fdc811e5f02d80e3ac63fba8acce0ca877e17d4ef85a5228",
+    "object_hash": "4ecd295630220be681c861a25b2f7ba723cd4823b3808782e00bbac3054dd9a1",
+    "log_hash": "1a3d565a14c7b747a2668728562e53663deafc5bf1d78f9c06eb83f162b04dc9",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualArcCount",
+    "source_hash": "17a6dd4f87cc5ba1d44f0935e0c67e836e419a5b9b34cd7a89fb9c65d8c43a86",
+    "object_hash": "6e1ef40d70b6b5b74bdfc73e3768de91e519389e00101b07c4ae0850c826f2c3",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualLpTools",
+    "source_hash": "6a16c4041a656fe0aaf913e396480413f9e2a75a30e92a3c261f8bae3f9e399f",
+    "object_hash": "eaf109b037fb5c39b7b3745b6ab938cfc846b9738a5bf262e2880917a878d185",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualSumSpectrum",
+    "source_hash": "e18865a705a23041b0684a896c01f55168b5d205e8f03b222ce0749f28f79588",
+    "object_hash": "a31a98ecdc3fb3972c97fef6fdd279a100a8f3f03432592167ac87991698786a",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.SparseAveraging",
+    "source_hash": "9241b2d720af4cc3f5565b5abfcdbd4cbe3bb2feaa98c611b13b6b05a046c754",
+    "object_hash": "198004cad54058eb4e673d672aeec4b1375b3923a23215cede9b030a48bf7bb7",
+    "log_hash": "d313195909deb4ea656afe47c3da8a8997c85f1724e5090a3231a9ec06ff8915",
+    "guards": 49
+  },
+  {
+    "module": "PlanarFourier.AngularSpectrum",
+    "source_hash": "3a343bd813281a1687751d259a96fa4cd36c7742e924f5f70f70ca14f70994e2",
+    "object_hash": "c3679537916b8a10da06b61e4ddbc60cc45f5d0948b069dd7dc71253a7a35a30",
+    "log_hash": "c5041ea524aac2da59d94d8f2ea6f4fce90b3f62b044f670f168308f38d4c788",
+    "guards": 54
+  },
+  {
+    "module": "PlanarFourier.AngularActualL2",
+    "source_hash": "6243aed051255c8ea43a537582bd247b2b2a74d798d6ebcfe40e626dfae2ecc1",
+    "object_hash": "4f479a7b10b6e8d0a1944877e474c096e0c199740472090fc0fc0f526d8052f6",
+    "log_hash": "89853aa922b789597c9d1284e3589680c6d1acf3639ab1d29f3a377c87ee9266",
+    "guards": 21
+  },
+  {
+    "module": "PlanarFourier.ManuscriptMainActual",
+    "source_hash": "5685df749f065c45983f62a7ca2e8469f4a5350469889298c2983d35a9a1b202",
+    "object_hash": "31d8cd99407419edf71cbf6f80721ce7a6faaa519eb3debafabd2fc16825331e",
+    "log_hash": "49c757143040483e5b8d3677a6e1d8fd019c56bbc7d14dff499e76a4542621a2",
+    "guards": 1
+  },
+  {
+    "module": "R210.ActualSpectrumConvolution",
+    "source_hash": "475319f71b63d04f8804ccbacbaadd75815f6381d44ea3363b14e7f0901ad5d2",
+    "object_hash": "e78e86faa14629dee8b6811b29524b5c66c29cb0b22ec5279d3a61641a7cde31",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.LocalCommutatorActual",
+    "source_hash": "80171fc40be20bf3b4c31394d0fe401b7a26e5406cd8a6c79e1fdb758ef3caaf",
+    "object_hash": "db695e9721b36ef9dbf5c4acf971164c69da7551b52187ca70f0e0cfe1db0190",
+    "log_hash": "334f1a7ecd0e6a4ac9a08432a022a4a30a5ce3ed2f63d7759918ca9fe9fff066",
+    "guards": 28
+  },
+  {
+    "module": "PlanarFourier.RadialBandIdentity",
+    "source_hash": "7528fed4bbf877feb625fe92839624639d747873ba463df16a4be7f709ea1e51",
+    "object_hash": "dbe2743fd51af7ced5e4ba5a7f3aea9e10f9882a61d5d4f65ff62187f90c4833",
+    "log_hash": "9dc160d3b62abc317014c8cd05db279a7600c65d31cee4790bf8048777c816d4",
+    "guards": 29
+  },
+  {
+    "module": "PlanarFourier.UnitActual",
+    "source_hash": "fe4ef886c1220e61c0ff832ada208f1948b97b0e3e0e3de2cbaaf83c20c74c29",
+    "object_hash": "9e31d86b8278ed083b32a9d8c442233154c11e17303f72807a83e393e7cf3391",
+    "log_hash": "5c7fdf0189c5b7c7c000b66f381b2445e1da2ed97ae654052ef35d8d2459b527",
+    "guards": 41
+  },
+  {
+    "module": "R210.ActualKernelDecay",
+    "source_hash": "9ba633fda1506bc7c4ce1d55d7c09f85c35fa17100703720e70bf5c909306ff3",
+    "object_hash": "a1790787e2233be809767940b2a7f6695f7a718bf3ef81d4cc5c79a375c9906f",
+    "log_hash": "5821adbd568f8e63011ab4656ab7d89166404fdcbdd2402e53f51fa2887c1f1c",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualKernelSobolev",
+    "source_hash": "c0cb37c6044865a58c301ef3f1e5c3ce4a7f32b7c07e8ec2a843e4e93bcc2c59",
+    "object_hash": "f2a9095ffa7f7caf9b7c2e3a52147c11867b4e167fe657fdb657e90a170c779a",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualKernelBessel",
+    "source_hash": "e222e07639c024e65fbefe0bfccf36a7cab6a66df8ee3c49b8161aee22fce10c",
+    "object_hash": "bfda9280c07b7ae5af15cacc824cce5b648bd860f0875a8674570b0afc872e83",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "R210.ActualL2Convolution",
+    "source_hash": "8714c78bb99a6f826a2084d0eadc45c8e923bbd32376237aa10ca0fd0e1cb00d",
+    "object_hash": "a4d83f46ae98d32a87c68d4aec7823eee83225cd3dd3d4f1b7b4e1a846451966",
+    "log_hash": "df645fe4821d430dd0375d3a496db6decb9f419fadd277d5141e2e56ff69913f",
+    "guards": 0
+  },
+  {
+    "module": "PlanarFourier.ApproxIdentity",
+    "source_hash": "b78d16f5037d96647f05b837eae68436a40b99735d167361bc5198db3ca18584",
+    "object_hash": "915f026976dc095ba4b51d2cd1dc3321d098bc087a6306b14ff891d4326a0f0d",
+    "log_hash": "26f84a7087004999444c34256ac929d9acd7c2e939b34c276d920b5b21df8bb1",
+    "guards": 27
+  },
+  {
+    "module": "PlanarFourier.AllRealConvergence",
+    "source_hash": "613a27069307c557951abccd9301220d0592c4b98af15f37eeb01ea7a25f917d",
+    "object_hash": "0df3de0267bb4578a19bf2a1158b8fbef474d982e7f906fd795f53fbd1a5c27b",
+    "log_hash": "f3a8be3d223581935ec8918ff31acdff0cee16b7799605d5460a55dcd5585a35",
+    "guards": 30
+  },
+  {
+    "module": "PlanarFourier.LocalConvergence",
+    "source_hash": "c0a81e08a92858406a40579be1db96d2787111d94782e669e5a93c3ffdec043b",
+    "object_hash": "d49e78bf9e1ec662a5ba6e3594e5b4eee4e0bbafe6ce1361033e0acaf0a3898b",
+    "log_hash": "30c0a695a3e551e6ac75a2250fd52c970029b27e846b09f8e1b056dd284d5dc4",
+    "guards": 9
+  },
+  {
+    "module": "PlanarFourier.ManuscriptFull",
+    "source_hash": "ca56f06e3335866fc955cc17bed28a8b1a13953de06452e45fd6b23a61dff916",
+    "object_hash": "84de8dd8831bde3f2eb6e3bf34d524efa65c42dc35307d3b39eca3e56fae6178",
+    "log_hash": "0a9e6a23b014372ebe9208e1883d5245547501f3704d1e8871d2d52b0f868ef7",
+    "guards": 13
+  },
+  {
+    "module": "PlanarFourier",
+    "source_hash": "2ac46632d8f08a6ed073e6c20422ef8305934d4dfba5aad23c2ad1bdbafe735c",
+    "object_hash": "e9c4c54ad42da73de2048cd7e9d5b8b2db3ced2124d4bada74b17e1264041979",
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guards": 0
+  },
+  {
+    "module": "AuditFullPlanar",
+    "source_hash": "286253a5292b08396f45cf9584e8b3a1422531c75a223afee2c0d3fc86ffce1e",
+    "object_hash": "d6b77a8d3658d4d0ce72752ab1818ca54d695ae5d43b18fcf52477c83749f5a8",
+    "log_hash": "7b7438951ccdc5cc1c62bd04d2476ce8d753ab12ba6fb7b68df70297be41e028",
+    "guards": 20
+  }
+]

@@ -48,6 +48,8 @@ The directory names follow the paper titles. The original Lean module names are 
 
 | A uniform upper bound for acute sets | [Verified full original v1 and independent cold audit](Papers/a-uniform-upper-bound-for-acute-sets/) |
 
+| An Improved Logarithmic Condition for Almost Everywhere Convergence of Planar Spherical Fourier Integrals | [Verified full original v1 and independent cold audit](Papers/an-improved-logarithmic-condition-for-almost-everywhere-convergence-of-planar-spherical-fourier-integrals/) |
+
 ## Verified release — 2026-12-25
 
 The entries marked Verified source and audit each have individually pinned Lean/Mathlib dependencies, per-file SHA-256 manifests, and independent build and axiom-audit records. Follow the reproduction command in the paper directory. Verification covers the actual original mathematical claims described in each audit, not external peer review.
