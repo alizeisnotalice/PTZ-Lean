@@ -1,0 +1,5 @@
+'Caloric.Actual.staticLateContactTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.staticLateContactTest_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.staticLateContactTest_eq_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_staticLateContact_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_static_late_test_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

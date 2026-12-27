@@ -1,0 +1,33 @@
+<source>/Caloric/ActualJWHarmonicSplit.lean:55:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWHarmonicSplit.lean:68:14: warning: This simp argument is unused:
+  MeasureTheory.measureReal_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWHarmonicSplit.lean:87:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWHarmonicSplit.lean:83:5: warning: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Caloric.Actual.jwHitProb_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwHitProb_exterior_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwHitProb_nested_two_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwHitProb_return_mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]

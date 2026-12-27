@@ -1,0 +1,17 @@
+<source>/Caloric/ActualJWExcursionComparison.lean:46:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWExcursionComparison.lean:57:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Caloric.Actual.jw_two_interface_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+<source>/Caloric/ActualJWSublevelComponents.lean:110:17: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Caloric.Actual.jw_proper_sublevel_local_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_sublevel_closure_anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_local_component_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_actual_Green_incident_components' depends on axioms: [propext, Classical.choice, Quot.sound]

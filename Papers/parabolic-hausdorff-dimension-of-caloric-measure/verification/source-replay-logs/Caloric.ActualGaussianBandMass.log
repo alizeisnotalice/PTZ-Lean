@@ -1,0 +1,19 @@
+<source>/Caloric/ActualGaussianBandMass.lean:13:37: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualGaussianBandMass.lean:13:57: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualGaussianBandMass.lean:57:19: warning: This simp argument is unused:
+  Finset.sum_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [g]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

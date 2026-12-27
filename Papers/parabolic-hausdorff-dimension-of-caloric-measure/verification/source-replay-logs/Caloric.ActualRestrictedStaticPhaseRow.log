@@ -1,0 +1,3 @@
+<source>/Caloric/ActualRestrictedStaticPhaseRow.lean:64:2: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

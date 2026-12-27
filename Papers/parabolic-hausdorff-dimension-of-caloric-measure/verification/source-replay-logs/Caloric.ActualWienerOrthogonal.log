@@ -1,0 +1,51 @@
+<source>/Caloric/ActualWienerOrthogonal.lean:153:25: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualWienerOrthogonal.lean:169:45: warning: This simp argument is unused:
+  ← map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [F, ht, X', Y', Y, rotatedRestriction, physicalRestriction, physicalIncrement, hsu, smul_sub]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualWienerOrthogonal.lean:162:79: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualWienerOrthogonal.lean:162:83: warning: Unused tactic linter: `abel` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualWienerOrthogonal.lean:169:55: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualWienerOrthogonal.lean:169:59: warning: Unused tactic linter: `congr 1` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualWienerOrthogonal.lean:169:67: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualWienerOrthogonal.lean:169:71: warning: Unused tactic linter: `abel` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualWienerOrthogonal.lean:162:83: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<source>/Caloric/ActualWienerOrthogonal.lean:169:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<source>/Caloric/ActualWienerOrthogonal.lean:169:71: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<source>/Caloric/ActualWienerOrthogonal.lean:269:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Caloric.Actual.isotropicHeat_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.orthogonal_finite_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.wienerMeasure_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]

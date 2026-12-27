@@ -1,0 +1,37 @@
+<source>/Caloric/ActualNormalizedColumnGlobal.lean:29:29: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<source>/Caloric/ActualNormalizedColumnGlobal.lean:49:35: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualNormalizedColumnGlobal.lean:52:35: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<source>/Caloric/ActualNormalizedColumnGlobal.lean:84:10: warning: `ENNReal.le_tsum` has been deprecated: Use `le_tsum` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] [IsOrderedAddMonoid α] [OrderClosedTopology α] (f : ι → α)
+    (a : ι), f a ≤ ∑' (a : ι), f a
+instead of
+  ∀ {α : Type u_1} {f : α → ℝ≥0∞} (a : α), f a ≤ ∑' (a : α), f a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_tsum` to `le_tsum x`).
+<source>/Caloric/ActualNormalizedColumnGlobal.lean:88:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<source>/Caloric/ActualNormalizedColumnGlobal.lean:133:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

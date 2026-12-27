@@ -1,0 +1,42 @@
+import Caloric.ActualPropTwoPositiveAssembly
+import Caloric.ActualPairFamilySection
+import Caloric.ActualRenewalOldPhaseIntegral
+import Caloric.ActualRenewalActiveEnergyPoint
+import Caloric.ActualRenewalActiveMeasure
+import Caloric.ActualRenewalNormalizedLabels
+import Caloric.ActualFiberJointRowColumn
+import Caloric.ActualJointFamilyDensity
+import Caloric.ActualBinaryParentEnergy
+import Caloric.ActualPairFamilyTransfer
+import Caloric.ActualPairFamilyEnergy
+import Caloric.ActualConditionalMeasureEquality
+
+#print axioms Caloric.Actual.renewalOldPhaseIntegral
+#print axioms Caloric.Actual.renewalNormalizedFullClock_jointMeasurable
+#print axioms Caloric.Actual.renewalNormalizedInputWeight_time_energy
+#print axioms Caloric.Actual.renewalActiveOldInput_energy
+#print axioms Caloric.Actual.renewalNormalizedInputWeight_energy
+#print axioms Caloric.Actual.renewalNormalizedLabelWeight_energy
+#print axioms Caloric.Actual.actual_fiber_joint_row
+#print axioms Caloric.Actual.actual_fiber_joint_column
+#print axioms Caloric.Actual.jointConditionalAction_family_measurable
+#print axioms Caloric.Actual.jointSlicedAction_family_measurable
+#print axioms Caloric.Actual.actualFamilyWeightedOutput_test
+#print axioms Caloric.Actual.actual_family_sliced_joint_density
+#print axioms Caloric.Actual.actualBinaryParentDensity_ae
+#print axioms Caloric.Actual.actualBinaryParentEnergy_averaged
+#print axioms Caloric.Actual.pairFamilyPureDensity_measurable
+#print axioms Caloric.Actual.pairFamilySplitDensity_measurable
+#print axioms Caloric.Actual.pairFamilyPure_actual_density
+#print axioms Caloric.Actual.pairFamilyLeft_actual_density
+#print axioms Caloric.Actual.pairFamilySplit_actual_density
+#print axioms Caloric.Actual.actual_pair_family_split_energy
+#print axioms Caloric.Actual.actual_pair_family_split_norm
+#print axioms Caloric.Actual.actualRationalInterval_generates
+#print axioms Caloric.Actual.actualRationalWindow_cover
+#print axioms Caloric.Actual.actualRationalWindow_mem
+#print axioms Caloric.Actual.actual_conditional_measure_equality
+#print axioms Caloric.Actual.actualPropTwo_positive_assembly
+#print axioms Caloric.Actual.actual_positive_stage_induction
+#print axioms Caloric.Actual.pairFamilyConditional_test
+#print axioms Caloric.Actual.pairFamilyConditional_mass_le

@@ -1,0 +1,64 @@
+<source>/Caloric/ActualJWContourShells.lean:59:57: warning: Variable name `Q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualJWContourShells.lean:136:8: warning: This simp argument is unused:
+  cell
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expanded, JWGridSquare.center]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWContourShells.lean:136:13: warning: This simp argument is unused:
+  expanded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cell, JWGridSquare.center]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWContourShells.lean:137:2: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWContourShells.lean:154:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWContourShells.lean:149:5: warning: Variable name `hNe` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hNe
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualJWContourShells.lean:174:80: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWContourShells.lean:174:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<source>/Caloric/ActualJWContourShells.lean:207:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWContourShells.lean:210:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Caloric.Actual.JWStoppingState.contourCarrier_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.contourDisks_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.contourLaw_measure_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.contourLaw_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.contourLaw_shell_data' depends on axioms: [propext, Classical.choice, Quot.sound]

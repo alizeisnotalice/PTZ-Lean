@@ -1,0 +1,12 @@
+<source>/Caloric/ActualJWStoppedEntropyFromFamily.lean:56:8: warning: Variable name `hBound` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hBound
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Caloric.Actual.JWStoppingState.contourCarrier_zero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.stoppedContour_typeII_sum_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.jw_actual_stopped_entropy_from_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_actual_stoppedEntropy_of_contours' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,86 @@
+import Caloric.ActualListNormalizedPhysicalIdentity
+import Caloric.ActualRenewalFixedAnalyticTail
+import Caloric.ActualRenewalProjectedLiveTailL7
+import Caloric.ActualRenewalPhysicalL7Bounds
+import Caloric.ActualRenewalCorrectionStrong
+import Caloric.ActualRenewalCorrectionInterpolation
+import Caloric.ActualRecordedKernelInputGate
+import Caloric.ActualRenewalFirstRunOpenGate
+import Caloric.ActualRenewalLiteralGroups
+import Caloric.ActualRenewalLiteralInputEnergy
+import Caloric.ActualRenewalLiteralStages
+import Caloric.ActualRenewalLiteralParentEnergy
+import Caloric.ActualRenewalLiteralInputBudget
+import Caloric.ActualRenewalLiteralInputs
+import Caloric.ActualRenewalLiteralStageDomination
+import Caloric.ActualRenewalIsolatedPhysicalIdentity
+import Caloric.ActualRenewalIsolatedPhysicalTests
+
+#print axioms Caloric.Actual.listFixedPhysicalOutput_measurable
+#print axioms Caloric.Actual.listFixedPhysicalJoint_integral
+#print axioms Caloric.Actual.actualListJointTransport_fixedPhysical_integral
+#print axioms Caloric.Actual.renewalFullClock_analyticTail
+#print axioms Caloric.Actual.renewalFixedAnalyticTail_integral
+#print axioms Caloric.Actual.actual_scaled_nested_lintegral
+#print axioms Caloric.Actual.renewalFullClock_nested_lintegral
+#print axioms Caloric.Actual.actual_nested_measurable
+#print axioms Caloric.Actual.actual_prefix_section_receiver
+#print axioms Caloric.Actual.renewalProjectedAggregateLiveTail_normalized_integral
+#print axioms Caloric.Actual.renewalPhysicalOutNormalized_measurable
+#print axioms Caloric.Actual.renewalPhysicalOutNormalized_cancel
+#print axioms Caloric.Actual.renewalPhysicalL7Row_measurable
+#print axioms Caloric.Actual.renewalPhysicalL7Row_finite
+#print axioms Caloric.Actual.renewalPhysicalL7Row_align
+#print axioms Caloric.Actual.renewalPhysicalProjectedL7_row
+#print axioms Caloric.Actual.renewalPhysicalProjectedL7_column
+#print axioms Caloric.Actual.renewalProjectedCorrection_le_live
+#print axioms Caloric.Actual.renewalPhysicalProjectedL7_positive_subkernel
+#print axioms Caloric.Actual.renewalActualCorrection_qNorm
+#print axioms Caloric.Actual.actualCompProd_input_restrict
+#print axioms Caloric.Actual.actualRecordedKernelJoint_input_restrict
+#print axioms Caloric.Actual.renewalComparisonOutputGate_measurable
+#print axioms Caloric.Actual.renewalComparisonOutputGate_eq
+#print axioms Caloric.Actual.renewalActualFirstRun_projected_restrict_open
+#print axioms Caloric.Actual.renewalComparisonCompactJoint_open_eq
+#print axioms Caloric.Actual.renewalLiteralGroup_measurable
+#print axioms Caloric.Actual.renewalLiteralGroup_subset
+#print axioms Caloric.Actual.renewalLiteralGroup_cover
+#print axioms Caloric.Actual.renewalLiteralGroup_disjoint
+#print axioms Caloric.Actual.renewalLiteralRep_mem
+#print axioms Caloric.Actual.renewalLiteralGroup_normalized
+#print axioms Caloric.Actual.renewalLiteralGroup_label_relative
+#print axioms Caloric.Actual.renewalLiteralGroup_parent
+#print axioms Caloric.Actual.renewalPhysicalCantorLabel_parent
+#print axioms Caloric.Actual.renewalLiteralGroupedKernel_label_eq
+#print axioms Caloric.Actual.renewalLiteralGrouped_time_label
+#print axioms Caloric.Actual.renewalLiteralGrouped_support
+#print axioms Caloric.Actual.renewalLiteralInput_canonical_ae
+#print axioms Caloric.Actual.actualLiteralStageKernel_support
+#print axioms Caloric.Actual.actualLiteralStageKernel_closed
+#print axioms Caloric.Actual.actualLiteralStage_group_zero
+#print axioms Caloric.Actual.actualLiteralStage_group_succ
+#print axioms Caloric.Actual.actualLiteralOldDensity_measurable
+#print axioms Caloric.Actual.actualWordParent_measurable
+#print axioms Caloric.Actual.actualWordParent_child
+#print axioms Caloric.Actual.renewalLiteralChildParentKernel
+#print axioms Caloric.Actual.renewalLiteralParentDensity_sum
+#print axioms Caloric.Actual.actualLiteralOldDensity_canonical
+#print axioms Caloric.Actual.actualLiteralOldDensity_energy
+#print axioms Caloric.Actual.actualLiteralSibling_energy
+#print axioms Caloric.Actual.actualLiteralChild_energy_le_parent
+#print axioms Caloric.Actual.actualLiteralStageLocation_support
+#print axioms Caloric.Actual.actualLiteralFullDensity_measurable
+#print axioms Caloric.Actual.actualLiteralFullDensity_ind
+#print axioms Caloric.Actual.actualLiteralStageLocation_ind
+#print axioms Caloric.Actual.actualLiteralInput_descended
+#print axioms Caloric.Actual.actualLiteralInput_olderClosed
+#print axioms Caloric.Actual.actualLiteralInput_adapted
+#print axioms Caloric.Actual.actualLiteralReport_label_eq
+#print axioms Caloric.Actual.actualLiteralStage_full_domination
+#print axioms Caloric.Actual.actualLiteralStage_projected_domination
+#print axioms Caloric.Actual.actualNormalizedCantorRep_physical
+#print axioms Caloric.Actual.actualNormalizedSibling_physical
+#print axioms Caloric.Actual.actualNormalizedIsolatedOutput_physical
+#print axioms Caloric.Actual.physicalSiblingPoint_distinct
+#print axioms Caloric.Actual.actualPhysicalSiblingState_support
+#print axioms Caloric.Actual.actualNormalizedIsolatedOutput_physical_test

@@ -1,0 +1,29 @@
+<source>/Caloric/ActualBGEssentialResolution.lean:87:10: warning: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead
+
+Hint: Replace the deprecated name:
+  continuousOn_iff_continuous_r̵d̲o̲m̲R̲estrict
+<source>/Caloric/ActualBGEssentialResolution.lean:99:25: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualBGEssentialResolution.lean:106:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualBGEssentialResolution.lean:176:10: warning: `BoundedContinuousFunction.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  B̵o̵u̵n̵d̵e̵d̵C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵F̵u̵n̵c̵t̵i̵o̵n̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵n̲e̲g̲_̲a̲p̲p̲l̲y̲
+<source>/Caloric/ActualBGEssentialResolution.lean:176:10: warning: This simp argument is unused:
+  BoundedContinuousFunction.neg_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [integral_neg, I]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

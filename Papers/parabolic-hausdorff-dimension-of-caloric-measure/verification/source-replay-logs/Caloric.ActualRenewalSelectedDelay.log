@@ -1,0 +1,22 @@
+<source>/Caloric/ActualRenewalSelectedDelay.lean:22:50: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<source>/Caloric/ActualRenewalSelectedDelay.lean:19:51: warning: Variable name `hH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualRenewalSelectedDelay.lean:142:48: warning: Variable name `hSub` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hSub
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualRenewalSelectedDelay.lean:147:12: warning: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

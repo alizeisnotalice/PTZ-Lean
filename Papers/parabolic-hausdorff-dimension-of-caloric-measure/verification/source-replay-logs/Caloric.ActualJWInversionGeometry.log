@@ -1,0 +1,3 @@
+<source>/Caloric/ActualJWInversionGeometry.lean:92:2: warning: Try this: intro w hw hExt
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`

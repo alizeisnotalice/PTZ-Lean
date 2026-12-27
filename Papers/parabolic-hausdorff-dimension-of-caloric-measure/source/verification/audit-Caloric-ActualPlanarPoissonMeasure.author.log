@@ -1,0 +1,70 @@
+<source>/Caloric/ActualPlanarPoissonMeasure.lean:20:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualPlanarPoissonMeasure.lean:68:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualPlanarPoissonMeasure.lean:168:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualPlanarPoissonMeasure.lean:169:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualPlanarPoissonMeasure.lean:178:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualPlanarPoissonMeasure.lean:206:35: warning: This simp argument is unused:
+  diskCoordinate.norm_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mem_ball, dist_zero_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualPlanarPoissonMeasure.lean:231:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualPlanarPoissonMeasure.lean:233:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Caloric.Actual.complexBrownianMeasure_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_complex_harmonic_closed_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_unit_disk_Poisson_BCF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_unit_disk_Poisson_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_spatial_unit_disk_Poisson_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticPoisson_kernel_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_spatial_disk_Poisson_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+'Caloric.Actual.renewalEnvironmentScalarReport_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewalFiniteReportTest_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewalFixedExperimentOutput_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewalFixedExperimentOutput_integral_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.renewalFinalReport_group_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewalMixedTerminalReport_group_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewalMixedGroupExperimentOutput_integral_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.renewalMixedTerminalReport_global_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewalMixedTerminalReport_global_label_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewalAggregateJointCorrection_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewalAggregateJointCorrection_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewalAggregateJointCorrection_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewalMixedAggregateCorrection_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualPositiveNorm_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualPositiveNorm_finset_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualPositiveNorm_of_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_finite_sum_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualPositiveNorm_finite_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualPositiveEnergy_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualGroupTimeEnergy_global_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualLabelEnergy_contraction_of_dominating_outputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

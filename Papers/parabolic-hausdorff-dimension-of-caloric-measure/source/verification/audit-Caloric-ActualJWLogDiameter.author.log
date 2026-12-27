@@ -1,0 +1,17 @@
+<source>/Caloric/ActualJWLogDiameter.lean:33:17: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualJWLogDiameter.lean:69:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Caloric.Actual.jwLogEnergy_lower_of_support_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwLogCapacity_upper_of_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_half_square_uniform_robin' depends on axioms: [propext, Classical.choice, Quot.sound]

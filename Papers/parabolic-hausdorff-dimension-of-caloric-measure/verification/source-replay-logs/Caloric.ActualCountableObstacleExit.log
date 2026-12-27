@@ -1,0 +1,6 @@
+<source>/Caloric/ActualCountableObstacleExit.lean:55:4: warning: Unused tactic linter: `change exitTime c (D i)ᶜ z p ≠ ⊤` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualCountableObstacleExit.lean:57:4: warning: Unused tactic linter: `change exitPoint c (D i)ᶜ z p ∈ E` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

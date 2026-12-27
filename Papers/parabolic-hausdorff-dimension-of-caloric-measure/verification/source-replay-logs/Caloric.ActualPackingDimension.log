@@ -1,0 +1,12 @@
+<source>/Caloric/ActualPackingDimension.lean:144:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.finite_packing_mass_bound`:
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualPackingDimension.lean:171:54: warning: Variable name `hpos` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hpos
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

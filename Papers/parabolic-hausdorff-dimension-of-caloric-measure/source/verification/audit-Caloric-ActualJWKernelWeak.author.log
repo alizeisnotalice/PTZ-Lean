@@ -1,0 +1,7 @@
+<source>/Caloric/ActualJWKernelWeak.lean:48:18: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'Caloric.Actual.jwLogKernel_eq_iSup_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwLogEnergy_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwLogEnergy_probability_lsc' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,34 @@
+<source>/Caloric/ActualPairFullPureOutput.lean:25:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<source>/Caloric/ActualPairFullPureOutput.lean:34:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<source>/Caloric/ActualPairFullPureOutput.lean:161:51: warning: `ENNReal.tsum_prod'` has been deprecated: Use `tsum_prod'` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {ι' : Type u_4} [ContinuousAdd α] [T3Space α]
+    {f : ι × ι' → α}, ∑' (p : ι × ι'), f p = ∑' (a : ι) (b : ι'), f (a, b)
+instead of
+  ∀ {α : Type u_1} {β : Type u_2} {f : α × β → ℝ≥0∞}, ∑' (p : α × β), f p = ∑' (a : α) (b : β), f (a, b)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_prod'` to `tsum_prod' x`).
+<source>/Caloric/ActualPairFullPureOutput.lean:173:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualPairFullPureOutput.lean:214:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲

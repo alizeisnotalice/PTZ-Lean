@@ -1,0 +1,3 @@
+'Caloric.Actual.jw_half_square_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_scaled_square_capacity_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_replacement_radius_power' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+<source>/Caloric/ActualPairMediumIntegral.lean:91:77: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualPairMediumIntegral.lean:91:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<source>/Caloric/ActualPairMediumIntegral.lean:165:32: warning: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲

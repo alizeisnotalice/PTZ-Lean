@@ -1,0 +1,38 @@
+import Caloric.ActualRenewalTailScale
+import Caloric.ActualRenewalTailClockScale
+import Caloric.ActualRenewalClockProductScale
+import Caloric.ActualPhysicalJointScale
+#print axioms Caloric.Actual.actualParabolicNormalize_continuous
+#print axioms Caloric.Actual.actualParabolicDenormalize_continuous
+#print axioms Caloric.Actual.actualParabolicDenormalize_normalize
+#print axioms Caloric.Actual.actualParabolicNormalize_denormalize
+#print axioms Caloric.Actual.actualParabolicDenormalize_trajectory
+#print axioms Caloric.Actual.actualParabolicNormalize_trajectory
+#print axioms Caloric.Actual.actualParabolicNormalizedDomain_open
+#print axioms Caloric.Actual.actualParabolicExit_sublevel
+#print axioms Caloric.Actual.actualParabolicExit_scale
+#print axioms Caloric.Actual.actualParabolicExit_finite_iff
+#print axioms Caloric.Actual.actualParabolicExit_record
+#print axioms Caloric.Actual.actualPhysicalHitKernel_parabolic_scale
+#print axioms Caloric.Actual.renewalListScale_div
+#print axioms Caloric.Actual.renewalTailDomain_parabolic_normalization
+#print axioms Caloric.Actual.renewalYoungestLength_pos
+#print axioms Caloric.Actual.renewalYoungestLength_coe
+#print axioms Caloric.Actual.renewalNormalizedYoungestLength
+#print axioms Caloric.Actual.renewalTailClocks_measurable
+#print axioms Caloric.Actual.renewalTailDomain_reindexed
+#print axioms Caloric.Actual.renewalTailA_normalizedYoungest
+#print axioms Caloric.Actual.renewalTailDomain_youngest_normalization
+#print axioms Caloric.Actual.renewalPrefixTailJoin_measurePreserving
+#print axioms Caloric.Actual.renewalPrefixTailJoin_tail
+#print axioms Caloric.Actual.renewalTailClocks_join
+#print axioms Caloric.Actual.renewalPrefixTailJoin_lintegral
+#print axioms Caloric.Actual.actual_time_normalize_volume
+#print axioms Caloric.Actual.actual_time_normalize_density
+#print axioms Caloric.Actual.actual_time_normalize_energy
+#print axioms Caloric.Actual.actualInputState_measurable
+#print axioms Caloric.Actual.actualPhysicalJointHit_lintegral
+#print axioms Caloric.Actual.actualScaledLocationKernel_apply
+#print axioms Caloric.Actual.actualScaledJointState_measurable
+#print axioms Caloric.Actual.actualPhysicalJointHit_parabolic_scale
+#print axioms Caloric.Actual.actualPhysicalJointHit_parabolic_density

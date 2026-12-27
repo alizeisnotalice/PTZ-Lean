@@ -1,0 +1,6 @@
+'Caloric.Actual.JWStoppingState.contourCenters_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.contourCellBalls_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.contourCellBall_disjoint_others' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.JWStoppingState.contourCellBall_inside_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

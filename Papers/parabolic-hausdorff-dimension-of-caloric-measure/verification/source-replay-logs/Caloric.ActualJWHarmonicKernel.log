@@ -1,0 +1,5 @@
+'Caloric.Actual.harmonicMeasure_eval_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicMeasure_nested_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicMeasure_nested_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicMeasure_outside_dirac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicMeasure_frontier_full' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+<source>/Caloric/ActualJWExteriorHarmonic.lean:55:23: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ContinuousLinearMap.coe_restrictScalars', ContinuousLinearMap.toSpanSingleton_apply, jwReForm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

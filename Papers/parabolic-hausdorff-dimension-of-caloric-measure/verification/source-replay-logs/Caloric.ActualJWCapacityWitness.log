@@ -1,0 +1,10 @@
+<source>/Caloric/ActualJWCapacityWitness.lean:56:62: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Caloric.Actual.jwSegment_positive_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.bounded_planar_complement_positive_capacity_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,20 @@
+<source>/Caloric/ActualWindowTransfer.lean:74:6: warning: `ENNReal.tsum_comm` has been deprecated: Use `tsum_comm` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {ι' : Type u_4} [ContinuousAdd α] [T3Space α]
+    {f : ι → ι' → α}, ∑' (a : ι) (b : ι'), f a b = ∑' (b : ι') (a : ι), f a b
+instead of
+  ∀ {α : Type u_1} {β : Type u_2} {f : α → β → ℝ≥0∞}, ∑' (a : α) (b : β), f a b = ∑' (b : β) (a : α), f a b
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_comm` to `tsum_comm x`).
+<source>/Caloric/ActualWindowTransfer.lean:126:6: warning: `ENNReal.tsum_comm` has been deprecated: Use `tsum_comm` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {ι' : Type u_4} [ContinuousAdd α] [T3Space α]
+    {f : ι → ι' → α}, ∑' (a : ι) (b : ι'), f a b = ∑' (b : ι') (a : ι), f a b
+instead of
+  ∀ {α : Type u_1} {β : Type u_2} {f : α → β → ℝ≥0∞}, ∑' (a : α) (b : β), f a b = ∑' (b : β) (a : α), f a b
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_comm` to `tsum_comm x`).

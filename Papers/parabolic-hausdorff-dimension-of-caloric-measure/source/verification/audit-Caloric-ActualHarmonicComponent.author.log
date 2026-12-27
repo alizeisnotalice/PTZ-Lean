@@ -1,0 +1,4 @@
+'Caloric.Actual.harmonic_before_exit_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicMeasure_component_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JonesWolff_bounded_of_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicGap_two_of_JW_connected' depends on axioms: [propext, Classical.choice, Quot.sound]

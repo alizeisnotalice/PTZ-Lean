@@ -1,0 +1,39 @@
+import Caloric.ActualRenewalOpenCorrection
+import Caloric.ActualRenewalJointCorrection
+import Caloric.ActualJointMeasureJensen
+import Caloric.ActualJointMeasureSlices
+import Caloric.ActualKernelInterpolation
+import Caloric.ActualJointSlicedInterpolation
+#print axioms Caloric.Actual.renewalFinalList_open_weight
+#print axioms Caloric.Actual.renewalActualFinalSubmeasure_open
+#print axioms Caloric.Actual.renewalExperimentLiveTail_measurable
+#print axioms Caloric.Actual.renewalActualFinalSubmeasure_le_live_tail
+#print axioms Caloric.Actual.actual_joint_transport_weighted_marginal
+#print axioms Caloric.Actual.renewalExperimentOldClosed_measurable
+#print axioms Caloric.Actual.renewalActualJointCorrectionGate_measurable
+#print axioms Caloric.Actual.renewalActualJointCorrectionGate_weight
+#print axioms Caloric.Actual.renewalActualJointCorrection_le_live
+#print axioms Caloric.Actual.renewalActualJointCorrection_weighted
+#print axioms Caloric.Actual.jointConditionalAction_measurable
+#print axioms Caloric.Actual.actual_joint_conditional_density
+#print axioms Caloric.Actual.actual_conditional_probability_Jensen
+#print axioms Caloric.Actual.actual_joint_conditional_energy
+#print axioms Caloric.Actual.jointOutputSlice_fst
+#print axioms Caloric.Actual.jointOutputSlice_isFinite
+#print axioms Caloric.Actual.jointOutputSlice_sum
+#print axioms Caloric.Actual.jointSlicedAction_measurable
+#print axioms Caloric.Actual.jointOutputSlice_row
+#print axioms Caloric.Actual.actual_sliced_joint_density
+#print axioms Caloric.Actual.jointConditionalAction_slice_zero
+#print axioms Caloric.Actual.jointSlicedAction_power
+#print axioms Caloric.Actual.actual_sliced_joint_energy
+#print axioms Caloric.Actual.actual_geometric_holder
+#print axioms Caloric.Actual.actual_weighted_geometric_holder
+#print axioms Caloric.Actual.actual_positive_kernel_two_holder
+#print axioms Caloric.Actual.actual_positive_kernel_interpolation
+#print axioms Caloric.Actual.paper_interpolation_alpha
+#print axioms Caloric.Actual.jointSlicedAction_eq_active
+#print axioms Caloric.Actual.actual_sliced_joint_geometric_holder
+#print axioms Caloric.Actual.actual_sliced_joint_two_holder
+#print axioms Caloric.Actual.actual_sliced_joint_interpolation
+#print axioms Caloric.Actual.actual_joint_transport_interpolation

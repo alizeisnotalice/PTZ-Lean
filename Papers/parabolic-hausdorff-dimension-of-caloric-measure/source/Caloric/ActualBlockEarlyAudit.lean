@@ -1,0 +1,136 @@
+import Caloric.ActualBlockWindowRestriction
+import Caloric.ActualBlockReferenceRestriction
+import Caloric.ActualComponentExit
+import Caloric.ActualPointEarlyLaplace
+import Caloric.ActualRayEarlyBound
+import Caloric.ActualStripEscapeBound
+import Caloric.ActualPointReturnHalf
+import Caloric.ActualPointArrivalFrame
+import Caloric.ActualPointThenAnchorBudget
+import Caloric.ActualLowerRetainedMass
+import Caloric.ActualWaitThenHitBound
+import Caloric.ActualPeriodicAnchorBudget
+import Caloric.ActualCoordinatePeriodicScale
+import Caloric.ActualLocalObstacleTransfer
+import Caloric.ActualCutTimeNull
+import Caloric.ActualLocalGaugeAssembly
+import Caloric.ActualPeriodicSourceSeams
+import Caloric.ActualLowerCoordinateDimension
+import Caloric.ActualLowerRetainedDomain
+
+#print axioms Caloric.Actual.actualTimeBand
+#print axioms Caloric.Actual.actualTimeBand_closed
+#print axioms Caloric.Actual.actualTimeBand_forward_initial
+#print axioms Caloric.Actual.actualTimeBand_backward_initial
+#print axioms Caloric.Actual.actualBand_initial
+#print axioms Caloric.Actual.actualBlockWindow_exit_of_full
+#print axioms Caloric.Actual.actualBlockWindow_exit_of_cut
+#print axioms Caloric.Actual.actualBlockWindow_caloric_restrict
+#print axioms Caloric.Actual.actualBlockTerminal_exit
+#print axioms Caloric.Actual.actualBlockReference_forward_restrict
+#print axioms Caloric.Actual.actualBlockReference_backward_restrict
+#print axioms Caloric.Actual.actualBlockRestriction_exhaustion
+#print axioms Caloric.Actual.actual_component_open
+#print axioms Caloric.Actual.actual_component_exitTime
+#print axioms Caloric.Actual.actual_component_caloric
+#print axioms Caloric.Actual.actualPointTimeLaw_Iic
+#print axioms Caloric.Actual.actualPointTimeLaw_unit_early
+#print axioms Caloric.Actual.actual_lower_exp_small
+#print axioms Caloric.Actual.actualRayEarly_laplace_bound
+#print axioms Caloric.Actual.actualRayEarly_sharp_exponent
+#print axioms Caloric.Actual.actualPointEarly_distance
+#print axioms Caloric.Actual.actualScalarCenteredStrip
+#print axioms Caloric.Actual.actualScalarCenteredStrip_open
+#print axioms Caloric.Actual.actualScalarStrip_hit_le_two_points
+#print axioms Caloric.Actual.actualScalarCenteredStrip_escape
+#print axioms Caloric.Actual.actualCoordinateCenteredStrip_escape
+#print axioms Caloric.Actual.actualSourceStrip_escape_small
+#print axioms Caloric.Actual.actual_pointReturn_one_tail_half
+#print axioms Caloric.Actual.actual_pointReturn_half_before_one
+#print axioms Caloric.Actual.actual_pointReturn_one_tail_lt_three_quarters
+#print axioms Caloric.Actual.actual_pointReturn_quarter_before_one
+#print axioms Caloric.Actual.actualPointArrivalTime
+#print axioms Caloric.Actual.actualPointArrivalEvent
+#print axioms Caloric.Actual.actualPointArrivalState
+#print axioms Caloric.Actual.actualPointArrivalFullFrame
+#print axioms Caloric.Actual.actualPointArrivalLaw
+#print axioms Caloric.Actual.actualPointArrivalStateLaw
+#print axioms Caloric.Actual.actualPointArrival_raw_measurable
+#print axioms Caloric.Actual.actualPointArrivalTime_measurable
+#print axioms Caloric.Actual.actualPointArrivalEvent_measurable
+#print axioms Caloric.Actual.actualPointArrivalState_measurable
+#print axioms Caloric.Actual.actualPointArrivalFrame_measurable
+#print axioms Caloric.Actual.actualPointArrivalEvent_eq
+#print axioms Caloric.Actual.actualPointArrival_fullFrame_law
+#print axioms Caloric.Actual.actualPointArrivalStateLaw_mass
+#print axioms Caloric.Actual.actualPointArrivalStateLaw_support
+#print axioms Caloric.Actual.actualAnchorAfterArrivalState
+#print axioms Caloric.Actual.actualAnchorAfterArrivalState_measurable
+#print axioms Caloric.Actual.actualAnchorAfterArrivalEvent
+#print axioms Caloric.Actual.actualAnchorAfterArrivalEvent_measurable
+#print axioms Caloric.Actual.actual_point_anchor_frame_mass_exact
+#print axioms Caloric.Actual.actual_point_anchor_frame_le_six
+#print axioms Caloric.Actual.actual_point_then_anchor_six
+#print axioms Caloric.Actual.actual_point_then_anchor_six_strict
+#print axioms Caloric.Actual.actual_lower_absorption_six
+#print axioms Caloric.Actual.actual_lower_absorption_early
+#print axioms Caloric.Actual.actualRightPole_time_sublevel
+#print axioms Caloric.Actual.actual_lower_retained_interval_mass
+#print axioms Caloric.Actual.actual_lower_choose_retained_interval
+#print axioms Caloric.Actual.actual_wait_then_hit_bound
+#print axioms Caloric.Actual.actual_nearest_integer
+#print axioms Caloric.Actual.actualSourceBlock
+#print axioms Caloric.Actual.actualSourceBlock_closed
+#print axioms Caloric.Actual.actualSourceBlock_anchor
+#print axioms Caloric.Actual.actualPeriodic_next_block
+#print axioms Caloric.Actual.actualPeriodic_anchor_in_block
+#print axioms Caloric.Actual.actualPeriodic_forward_fourteen
+#print axioms Caloric.Actual.actualPeriodic_both_clocks_fourteen
+#print axioms Caloric.Actual.actualSourceBlock_compact
+#print axioms Caloric.Actual.actualPhysicalCantor_unit_bound
+#print axioms Caloric.Actual.actualSourcePeriodic_fourteen
+#print axioms Caloric.Actual.actualParabolicDenormalize_dist
+#print axioms Caloric.Actual.actualParabolicDilation
+#print axioms Caloric.Actual.actualParabolicDilation_surjective
+#print axioms Caloric.Actual.actualParabolicDilation_map_gauge_ac
+#print axioms Caloric.Actual.actualForwardScaled_caloric
+#print axioms Caloric.Actual.actualForwardScaled_hitBy
+#print axioms Caloric.Actual.actualPeriodicAxisShift
+#print axioms Caloric.Actual.actualSourceScaledPeriodic
+#print axioms Caloric.Actual.actualSourceScaledPeriodic_membership
+#print axioms Caloric.Actual.actualSourceScaledPeriodic_closed
+#print axioms Caloric.Actual.actualSourceScaledPeriodic_symmetry
+#print axioms Caloric.Actual.actualSourceScaledPeriodic_forward_gauge
+#print axioms Caloric.Actual.actualSourceScaledPeriodic_gauge
+#print axioms Caloric.Actual.actualSourceScaledPeriodic_fourteen
+#print axioms Caloric.Actual.actual_exitPoint_joint_measurable
+#print axioms Caloric.Actual.actual_local_future_null
+#print axioms Caloric.Actual.actual_local_shifted_exit
+#print axioms Caloric.Actual.actual_local_obstacle_null
+#print axioms Caloric.Actual.actual_local_cut_obstacle_null
+#print axioms Caloric.Actual.actual_cut_time_null
+#print axioms Caloric.Actual.actual_coordinate_null_carrier
+#print axioms Caloric.Actual.actual_local_gauge_assembly
+#print axioms Caloric.Actual.actualPeriodicRealCarrier
+#print axioms Caloric.Actual.actualPeriodicRealCarrier_measurable
+#print axioms Caloric.Actual.actualPeriodicRealCarrier_null
+#print axioms Caloric.Actual.actualPeriodicRealCarrier_halfInteger_avoid
+#print axioms Caloric.Actual.actualAbsorbingCantor_quarter
+#print axioms Caloric.Actual.actualPeriodicObstacle_carrier
+#print axioms Caloric.Actual.actualScaledRealCarrier
+#print axioms Caloric.Actual.actualScaledRealCarrier_measurable
+#print axioms Caloric.Actual.actualScaledRealCarrier_null
+#print axioms Caloric.Actual.actualSourceScaledPeriodic_carrier
+#print axioms Caloric.Actual.actualSourceScaledPeriodic_spatial_seam
+#print axioms Caloric.Actual.actualSourceScaledPeriodic_time_seam_null
+#print axioms Caloric.Actual.actual_retained_gauge_upperDim
+#print axioms Caloric.Actual.actual_retained_coordinate_upperDim
+#print axioms Caloric.Actual.actualCoordinateHomeomorph
+#print axioms Caloric.Actual.actualCoordinateProduct_connected
+#print axioms Caloric.Actual.actualLowerTerminalDomain
+#print axioms Caloric.Actual.actualLowerComponent
+#print axioms Caloric.Actual.actualLowerTerminal_open
+#print axioms Caloric.Actual.actualLowerComponent_open
+#print axioms Caloric.Actual.actualLowerRightPole_inside
+#print axioms Caloric.Actual.actualLowerComponent_connected
+#print axioms Caloric.Actual.actualLower_selected_coordinate

@@ -1,0 +1,17 @@
+import Caloric.ActualPairOutput
+
+#print axioms Caloric.Actual.pairStay_zero_nonpos
+#print axioms Caloric.Actual.pairCross_zero_nonpos
+#print axioms Caloric.Actual.actualPairOneReleaseOutput_measurable
+#print axioms Caloric.Actual.exteriorReleaseFlux_joint_measurable
+#print axioms Caloric.Actual.actualPairOneReleaseComparison_measurable
+#print axioms Caloric.Actual.actualPairReceivedAge_measurable
+#print axioms Caloric.Actual.actualPairClosedAge_measurable
+#print axioms Caloric.Actual.actualPairClosedOutput_measurable
+#print axioms Caloric.Actual.actualPairClosedComparison_measurable
+#print axioms Caloric.Actual.actualPairReceivedAge_shift
+#print axioms Caloric.Actual.actualPairOneReleaseOutput_shift
+#print axioms Caloric.Actual.actualPairOneReleaseComparison_shift
+#print axioms Caloric.Actual.actualPairReceivedAge_zero
+#print axioms Caloric.Actual.one_release_comparison_weight
+#print axioms Caloric.Actual.actual_closed_comparison_pair

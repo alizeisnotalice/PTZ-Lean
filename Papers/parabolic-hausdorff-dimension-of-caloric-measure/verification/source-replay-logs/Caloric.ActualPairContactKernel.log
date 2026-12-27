@@ -1,0 +1,22 @@
+<source>/Caloric/ActualPairContactKernel.lean:75:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<source>/Caloric/ActualPairContactKernel.lean:240:64: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<source>/Caloric/ActualPairContactKernel.lean:240:81: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairRunEvent, pairRunDuration, pairRunRecord, pairRun, Set.mem_setOf_eq, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualPairContactKernel.lean:240:90: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairRunEvent, pairRunDuration, pairRunRecord, pairRun, Set.mem_setOf_eq, Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

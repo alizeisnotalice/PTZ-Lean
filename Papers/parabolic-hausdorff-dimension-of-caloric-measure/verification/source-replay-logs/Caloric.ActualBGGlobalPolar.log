@@ -1,0 +1,3 @@
+<source>/Caloric/ActualBGGlobalPolar.lean:87:6: warning: Try this: intro z hz hf
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`

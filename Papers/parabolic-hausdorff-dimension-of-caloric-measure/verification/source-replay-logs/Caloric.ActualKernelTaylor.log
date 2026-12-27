@@ -1,0 +1,7 @@
+<source>/Caloric/ActualKernelTaylor.lean:64:46: warning: This simp argument is unused:
+  real_inner_self_eq_norm_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [inner_add_left, real_inner_smul_left, Pi.mul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

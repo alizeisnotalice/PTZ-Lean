@@ -1,0 +1,16 @@
+<source>/Caloric/ActualReleaseOccupancyGlobal.lean:19:8: warning: `ENNReal.tsum_eq_zero` has been deprecated: Use `tsum_eq_zero_iff` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α],
+    ∑' (i : ι), f i = 0 ↔ ∀ (i : ι), f i = 0
+instead of
+  ∀ {α : Type u_1} {f : α → ℝ≥0∞}, ∑' (i : α), f i = 0 ↔ ∀ (i : α), f i = 0
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_eq_zero` to `tsum_eq_zero_iff x`).
+<source>/Caloric/ActualReleaseOccupancyGlobal.lean:55:32: warning: `MeasureTheory.Measure.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲

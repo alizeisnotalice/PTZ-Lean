@@ -1,0 +1,40 @@
+<source>/Caloric/ActualJWEquilibrium.lean:21:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.jwLogKernel_isometry`:
+  [MeasurableSpace X]
+  [MeasurableSpace Y]
+  [BorelSpace X]
+  [BorelSpace Y]
+  [SecondCountableTopology X]
+  [SecondCountableTopology Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  X] [MeasurableSpace
+  Y] [BorelSpace X] [BorelSpace Y] [SecondCountableTopology X] [SecondCountableTopology Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualJWEquilibrium.lean:48:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWEquilibrium.lean:68:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWEquilibrium.lean:78:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Caloric.Actual.jwLogEnergy_map_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_compact_energy_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_compact_energy_minimizer_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+<source>/Caloric/ActualJWContourSelection.lean:2:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+<source>/Caloric/ActualJWContourSelection.lean:52:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWContourSelection.lean:52:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWContourSelection.lean:66:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWContourSelection.lean:52:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<source>/Caloric/ActualJWContourSelection.lean:66:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<source>/Caloric/ActualJWContourSelection.lean:89:5: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Caloric.Actual.jw_contour_scalar_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_typeII_boundary_selected' depends on axioms: [propext, Classical.choice, Quot.sound]

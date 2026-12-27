@@ -1,0 +1,20 @@
+import Caloric.ActualTwoMixtureError
+import Caloric.ActualPairErrorResponse
+import Caloric.ActualPairErrorTransport
+
+#print axioms Caloric.Actual.pairReleaseError_measurable
+#print axioms Caloric.Actual.pairReleaseError_mass
+#print axioms Caloric.Actual.pairReleaseError_zero_nonpos
+#print axioms Caloric.Actual.actualWeightedReleaseError_measurable
+#print axioms Caloric.Actual.actualWeightedReleaseError_shift
+#print axioms Caloric.Actual.actualOneReleaseError_bound
+#print axioms Caloric.Actual.actual_weighted_release_error_mass
+#print axioms Caloric.Actual.actual_closed_pair_error_bound
+#print axioms Caloric.Actual.actualPairErrorTransfer_measurable
+#print axioms Caloric.Actual.actualPairErrorTransfer_shift
+#print axioms Caloric.Actual.physicalReceivingInterval_disjoint
+#print axioms Caloric.Actual.actualPairErrorTransfer_physical
+#print axioms Caloric.Actual.actual_pair_error_transfer_row
+#print axioms Caloric.Actual.actual_closed_pair_error_cycle
+#print axioms Caloric.Actual.actual_pair_expected_cycle_error
+

@@ -1,0 +1,5 @@
+'Caloric.Actual.renewal_shift_zero_of_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewal_shift_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewal_exitTime_zero_of_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewal_static_frame_all_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.renewal_static_frame_selected' depends on axioms: [propext, Classical.choice, Quot.sound]

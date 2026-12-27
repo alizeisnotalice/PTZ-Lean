@@ -1,0 +1,9 @@
+<source>/Caloric/ActualJWAngleLogIntegral.lean:76:17: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWAngleLogIntegral.lean:76:21: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWAngleLogIntegral.lean:76:21: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`

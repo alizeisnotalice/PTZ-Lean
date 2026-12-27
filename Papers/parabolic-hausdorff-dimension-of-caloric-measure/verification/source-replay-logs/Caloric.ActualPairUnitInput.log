@@ -1,0 +1,60 @@
+<source>/Caloric/ActualPairUnitInput.lean:92:89: warning: `ENNReal.tsum_prod'` has been deprecated: Use `tsum_prod'` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {ι' : Type u_4} [ContinuousAdd α] [T3Space α]
+    {f : ι × ι' → α}, ∑' (p : ι × ι'), f p = ∑' (a : ι) (b : ι'), f (a, b)
+instead of
+  ∀ {α : Type u_1} {β : Type u_2} {f : α × β → ℝ≥0∞}, ∑' (p : α × β), f p = ∑' (a : α) (b : β), f (a, b)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_prod'` to `tsum_prod' x`).
+<source>/Caloric/ActualPairUnitInput.lean:93:59: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualPairUnitInput.lean:93:70: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<source>/Caloric/ActualPairUnitInput.lean:93:78: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<source>/Caloric/ActualPairUnitInput.lean:93:59: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tsum_fintype, Fintype.sum_bool, pairUnitWeights, if_true, if_neg (by decide : true ≠ false),
+    one_mul, zero_mul, lintegral_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualPairUnitInput.lean:120:88: warning: `ENNReal.tsum_prod'` has been deprecated: Use `tsum_prod'` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {ι' : Type u_4} [ContinuousAdd α] [T3Space α]
+    {f : ι × ι' → α}, ∑' (p : ι × ι'), f p = ∑' (a : ι) (b : ι'), f (a, b)
+instead of
+  ∀ {α : Type u_1} {β : Type u_2} {f : α × β → ℝ≥0∞}, ∑' (p : α × β), f p = ∑' (a : α) (b : β), f (a, b)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_prod'` to `tsum_prod' x`).
+<source>/Caloric/ActualPairUnitInput.lean:121:59: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualPairUnitInput.lean:121:70: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<source>/Caloric/ActualPairUnitInput.lean:121:78: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<source>/Caloric/ActualPairUnitInput.lean:121:59: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tsum_fintype, Fintype.sum_bool, pairUnitWeights, if_true, if_neg (by decide : true ≠ false),
+    one_mul, zero_mul, lintegral_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

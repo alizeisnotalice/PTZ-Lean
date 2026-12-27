@@ -1,0 +1,13 @@
+<source>/Caloric/JWTreeGrid.lean:60:33: warning: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/JWTreeGrid.lean:64:8: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Int.card_Icc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

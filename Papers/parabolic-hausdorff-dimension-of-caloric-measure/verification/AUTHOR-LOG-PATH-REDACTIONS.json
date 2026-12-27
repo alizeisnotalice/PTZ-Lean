@@ -1,0 +1,467 @@
+[
+  {
+    "file": "verification/audit-Caloric-ActualJWLogDiameter.author.log",
+    "original_sha256": "834d70731b80cfc3aa6363ed9d1e5c41a9e49f78ebc2102bf083c1d43aedab56",
+    "published_sha256": "a6bc22db6295f4553f05572365440e1685b5e48400dd8e9a6c1d19a991e60b9c"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualPoissonRadialClose.author.log",
+    "original_sha256": "3b8d188c221e261895a12d554459baad67266661bc39ea655b5d89e9adcfd658",
+    "published_sha256": "6c827fe0ae5af19c2164fca1837b24184461bd98854e007362b8096214a6a6df"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWInitialMassLedger.author.log",
+    "original_sha256": "13244235128d09c4ad19eecdf3dd7a74d80f80afb78f3e643c5cdede1e16c31b",
+    "published_sha256": "5ba04fc99d40c70d85547302d0799cc6fb8c89aefb8eceeee8e6104a62abe541"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWSpatialUnitAbsorption.author.log",
+    "original_sha256": "0eeb74de4786eeadcabafd406df9c4243a73596b5fdc1ac40014c26f7f6a0172",
+    "published_sha256": "dfae12e3b76f50d0f3f22e983256ddb42c9546b5022a3ab371f9de25aa9562f4"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStokesPolar.author.log",
+    "original_sha256": "3a904bd6f8ce7ce3e6814a9a6a904b4db1283a8e096976c9e39485bb8a0c9f77",
+    "published_sha256": "78b78b157790fe9d80198fee96678f94023a4ab234c16f4acbcd472b3de24a5a"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWEquilibriumPotential.author.log",
+    "original_sha256": "2bc6549f9c7de9cff2429493adaa0d99fc02525d7a48f8d1a1ce76f24eee9bd8",
+    "published_sha256": "f02c42649a20d03fad143daf400eaba9d50f39e2442fa6c8ec06d00a821f8619"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWGridInfinityReplacement.author.log",
+    "original_sha256": "c12f490d1b3dbd416a657a573d2b14f2728116b56b207e4e3e760d8bb8192468",
+    "published_sha256": "f4010d0a85bc667cc61ed28e06f55bdc108f8b45ad0a6b4d4943f2d45e04938a"
+  },
+  {
+    "file": "verification/audit-Caloric-JWTreeEuclideanContent.author.log",
+    "original_sha256": "c4b5ae64aa158338815c26dadda5c0dba3d38e6587d2b066f8b76f2b4573cfdd",
+    "published_sha256": "4dc8ef5be5dfe816146f36901f25be93dd7292234e728024ce696b3b24f49c07"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWLogEnergy.author.log",
+    "original_sha256": "9546e78318b3548746f39289a88a2e2368e56cbe6fccbdb20acd93bd266e126a",
+    "published_sha256": "41dc989513b11e7931d815a0388e2a37ffaa75d95d6178d16ec93f650733ac46"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualBourgainGap.author.log",
+    "original_sha256": "e732c2701993a19698e9be7731e3d7da435e82c817300471614b50c92023a804",
+    "published_sha256": "ccfddb72cf887f73b9204ec751cfe13938300aad4c93600dd35d8a4ece901318"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWGreenWeightedCritical.author.log",
+    "original_sha256": "05aeb3d12418233d22d9ebc947baa56b8468d5b5d40e2501ba8fc51a086aee33",
+    "published_sha256": "dbe4ee63f261094ca84ce7bd9c2990302b9a12f18e37dce9c79102f9d8382e9e"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWContourProofData.author.log",
+    "original_sha256": "e48a33f05dcc345cc42859b21a0b95c12138470957f2e7d4f46d5ab181f9d424",
+    "published_sha256": "db385ceeb5606998d4dd79aa2e20d2446b6b835d6a06a2c5bb50f1bc5dffd051"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWKernelWeak.author.log",
+    "original_sha256": "7b282366c63e72c165297dfc6ac1f72da4e6f9f6eb66bdaaa76830522d5249c0",
+    "published_sha256": "76afe7c7605c07a71e8170b353506297cadeee54b4f0d5e804ebc38a7fa2a205"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualWienerOrthogonal.author.log",
+    "original_sha256": "3d85b27239e5dbc77adb573bd85f2f8d100357a7800b1f2ebc20b7a48c20ad59",
+    "published_sha256": "8c6a8be0bb0e7c155557e24eecdf632298052fe68a957471dc535c066e68cd85"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWContourChart.author.log",
+    "original_sha256": "61eec42babeac50c2d283b38bc066e2118e47840935f9e6a352a59914236ad06",
+    "published_sha256": "68514d0311781f501ad84cf2bd29bfa8268bea1b8d14fd4cf853ed1ad7f23dd9"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStateLocalMain.author.log",
+    "original_sha256": "b3d4918b245b604525864a0f133258cd7f40c062309b5d3050aa603d4307e8d7",
+    "published_sha256": "00b895fb7c3e3e7ad90b3f3fc494d9a7acfeac2be44aa99cf33aef9283daaa01"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualEllipticStoppedMean.author.log",
+    "original_sha256": "9343c9e98aa2e3f555cf4aa7c13afc4897fcfe4115591c26602354fba4af5667",
+    "published_sha256": "cfda712e01be36329770b31f9a8df89dc90ea3140806276561984b7150a0c736"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWInitialPositive.author.log",
+    "original_sha256": "89f9c2d964746f05bf388bc2977b6be7ab2500a5d5e1da19e29da14d463c4246",
+    "published_sha256": "2275b4cdf1205b66702dc47882808c55f6eb5027909de0ac14f2071c3429c131"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWGridInfinityLaw.author.log",
+    "original_sha256": "ac0003329a80b02e136a9522f6f94938b6a2a8106e641c79045200fb09ff414f",
+    "published_sha256": "5e39b4fa9cab1beb046a33b082aa2c2e582ecfd9eb41c0df52bc6e512cb6ea10"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualPlanarPoissonMeasure.author.log",
+    "original_sha256": "e4f7e55b2875acd8050cd260d31d2cbeccadecebc041b4e61bb5dc1ba2c20f78",
+    "published_sha256": "678b06ebd31b3689cb358cf48f6c9085cb104664b344c5954c96eaca06465702"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualEllipticPoissonApprox.author.log",
+    "original_sha256": "cedc4149da888df59c8ba16a226fffef4c2e8bafe5311aaeb7393595d79a15de",
+    "published_sha256": "2d801b3dc3e149ea7f873cc9c37c1cefa9e1eb9a4216793a4f640f4f8cdca6c1"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWContourSelection.author.log",
+    "original_sha256": "2df91f92ca1c7b28a779ddd44078924b123bca03b0f0794ddd4e23dcf254cf20",
+    "published_sha256": "2b565c6726ae7eb421870954ce7ca82dc0256603a96edf7dae9b440610cf81e9"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualGaussianGeneratorMoments.author.log",
+    "original_sha256": "fbc72a24fbed71d97786246ea44b66e3ccb5c31a8ead01902e1d062364b86fe9",
+    "published_sha256": "12f9a0795d79233f880a685c72af0e9c2a55345b7e25ff6d61ad4d695ba5692b"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWHarmonicSplit.author.log",
+    "original_sha256": "946450ca09c535e8571047d9ea8891c150286aa05a4969a5673bd3dd15e3b189",
+    "published_sha256": "e7a4ea6e409e6420c5da7f701e0bf9abcefc67a4a9f70eb212605d16f5681467"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStoppedContourSelection.author.log",
+    "original_sha256": "7c4300573eb95675d9d734336edef9945be4629e09e2c48c2deca80f5fdec5d9",
+    "published_sha256": "da4c36cd30cd9ed7c42357ad6b00899dde08b40e00dd301a2d6c68634f5ff1d7"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWGridInclusion.author.log",
+    "original_sha256": "f840d30576f3a8ad9e761e76f1d988f03f619b41deb1d02b839d9f6e62848d32",
+    "published_sha256": "2bcc058db2f68a5408988533a6b580cc53111f7258671d7a1b86f00c455a18d1"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualPlanarPerronOrder.author.log",
+    "original_sha256": "c8f20b3ba7e371e005fa74aa9181daff4e696edadcb406a3c5d3f581ada0dd74",
+    "published_sha256": "5230b9120796510bd99645394b607f016a821cd2f06edaae9d595bac5d7972a3"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualPlanarPerronCandidates.author.log",
+    "original_sha256": "7aa07328c52be279cfbfdf5a302dab9668904526fc1e2c8d77f6a040c5736fcb",
+    "published_sha256": "254a0c27fccaa8a11cee79a1b8e40cb9400826e452c695e3f9b526cddc726147"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWLocalReturn.author.log",
+    "original_sha256": "4f95984cfd8874e1585a36e9dc3ae309d570f37576d94d176698e67dce79d2ae",
+    "published_sha256": "cbdd9269798fd783bc35494ac82a08da6b6f4042324d3b9df2c691b423c4254f"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWGridStopGeometry.author.log",
+    "original_sha256": "8def640dfa023cb7ec541167732dcb24625ad67f273e1f576d6bfbf280c1e80b",
+    "published_sha256": "3d45a4f17a5afc44708ef366af59cf5c6c66aa814b197f85a6c785a3b0f94e0c"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualPlanarHarmonicExit.author.log",
+    "original_sha256": "f8d94bbd741878e4c61dec3c641ac848fb9a36edbf6bd2ebdd981ecfc7150429",
+    "published_sha256": "0c967e2ea8e4cc2cac5849f0e89f3a807b87b3cd40e38cc2e1f3369f26237ca0"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWPeriodicGrid.author.log",
+    "original_sha256": "c7ca0699664e117bb8f6f6277de90505389357c68afee9d9986e6bbf000bed7d",
+    "published_sha256": "399b9db74f76db31fb7ed1f1b97621164fd172e9bf523ef3d4de8a6665a563b7"
+  },
+  {
+    "file": "verification/audit-Caloric-JWTreeLogCapacity.author.log",
+    "original_sha256": "e0ebcc84b494b9ef2ec8d733fab90c2bdeae009c5be77d0fc328123089d98aac",
+    "published_sha256": "b78a72434c6b83a4da90b051f9c09f37a5b354479cb1be8362d94b00469b26ce"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWHarmonicMonotone.author.log",
+    "original_sha256": "4ce563778da40d333c17f34283864231cc760bab35843ce97e49d731a2cdfffd",
+    "published_sha256": "95530377878937960fbdaa7c748b3d4938fe4c7ebba80aa4776ce22ad708e6a5"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWClassStopped.author.log",
+    "original_sha256": "bf3e6922f91dd8016fce78ef496cc4dfd5c0fdae50ee1cd7efe96f78c3104b87",
+    "published_sha256": "1ba2b86c6441c0591bc5b584fb158a466f14c68c0c68cb0d91647d57ecb4b914"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualHarmonicDisk.author.log",
+    "original_sha256": "2209db62a561cf9a4310d5e3eb2a7d624e1c4d987139685f05683c860e85cc77",
+    "published_sha256": "21130cb239e110fa9e5b8c7d1f67973963cc0f68096788a90405e33c6bd6d157"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualEllipticCircleLaw.author.log",
+    "original_sha256": "002db08604006b9a7b8423fbf996f52dbe679d2beb60c158ccf79d23d07c0b18",
+    "published_sha256": "59dcb5c08ffc627d82830207699d14534f1326d16abe3ad8fd99031f2a7e5d0a"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStoppedContourLocal.author.log",
+    "original_sha256": "94e715c30a18b8fc07f83a7a33f9fadcc24b5ab12b1eb933779d4fb9f2529bb9",
+    "published_sha256": "44f89d1ca3e418524ae948fb23e17ada3d593328f9018055f9ef6a8cd461f0df"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWCellPhysicalReplacement.author.log",
+    "original_sha256": "de8ab1e2021b6d5aa78dd7e62bf626a786e55c77c2459977926583c20a44036e",
+    "published_sha256": "acec9e6a2c5d451ad1c9eb54406f3b13d009a3d9b606c31c1b299540599a5b71"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWLocalUniformParameters.author.log",
+    "original_sha256": "5f8c9d2ba35b34265cc98f9d26c19f1dedbbeffd8ed19d79592cafd45c894067",
+    "published_sha256": "27050ffc597415c6b72cca84b4c7fe1931278e249d0b2ed775c29deb437253a8"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWLocalRatio.author.log",
+    "original_sha256": "4906821ff555247d40b5e22fe2eaceddbdcd31b8be048c6376bc3b1d6baa3568",
+    "published_sha256": "33d88d6eb86d8b468c4989f9d9fb6dd04fe91a571fa419488312233e80b1b159"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWSublevelMerge.author.log",
+    "original_sha256": "3098a1a5f1a3dfed38db591cba2f394364600890b7a8f6bdf5ae33e2e00be849",
+    "published_sha256": "8775d32ef8189eea89f1184adef8b82ae59924e7ef8987c0d1fb44e973b2f4cc"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWInitialActual.author.log",
+    "original_sha256": "5eee58115f54062b585a6976fa48003e3d6ebd12e3b3104a1d5099df2f21f0ff",
+    "published_sha256": "f07f06e96e279d8929784486a9bfd21bef7d3d0095f4c0d7bf1c7b7b97511118"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWLogClip.author.log",
+    "original_sha256": "8e6c706747c621f02576117e53b56a1799760bcd9745b51cde1eb3c2278c0386",
+    "published_sha256": "619706124e538dda91376037eb69e992b510c900918a67245aa07c50214ba322"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualHarmonicTruncation.author.log",
+    "original_sha256": "3f11cc83d59743f75b2f5917188b4efe213c3b47a995c79836d007ad69195ce7",
+    "published_sha256": "f05ed12db7738e6c90dd2d58695e1067903904f0bf377f638876c195eb0a120b"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWExcursionComparison.author.log",
+    "original_sha256": "b64bce9fca9416381b2e6686e528611fcc028d5bcb4f7e849de5433ad027acd9",
+    "published_sha256": "9fa1b9fd876b608996fffe453af727432612f8d7d4274b9a93fdbcd9c071afd6"
+  },
+  {
+    "file": "verification/audit-Caloric-JWTreeQuantitative.author.log",
+    "original_sha256": "48c4e97e3e858e89349050b5178ef8ab8b11e1e71af9bb8f47a75257a47f10f7",
+    "published_sha256": "8a9af33e14141ad6aa659cc26d8d8ee4cea24a71d4bfe6776ac0f456686c8bfc"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWContourMassBudget.author.log",
+    "original_sha256": "1dbf2caa52765b58902cf83cc8fe0f1ad5ce5a450b70c202749b02e799a7608f",
+    "published_sha256": "f4ee6d4c3204e382e780a8ac9093ca4276de4302c0b619d2144957ce3eb56514"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWEquilibrium.author.log",
+    "original_sha256": "9332f043c6953edae7a505d0d423a7d08b506f4339bf8750e69886ed271b618c",
+    "published_sha256": "88798ecab25d54ec35a39c2beed3d405508aa02280f6e9ed10c1c1007130d639"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualEllipticMeanTransfer.author.log",
+    "original_sha256": "60ae573e5f71d4911f0610a83367367d244671a159f8ebdc2617fc759bcbe447",
+    "published_sha256": "02b5bd38f43773778f882beb689b06fde7e93c95d8707490fcd98397c3fc3537"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWCapacityNull.author.log",
+    "original_sha256": "eea87476696985206d635e724379e031930cdba51d167622b4e394787ad02a1f",
+    "published_sha256": "5d9ab31a5a1188528b9c2019279f1e5b8b4f8e9dd4498399ec96f15b3fe9c8f5"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStoppingArithmetic.author.log",
+    "original_sha256": "912c8a82a5f222312b9b5eb4d6284afdcdca1b5a16added29536da4c5631799f",
+    "published_sha256": "43fca6466f93e51fa7f06015c5f4f0697a7c27653cddabc03fa47ea8a30a8344"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWInfinityEnergyScaling.author.log",
+    "original_sha256": "4d1b6a3b42f6a798b689180eacf2b1f1a688e8d9469f32425fe757d9ad95d894",
+    "published_sha256": "4c273b754b596d26c11b940702ba08670c76baa506ed3eabb4b8f4d9fb7008aa"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWSublevelComponents.author.log",
+    "original_sha256": "4a84cbfd3b254b5989776fef52dbc958310b38d20233525790f09df5bae06927",
+    "published_sha256": "5301cf21db9c15519adb040c10c4e172ce2c230e2cedf6f5c26660ee6933d688"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStokesDisk.author.log",
+    "original_sha256": "5cd4b5783f8e2c76a97e44507cdd983f13dcbd1c95d7ddbfee6365e917b7c7a3",
+    "published_sha256": "648f95554afd012e5fc3c0024fbb95af5c42058f5dc98e5448f4615784900fdf"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualGaussianGenerator.author.log",
+    "original_sha256": "1f988622aae5e38bb57b3ba25afc1c7479c818e7cca1a24cb0cc9969fe83fcba",
+    "published_sha256": "4a64eeca797634595f97b243f2391304c0bc55f82ec17af46bb6e2df77ab0ad5"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWCapacityWitness.author.log",
+    "original_sha256": "f6220582f2d77a0bb4ae3d710977fcd9a8451cb728f6e857dc085d34af2b7995",
+    "published_sha256": "45ceaccccefef04065d5b870e10094fa3b7beaa902b4085cf188d8ffd0481bf3"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualPlanarPerronComparison.author.log",
+    "original_sha256": "6595b853a930120f5465e36ce63ca8acef36a970367850a6ff3b27c68be85e0a",
+    "published_sha256": "7cc965908ba549432cd32da47fd9f6d14cde33d439f7bf2baa69adfa3934a268"
+  },
+  {
+    "file": "verification/audit-Caloric-JWTreeTreeMeasure.author.log",
+    "original_sha256": "2c8282ea4dc8c8de6959021470b390a9aca4525f63ff2844b5379db37e250e8d",
+    "published_sha256": "88f7dde4619203f5a3de2891f9e817978dd799b64a3047c76e20beb348c58796"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualPlanarPerronResolution.author.log",
+    "original_sha256": "d7576b8cfb4519cf9a87c8fe2f0946fd008cef446cf5d05e57744eaff29ad007",
+    "published_sha256": "77487ba95d8efdcd1e0158f848725f480168faa19ec5a628d9a94ca5cf5b5331"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWContourShells.author.log",
+    "original_sha256": "5c511cc23f290eb3e3feaa3faf2b6ccc52912079ffe23c737f67388516313a44",
+    "published_sha256": "b93c7f88bdf52edea0456a2d08c0bf4cebe6dde98e5e910efe962a2cb6fefd88"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStoppedEntropyFromFamily.author.log",
+    "original_sha256": "3004dacc73a3ea56644f722418900fb78a995a4a6b5e6a1f7cea4d9c5cad24e5",
+    "published_sha256": "25e23f475cd8eb475bce170d2b4f9985e7b091ff882e1a775babc4ce3a3c1869"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualEllipticMollify.author.log",
+    "original_sha256": "dfef09aa3dc98f5fbda397d177fe07911f1fe3e1b29567dd36da85c1d158ef2f",
+    "published_sha256": "370944df05652a981f510fefab4f80b3895157a54393a6c12dea7802f82474b2"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWContourFamilyGeometry.author.log",
+    "original_sha256": "5a8c1b0b75abec9046c63aca040f2273c6c6a467dcee99454f15bb40d0c8c61f",
+    "published_sha256": "1ab975864aa85a43d5bdf258a075c07a04c0b10653c2c6516b0e756e39b45f8f"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualEllipticExitCore.author.log",
+    "original_sha256": "a96b54c48bbbe09a2009cb84b5492e284e5dceb44201d00dfc7c637af3f6aabf",
+    "published_sha256": "030a62327c0f7cd34c736c2841d006fa030dc1cb33da559f5f617805d44e6a3d"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWCapacityScaling.author.log",
+    "original_sha256": "90539da64393fb288906688a7c951d3291eb228e28adc4f55a695174c4c22f0a",
+    "published_sha256": "b02be7ca18baed52b220663226662f9a5ce412e5d2f8e48dd050857d82cfe54f"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWWeightedCriticalMerge.author.log",
+    "original_sha256": "8bd9164253381076f6798dfff616f508970ad9317b6d49c8fb9131eaa7fb140c",
+    "published_sha256": "b9df51cc52d3dddec9b6f240a081b74694a70a447773537501a89b5315856cd5"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWContourOuterUnit.author.log",
+    "original_sha256": "895002213e8600544b9fc788f9b303291404627cd5ec553533a72ef08dcc8cf5",
+    "published_sha256": "8d9ead5e013274293cfbe873c2441deb5e0a2f2679c8c43a096121ec1eb67693"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStateCapacity.author.log",
+    "original_sha256": "2baa46e1185d4bf73938db90067eca99adc0cda1a9745f9e5ad634135e1ca086",
+    "published_sha256": "f678135d310d316da4acfb9e52d01875e294d69761e7fd1ade6fd71920886f92"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWFiniteDiskExterior.author.log",
+    "original_sha256": "3e5a94c0f934678ef9aebe05a69370e72169cbd58649101b3b70a2e3400477d2",
+    "published_sha256": "0a2076e76763c7483b00e92d5cd32b6f801598aec016ac0a53d36e4f3e4b23b5"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualPlanarComplexTransport.author.log",
+    "original_sha256": "654301dcfb059d1e5d753603b3234ff77eedb4820ef327b3d43f1671a1851bf5",
+    "published_sha256": "723488f199a0dfc6cce256721ac1a083893d69e458e7336ba97511cfe0121aca"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualPlanarAnnulusExit.author.log",
+    "original_sha256": "9df4e2e4d62add30815e78d5fc218dda0bf3b71fc5f12dff81b6f7ee33a0b123",
+    "published_sha256": "fbc9727ddd5fae7719eaacc400fefe0eee8e884746b104075ebaca395b4a2d85"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStoppingRun.author.log",
+    "original_sha256": "5b68edd2056baa73f83d211855cc368fc57925d78283d92d6edcfb8d8304eab0",
+    "published_sha256": "706d5a3cbbdaf381f5c6d9856c7b4f2bc082afbe5c2e24307b1f4f079a05d700"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualEllipticDCApprox.author.log",
+    "original_sha256": "6cbfc2dfb76d1e9fde1f260d0823ab82b16de7819d195f5fd56c5262c9ca025c",
+    "published_sha256": "43c5733760060dd97bc572b6157a5569efbb9c01c6cacf7da1bb52b2ef83dc63"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWGridGeometry.author.log",
+    "original_sha256": "cbbd562608d5dd1d602eab8bf6d7d5d9c871a95fd420a20db47907b7347ac9e7",
+    "published_sha256": "2f71f1936d0c47ede5a2c89ceb0afb9811880b8cb68b91581b8cd9adee640970"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWCapacityIsometry.author.log",
+    "original_sha256": "65374c0d945c5bf65c01d2e030e85e2656c5d659232ac8a56d23e5754dbd2f63",
+    "published_sha256": "753c81a9dec055b0eef561baf90c794c57a32365ae47042ca49661d19c02e96f"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStoppedEntropyActual.author.log",
+    "original_sha256": "a768e11ca535bbdbdcd9d2628ffbfa1d08c10da1e7a0b9bebd892e40af37b84b",
+    "published_sha256": "0b02015abc438ae8b653e569666d8352842e2493a5194a6b89ad179e258fed8a"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWSublevelMergeNoMix.author.log",
+    "original_sha256": "4cee8ecb53108bb65817da218c38558f9ec95c88b7d4e88d23474c88c4278567",
+    "published_sha256": "e405dddd9184da1b0a2f5bed711362036a5850cb440b5e3cf2937ac1b7045e0b"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWTwoCircleComparison.author.log",
+    "original_sha256": "76ffbb7c90a90ad97b30fe8dfc1e3a242b69a1b31d4b8b54d6c2e586560eb46f",
+    "published_sha256": "3ed53f9a8bd1790ffd1d1f87c221c70f021e5a1b627d92f3f82571c84ac23999"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWFlattenedGreen.author.log",
+    "original_sha256": "289e6bdbe624027001f04b45e95251c5c361244ae15e8a76e1bd83a03f06ad9e",
+    "published_sha256": "5d3ecd34d5a4e38d1327e4187bcdb7d5cf01b62c070769f63d79599c7d339b89"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWFirstVariation.author.log",
+    "original_sha256": "3662e0c5f70bf78590fe0cae6d26bc59f74b01ebfeb01d9c34c18d4bc5dac494",
+    "published_sha256": "4210880c62313896424ca58c9206aaf0db437c0f430002b064b6c2284e9ceb56"
+  },
+  {
+    "file": "verification/audit-Caloric-JWTreeContent.author.log",
+    "original_sha256": "1580b5f9a5491848c2aa5184a09b2b0e3b61fcd63774b4e1c31879ff0fef26e3",
+    "published_sha256": "bbea87f9abd0117eb2d3bfda4861f4a51f5d160f64dc02568e477f9f0f5cb21d"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWHarmonicPWBUpper.author.log",
+    "original_sha256": "f55705d22bc24f0eee20a45c6733f27f17d1f89eeb3b688dd2d33e29e27dbca3",
+    "published_sha256": "2623975b8cadbe3432ba388722f51c3df66ba0f5ac15aa273e175e0b1732cab8"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWCellUnitChart.author.log",
+    "original_sha256": "6d7c5ae4e768997cbf4fbad3f9f799725afc5de350b31fa65703a795dd8c9c54",
+    "published_sha256": "2b63ccb8bda0359a4099f4be52e9e2895ba4060a9dfa44e583f79f40a631f330"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWInfinityEnergyAnchor.author.log",
+    "original_sha256": "f276cdd62f0338cc62f5bb0a86c70a48b06cea7f64524fba8ff4ddd238105134",
+    "published_sha256": "2183a9e28b432694a2b96ad1f5102b42cb38b9750ae560edc95b7ab21cdc6e91"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStateObstacle.author.log",
+    "original_sha256": "5754c2931115384021f7705fdee112e67a6b687059038259bfed1b02791dd309",
+    "published_sha256": "7f9d0b2bfc875e2512c3302ea3b74c1cdb92359964b8860e261b683c26622b4b"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualHarmonicLine.author.log",
+    "original_sha256": "f89d8ed98b233501e1c5711773c3e36826eac4df22e09282b118beb5be6afe1a",
+    "published_sha256": "61cd9ad503276421d61e7b2d484db40547a0984d24232669646282fc3a951eec"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWWeightedMergeGraph.author.log",
+    "original_sha256": "e7f0ebce814f0c92a7b875d1021a7e46802f06c103952ae4581ee3209c02cd24",
+    "published_sha256": "b45412d8baed1d3c0619c874ee2b4122b4b2814bcbcf6d717998436439cd6f3e"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWStateTermination.author.log",
+    "original_sha256": "159ba4e53041708326daad3c6280f189c5276e497704e77690d34264ca9ebcae",
+    "published_sha256": "6fd18f93320f1478b3bc174506da1fce544190f699bad26966fb7bd77bf8000d"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWCriticalSectors.author.log",
+    "original_sha256": "3ae32315526007da309cd4ed79eaafb45af4c4461d410511caa6702ad262248e",
+    "published_sha256": "1749be3bda0a323e03859a1cdda401ff9e3367dcd7b1e17aeb38c7e29ed2ed4e"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWCriticalNormalForm.author.log",
+    "original_sha256": "c2fa7ab58d4f62155e58cbab1c2b1eac9cf8a353e3e37cb7dc061b615640d531",
+    "published_sha256": "2fe540169ec0e0dd7af7b405fec46c044c502cc70b8bb1abe7dd9b3f6cc6fc9b"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWCellCapacity.author.log",
+    "original_sha256": "050f25f05e7e0ae490eb49acace32df565674b13783ca097ab616ad66a429aaa",
+    "published_sha256": "979c52f6e848446d08ea6d2f7d3a8d44e038703fa90446cfb5b40aad8ea57c14"
+  },
+  {
+    "file": "verification/audit-Caloric-ActualJWNeighborCover.author.log",
+    "original_sha256": "6429630d4e97dc53e851d70f8af9fa238f620c6c48fa6aeb34919d043206b188",
+    "published_sha256": "e6e6c70030117a414a8f71bbee388ebd75256b77172ec291b8b05ace1eaa2c68"
+  }
+]

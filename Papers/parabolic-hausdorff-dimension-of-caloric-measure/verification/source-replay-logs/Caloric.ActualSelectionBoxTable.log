@@ -1,0 +1,46 @@
+<source>/Caloric/ActualSelectionBoxTable.lean:66:41: warning: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualSelectionBoxTable.lean:105:32: warning: `ENNReal.tsum_prod'` has been deprecated: Use `tsum_prod'` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {ι' : Type u_4} [ContinuousAdd α] [T3Space α]
+    {f : ι × ι' → α}, ∑' (p : ι × ι'), f p = ∑' (a : ι) (b : ι'), f (a, b)
+instead of
+  ∀ {α : Type u_1} {β : Type u_2} {f : α × β → ℝ≥0∞}, ∑' (p : α × β), f p = ∑' (a : α) (b : β), f (a, b)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_prod'` to `tsum_prod' x`).
+<source>/Caloric/ActualSelectionBoxTable.lean:109:41: warning: `ENNReal.tsum_comm` has been deprecated: Use `tsum_comm` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {ι' : Type u_4} [ContinuousAdd α] [T3Space α]
+    {f : ι → ι' → α}, ∑' (a : ι) (b : ι'), f a b = ∑' (b : ι') (a : ι), f a b
+instead of
+  ∀ {α : Type u_1} {β : Type u_2} {f : α → β → ℝ≥0∞}, ∑' (a : α) (b : β), f a b = ∑' (b : β) (a : α), f a b
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_comm` to `tsum_comm x`).
+<source>/Caloric/ActualSelectionBoxTable.lean:111:41: warning: `ENNReal.tsum_comm` has been deprecated: Use `tsum_comm` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {ι' : Type u_4} [ContinuousAdd α] [T3Space α]
+    {f : ι → ι' → α}, ∑' (a : ι) (b : ι'), f a b = ∑' (b : ι') (a : ι), f a b
+instead of
+  ∀ {α : Type u_1} {β : Type u_2} {f : α → β → ℝ≥0∞}, ∑' (a : α) (b : β), f a b = ∑' (b : β) (a : α), f a b
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_comm` to `tsum_comm x`).
+<source>/Caloric/ActualSelectionBoxTable.lean:110:67: warning: `ENNReal.tsum_comm` has been deprecated: Use `tsum_comm` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {ι' : Type u_4} [ContinuousAdd α] [T3Space α]
+    {f : ι → ι' → α}, ∑' (a : ι) (b : ι'), f a b = ∑' (b : ι') (a : ι), f a b
+instead of
+  ∀ {α : Type u_1} {β : Type u_2} {f : α → β → ℝ≥0∞}, ∑' (a : α) (b : β), f a b = ∑' (b : β) (a : α), f a b
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_comm` to `tsum_comm x`).

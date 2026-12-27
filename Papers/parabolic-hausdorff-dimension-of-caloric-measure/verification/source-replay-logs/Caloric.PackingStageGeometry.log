@@ -1,0 +1,14 @@
+<source>/Caloric/PackingStageGeometry.lean:77:23: warning: This simp argument is unused:
+  Real.sqrt_sq_eq_abs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [packStageScale, abs_of_nonneg (packStageRadius k).2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/PackingStageGeometry.lean:77:43: warning: This simp argument is unused:
+  abs_of_nonneg (packStageRadius k).2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [packStageScale, Real.sqrt_sq_eq_abs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

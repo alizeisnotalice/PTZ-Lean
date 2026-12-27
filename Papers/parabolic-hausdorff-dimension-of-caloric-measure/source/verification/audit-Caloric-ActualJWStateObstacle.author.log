@@ -1,0 +1,26 @@
+<source>/Caloric/ActualJWStateObstacle.lean:59:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<source>/Caloric/ActualJWStateObstacle.lean:64:4: warning: Unused tactic linter: `push_cast at hi` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Caloric.Actual.JWGridSquare.actualDisk_strict_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.actualDisk_disjoint_closed_expanded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.JWGridSquare.outside_expanded_physical_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.closed_square_physical_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.innerObstacle_eq_compact_piece' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.JWStoppingState.outerObstacle_disjoint_closed_annulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.JWStoppingState.actual_annulus_deletion_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.actual_replacement_obstacle_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

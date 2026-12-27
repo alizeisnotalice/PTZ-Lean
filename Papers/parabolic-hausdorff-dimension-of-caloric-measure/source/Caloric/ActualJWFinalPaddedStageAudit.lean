@@ -1,0 +1,8 @@
+import Caloric.ActualJWFinalPaddedStage
+#print axioms Caloric.Actual.JWActualStoppedEntropyBound
+#print axioms Caloric.Actual.JWActualStoppedEntropyAll
+#print axioms Caloric.Actual.jwPaddedGridPiece_small
+#print axioms Caloric.Actual.jwPaddedGridPiece_anchor_inner
+#print axioms Caloric.Actual.jw_normalized_actual_local_after_entropy
+#print axioms Caloric.Actual.jw_actual_normalized_dimension_after_entropy
+#print axioms Caloric.Actual.actual_elliptic_gap_after_stopped_entropy

@@ -1,0 +1,27 @@
+import Caloric.ActualLabeledHitDensity
+import Caloric.ActualLabeledRefinementEnergy
+import Caloric.ActualRenewalMixedLabelInput
+#print axioms Caloric.Actual.actualLabelTimeKernel_apply
+#print axioms Caloric.Actual.actualLabelTimeKernel_le
+#print axioms Caloric.Actual.actualLabelTimeKernel_slice
+#print axioms Caloric.Actual.actualLabelTimeKernel_partition
+#print axioms Caloric.Actual.actualLabelTimeDensity_measurable
+#print axioms Caloric.Actual.actualLabelTimeDensity_slice
+#print axioms Caloric.Actual.actualLabeledHit_density_at
+#print axioms Caloric.Actual.actualLabeledHit_joint_density
+#print axioms Caloric.Actual.actualLabeledHit_conditional_ac
+#print axioms Caloric.Actual.actualLabeledHit_density_unique
+#print axioms Caloric.Actual.actualLabelTimeKernel_set
+#print axioms Caloric.Actual.actualCoarseLabelKernel_time_marginal
+#print axioms Caloric.Actual.actualCoarseLabelKernel_slice_sum
+#print axioms Caloric.Actual.actualCoarseLabelDensity_sum_ae
+#print axioms Caloric.Actual.actual_tsum_rpow_le_rpow_tsum
+#print axioms Caloric.Actual.actualGroupTimeEnergy_refine
+#print axioms Caloric.Actual.actualGroupTimeEnergy_measurable
+#print axioms Caloric.Actual.actualGroupTimeEnergy_refine_averaged
+#print axioms Caloric.Actual.actualLocationLabelKernel_time_marginal
+#print axioms Caloric.Actual.actualLocationLabelKernel_slice
+#print axioms Caloric.Actual.renewalForgetNewest_measurePreserving
+#print axioms Caloric.Actual.renewalMixedLabelInput_canonical_ae
+#print axioms Caloric.Actual.renewalMixedLabelInputDensity_measurable
+#print axioms Caloric.Actual.renewalMixedLabelInput_energy

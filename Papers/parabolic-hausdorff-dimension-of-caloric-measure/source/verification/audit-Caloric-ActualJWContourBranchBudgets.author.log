@@ -1,0 +1,4 @@
+'Caloric.Actual.jw_nonboundary_gradient_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_boundary_gradient_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_typeII_gradient_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_allGradient_log_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

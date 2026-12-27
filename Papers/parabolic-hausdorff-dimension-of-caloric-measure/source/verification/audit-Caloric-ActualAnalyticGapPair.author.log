@@ -1,0 +1,4 @@
+'Caloric.Actual.bgAnalytic_gap_comparison_two_of_JW_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.bgAnalytic_gap_pair_of_JW_connected' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+<source>/Caloric/ActualJointClockAge.lean:81:11: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualJointClockAge.lean:68:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.jointCappedAge_eq_last`:
+  [MeasurableSpace W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualJointClockAge.lean:107:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.jointActualAgeWeight_finite`:
+  [MeasurableSpace W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

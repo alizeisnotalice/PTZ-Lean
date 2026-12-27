@@ -1,0 +1,91 @@
+import Caloric.ActualPairFamilySectionIntegrand
+import Caloric.ActualPairFamilySectionMeasurable
+import Caloric.ActualPairFamilySectionJoint
+import Caloric.ActualPairFamilyPhase
+import Caloric.ActualSpatialTranslation
+import Caloric.ActualPhysicalSiblingScale
+import Caloric.ActualRenewalPhysicalCantor
+import Caloric.ActualPhysicalSiblingCantor
+import Caloric.ActualPhysicalSiblingOutput
+import Caloric.ActualPhysicalSiblingOutputScale
+import Caloric.ActualPairFamilyTimeScale
+import Caloric.ActualPhysicalPairFamilyEnergy
+import Caloric.ActualPhysicalPairFamilyLaw
+import Caloric.ActualDisjointLabelJoint
+import Caloric.ActualPositiveJointDomination
+
+#print axioms Caloric.Actual.pairFamilySectionProj_measurable
+#print axioms Caloric.Actual.pairFamilySectionInput_measurable
+#print axioms Caloric.Actual.pairFamilySectionEvent_measurable
+#print axioms Caloric.Actual.pairFamilySectionResult_measurable
+#print axioms Caloric.Actual.pairFamilySectionIntegrand_measurable
+#print axioms Caloric.Actual.pairFamilySectionIntegrand_apply
+#print axioms Caloric.Actual.pairFamilySection_integral_formula
+#print axioms Caloric.Actual.pairFamilySection_eval_formula
+#print axioms Caloric.Actual.pairFamilyConditional_sectionMeasurable
+#print axioms Caloric.Actual.pairFamilyConditional_global_test
+#print axioms Caloric.Actual.pairFamilyConditional_rect
+#print axioms Caloric.Actual.pairFamilyDensitySection_measurable
+#print axioms Caloric.Actual.pairFamilyDensitySection_rect
+#print axioms Caloric.Actual.pairFamilyConditional_eq_density
+#print axioms Caloric.Actual.pairFamilySplit_conditional_eq
+#print axioms Caloric.Actual.actualSpatialTranslate_continuous
+#print axioms Caloric.Actual.actualSpatialTranslate_trajectory
+#print axioms Caloric.Actual.actualSpatialTranslate_hitTimes
+#print axioms Caloric.Actual.actualSpatialTranslate_exitTime
+#print axioms Caloric.Actual.actualSpatialTranslate_exitRecord
+#print axioms Caloric.Actual.actualPhysicalHitKernel_spatial_translate
+#print axioms Caloric.Actual.physicalSiblingNormalize_continuous
+#print axioms Caloric.Actual.physicalSiblingNormalize_point
+#print axioms Caloric.Actual.physicalSiblingNormalize_membership
+#print axioms Caloric.Actual.physicalSiblingDomain_eq_preimage
+#print axioms Caloric.Actual.physicalSiblingDomain_open
+#print axioms Caloric.Actual.physicalSiblingKernel_scale
+#print axioms Caloric.Actual.renewalScalarPoint_coordinate
+#print axioms Caloric.Actual.renewalScalarPoint_coord_inverse
+#print axioms Caloric.Actual.renewalScalarPoint_image_coord
+#print axioms Caloric.Actual.renewalPhysicalCantor_compact
+#print axioms Caloric.Actual.renewalPhysicalCantor_nonempty
+#print axioms Caloric.Actual.renewalPhysicalCantorGroup_compact
+#print axioms Caloric.Actual.renewalPhysicalCantorGroup_nonempty
+#print axioms Caloric.Actual.renewalPhysicalCantor_partition
+#print axioms Caloric.Actual.renewalNormalizedCarrier_group_eq
+#print axioms Caloric.Actual.renewalNormalizedCarrier_cantor_eq
+#print axioms Caloric.Actual.renewalPhysicalCantorGroup_pairwise_disjoint
+#print axioms Caloric.Actual.renewalPhysicalCantorLabel_measurable
+#print axioms Caloric.Actual.renewalPhysicalCantorLabel_eq
+#print axioms Caloric.Actual.renewalSourceYoungestSqrt
+#print axioms Caloric.Actual.actualCantorChild_prefix
+#print axioms Caloric.Actual.actualCantorPhysicalSibling_eq
+#print axioms Caloric.Actual.actualCantorPhysicalSibling_carrier
+#print axioms Caloric.Actual.actualCantorPhysicalSibling_source
+#print axioms Caloric.Actual.physicalSiblingTest_measurable
+#print axioms Caloric.Actual.physicalSiblingOutput_test
+#print axioms Caloric.Actual.unitPairExitTest_measurable
+#print axioms Caloric.Actual.physicalSiblingTest_normalize
+#print axioms Caloric.Actual.physicalSiblingTest_kernel_normalize
+#print axioms Caloric.Actual.unitPairExitTest_kernel
+#print axioms Caloric.Actual.unitWeightInput_measurable
+#print axioms Caloric.Actual.physicalSiblingOutput_scale
+#print axioms Caloric.Actual.actualFamilyTimeNormalize_measurable
+#print axioms Caloric.Actual.actualFamilyTimeNormalize_add
+#print axioms Caloric.Actual.actualFamilyTimeNormalize_energy
+#print axioms Caloric.Actual.actualFamilyPairTimeNormalize_measurable
+#print axioms Caloric.Actual.actualPairTimeNormalize_energy
+#print axioms Caloric.Actual.actualFamilyPairTimeNormalize_energy
+#print axioms Caloric.Actual.physicalPairFamilyDensity_measurable
+#print axioms Caloric.Actual.actual_physical_pair_family_energy
+#print axioms Caloric.Actual.actual_time_denormalize_density
+#print axioms Caloric.Actual.actualFamilyTimeNormalize_mass
+#print axioms Caloric.Actual.physicalSiblingOutput_family_scale
+#print axioms Caloric.Actual.physicalSiblingSplit_family_conditional
+#print axioms Caloric.Actual.actualBlockJointEmbed_measurable
+#print axioms Caloric.Actual.actualBlockRow_measurable
+#print axioms Caloric.Actual.actualBlockJoint_test
+#print axioms Caloric.Actual.actual_block_joint_row
+#print axioms Caloric.Actual.actual_block_joint_column
+#print axioms Caloric.Actual.actualWeightedJointOutput_mono
+#print axioms Caloric.Actual.actualWeightedJointOutput_add
+#print axioms Caloric.Actual.actualDensity_finite_ae_of_energy
+#print axioms Caloric.Actual.actual_positive_joint_two_domination
+#print axioms Caloric.Actual.actual_positive_joint_two_domination_energy

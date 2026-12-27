@@ -1,0 +1,40 @@
+import Caloric.ActualRenewalFixedLiveTail
+import Caloric.ActualRenewalLiveTailEnsemble
+import Caloric.ActualRenewalNormalizedLiveTail
+import Caloric.ActualRenewalNormalizedInput
+import Caloric.ActualRenewalActiveClockMeasure
+import Caloric.ActualRenewalNormalizedLabelKernel
+
+#print axioms Caloric.Actual.renewalFixedSpatialKernel_markov
+#print axioms Caloric.Actual.renewalFixedSpatialKernel_actual_law
+#print axioms Caloric.Actual.actualPhysicalHitKernel_test
+#print axioms Caloric.Actual.renewalFixedOpenTime_measurable
+#print axioms Caloric.Actual.renewalReportPhysicalState_measurable
+#print axioms Caloric.Actual.renewalExperimentRecord_physical
+#print axioms Caloric.Actual.renewalFixedLiveTail_integral
+#print axioms Caloric.Actual.renewalPhysicalToReleaseState_measurable
+#print axioms Caloric.Actual.renewalPhysicalToReleaseState_inverse
+#print axioms Caloric.Actual.renewalActualJointLiveTail_integral
+#print axioms Caloric.Actual.renewalActualJointLiveTail_integrand_measurable
+#print axioms Caloric.Actual.renewalActualJointLiveTail_prefix_tail_integral
+#print axioms Caloric.Actual.actualPhysicalJointHit_smul_input
+#print axioms Caloric.Actual.actualPhysicalJointHit_congr_domain
+#print axioms Caloric.Actual.renewalUnitOpenTime_measurable
+#print axioms Caloric.Actual.renewalFixedOpenTime_normalize
+#print axioms Caloric.Actual.renewalFixedLiveTail_normalized
+#print axioms Caloric.Actual.renewalFixedLiveTail_normalized_integral
+#print axioms Caloric.Actual.renewalPrefixTailJoin_prefix
+#print axioms Caloric.Actual.renewalExtendActiveTail_measurable
+#print axioms Caloric.Actual.renewalExtendActiveTail_recover
+#print axioms Caloric.Actual.renewalNormalizedFullClock_measurable
+#print axioms Caloric.Actual.renewalNormalizedFullClock_older
+#print axioms Caloric.Actual.renewalNormalizedInput_independent
+#print axioms Caloric.Actual.renewalNormalizedSpatialInput_markov
+#print axioms Caloric.Actual.renewalNormalizedSpatialInput_actual
+#print axioms Caloric.Actual.renewalNormalizedInputWeight_measurable
+#print axioms Caloric.Actual.renewalNormalizedInputWeight_actual
+#print axioms Caloric.Actual.renewalNormalizedSpatialInput_support
+#print axioms Caloric.Actual.renewalExtendActiveTail_measurePreserving
+#print axioms Caloric.Actual.renewalNormalizedLabelInput_markov
+#print axioms Caloric.Actual.renewalNormalizedLabelInput_support
+#print axioms Caloric.Actual.renewalNormalizedLabelWeight_measurable

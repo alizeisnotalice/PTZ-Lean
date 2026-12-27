@@ -1,0 +1,7 @@
+'Caloric.Actual.iterateSubkernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.iterateSubkernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.iterateSubkernel_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_subkernel_mass_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_subkernel_expected_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_subkernel_survival_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_one_seventh_release_count' depends on axioms: [propext, Classical.choice, Quot.sound]

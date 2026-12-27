@@ -1,0 +1,8 @@
+'Caloric.Actual.JWStoppingState.actualStateLaw_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.actualStateLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.actualStateLaw_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.actualStateLaw_disk_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.actualObstacle_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.actual_deletion_infinity_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,23 @@
+<source>/Caloric/ActualBadScaleCoverInterface.lean:24:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualBadScaleCoverInterface.lean:26:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualBadScaleCoverInterface.lean:89:12: warning: This simp argument is unused:
+  Fin.sum_univ_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Real.norm_eq_abs, sq_abs, Real.sqrt_sq_eq_abs, renewalScalarPoint]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,19 @@
+<source>/Caloric/ActualPlanarPerronComparison.lean:168:20: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hf _ hy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualPlanarPerronComparison.lean:216:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Caloric.Actual.planarHarmonic_disk_minorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.planarComparison_BCF_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.planarClassical_local_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.planarStrictSupermean_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

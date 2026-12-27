@@ -1,0 +1,34 @@
+import Caloric.ActualDisplacedFirstMoment
+import Caloric.ActualFarExterior
+import Caloric.ActualPairFarOutput
+import Caloric.ActualPairAgeFinish
+
+#print axioms Caloric.Actual.actual_releaseGaussian_integrable
+#print axioms Caloric.Actual.actual_releaseGaussian_positive_half_real
+#print axioms Caloric.Actual.actual_releaseGaussian_positive_moment_integrable
+#print axioms Caloric.Actual.actual_displaced_moment_integrable
+#print axioms Caloric.Actual.actual_displaced_gaussian_moment_identity
+#print axioms Caloric.Actual.actual_displaced_gaussian_moment_bound
+#print axioms Caloric.Actual.rayDensity_linear_upper
+#print axioms Caloric.Actual.actual_exterior_displacement_pointwise
+#print axioms Caloric.Actual.adjacentExteriorJ_eq
+#print axioms Caloric.Actual.displacedExteriorJ_le
+#print axioms Caloric.Actual.actual_displacedExteriorJ_deficit
+#print axioms Caloric.Actual.exteriorJ_far_lower
+#print axioms Caloric.Actual.actual_displacedExteriorJ_far_lower
+#print axioms Caloric.Actual.actual_label_exterior_sandwich
+#print axioms Caloric.Actual.actual_release_response_sandwich
+#print axioms Caloric.Actual.actual_far_pocket_to_exterior
+#print axioms Caloric.Actual.actual_each_far_release_bounds
+#print axioms Caloric.Actual.actual_far_release_ratio
+#print axioms Caloric.Actual.physical_far_age_lower
+#print axioms Caloric.Actual.actual_far_nominal_tail
+#print axioms Caloric.Actual.actual_far_output_ratio
+#print axioms Caloric.Actual.actual_far_second_label_small
+#print axioms Caloric.Actual.actual_total_attempt_unit_envelope
+#print axioms Caloric.Actual.actual_closed_output_late_cap
+#print axioms Caloric.Actual.physicalComparisonJ_older_cap
+#print axioms Caloric.Actual.actual_comparison_short_scalar
+#print axioms Caloric.Actual.actual_comparison_late_cap
+#print axioms Caloric.Actual.actual_comparison_medium_upper
+#print axioms Caloric.Actual.actual_comparison_medium_lower

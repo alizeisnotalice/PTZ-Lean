@@ -1,0 +1,12 @@
+<source>/Caloric/ActualJWFiniteDiskExterior.lean:193:14: warning: This simp argument is unused:
+  not_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K, and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Caloric.Actual.jw_annulus_preconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_closedDisk_outer_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_preconnected_remove_closedDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_finite_closedDisk_exterior_preconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_closedDisk_family_exterior_preconnected' depends on axioms: [propext, Classical.choice, Quot.sound]

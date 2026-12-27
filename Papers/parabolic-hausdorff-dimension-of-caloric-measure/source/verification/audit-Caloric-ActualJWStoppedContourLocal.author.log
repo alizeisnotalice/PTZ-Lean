@@ -1,0 +1,16 @@
+<source>/Caloric/ActualJWStoppedContourLocal.lean:29:6: warning: Variable name `hBranch` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hBranch
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualJWStoppedContourLocal.lean:83:6: warning: Variable name `hBranch` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hBranch
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Caloric.Actual.JWStoppingState.stoppedContour_nonboundary_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.JWStoppingState.stoppedContour_boundary_data' depends on axioms: [propext, Classical.choice, Quot.sound]

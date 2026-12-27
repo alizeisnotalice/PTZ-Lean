@@ -1,0 +1,38 @@
+<source>/Caloric/ActualJWInitialPositive.lean:31:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWInitialPositive.lean:32:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWInitialPositive.lean:74:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWInitialPositive.lean:75:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Caloric.Actual.JWGridSquare.innerPiece_positive_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.initial_zero_piece_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.initial_positivePieces_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.initial_positive_piece_mass_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

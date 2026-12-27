@@ -1,0 +1,70 @@
+import Caloric.ActualRenewalOldInputJoint
+import Caloric.ActualRenewalReferenceScale
+import Caloric.ActualClockTimeReference
+import Caloric.ActualRenewalAnalyticReport
+import Caloric.ActualRenewalProjectedCorrectionL1
+import Caloric.ActualRenewalFirstTerminalDomination
+import Caloric.ActualRenewalAcceptedStateKernel
+import Caloric.ActualRenewalLabelAcceptedState
+import Caloric.ActualRenewalLabelComparison
+import Caloric.ActualNormalizedSiblingGeometry
+import Caloric.ActualNormalizedSiblingComparison
+import Caloric.ActualRenewalTerminalBudget
+import Caloric.ActualRenewalMixedStageBudget
+
+#print axioms Caloric.Actual.actualJointInputMap_row
+#print axioms Caloric.Actual.actualJointInputMap_mono
+#print axioms Caloric.Actual.actualJointInputMap_weighted
+#print axioms Caloric.Actual.actualJointInputMap_weighted_mass
+#print axioms Caloric.Actual.renewalOldInputRecord_measurable
+#print axioms Caloric.Actual.renewalOldInputRecord_map
+#print axioms Caloric.Actual.renewalDescendedInput_measurable
+#print axioms Caloric.Actual.renewalDescendedInput_eq
+#print axioms Caloric.Actual.renewalDescendedInput_energy
+#print axioms Caloric.Actual.renewalAggregateCorrection_descended_weight
+#print axioms Caloric.Actual.actual_time_denormalize_integral
+#print axioms Caloric.Actual.renewalOldPrefixJoin_measurePreserving
+#print axioms Caloric.Actual.renewalOldPrefixJoin_prefix
+#print axioms Caloric.Actual.renewalOldPrefixJoin_tail
+#print axioms Caloric.Actual.renewalOldPrefixJoin_agrees
+#print axioms Caloric.Actual.renewalFullClock_product_measurePreserving
+#print axioms Caloric.Actual.renewalNormalizedOldMap_measurable
+#print axioms Caloric.Actual.renewalNormalizedOutMap_measurable
+#print axioms Caloric.Actual.actual_clock_time_reference
+#print axioms Caloric.Actual.renewalNormalizedOld_reference_integral
+#print axioms Caloric.Actual.renewalNormalizedOut_reference_integral
+#print axioms Caloric.Actual.renewalAnalyticPhysicalReport_measurable
+#print axioms Caloric.Actual.renewalProjectedCorrection_actual_L1
+#print axioms Caloric.Actual.renewalExperimentFiniteTail_measurable
+#print axioms Caloric.Actual.renewalActualJointFiniteTail_weighted
+#print axioms Caloric.Actual.renewalLastTerminal_le_firstRun
+#print axioms Caloric.Actual.renewalAggregateLastTerminal_le_firstRun
+#print axioms Caloric.Actual.renewalStateInputProject_measurable
+#print axioms Caloric.Actual.renewalStateInputElapsed_measurable
+#print axioms Caloric.Actual.renewalStateInputRecord_measurable
+#print axioms Caloric.Actual.renewalStateInputSuccess_measurable
+#print axioms Caloric.Actual.renewalAcceptedStateKernel_apply
+#print axioms Caloric.Actual.renewalAcceptedStateKernel_physical_hit
+#print axioms Caloric.Actual.renewalAcceptedStateKernel_closed
+#print axioms Caloric.Actual.actualFiniteKernelSelector_apply
+#print axioms Caloric.Actual.renewalLabelAcceptedStateOne_apply
+#print axioms Caloric.Actual.renewalLabelAcceptedStateIndex_measurable
+#print axioms Caloric.Actual.renewalLabelAcceptedStateKernel_apply
+#print axioms Caloric.Actual.renewalStateLabelRecord_measurable
+#print axioms Caloric.Actual.renewalLabelAcceptedOutputKernel_apply
+#print axioms Caloric.Actual.renewalLabelAcceptedComparison_closed
+#print axioms Caloric.Actual.actualZeroComplete_prefix
+#print axioms Caloric.Actual.actualZeroComplete_tail
+#print axioms Caloric.Actual.actualCantorPrefix_mem
+#print axioms Caloric.Actual.actualNormalizedCantorRep_group
+#print axioms Caloric.Actual.actualNormalizedCantorRep_label
+#print axioms Caloric.Actual.actualNormalizedSibling_compact
+#print axioms Caloric.Actual.actualNormalizedSibling_rep_mem
+#print axioms Caloric.Actual.actualNormalizedGroupClamp_measurable
+#print axioms Caloric.Actual.actualNormalizedGroupClamp_mem
+#print axioms Caloric.Actual.actualNormalizedGroupClamp_measure
+#print axioms Caloric.Actual.actualNormalizedCompactStart_measurable
+#print axioms Caloric.Actual.actualNormalizedIsolatedStart_measurable
+#print axioms Caloric.Actual.actualNormalizedSiblingComparison_closed
+#print axioms Caloric.Actual.renewalAggregateTerminal_le_first_and_corrections
+#print axioms Caloric.Actual.renewalMixed_actual_stage_budget

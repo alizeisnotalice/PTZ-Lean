@@ -1,0 +1,12 @@
+<source>/Caloric/ActualOrdinaryDifferential.lean:139:58: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualOrdinaryDifferential.lean:221:5: warning: Variable name `hComp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hComp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

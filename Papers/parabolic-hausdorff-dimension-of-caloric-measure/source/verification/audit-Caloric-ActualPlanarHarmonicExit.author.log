@@ -1,0 +1,18 @@
+<source>/Caloric/ActualPlanarHarmonicExit.lean:165:14: warning: This simp argument is unused:
+  Set.piecewise
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [U, ellipticInner_closure_subset D j hy.1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualPlanarHarmonicExit.lean:187:12: warning: This simp argument is unused:
+  Set.piecewise
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [U, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Caloric.Actual.planarHarmonic_BCF_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.planarHarmonic_inner_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_planar_harmonic_exit_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_complex_harmonic_exit_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

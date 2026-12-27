@@ -1,0 +1,32 @@
+<source>/Caloric/ActualPlanarPerronResolution.lean:46:21: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualPlanarPerronResolution.lean:46:33: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualPlanarPerronResolution.lean:46:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<source>/Caloric/ActualPlanarPerronResolution.lean:46:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<source>/Caloric/ActualPlanarPerronResolution.lean:85:6: warning: Unused tactic linter: `change ellipticRealExit D f x - η ≤ -V x` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualPlanarPerronResolution.lean:119:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<source>/Caloric/ActualPlanarPerronResolution.lean:155:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Caloric.Actual.actual_planar_upper_resolutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_planar_resolutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_planar_boundary_resolutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_planar_representation_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_planar_representing_probability' depends on axioms: [propext, Classical.choice, Quot.sound]

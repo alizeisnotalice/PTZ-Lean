@@ -1,0 +1,27 @@
+<source>/Caloric/ActualMatchedRenewalProjection.lean:18:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.matchedRecordLeft_measurable`:
+  [MeasurableEq E]
+  [MeasurableSpace.CountablyGenerated E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableEq E] [MeasurableSpace.CountablyGenerated E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualMatchedRenewalProjection.lean:19:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.matchedRecordRight_measurable`:
+  [MeasurableEq E]
+  [MeasurableSpace.CountablyGenerated E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableEq E] [MeasurableSpace.CountablyGenerated E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualMatchedRenewalProjection.lean:22:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.actualUnlabelState_measurable`:
+  [MeasurableEq E]
+  [MeasurableSpace.CountablyGenerated E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableEq E] [MeasurableSpace.CountablyGenerated E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualMatchedRenewalProjection.lean:113:83: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

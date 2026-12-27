@@ -1,0 +1,14 @@
+<source>/Caloric/ActualPairGlobalJensen.lean:201:80: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [J, P, T, Function.comp_apply, pairContactWeight, pairGlobalRowDensity, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualPairGlobalJensen.lean:201:89: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [J, P, T, Function.comp_apply, pairContactWeight, pairGlobalRowDensity, Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,1 @@
+Author kernel PASS, 5 additional direct standard-only. True whole shifted future product law at a finite actual static first exit, including starts already outside domain (zero hit) and arbitrary measurable selection by exact stopped time/location, and arbitrary measurable map of the stopped state. Combined actual release/accepted output iteration still pending.

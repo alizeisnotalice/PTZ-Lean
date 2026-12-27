@@ -1,0 +1,72 @@
+'Caloric.Actual.ActualRestrictedGroups.group_subset_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.carrier_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.carrier_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.carrier_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.carrier_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.group_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.outputLabel_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.outputLabel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.outputLabel_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.selected_parent_sum_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.selected_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.selected_sqrt_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.hitTest_sum_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_survivor_mixture_at_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_total_unit_survivor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_unit_phase_action_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_unit_phase_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_full_to_unit_phase_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_full_unit_phase_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_small_static_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_large_static_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_phase_column_density_inequality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.actual_restricted_normalized_early_phase_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.actual_restricted_normalized_full_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedSampleInput_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedSampleEnvironment_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedSampleTime_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedSampleState_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedSampleClockPath_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedSampleExit_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedSampleContact_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedSampleLive_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedSampleOutput_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualRestrictedListJointTransport_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedJointAge_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedJointRowMajorant_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedJointRowMajorant_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedJointAge_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedJointRowMajorant_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_list_joint_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedTotalUnitSurvivorDensity_domain_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.actual_restricted_normalized_unit_row_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedFullGroupUnitAction_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_normalized_unit_row_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedListJointRowTest_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.restrictedListJointRowTest_fixed_environment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_list_joint_fixed_environment_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.actual_restricted_list_joint_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_list_lemma_7_positive_subkernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.actual_restricted_list_lemma_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_list_source_scale_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_restricted_list_source_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_list_lemma_7_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_list_lemma_7_isolated_sibling_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_list_lemma_7_isolated_sibling_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.selectedFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ActualRestrictedGroups.siblingEmbedding' depends on axioms: [propext, Quot.sound]

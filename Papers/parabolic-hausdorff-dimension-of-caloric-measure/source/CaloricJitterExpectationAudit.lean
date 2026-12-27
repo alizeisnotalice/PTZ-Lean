@@ -1,0 +1,11 @@
+import Caloric.ActualJitterExpectation
+
+#print axioms Caloric.Actual.actual_pairPower_nat_summable
+#print axioms Caloric.Actual.actual_pairPower_nat_sum_bound
+#print axioms Caloric.Actual.actualExteriorJitterTerm_nonneg
+#print axioms Caloric.Actual.actualExteriorJitterTerm_upper
+#print axioms Caloric.Actual.actualExteriorJitterTerm_summable
+#print axioms Caloric.Actual.actualExteriorJitter_nonneg
+#print axioms Caloric.Actual.actualExteriorJitter_measurable
+#print axioms Caloric.Actual.actualExteriorJitter_expectedTerm
+#print axioms Caloric.Actual.actual_exterior_jitter_mean

@@ -1,0 +1,52 @@
+import Caloric.ActualOrderedCantorHulls
+import Caloric.ActualGapRayContact
+import Caloric.ActualStaticMarkedGapKernel
+import Caloric.ActualClosureMarkedLaw
+import Caloric.ActualAlignedGapMarkedChange
+import Caloric.ActualStaticGapBind
+
+#print axioms Caloric.Actual.actual_finite_sorted_representatives
+#print axioms Caloric.Actual.ActualOrderedCantor.pointCarrier_closed
+#print axioms Caloric.Actual.ActualOrderedCantor.endpoints
+#print axioms Caloric.Actual.ActualOrderedCantor.actual_box_cover
+#print axioms Caloric.Actual.ActualOrderedCantor.point_box_cover
+#print axioms Caloric.Actual.ActualOrderedCantor.left_le_right
+#print axioms Caloric.Actual.ActualOrderedCantor.adjacent_gap
+#print axioms Caloric.Actual.ActualOrderedCantor.compact_gap_disjoint
+#print axioms Caloric.Actual.actual_ordered_cantor_exists
+#print axioms Caloric.Actual.actual_compactReturn_reflect
+#print axioms Caloric.Actual.actual_compact_right_ray_exit
+#print axioms Caloric.Actual.actual_static_group_left_ray_law
+#print axioms Caloric.Actual.actual_static_group_right_ray_law
+#print axioms Caloric.Actual.actualStaticPositionJoint_measurable
+#print axioms Caloric.Actual.actualStaticMarkJoint_measurable
+#print axioms Caloric.Actual.actualMarkedStaticMeasure_eval
+#print axioms Caloric.Actual.actualMarkedStaticMeasure_measurable
+#print axioms Caloric.Actual.actualMarkedStaticMeasure_mass_le
+#print axioms Caloric.Actual.actual_marked_static_endpoint
+#print axioms Caloric.Actual.actual_marked_static_left_ray
+#print axioms Caloric.Actual.actual_marked_static_right_ray
+#print axioms Caloric.Actual.actual_marked_static_gap
+#print axioms Caloric.Actual.actualClosurePairLaw_measurable
+#print axioms Caloric.Actual.actual_closureMarkedLaw_bind
+#print axioms Caloric.Actual.releaseGaussianPiece_withDensity
+#print axioms Caloric.Actual.releaseGaussianPiece_mass
+#print axioms Caloric.Actual.releasePDF_fixed_measurable
+#print axioms Caloric.Actual.releaseGaussianPiece_translate
+#print axioms Caloric.Actual.releaseGaussianPiece_tv
+#print axioms Caloric.Actual.actual_leftMarkedGapLaw_add
+#print axioms Caloric.Actual.actual_rightMarkedGapLaw_add
+#print axioms Caloric.Actual.actual_leftMarkedGapLaw_mass_le
+#print axioms Caloric.Actual.actual_rightMarkedGapLaw_mass_le
+#print axioms Caloric.Actual.actual_leftMarkedGapLaw_change
+#print axioms Caloric.Actual.actual_rightMarkedGapLaw_change
+#print axioms Caloric.Actual.actual_rightMarkedGapLaw_translate
+#print axioms Caloric.Actual.actual_leftRayKernel
+#print axioms Caloric.Actual.actual_rightRayKernel
+#print axioms Caloric.Actual.actual_leftMarkedRayLaw_translate
+#print axioms Caloric.Actual.actual_leftMarkedRayLaw_input_tv
+#print axioms Caloric.Actual.actual_rightMarkedRayLaw_input_tv
+#print axioms Caloric.Actual.actual_markedStatic_gap_bind
+#print axioms Caloric.Actual.actual_markedStatic_left_ray_bind
+#print axioms Caloric.Actual.actual_markedStatic_right_ray_bind
+#print axioms Caloric.Actual.actual_bind_gap_partition

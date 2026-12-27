@@ -1,0 +1,38 @@
+<source>/Caloric/ActualLiteralRateLemma.lean:94:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualLiteralRateLemma.lean:96:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualLiteralRateLemma.lean:109:7: warning: `Set.diff_subset_diff_left` has been deprecated: Use `Set.sdiff_subset_sdiff_left` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵d̵i̵f̵f̵_̵s̵u̵b̵s̵e̵t̵_̵d̵i̵f̵f̵_̵l̵e̵f̵t̵s̲d̲i̲f̲f̲_̲s̲u̲b̲s̲e̲t̲_̲s̲d̲i̲f̲f̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualLiteralRateLemma.lean:70:33: warning: Variable name `hUcomp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hUcomp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualLiteralRateLemma.lean:71:5: warning: Variable name `hUV` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hUV
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualLiteralRateLemma.lean:71:25: warning: Variable name `hVT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hVT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

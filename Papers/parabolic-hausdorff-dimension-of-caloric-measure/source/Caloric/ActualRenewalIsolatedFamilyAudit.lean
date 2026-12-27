@@ -1,0 +1,50 @@
+import Caloric.ActualWeightedRecordTest
+import Caloric.ActualSiblingProductShuffle
+import Caloric.ActualRenewalSiblingRecords
+import Caloric.ActualRenewalIsolatedJoint
+import Caloric.ActualRenewalIsolatedRecordedTest
+import Caloric.ActualRenewalIsolatedFamilyIntegral
+import Caloric.ActualRenewalIsolatedFamilyEnergy
+import Caloric.ActualVariationJointTransport
+import Caloric.ActualRenewalComparisonVariation
+import Caloric.ActualSiblingScaleBlock
+import Caloric.ActualRenewalIsolatedOpenTest
+
+#print axioms Caloric.Actual.actualWeightedRecordTest
+#print axioms Caloric.Actual.actual_sibling_count_split
+#print axioms Caloric.Actual.actualSiblingRecordSplit_preserving
+#print axioms Caloric.Actual.actualSiblingRecord_lintegral
+#print axioms Caloric.Actual.actualSwapMiddle_preserving
+#print axioms Caloric.Actual.actualSiblingRecordPhase_lintegral
+#print axioms Caloric.Actual.renewalSiblingOutput_measurable
+#print axioms Caloric.Actual.renewalSiblingOutput_lintegral
+#print axioms Caloric.Actual.renewalSiblingInput_measurable
+#print axioms Caloric.Actual.renewalIsolatedDensity_measurable
+#print axioms Caloric.Actual.renewalIsolatedDensity_sibling
+#print axioms Caloric.Actual.renewalIsolatedSimpleReport_measurable
+#print axioms Caloric.Actual.renewalComparisonIsolatedKernel_simple
+#print axioms Caloric.Actual.renewalIsolatedSimpleTest_measurable
+#print axioms Caloric.Actual.renewalIsolatedWeighted_simple_test
+#print axioms Caloric.Actual.renewalIsolatedSimpleTest_sibling
+#print axioms Caloric.Actual.renewalIsolatedSimpleTest_section
+#print axioms Caloric.Actual.renewalIsolatedWeighted_density
+#print axioms Caloric.Actual.renewalIsolatedDensity_energy
+#print axioms Caloric.Actual.actualLiteralSiblingInput_finite
+#print axioms Caloric.Actual.actualLiteralIsolated_component
+#print axioms Caloric.Actual.actualVariationKernel_mass
+#print axioms Caloric.Actual.actualVariationKernel_le
+#print axioms Caloric.Actual.actualVariationKernel_domination
+#print axioms Caloric.Actual.actualVariationKernel_zero
+#print axioms Caloric.Actual.actualRecordedVariationJoint_open_gate
+#print axioms Caloric.Actual.actualRecordedVariationJoint_le_open_sum
+#print axioms Caloric.Actual.actualRecordedVariationJoint_upper
+#print axioms Caloric.Actual.actualRecordedVariationJoint_weighted_mass
+#print axioms Caloric.Actual.renewalComparisonVariation_domination
+#print axioms Caloric.Actual.renewalComparisonVariation_le_open_sum
+#print axioms Caloric.Actual.renewalComparisonVariation_L1
+#print axioms Caloric.Actual.actual_pair_time_denormalize_lintegral
+#print axioms Caloric.Actual.actual_pair_phase_scale_block
+#print axioms Caloric.Actual.renewalIsolatedSimpleOpen_measurable
+#print axioms Caloric.Actual.renewalIsolatedOpenTest_measurable
+#print axioms Caloric.Actual.renewalIsolatedOpenJoint_test
+#print axioms Caloric.Actual.renewalIsolatedOpenJoint_block_test

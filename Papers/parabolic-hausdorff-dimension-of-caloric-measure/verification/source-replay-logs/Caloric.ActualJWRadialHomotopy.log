@@ -1,0 +1,7 @@
+<source>/Caloric/ActualJWRadialHomotopy.lean:100:27: warning: This simp argument is unused:
+  Set.IccExtend_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Path.extend]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

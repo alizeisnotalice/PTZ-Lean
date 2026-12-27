@@ -1,0 +1,13 @@
+import Caloric.ActualRenewalExternalEdge
+#print axioms Caloric.Actual.renewalActualOpenAt
+#print axioms Caloric.Actual.renewalActualOpenAt_age
+#print axioms Caloric.Actual.renewalActualOpenAt_joint_measurable
+#print axioms Caloric.Actual.renewalActualOpenAt_history_measurable
+#print axioms Caloric.Actual.renewalActualOpenAt_from_later_history
+#print axioms Caloric.Actual.renewalActualOpenAt_fixed_law
+#print axioms Caloric.Actual.renewalOnset_fixed_null
+#print axioms Caloric.Actual.renewalOnset_no_atom
+#print axioms Caloric.Actual.renewal_new_open_next_delay
+#print axioms Caloric.Actual.renewal_deterministic_new_open_hazard
+#print axioms Caloric.Actual.renewal_finite_chain_weight_past
+#print axioms Caloric.Actual.actual_renewal_external_edge_hazard

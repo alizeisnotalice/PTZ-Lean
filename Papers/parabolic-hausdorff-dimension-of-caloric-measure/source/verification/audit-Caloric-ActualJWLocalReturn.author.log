@@ -1,0 +1,22 @@
+<source>/Caloric/ActualJWLocalReturn.lean:66:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWLocalReturn.lean:67:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWLocalReturn.lean:87:2: warning: Unused tactic linter: `change
+  (μK.restrict (sphere 0 R) E).toReal ≤ (μB.restrict (sphere 0 R) E).toReal` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Caloric.Actual.jwInner_exit_subtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_actual_local_return_domination' depends on axioms: [propext, Classical.choice, Quot.sound]

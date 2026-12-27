@@ -1,0 +1,30 @@
+<source>/Caloric/ActualMatchedRenewalSupport.lean:17:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.actualAttemptValidMark_measurable`:
+  [MeasurableSpace.CountablyGenerated E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace.CountablyGenerated E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualMatchedRenewalSupport.lean:98:21: warning: Variable name `hDn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hDn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualMatchedRenewalSupport.lean:114:7: warning: `MeasureTheory.Measure.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+<source>/Caloric/ActualMatchedRenewalSupport.lean:106:5: warning: Variable name `hCn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hCn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualMatchedRenewalSupport.lean:106:21: warning: Variable name `hDn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hDn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

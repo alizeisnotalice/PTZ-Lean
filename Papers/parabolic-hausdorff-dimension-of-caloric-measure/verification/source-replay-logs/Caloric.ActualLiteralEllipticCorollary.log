@@ -1,0 +1,3 @@
+'Caloric.Actual.actual_literal_elliptic_gap_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_JonesWolff_connected_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_JonesWolff_bounded_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]

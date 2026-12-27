@@ -1,0 +1,8 @@
+# Literal source finite selection defect, scope lock
+Manuscript 2612.02317v1. The new actual modules use the finite iid physical renewal clock family, the true old contact time/position law and independent Wiener future from the original stopping frame. No surrogate clock or assumed first-edge bound.
+* ActualSelectionTailDelay / TailChain / TailMass: true conditional age hazard after stopped selected older time, and finite full-tail physical run bound, with adapted weights.
+* ActualSelectionTailVisit: all descending subsets, mass sum from actual choice chain; the full-tail chain flag is a real path event.
+* ActualSelectionOldEntrance: exact adapted old time-density and sampled location, including support and genuine old physical joint law.
+* ActualSelectionRunPayment / Trace / FiniteDelay: actual first and subsequent run Laplace defects and exact finite path charge, then finite geometric sum. The theorem selection_actual_finite_delay has coefficient 256/(1-65537 sqrt(rho)).
+* ActualSelectionPhysicalDelay / OriginalDelay: exact physical same-path nested stopping time difference (not merely marginal), old-hit/Fubini and original row constants 43,66; selection_original_rows_finite_delay has coefficient 512 sqrt(rho^(j+1)/H) for j+1 old clocks and every longer finite clock family, entrance probability and old-stage absolute continuity (already proved in Literal Proposition Two for both original entrances).
+The numbered paper's selection construction and final lower Hausdorff statement require the infinite limit, actual grid deletion and retained measure bounds; this checkpoint does not claim them. No new custom axiom. Main source and independent checker are not changed.

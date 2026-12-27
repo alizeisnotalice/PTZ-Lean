@@ -1,0 +1,4 @@
+'Caloric.Actual.actual_pair_moment_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.pairCycle_mass_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.pairCycle_mass_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_pair_stationary_power_gain' depends on axioms: [propext, Classical.choice, Quot.sound]

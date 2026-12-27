@@ -1,0 +1,7 @@
+<source>/Caloric/ActualRenewalFirstTerminalDomination.lean:92:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.renewalAggregateLastTerminal_le_firstRun`:
+  [Countable I]
+  [MeasurableSingletonClass I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable I] [MeasurableSingletonClass I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

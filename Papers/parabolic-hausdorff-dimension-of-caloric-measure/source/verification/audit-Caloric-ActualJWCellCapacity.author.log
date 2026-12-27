@@ -1,0 +1,10 @@
+<source>/Caloric/ActualJWCellCapacity.lean:94:2: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWCellCapacity.lean:94:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Caloric.Actual.JWGridSquare.actualDisk_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.normalizedPoint_in_half_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.physicalCompact_capacity_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.capacityRadius_pos_small' depends on axioms: [propext, Classical.choice, Quot.sound]

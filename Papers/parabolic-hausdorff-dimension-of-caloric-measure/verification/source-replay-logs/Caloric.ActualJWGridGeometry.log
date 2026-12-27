@@ -1,0 +1,74 @@
+<source>/Caloric/ActualJWGridGeometry.lean:83:8: warning: This simp argument is unused:
+  cell
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expanded, center]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridGeometry.lean:83:13: warning: This simp argument is unused:
+  expanded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cell, center]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridGeometry.lean:85:2: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWGridGeometry.lean:93:8: warning: This simp argument is unused:
+  cell
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expanded] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridGeometry.lean:93:13: warning: This simp argument is unused:
+  expanded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cell] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridGeometry.lean:94:2: warning: Unused tactic linter: `push_cast at h ⊢` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWGridGeometry.lean:123:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<source>/Caloric/ActualJWGridGeometry.lean:116:10: warning: This simp argument is unused:
+  cell
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expanded] at hxi ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridGeometry.lean:116:15: warning: This simp argument is unused:
+  expanded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cell] at hxi ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridGeometry.lean:129:10: warning: This simp argument is unused:
+  cell
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expanded] at hP hQ
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridGeometry.lean:129:15: warning: This simp argument is unused:
+  expanded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cell] at hP hQ
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Caloric.Actual.JWGridSquare.unitSide_ratio' depends on axioms: [propext, Quot.sound]
+'Caloric.Actual.JWGridSquare.fine_cell_inside_or_disjoint_expanded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.JWGridSquare.cells_nested_or_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

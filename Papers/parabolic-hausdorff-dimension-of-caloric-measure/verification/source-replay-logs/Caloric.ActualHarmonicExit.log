@@ -1,0 +1,4 @@
+'Caloric.Actual.harmonicMeasure_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicMeasure_eq_spatial_pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicMeasure_ball_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicDimension_le' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,50 @@
+import Caloric.ActualGapContactLaw
+import Caloric.ActualKernelTVInput
+import Caloric.ActualGaussianBandMass
+import Caloric.ActualGapAlignedInputLaw
+import Caloric.ActualMatchedLocationKernel
+import Caloric.ActualMatchedReleaseBudget
+import Caloric.ActualMatchedReleaseTV
+
+#print axioms Caloric.Actual.actual_compact_gap_exit
+#print axioms Caloric.Actual.actual_compact_left_ray_exit
+#print axioms Caloric.Actual.staticGroupTimeLaw
+#print axioms Caloric.Actual.actual_static_group_left_gap_law
+#print axioms Caloric.Actual.actual_static_group_right_gap_law
+#print axioms Caloric.Actual.actual_input_bind_add
+#print axioms Caloric.Actual.actual_input_bind_mass_le
+#print axioms Caloric.Actual.actual_subprobability_bind_tv_contract
+#print axioms Caloric.Actual.actual_two_input_kernel_tv_le
+#print axioms Caloric.Actual.actual_withDensity_tv
+#print axioms Caloric.Actual.GaussianBand_transport
+#print axioms Caloric.Actual.actual_Gaussian_band_union_bound
+#print axioms Caloric.Actual.actual_cantor_Gaussian_bands
+#print axioms Caloric.Actual.actual_batch_Gaussian_alignment_error
+#print axioms Caloric.Actual.actualStaticLeftKernel
+#print axioms Caloric.Actual.actualStaticRightKernel
+#print axioms Caloric.Actual.actualStaticPairLaw_subprobability
+#print axioms Caloric.Actual.actualStaticLeftKernel_subprob
+#print axioms Caloric.Actual.actualStaticRightKernel_subprob
+#print axioms Caloric.Actual.actualStaticLeftKernel_inside
+#print axioms Caloric.Actual.actualStaticRightKernel_inside
+#print axioms Caloric.Actual.actual_left_aligned_gap_input_change
+#print axioms Caloric.Actual.actual_right_aligned_gap_input_change
+#print axioms Caloric.Actual.actualMatchedLocationKernel
+#print axioms Caloric.Actual.actualMatchedLocationKernel_fst
+#print axioms Caloric.Actual.actualCommonKernel_le_left
+#print axioms Caloric.Actual.actualCommonKernel_le_right
+#print axioms Caloric.Actual.actualMatchedLocationKernel_left
+#print axioms Caloric.Actual.actualMatchedLocationKernel_right
+#print axioms Caloric.Actual.actualMatchedLocationKernel_defect
+#print axioms Caloric.Actual.matchedReleaseLoss
+#print axioms Caloric.Actual.matchedReleaseLoss_measurable
+#print axioms Caloric.Actual.matchedReleaseLoss_mass_identity
+#print axioms Caloric.Actual.actual_matchedRelease_prefix_mass
+#print axioms Caloric.Actual.matchedReleaseCommonOutput
+#print axioms Caloric.Actual.actual_matchedRelease_infinite_mass
+#print axioms Caloric.Actual.actual_projected_bind_domination
+#print axioms Caloric.Actual.actual_matched_iterate_projection
+#print axioms Caloric.Actual.actual_matched_terminal_domination
+#print axioms Caloric.Actual.actual_matched_loss_domination
+#print axioms Caloric.Actual.actual_common_submeasure_tv
+#print axioms Caloric.Actual.actual_matched_regenerative_tv

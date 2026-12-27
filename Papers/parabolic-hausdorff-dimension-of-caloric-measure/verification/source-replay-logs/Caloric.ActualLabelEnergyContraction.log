@@ -1,0 +1,13 @@
+<source>/Caloric/ActualLabelEnergyContraction.lean:39:8: warning: This simp argument is unused:
+  ENNReal.zero_rpow_of_pos (one_div_pos.mpr hq0)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [actualPositiveNorm, actualPositiveEnergy, ENNReal.zero_rpow_of_pos hq0, hq0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualLabelEnergyContraction.lean:51:15: warning: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

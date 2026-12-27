@@ -1,0 +1,12 @@
+<source>/Caloric/ActualL8CouplingConstants.lean:34:37: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualL8CouplingConstants.lean:34:45: warning: Variable name `hξ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hξ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

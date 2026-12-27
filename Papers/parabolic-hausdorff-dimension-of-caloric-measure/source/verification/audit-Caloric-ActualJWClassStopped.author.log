@@ -1,0 +1,15 @@
+<source>/Caloric/ActualJWClassStopped.lean:81:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualJWClassStopped.lean:17:35: warning: Variable name `hFine` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hFine
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Caloric.Actual.JWStoppingState.actual_JW_class_stopped' depends on axioms: [propext, Classical.choice, Quot.sound]

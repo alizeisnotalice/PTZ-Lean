@@ -1,0 +1,13 @@
+<source>/Caloric/ActualPocketReflection.lean:25:10: warning: This simp argument is unused:
+  neg_lt_neg_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualPocketReflection.lean:33:54: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualPocketReflection.lean:33:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

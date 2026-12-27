@@ -1,0 +1,24 @@
+<source>/Caloric/ActualHarmonicTruncation.lean:125:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualHarmonicTruncation.lean:137:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualHarmonicTruncation.lean:143:12: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<source>/Caloric/ActualHarmonicTruncation.lean:173:27: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualHarmonicTruncation.lean:173:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Caloric.Actual.harmonicTruncated_same_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JonesWolff_all_domains_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicGap_two_of_JW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.corollary_gap_strict_two_of_actual_witness_and_JW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

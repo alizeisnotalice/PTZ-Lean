@@ -1,0 +1,66 @@
+import Caloric.ActualRenewalNormalizedListBridge
+import Caloric.ActualRenewalOldPhaseReassembly
+import Caloric.ActualRenewalComparisonSampling
+import Caloric.ActualRenewalStaticBase
+import Caloric.ActualRenewalStaticBaseContinuation
+import Caloric.ActualRenewalStaticFirstStageBudget
+import Caloric.ActualRenewalStaticBaseRay
+import Caloric.ActualRecordedKernelJoint
+import Caloric.ActualRenewalFiniteTailKernelTest
+import Caloric.ActualRenewalFirstRunComparison
+import Caloric.ActualRenewalComparisonJointKernel
+import Caloric.ActualRenewalComparisonExperiment
+import Caloric.ActualRenewalComparisonSupport
+import Caloric.ActualRenewalFirstRunJointIdentity
+
+#print axioms Caloric.Actual.normalizedListScale_eq_pow
+#print axioms Caloric.Actual.normalizedListDomain_eq_renewalTail
+#print axioms Caloric.Actual.actualPhysicalTailDomain_eq_normalizedList
+#print axioms Caloric.Actual.actualPhysicalTailExit_eq_normalizedList
+#print axioms Caloric.Actual.actualPhysicalTailKernel_eq_normalizedList
+#print axioms Caloric.Actual.renewalRestoreInput_measurable
+#print axioms Caloric.Actual.renewalRestoreInput_project
+#print axioms Caloric.Actual.renewalRestoreInput_newest
+#print axioms Caloric.Actual.renewalRestoreInput_lintegral
+#print axioms Caloric.Actual.renewalComparisonRawScalar_measurable
+#print axioms Caloric.Actual.renewalComparisonRawScalar_independent
+#print axioms Caloric.Actual.renewalComparisonState_measurable
+#print axioms Caloric.Actual.renewalComparisonState_location_ae
+#print axioms Caloric.Actual.actualStaticCarrierDomain_open
+#print axioms Caloric.Actual.actualStaticCarrierDomain_compl_nonempty
+#print axioms Caloric.Actual.actualStaticBaseHit_mass_le
+#print axioms Caloric.Actual.actualStaticBaseHit_support
+#print axioms Caloric.Actual.actualStaticBaseGrouped_time_ac
+#print axioms Caloric.Actual.actualStaticBaseGrouped_support
+#print axioms Caloric.Actual.actualStaticBaseGrouped_physical
+#print axioms Caloric.Actual.actualStaticBase_to_firstLevel
+#print axioms Caloric.Actual.actualStaticPrevious_state_law
+#print axioms Caloric.Actual.actualStaticPrevious_experiment_bind
+#print axioms Caloric.Actual.actualStaticPrevious_experiment_sum
+#print axioms Caloric.Actual.actualStaticFirst_terminal_group_integral
+#print axioms Caloric.Actual.actualStaticFirst_terminal_pool
+#print axioms Caloric.Actual.actualStaticFirst_stage_budget
+#print axioms Caloric.Actual.renewalPhysicalCantor_zero
+#print axioms Caloric.Actual.renewalPhysicalCantor_nonpositive
+#print axioms Caloric.Actual.actualStaticExit_eq_zero_return
+#print axioms Caloric.Actual.actualStaticRightPole_ray_elapsed
+#print axioms Caloric.Actual.actualStaticRightPole_time_law
+#print axioms Caloric.Actual.renewalRayOne_density_le_four
+#print axioms Caloric.Actual.actualRenewalBase_density_energy
+#print axioms Caloric.Actual.actualRecordedKernelJoint_mono
+#print axioms Caloric.Actual.actualRecordedKernelJoint_add
+#print axioms Caloric.Actual.actualRecordedKernelJoint_test
+#print axioms Caloric.Actual.renewalActualJointFiniteTail_test
+#print axioms Caloric.Actual.renewalLastTail_normalized_domain
+#print axioms Caloric.Actual.actualNormalizedCompactOutput_physical
+#print axioms Caloric.Actual.renewalComparisonParam_measurable
+#print axioms Caloric.Actual.renewalComparisonSampleState_measurable
+#print axioms Caloric.Actual.renewalComparisonOutRecord_measurable
+#print axioms Caloric.Actual.renewalComparisonInRecord_measurable
+#print axioms Caloric.Actual.renewalComparisonOpen_measurable
+#print axioms Caloric.Actual.renewalComparisonKernels_closed
+#print axioms Caloric.Actual.renewalComparisonRestoreExperiment_measurable
+#print axioms Caloric.Actual.renewalComparison_experiment_lintegral
+#print axioms Caloric.Actual.renewalComparisonSample_group_ae
+#print axioms Caloric.Actual.renewalComparisonCompactJoint_test
+#print axioms Caloric.Actual.renewalComparisonCompactJoint_eq

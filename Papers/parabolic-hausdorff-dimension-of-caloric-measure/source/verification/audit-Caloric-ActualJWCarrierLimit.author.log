@@ -1,0 +1,2 @@
+'Caloric.Actual.actual_JW_carrier_from_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_JW_dim_one_from_cover_limits' depends on axioms: [propext, Classical.choice, Quot.sound]

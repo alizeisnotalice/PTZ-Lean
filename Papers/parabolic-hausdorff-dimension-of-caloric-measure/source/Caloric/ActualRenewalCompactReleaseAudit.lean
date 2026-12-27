@@ -1,0 +1,15 @@
+import Caloric.ActualRenewalCompactRelease
+#print axioms Caloric.Actual.renewalCompactReturnDomain_open
+#print axioms Caloric.Actual.renewalCompactReturnTime_joint_measurable
+#print axioms Caloric.Actual.renewalCompactReturnTime_le_point
+#print axioms Caloric.Actual.renewalCompactReturnTime_finite
+#print axioms Caloric.Actual.renewalCompactReturnTime_at_C
+#print axioms Caloric.Actual.renewal_closed_after_release
+#print axioms Caloric.Actual.renewalCompactReleaseReturn_measurable
+#print axioms Caloric.Actual.renewalCompactReleaseReturn_le_point
+#print axioms Caloric.Actual.renewalCompactRelease_defect_bound
+#print axioms Caloric.Actual.renewalCompactRelease_defect_v
+#print axioms Caloric.Actual.renewalCompactReturn_tail
+#print axioms Caloric.Actual.renewalCompactRelease_return_tail25
+#print axioms Caloric.Actual.renewalCompactReleaseAgain_measurable
+#print axioms Caloric.Actual.renewalCompactReleaseAgain_bound

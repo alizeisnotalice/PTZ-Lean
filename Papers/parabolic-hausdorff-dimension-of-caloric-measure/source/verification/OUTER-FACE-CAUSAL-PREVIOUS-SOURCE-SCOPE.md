@@ -1,0 +1,17 @@
+# Actual causal previous physical hit, verified 2026-12-27
+Exact original source main.tex lines 1233–1251, after literal Lemma9; application into Proposition2's adapted-power argument. All nine new substantive modules and 68 direct named standard-only axiom checks kernel EXIT0, pinned Lean 4.36.0. Previous source-only literal Lemma9 proof remains unchanged.
+
+Actual declaration crosswalk:
+* renewalDensityRatio_tendsto_rnDeriv, renewalLeftDensity_ae_rnDeriv: true Vitali differentiation in left intervals (t-1/(j+1),t], equal a.e. to RN derivative, no assumed adapted density.
+* renewalKernel_leftDensity_measurable / adaptedKernel_leftDensity: Borel quotient and past measurability from true deterministic time CDF.
+* renewalRatLocationCDF_ae_preCDF / renewalCondLocation_disintegrates / adaptedCondLocation_past: true rational density ratio, Borel Stieltjes completion; actual joint disintegration and adapted conditional law.
+* renewalGroupLocation_disintegrates_at / ..._ae / adaptedGroupLocation_past: retract to fixed group point on exceptional inputs, preserve true joint law on each good clock with AC time marginal, without future-dependent exceptional modifications.
+* actualRenewalHitKernel_apply / actualHitKernel_CDF_past / renewalTailPhysicalHitKernel_CDF_past: actual physical finite first hit on independent Wiener space for arbitrary absolute initial time; fixed-clock truncated actual-domain/history reconstruction preserves time and spatial value. Real finite hit carrier excludes infinite hits.
+* renewalTailPhysicalHitKernel_closed_support / ..._group_support: true contact support.
+* renewalOlderInputDensity_* / renewalOlderLocationKernel_* / renewalOlderInput_joint_law / renewalInput_transform: actual older-clock source extension independent of new clock, closed support at every input, exact conditional group law and actual restored joint measure on good clock samples, with arbitrary measurable zero-preserving density transforms.
+* actualRenewalHitKernel_group_eq / actualHitKernel_group_CDF_past / renewalTailPhysicalGroupedHitKernel_*: genuine physical group restriction of finite-hit kernel, preserves full CDF causal property, grouped time marginal ≤ original and actual closed/group support.
+* renewalPreviousPhysical_inputs: application-specific previous finite list from fixed physical pole, true derived input hypotheses for Lemma9, exact actual physical scales, grouped time-density and adapted Markov location, independent new clock.
+* renewalPreviousPhysical_joint_law: true grouped previous joint hit law restored by weighted Lebesgue incoming time and independent uniform; only AC of actual previous unrestricted time marginal for that realization is assumed. Group support/closed support derived, not assumed.
+* renewalPreviousPhysical_correction_L1: exact original coefficient for actual previous physical-hit grouped density and any measurable zero-preserving transform; kernel fixed independently of f. Output is the genuine Lemma9 finite correction kernel.
+
+Remaining scope: AC/strong estimates of source Lemma7 and all other analytic, steady pair, global lower dimension assembly are handled in primary lane. For arbitrary entrance mixtures, the same generic actual hit receiver applies when integrating entrance randomness together with Wiener path; this freeze's application-specific previous-source theorem is fixed physical pole, not an unsupported theorem about arbitrary mixtures. The manuscript overall is not claimed complete by this package.

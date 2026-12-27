@@ -1,0 +1,34 @@
+import Caloric.ActualStaticLabelDominance
+import Caloric.ActualFreePointDensityEnvelope
+import Caloric.ActualPairAgeUpper
+import Caloric.ActualPairPositiveLower
+
+#print axioms Caloric.Actual.staticPairTime_le_pointReturn
+#print axioms Caloric.Actual.staticPairTime_eq_pointReturn_of_label
+#print axioms Caloric.Actual.actual_static_label_measure_le_free
+#print axioms Caloric.Actual.actual_line_point_density
+#print axioms Caloric.Actual.actual_staticRight_density_le_ray
+#print axioms Caloric.Actual.actual_staticLeft_density_le_ray
+#print axioms Caloric.Actual.rayDensity_spatial_half_integral
+#print axioms Caloric.Actual.rayDensity_spatial_absolute_integral
+#print axioms Caloric.Actual.freeReleaseEnvelope_measurable
+#print axioms Caloric.Actual.free_release_density_integral_bound
+#print axioms Caloric.Actual.actual_joint_release_lintegral_domination
+#print axioms Caloric.Actual.actual_release_right_small_age
+#print axioms Caloric.Actual.actual_release_left_small_age
+#print axioms Caloric.Actual.actual_joint_short_age_bound
+#print axioms Caloric.Actual.freeReleaseEnvelope_integral
+#print axioms Caloric.Actual.actual_current_release_short_age
+#print axioms Caloric.Actual.actualPairOneReleaseOutput_total_bound
+#print axioms Caloric.Actual.actual_received_older_bound
+#print axioms Caloric.Actual.actual_pairCap_identity
+#print axioms Caloric.Actual.actual_closed_output_short_age
+#print axioms Caloric.Actual.actual_closed_output_small_caps
+#print axioms Caloric.Actual.releaseGaussian_source_lower
+#print axioms Caloric.Actual.rayDensity_source_lower
+#print axioms Caloric.Actual.actual_exterior_flux_lower
+#print axioms Caloric.Actual.lowerExteriorMass_nonneg
+#print axioms Caloric.Actual.actual_label_attempt_ext_lower
+#print axioms Caloric.Actual.actual_newest_label_lower
+#print axioms Caloric.Actual.actual_closed_label_lower
+#print axioms Caloric.Actual.lowerExteriorMass_at_least

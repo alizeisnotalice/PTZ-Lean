@@ -1,0 +1,36 @@
+<source>/Caloric/ActualVariationJointTransport.lean:30:6: warning: `ProbabilityTheory.Kernel.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  K̵e̵r̵n̵e̵l̵.̵add_apply
+<source>/Caloric/ActualVariationJointTransport.lean:30:23: warning: `MeasureTheory.Measure.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+<source>/Caloric/ActualVariationJointTransport.lean:35:28: warning: `ProbabilityTheory.Kernel.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  K̵e̵r̵n̵e̵l̵.̵add_apply
+<source>/Caloric/ActualVariationJointTransport.lean:35:45: warning: `ProbabilityTheory.Kernel.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  K̵e̵r̵n̵e̵l̵.̵add_apply
+<source>/Caloric/ActualVariationJointTransport.lean:47:6: warning: `ProbabilityTheory.Kernel.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  K̵e̵r̵n̵e̵l̵.̵add_apply
+<source>/Caloric/ActualVariationJointTransport.lean:47:45: warning: `ProbabilityTheory.Kernel.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  K̵e̵r̵n̵e̵l̵.̵add_apply

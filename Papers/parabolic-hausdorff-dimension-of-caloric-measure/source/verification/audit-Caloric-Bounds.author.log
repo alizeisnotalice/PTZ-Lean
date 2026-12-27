@@ -1,0 +1,6 @@
+'Caloric.deficit_of_basic_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.fixedPole_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.regularDomain_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.existsUnique_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.lambert_root_of_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.deficit_of_tangent_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]

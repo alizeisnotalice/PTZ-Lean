@@ -1,0 +1,37 @@
+<source>/Caloric/ActualElapsedDomain.lean:21:61: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualElapsedDomain.lean:22:6: warning: Unused tactic linter: `first
+| exact timeMake_value _
+|
+  calc
+    _ = timeMake (timeValue u.2) := congrArg timeMake (by ring)
+    _ = u.2 := timeMake_value _` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualElapsedDomain.lean:22:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<source>/Caloric/ActualElapsedDomain.lean:29:49: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualElapsedDomain.lean:29:53: warning: Unused tactic linter: `abel` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualElapsedDomain.lean:30:61: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualElapsedDomain.lean:31:6: warning: Unused tactic linter: `first
+| exact timeMake_value _
+|
+  calc
+    _ = timeMake (timeValue u.2) := congrArg timeMake (by ring)
+    _ = u.2 := timeMake_value _` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualElapsedDomain.lean:29:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<source>/Caloric/ActualElapsedDomain.lean:31:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`

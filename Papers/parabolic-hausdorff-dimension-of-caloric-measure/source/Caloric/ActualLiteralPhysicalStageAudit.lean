@@ -1,0 +1,70 @@
+import Caloric.ActualRenewalRestrictedSibling
+import Caloric.ActualRenewalRestrictedSiblingTest
+import Caloric.ActualRenewalRestrictedSiblingReference
+import Caloric.ActualRenewalRestrictedSiblingJoint
+import Caloric.ActualRenewalRestrictedSiblingBounds
+import Caloric.ActualRenewalVariationStrong
+import Caloric.ActualLiteralStageLocationBridge
+import Caloric.ActualLiteralStageNormAssembly
+import Caloric.ActualLiteralVariationComponent
+import Caloric.ActualLiteralCorrectionComponent
+import Caloric.ActualLiteralPhysicalStage
+import Caloric.ActualLiteralScalarCrosswalk
+import Caloric.ActualLiteralSourceInduction
+import Caloric.ActualLiteralPropositionTwoRows
+
+#print axioms Caloric.Actual.renewalRestrictedSibling
+#print axioms Caloric.Actual.renewalRestrictedSibling_carrier
+#print axioms Caloric.Actual.renewalRestrictedSibling_label
+#print axioms Caloric.Actual.renewalRestrictedSiblingLocation
+#print axioms Caloric.Actual.renewalRestrictedSiblingLocation_support
+#print axioms Caloric.Actual.actualNormalizedSingleClock_domain
+#print axioms Caloric.Actual.renewalRestrictedSiblingOld0
+#print axioms Caloric.Actual.renewalRestrictedSiblingInput
+#print axioms Caloric.Actual.renewalRestrictedSiblingIn
+#print axioms Caloric.Actual.renewalRestrictedSiblingOut
+#print axioms Caloric.Actual.renewalRestrictedSiblingIn_measurable
+#print axioms Caloric.Actual.renewalRestrictedSiblingOut_measurable
+#print axioms Caloric.Actual.renewalIsolatedOpenTest_restricted_point
+#print axioms Caloric.Actual.actual_empty_clock_lintegral
+#print axioms Caloric.Actual.actual_restricted_zero_input_reference
+#print axioms Caloric.Actual.actual_restricted_zero_output_reference
+#print axioms Caloric.Actual.renewalRestrictedSibling_in_reference
+#print axioms Caloric.Actual.renewalRestrictedSibling_out_reference
+#print axioms Caloric.Actual.actualRestrictedSibling_joint_test
+#print axioms Caloric.Actual.renewalIsolatedOpenJoint_normalized_integral
+#print axioms Caloric.Actual.renewalIsolatedPhysicalRow
+#print axioms Caloric.Actual.renewalIsolatedPhysicalRow_measurable
+#print axioms Caloric.Actual.renewalIsolatedPhysicalRow_finite
+#print axioms Caloric.Actual.renewalIsolatedPhysicalRow_align
+#print axioms Caloric.Actual.renewalIsolatedPhysicalRow_eq_full
+#print axioms Caloric.Actual.renewalIsolatedPhysical_row
+#print axioms Caloric.Actual.renewalIsolatedPhysical_column
+#print axioms Caloric.Actual.actual_variation_two_common_row
+#print axioms Caloric.Actual.renewalComparisonVariation_row_column
+#print axioms Caloric.Actual.actual_variation_common_row_energy
+#print axioms Caloric.Actual.actualLiteralStage_normalized_support
+#print axioms Caloric.Actual.actualLiteralStage_norm_assembly
+#print axioms Caloric.Actual.actualLiteralVariation_component
+#print axioms Caloric.Actual.actualLiteralCorrection_component
+#print axioms Caloric.Actual.literalPhysicalCorrectionCoefficient
+#print axioms Caloric.Actual.actualLiteralPhysical_stage
+#print axioms Caloric.Actual.actual_source_clock_inverse_sqrt
+#print axioms Caloric.Actual.actualSourceCorrectionTerm
+#print axioms Caloric.Actual.actualSourceCorrectionTerm_nonneg
+#print axioms Caloric.Actual.actual_literal_correction_coeff_eq
+#print axioms Caloric.Actual.actual_literal_correction_sum_eq
+#print axioms Caloric.Actual.actual_literal_scalar_budget
+#print axioms Caloric.Actual.actual_single_label_group_energy
+#print axioms Caloric.Actual.literalSourceStageKernel
+#print axioms Caloric.Actual.literalSourceStageEnergy
+#print axioms Caloric.Actual.actualLiteralSourceBase
+#print axioms Caloric.Actual.actualLiteralSource_all_stages
+#print axioms Caloric.Actual.actualLiteralSource_consecutive
+#print axioms Caloric.Actual.actual_fixed_source_budget_ennreal
+#print axioms Caloric.Actual.actual_allpole_source_budget_ennreal
+#print axioms Caloric.Actual.actualLiteralPropTwoConclusion
+#print axioms Caloric.Actual.actualSourceAveragedTV
+#print axioms Caloric.Actual.actualLiteralPropTwo_fixed_after_L8
+#print axioms Caloric.Actual.actualLiteralPropTwo_allpole_after_L8
+#print axioms Caloric.Actual.actualLiteralPropTwo_rightpole_after_L8

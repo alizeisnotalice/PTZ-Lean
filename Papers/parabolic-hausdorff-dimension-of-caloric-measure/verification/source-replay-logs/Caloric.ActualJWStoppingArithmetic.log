@@ -1,0 +1,16 @@
+<source>/Caloric/ActualJWStoppingArithmetic.lean:76:13: warning: Variable name `hρ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualJWStoppingArithmetic.lean:76:22: warning: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Caloric.Actual.jw_heavy_enlarged_power_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_typeI_content_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_typeII_log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_typeII_mass_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+<source>/Caloric/ActualJWContourOuterUnit.lean:63:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWContourOuterUnit.lean:63:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWContourOuterUnit.lean:63:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Caloric.Actual.closedBall_norm_add_radius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_boundary_outer_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_nonboundary_outer_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

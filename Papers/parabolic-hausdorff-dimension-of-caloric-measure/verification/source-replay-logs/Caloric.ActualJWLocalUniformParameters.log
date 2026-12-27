@@ -1,0 +1,22 @@
+<source>/Caloric/ActualJWLocalUniformParameters.lean:70:5: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualJWLocalUniformParameters.lean:174:44: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<source>/Caloric/ActualJWLocalUniformParameters.lean:174:59: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Caloric.Actual.jw_uniform_local_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_scaled_capacity_robin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_scaled_disk_robin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_actual_unit_replacement_large' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+# Candidate reusable proof tool — actual stationary renewal jitter and comparison receiver
+
+Status: author-kernel EXIT0 and 27 direct standard-only checks 00:14:38 Beijing, 2026-12-27. Root independent acceptance still required. Do not install as an accepted full-paper proof. Files: draft/Caloric/ActualJitterExpectation.lean, ActualSteadyJitter.lean, ActualPairSteadyCovariance.lean; exact audit modules CaloricJitterExpectationAudit, CaloricSteadyJitterAudit, CaloricPairSteadyCovarianceAudit. Verified previous actual source ActualExteriorJitter and ActualPairSteadyLabels are mandatory.
+
+**Mathematical pattern.** With actual exterior comparison kernel j(t)>0 and nominal gaps kP, true preceding gap exceeds nominal by actual random ξ_k≥0, Eξ_k=k from true Palm renewal law. Exact derivative estimate j(t)-j(t+ξ)≤ ξ/[2π t^(5/2)] yields jitter deficit Z_r = Σ[k≥1](j(r+kP)-j(r+kP+ξ_k))≥0. Summability follows from positive j upper power decay. Tonelli and exact Eξ_k=k reduce true mean to ∑k^-3/2/(2πP^(5/2)); rigorous elementary comparison 1+3/8+1/5+1/8+∫_4^∞ t^-3/2≤17/6 gives coefficient 17/(12πP²√P). The endpoint power identity is algebraic with positive k; no assumed independence of release weights and gaps. Exact weighted response J(r) uses genuine label-total whole-past release weights a∈[1,A], and all three source inequalities j≤J≤U and L−Z≤J are derived via actual scalar series. Product convex entropy comparison obtains ψ(J)≤max(ψ(L),ψ(U))+D(r)Z. Thus stationary jitter need not be independent of a.
+
+**Lean proof details.**
+1. Use named real power fact pairPower_rpow with exponent -3/2; Lean treats (-3/2) and -(3/2) differently syntactically, explicitly normalize by ring.
+2. Establish actual summability of each positive affine power series, then exact ENNReal.ofReal_tsum_of_nonneg and lintegral_tsum; no real/extended interchange without actual proof.
+3. Inverse bound via div_le_iff₀ on positive product; avoid obsolete inv_le_iff₀. For k≥1 use explicit calc k^(5/2)=k^(3/2+1)=k^(3/2)*k rather than rewrites that globally insert k^1.
+4. Measurable composition: name F:ω↦ofReal ξ_k and use lintegral_const_mul with syntactically identical F; then return actual Palm expectation. 
+5. Label-series covariance under integer Palm shift: avoid broad congr on deep recursive stages (caused deterministic whnf timeout). Change target to constant source + pairLabelReturn on each side, apply congrArg with explicit common source, unfold only one layer, exact tsum and lintegral congr. This reduced covariance kernel pass from timeout to 1.86s.
+6. Keep actual asserted scopes separate: proxy estimate is real physical response bound, not yet complete physical output density or full numerical panel integration.
+
+**Reuse limitations.** Only positive kernels with appropriate pointwise power/derivative bounds, true summable positive series, actual expected accumulated gaps, and actual bounded nonnegative release weights. Different clocks or dependence laws require verifying each appropriate condition. Never replace actual random shift by expected gap pointwise.

@@ -1,0 +1,5 @@
+'Caloric.Actual.actualSpatialGroup_pairwise_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualSpatialLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualSpatialLabel_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualSpatialLabel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actualSpatialLabel_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]

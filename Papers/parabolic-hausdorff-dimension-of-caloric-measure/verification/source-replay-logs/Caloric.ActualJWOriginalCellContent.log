@@ -1,0 +1,1 @@
+'Caloric.Actual.JWGridSquare.original_piece_content_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

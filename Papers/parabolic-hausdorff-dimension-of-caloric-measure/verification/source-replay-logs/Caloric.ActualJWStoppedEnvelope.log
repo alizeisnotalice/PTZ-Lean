@@ -1,0 +1,23 @@
+<source>/Caloric/ActualJWStoppedEnvelope.lean:56:37: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualJWStoppedEnvelope.lean:96:30: warning: This simp argument is unused:
+  cell
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [JWGridSquare.center, expanded]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWStoppedEnvelope.lean:96:35: warning: This simp argument is unused:
+  expanded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [JWGridSquare.center, cell]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWStoppedEnvelope.lean:97:4: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

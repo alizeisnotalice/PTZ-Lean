@@ -1,0 +1,6 @@
+<source>/Caloric/ActualInteriorExitContinuity.lean:93:44: warning: Variable name `hε1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

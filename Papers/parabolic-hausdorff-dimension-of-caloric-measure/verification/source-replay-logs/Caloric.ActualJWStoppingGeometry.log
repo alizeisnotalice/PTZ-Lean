@@ -1,0 +1,7 @@
+'Caloric.Actual.JWGridSquare.level_le_of_cell_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.candidate_disjoint_old_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.deleted_strictly_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.replacement_full_annuli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.replacement_preserves_original_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

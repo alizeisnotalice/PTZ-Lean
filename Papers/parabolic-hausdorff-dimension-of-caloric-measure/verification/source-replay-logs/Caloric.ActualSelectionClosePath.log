@@ -1,0 +1,7 @@
+<source>/Caloric/ActualSelectionClosePath.lean:61:48: warning: This simp argument is unused:
+  PiLp.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [physicalPos, spatialPathShift, hTheta, PiLp.sub_apply, PiLp.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,14 @@
+<source>/Caloric/ActualJWLogClip.lean:67:28: warning: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualJWLogClip.lean:117:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'Caloric.Actual.jwClip_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwLogKernel_le_iSup_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_harmonic_log_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_actual_exit_log_potential' depends on axioms: [propext, Classical.choice, Quot.sound]

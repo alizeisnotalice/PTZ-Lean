@@ -1,0 +1,33 @@
+<source>/Caloric/ActualCoordinateGaugeLift.lean:20:10: warning: This simp argument is unused:
+  Fin.sum_univ_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Real.norm_eq_abs, sq_abs, Real.sqrt_sq_eq_abs, renewalScalarPoint]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualCoordinateGaugeLift.lean:32:59: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualCoordinateGaugeLift.lean:108:8: warning: `ENNReal.tsum_eq_zero` has been deprecated: Use `tsum_eq_zero_iff` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α],
+    ∑' (i : ι), f i = 0 ↔ ∀ (i : ι), f i = 0
+instead of
+  ∀ {α : Type u_1} {f : α → ℝ≥0∞}, ∑' (i : α), f i = 0 ↔ ∀ (i : α), f i = 0
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_eq_zero` to `tsum_eq_zero_iff x`).
+<source>/Caloric/ActualCoordinateGaugeLift.lean:122:15: warning: `ENNReal.tsum_eq_zero` has been deprecated: Use `tsum_eq_zero_iff` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α],
+    ∑' (i : ι), f i = 0 ↔ ∀ (i : ι), f i = 0
+instead of
+  ∀ {α : Type u_1} {f : α → ℝ≥0∞}, ∑' (i : α), f i = 0 ↔ ∀ (i : α), f i = 0
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_eq_zero` to `tsum_eq_zero_iff x`).

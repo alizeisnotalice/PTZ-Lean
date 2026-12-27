@@ -1,0 +1,12 @@
+<source>/Caloric/ActualLabeledHitDensity.lean:33:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.actualLabelTimeKernel_apply`:
+  [Countable E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualLabeledHitDensity.lean:152:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.actualLabeledHit_conditional_ac`:
+  [MeasurableSingletonClass E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

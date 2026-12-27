@@ -1,0 +1,9 @@
+<source>/Caloric/ActualStaticColumnTimeBudget.lean:77:6: warning: `ENNReal.tsum_eq_iSup_sum` has been deprecated: Use `tsum_eq_iSup_sum` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f : ι → α} [T2Space α], ∑' (x : ι), f x = ⨆ s, ∑ a ∈ s, f a
+instead of
+  ∀ {α : Type u_1} {f : α → ℝ≥0∞}, ∑' (a : α), f a = ⨆ s, ∑ a ∈ s, f a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_eq_iSup_sum` to `tsum_eq_iSup_sum x`).

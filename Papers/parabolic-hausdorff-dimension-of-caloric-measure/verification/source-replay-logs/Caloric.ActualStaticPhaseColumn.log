@@ -1,0 +1,36 @@
+static-column compact
+static-column meas
+static-column exact
+static-column individual
+<source>/Caloric/ActualStaticPhaseColumn.lean:59:2: warning: Unused tactic linter: `trace "static-column compact"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualStaticPhaseColumn.lean:63:2: warning: Unused tactic linter: `trace "static-column meas"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualStaticPhaseColumn.lean:66:2: warning: Unused tactic linter: `trace "static-column exact"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualStaticPhaseColumn.lean:78:2: warning: Unused tactic linter: `trace "static-column individual"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualStaticPhaseColumn.lean:208:18: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualStaticPhaseColumn.lean:218:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualStaticPhaseColumn.lean:223:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+static-column hSpatial
+static-column pointwise
+<source>/Caloric/ActualStaticPhaseColumn.lean:237:2: warning: Unused tactic linter: `trace "static-column hSpatial"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualStaticPhaseColumn.lean:245:2: warning: Unused tactic linter: `trace "static-column pointwise"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

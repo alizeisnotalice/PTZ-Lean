@@ -1,0 +1,2 @@
+'Caloric.Actual.jw_monomial_local_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_monomial_local_descent' depends on axioms: [propext, Classical.choice, Quot.sound]

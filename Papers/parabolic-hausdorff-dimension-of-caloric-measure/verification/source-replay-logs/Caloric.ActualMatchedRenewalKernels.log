@@ -1,0 +1,96 @@
+<source>/Caloric/ActualMatchedRenewalKernels.lean:37:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.matchedRecordState_measurable`:
+  [MeasurableEq E]
+  [MeasurableSpace.CountablyGenerated E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableEq E] [MeasurableSpace.CountablyGenerated E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualMatchedRenewalKernels.lean:41:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.matchedRenewalValid_measurable`:
+  [MeasurableSpace.CountablyGenerated E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace.CountablyGenerated E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualMatchedRenewalKernels.lean:48:81: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualMatchedRenewalKernels.lean:51:82: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualMatchedRenewalKernels.lean:58:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualMatchedRenewalKernels.lean:63:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualMatchedRenewalKernels.lean:75:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.actualMatchedAttemptLeft_fst`:
+  [MeasurableEq E]
+  [MeasurableSpace.CountablyGenerated E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableEq E] [MeasurableSpace.CountablyGenerated E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualMatchedRenewalKernels.lean:84:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.actualMatchedAttemptRight_fst`:
+  [MeasurableEq E]
+  [MeasurableSpace.CountablyGenerated E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableEq E] [MeasurableSpace.CountablyGenerated E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualMatchedRenewalKernels.lean:95:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.matchedRecordOpen_measurable`:
+  [MeasurableEq E]
+  [MeasurableSpace.CountablyGenerated E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableEq E] [MeasurableSpace.CountablyGenerated E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualMatchedRenewalKernels.lean:131:29: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualMatchedRenewalKernels.lean:138:29: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<source>/Caloric/ActualMatchedRenewalKernels.lean:138:39: warning: `ProbabilityTheory.Kernel.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+
+Hint: Replace the deprecated name:
+  K̵e̵r̵n̵e̵l̵.̵zero_apply
+<source>/Caloric/ActualMatchedRenewalKernels.lean:146:29: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<source>/Caloric/ActualMatchedRenewalKernels.lean:153:29: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<source>/Caloric/ActualMatchedRenewalKernels.lean:153:39: warning: `ProbabilityTheory.Kernel.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+
+Hint: Replace the deprecated name:
+  K̵e̵r̵n̵e̵l̵.̵zero_apply
+<source>/Caloric/ActualMatchedRenewalKernels.lean:171:7: warning: `MeasureTheory.Measure.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲

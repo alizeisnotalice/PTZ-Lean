@@ -1,0 +1,8 @@
+<source>/Caloric/ActualCanonicalAlignment.lean:80:25: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+
+Hint: Replace the deprecated name:
+  S̲e̲t̲.̲s̲diff_subset
+<source>/Caloric/ActualCanonicalAlignment.lean:81:5: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+
+Hint: Replace the deprecated name:
+  S̲e̲t̲.̲s̲diff_subset

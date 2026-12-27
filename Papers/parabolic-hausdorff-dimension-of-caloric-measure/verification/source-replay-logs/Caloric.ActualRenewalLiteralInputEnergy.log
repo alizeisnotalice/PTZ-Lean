@@ -1,0 +1,5 @@
+<source>/Caloric/ActualRenewalLiteralInputEnergy.lean:37:4: warning: Unused tactic linter: `change
+  (z ∈ (univ : Set ℝ) ×ˢ renewalLiteralGroup ρ e) ↔
+    (z ∈ univ ×ˢ ((renewalPhysicalCantorLabel ρ d) ⁻¹' { e }))` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

@@ -1,0 +1,4 @@
+'Caloric.Actual.jwInsideDomain_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwOutsideDomain_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwInner_exit_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwOuter_exit_split' depends on axioms: [propext, Classical.choice, Quot.sound]

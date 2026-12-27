@@ -1,0 +1,34 @@
+<source>/Caloric/ActualPairTerminalFlow.lean:47:13: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<source>/Caloric/ActualPairTerminalFlow.lean:51:4: warning: `ENNReal.tsum_prod'` has been deprecated: Use `tsum_prod'` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {ι' : Type u_4} [ContinuousAdd α] [T3Space α]
+    {f : ι × ι' → α}, ∑' (p : ι × ι'), f p = ∑' (a : ι) (b : ι'), f (a, b)
+instead of
+  ∀ {α : Type u_1} {β : Type u_2} {f : α × β → ℝ≥0∞}, ∑' (p : α × β), f p = ∑' (a : α) (b : β), f (a, b)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_prod'` to `tsum_prod' x`).
+<source>/Caloric/ActualPairTerminalFlow.lean:53:7: warning: `ENNReal.tsum_add` has been deprecated: Use `tsum_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f g : ι → α} [T2Space α] [ContinuousAdd α],
+    ∑' (a : ι), (f a + g a) = ∑' (a : ι), f a + ∑' (a : ι), g a
+instead of
+  ∀ {α : Type u_1} {f g : α → ℝ≥0∞}, ∑' (a : α), (f a + g a) = ∑' (a : α), f a + ∑' (a : α), g a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_add` to `tsum_add x`).
+<source>/Caloric/ActualPairTerminalFlow.lean:97:6: warning: `ENNReal.tsum_prod'` has been deprecated: Use `tsum_prod'` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {ι' : Type u_4} [ContinuousAdd α] [T3Space α]
+    {f : ι × ι' → α}, ∑' (p : ι × ι'), f p = ∑' (a : ι) (b : ι'), f (a, b)
+instead of
+  ∀ {α : Type u_1} {β : Type u_2} {f : α × β → ℝ≥0∞}, ∑' (p : α × β), f p = ∑' (a : α) (b : β), f (a, b)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_prod'` to `tsum_prod' x`).

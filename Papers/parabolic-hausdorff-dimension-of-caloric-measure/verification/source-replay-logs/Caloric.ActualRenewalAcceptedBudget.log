@@ -1,0 +1,10 @@
+<source>/Caloric/ActualRenewalAcceptedBudget.lean:179:28: warning: `ENNReal.sum_le_tsum` has been deprecated: Use `sum_le_tsum` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α]
+    (s : Finset ι), ∑ x ∈ s, f x ≤ ∑' (x : ι), f x
+instead of
+  ∀ {α : Type u_1} {f : α → ℝ≥0∞} (s : Finset α), ∑ x ∈ s, f x ≤ ∑' (x : α), f x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_le_tsum` to `sum_le_tsum x`).

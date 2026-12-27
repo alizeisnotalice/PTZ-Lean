@@ -1,0 +1,3 @@
+'Caloric.Actual.bgScaledExpectation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.bgRemainderIntegrand_mean_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.bgRemainderIntegrand_zero_mean' depends on axioms: [propext, Classical.choice, Quot.sound]

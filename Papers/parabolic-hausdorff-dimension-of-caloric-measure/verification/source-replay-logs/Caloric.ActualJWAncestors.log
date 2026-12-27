@@ -1,0 +1,7 @@
+'Caloric.Actual.JWGridSquare.ancestorAt_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.ancestorAt_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.mem_allAncestors_of_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.strict_ancestor_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.stopped_strict_ancestor_mass_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

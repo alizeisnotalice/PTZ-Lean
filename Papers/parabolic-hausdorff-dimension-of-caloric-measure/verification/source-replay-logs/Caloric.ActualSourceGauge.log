@@ -1,0 +1,25 @@
+<source>/Caloric/ActualSourceGauge.lean:27:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<source>/Caloric/ActualSourceGauge.lean:27:52: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<source>/Caloric/ActualSourceGauge.lean:36:47: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualSourceGauge.lean:57:44: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualSourceGauge.lean:242:4: warning: Unused tactic linter: `change
+  ENNReal.ofReal (sourceGaugeReal s A (L * r)) ≤
+    ENNReal.ofReal (L ^ s * (1 + |log L|) ^ A) * ENNReal.ofReal (sourceGaugeReal s A r)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

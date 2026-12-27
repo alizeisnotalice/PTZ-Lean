@@ -1,0 +1,12 @@
+<source>/Caloric/ActualSelectionTailMass.lean:224:8: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hEq]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<source>/Caloric/ActualSelectionTailMass.lean:246:73: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualSelectionTailMass.lean:246:73: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

@@ -1,0 +1,3 @@
+'Caloric.Actual.two_mixture_error_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.two_mixture_lintegral_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.weighted_error_lintegral_le' depends on axioms: [propext, Classical.choice, Quot.sound]

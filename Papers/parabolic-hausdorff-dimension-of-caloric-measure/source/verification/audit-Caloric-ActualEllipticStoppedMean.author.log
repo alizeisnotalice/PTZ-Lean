@@ -1,0 +1,20 @@
+<source>/Caloric/ActualEllipticStoppedMean.lean:232:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualEllipticStoppedMean.lean:250:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Caloric.Actual.elliptic_strict_exit_coordinate_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticExit_coordinate_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticExit_barycenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticExit_convex_Jensen' depends on axioms: [propext, Classical.choice, Quot.sound]

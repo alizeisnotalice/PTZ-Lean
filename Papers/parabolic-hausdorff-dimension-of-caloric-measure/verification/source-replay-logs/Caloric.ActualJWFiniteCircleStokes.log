@@ -1,0 +1,3 @@
+'Caloric.Actual.jwCircleSafe_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_finite_circle_stokes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_finite_circle_stokes_posangle' depends on axioms: [propext, Classical.choice, Quot.sound]

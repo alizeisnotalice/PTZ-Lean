@@ -1,0 +1,3 @@
+<source>/Caloric/ActualHalfspaceDimension.lean:155:6: warning: Try this: intro p hp h0
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`

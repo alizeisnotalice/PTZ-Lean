@@ -1,0 +1,13 @@
+<source>/Caloric/ActualJWCriticalNormalForm.lean:55:23: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ContinuousLinearMap.coe_restrictScalars', ContinuousLinearMap.toSpanSingleton_apply, jwReForm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWCriticalNormalForm.lean:109:8: warning: `ext` did not consume the patterns `z`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+'Caloric.Actual.jwExterior_local_primitive_with_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_analytic_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_actual_Green_critical_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,46 @@
+import Caloric.ActualRenewalMixedSource
+import Caloric.ActualRenewalMixedPrevious
+import Caloric.ActualRenewalNestedMarkov
+import Caloric.ActualRenewalNestedList
+import Caloric.ActualRenewalSampledContinuation
+import Caloric.ActualRenewalGroupedContinuationSum
+
+-- Direct standard-axiom trust audit for actual mixed and nested physical hit laws.
+#print axioms Caloric.Actual.renewalMixedHitSuccess_measurable
+#print axioms Caloric.Actual.renewalMixedHitRecord_measurable
+#print axioms Caloric.Actual.renewalMixedHitKernel_apply
+#print axioms Caloric.Actual.renewalMixedGroupedHitKernel_CDF_past
+#print axioms Caloric.Actual.renewalMixedGroupedHitKernel_time_le
+#print axioms Caloric.Actual.renewalMixedHitKernel_closed_support
+#print axioms Caloric.Actual.renewalMixedGroupedHitKernel_closed_support
+#print axioms Caloric.Actual.renewalMixedGroupedHitKernel_group_support
+#print axioms Caloric.Actual.renewalMixedPrevious_inputs
+#print axioms Caloric.Actual.renewalMixedPrevious_joint_law
+#print axioms Caloric.Actual.renewalMixedPrevious_correction_L1
+#print axioms Caloric.Actual.actualPhysicalExitSuccess_measurable
+#print axioms Caloric.Actual.actualPhysicalExitRecord_measurable
+#print axioms Caloric.Actual.actualPhysicalHitKernel_apply
+#print axioms Caloric.Actual.actualPhysicalHitKernel_measure
+#print axioms Caloric.Actual.actualPhysicalHitKernel_frame
+#print axioms Caloric.Actual.actualPhysicalHitKernel_bind_map
+#print axioms Caloric.Actual.actualNestedPhysical_record
+#print axioms Caloric.Actual.actualNestedPhysicalHitKernel_bind
+#print axioms Caloric.Actual.actualNestedPhysicalHitKernel_bind_entrance
+#print axioms Caloric.Actual.renewalForgetNewest_domain_subset
+#print axioms Caloric.Actual.renewalPhysicalReport_measurable
+#print axioms Caloric.Actual.renewalMixedHitKernel_physical_bind
+#print axioms Caloric.Actual.renewalMixedNextHit_restarted
+#print axioms Caloric.Actual.renewalKernelGroupQuantile_joint_carrier
+#print axioms Caloric.Actual.renewalReportLift_measurable
+#print axioms Caloric.Actual.renewalScalarReportCoord_measurable
+#print axioms Caloric.Actual.renewalReportLift_report_inverse
+#print axioms Caloric.Actual.renewalMixedPrevious_state_law
+#print axioms Caloric.Actual.actualSampledPhysicalHit_bind
+#print axioms Caloric.Actual.renewalMixedPrevious_group_physical
+#print axioms Caloric.Actual.renewalExperimentScalarReport_measurable
+#print axioms Caloric.Actual.renewalMixedPrevious_experiment_bind
+#print axioms Caloric.Actual.actualPhysicalHitKernel_spatial_support
+#print axioms Caloric.Actual.actualGroupedPhysical_bind_sum
+#print axioms Caloric.Actual.renewalScalarReportCoord_mem_carrier
+#print axioms Caloric.Actual.renewalMixedNextHit_group_sum
+#print axioms Caloric.Actual.renewalMixedGroupExperimentOutput_sum

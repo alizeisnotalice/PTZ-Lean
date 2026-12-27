@@ -1,0 +1,28 @@
+<source>/Caloric/ActualCoordinatePeriodicScale.lean:13:53: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualCoordinatePeriodicScale.lean:17:28: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [timeValue_make, Prod.snd, ← smul_sub, norm_smul, Real.norm_eq_abs, abs_of_nonneg (sqrt_nonneg _),
+    ← mul_sub, abs_mul, abs_of_nonneg (show 0 ≤ (d : ℝ) from d.2), sqrt_mul (show 0 ≤ (d : ℝ) from d.2)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualCoordinatePeriodicScale.lean:17:37: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [timeValue_make, Prod.fst, ← smul_sub, norm_smul, Real.norm_eq_abs, abs_of_nonneg (sqrt_nonneg _),
+    ← mul_sub, abs_mul, abs_of_nonneg (show 0 ≤ (d : ℝ) from d.2), sqrt_mul (show 0 ≤ (d : ℝ) from d.2)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualCoordinatePeriodicScale.lean:123:5: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

@@ -1,0 +1,80 @@
+import Caloric.ActualHeatPolarBall
+import Caloric.ActualHeatPolarAC
+import Caloric.ActualBadCarrierClosure
+import Caloric.ActualBaseBadCarrier
+import Caloric.ActualPeriodicImmediate
+import Caloric.ActualInteriorExceptional
+import Caloric.ActualExceptionalMeasurable
+import Caloric.ActualEssentialBoundaryLimit
+import Caloric.ActualAdjointEssentialLimit
+import Caloric.ActualSourceBoundaryRegular
+import Caloric.ActualSourceEssentialRegularity
+
+#print axioms Caloric.Actual.actualPolarPrefactor
+#print axioms Caloric.Actual.actualPolarKernelC
+#print axioms Caloric.Actual.actualPolarKernelC_pos
+#print axioms Caloric.Actual.actualPolarPrefactor_pos
+#print axioms Caloric.Actual.actual_heat_lag_lower
+#print axioms Caloric.Actual.actual_heat_lag_upper
+#print axioms Caloric.Actual.actual_elapsed_exit_ball_power
+#print axioms Caloric.Actual.sourceGauge_zero_log_eq_hausdorff
+#print axioms Caloric.Actual.actual_elapsed_exit_positive_time_AC
+#print axioms Caloric.Actual.actual_elapsed_exit_AC_Hn
+#print axioms Caloric.Actual.actual_caloric_AC_Hn
+#print axioms Caloric.Actual.actual_closed_heat_polar
+#print axioms Caloric.Actual.ActualPlaneProductBound
+#print axioms Caloric.Actual.actualPlaneProductBound_mono
+#print axioms Caloric.Actual.actualPlaneProductBound_iUnion
+#print axioms Caloric.Actual.actualPlaneProductBound_union
+#print axioms Caloric.Actual.actualPlaneProductBound_isometry
+#print axioms Caloric.Actual.actualPlaneProductBound_periodic
+#print axioms Caloric.Actual.actualCoordinate_preimage_product_cover
+#print axioms Caloric.Actual.actualPlaneProductBound_project
+#print axioms Caloric.Actual.actualScaledPlanePreimage
+#print axioms Caloric.Actual.actualScaledPlanePreimage_eq
+#print axioms Caloric.Actual.actualPlaneProductBound_scaled
+#print axioms Caloric.Actual.actualPlaneProductBound_scaledPeriodic
+#print axioms Caloric.Actual.actual_bad_plane_product_bound
+#print axioms Caloric.Actual.actual_timecut_plane_product_bound
+#print axioms Caloric.Actual.sourceBaseBadPlane
+#print axioms Caloric.Actual.actual_source_base_bad_product_bound
+#print axioms Caloric.Actual.actual_source_base_bad_compl_good
+#print axioms Caloric.Actual.actual_source_base_bad_compl_immediate
+#print axioms Caloric.Actual.actualImmediateReturn_mono_domain
+#print axioms Caloric.Actual.actualImmediateReturn_shrink_domain
+#print axioms Caloric.Actual.actual_periodic_immediate_outside
+#print axioms Caloric.Actual.actual_scaled_periodic_immediate_outside
+#print axioms Caloric.Actual.sourceLiteralBlock
+#print axioms Caloric.Actual.actualPhysicalCantor_quarter_bound
+#print axioms Caloric.Actual.sourceLiteralBlock_geometry
+#print axioms Caloric.Actual.sourceLiteralBlock_unit_bound
+#print axioms Caloric.Actual.sourcePeriodicTimeCut
+#print axioms Caloric.Actual.actual_source_periodicTimeCut_product_bound
+#print axioms Caloric.Actual.actual_source_periodic_slice_sub
+#print axioms Caloric.Actual.actual_source_timeSeam_dimension
+#print axioms Caloric.Actual.sourceInteriorExceptional
+#print axioms Caloric.Actual.actual_source_interior_exceptional_dim
+#print axioms Caloric.Actual.actual_onsetBad_measurable
+#print axioms Caloric.Actual.actual_allBadTimes_measurable
+#print axioms Caloric.Actual.actual_sourceBadCarrier_measurable
+#print axioms Caloric.Actual.actual_sourceBaseBadPlane_measurable
+#print axioms Caloric.Actual.actual_periodicObstacle_measurable
+#print axioms Caloric.Actual.actual_scaledPeriodic_measurable
+#print axioms Caloric.Actual.actual_sourceInteriorExceptional_measurable
+#print axioms Caloric.Actual.actualEssentialExitMeasure
+#print axioms Caloric.Actual.actual_essential_exit_probability
+#print axioms Caloric.Actual.actual_essential_exit_ball_eq
+#print axioms Caloric.Actual.actual_essential_boundary_test
+#print axioms Caloric.Actual.actual_timeReflect_image_eq_preimage
+#print axioms Caloric.Actual.actualAdjointEssentialExitMeasure
+#print axioms Caloric.Actual.actualAdjointEssentialExitMeasure_eq
+#print axioms Caloric.Actual.actual_adjoint_essential_boundary_test
+#print axioms Caloric.Actual.actual_source_boundary_immediate
+#print axioms Caloric.Actual.actual_source_exceptional_dim_strict
+#print axioms Caloric.Actual.actual_source_exceptional_caloric_null
+#print axioms Caloric.Actual.actual_source_boundary_test_limit
+#print axioms Caloric.Actual.actualStochasticIrregular
+#print axioms Caloric.Actual.actual_source_stochastic_irregular_sub
+#print axioms Caloric.Actual.actual_source_stochastic_irregular_dim
+#print axioms Caloric.Actual.actual_source_essential_test_limit
+#print axioms Caloric.Actual.actual_source_66_exceptional

@@ -1,0 +1,11 @@
+<source>/Caloric/ActualEllipticExitCore.lean:183:6: warning: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead
+
+Hint: Replace the deprecated name:
+  continuousOn_iff_continuous_r̵d̲o̲m̲R̲estrict
+'Caloric.Actual.ellipticCylinder_pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticMeasure_probability_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticMeasure_outside_dirac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticMeasure_frontier_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticKernel_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticExitIntegral_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticExitTest_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]

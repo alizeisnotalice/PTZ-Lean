@@ -1,0 +1,8 @@
+<source>/Caloric/ActualBourgainGap.lean:71:27: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualBourgainGap.lean:71:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Caloric.Actual.caloricBourgainGap_strict_of_actual_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.corollary_gap_strict_one_of_actual_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

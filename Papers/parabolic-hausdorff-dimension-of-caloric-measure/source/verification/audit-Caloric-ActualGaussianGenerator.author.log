@@ -1,0 +1,10 @@
+<source>/Caloric/ActualGaussianGenerator.lean:48:24: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+'Caloric.Actual.bgScaledTaylor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.bgGaussian_generator_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.bg_gaussian_generator_C2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.bg_gaussian_generator' depends on axioms: [propext, Classical.choice, Quot.sound]

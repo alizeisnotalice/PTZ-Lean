@@ -1,0 +1,26 @@
+import Caloric.ActualRenewalGroupOutputFubini
+import Caloric.ActualRenewalGlobalOutputPooling
+import Caloric.ActualRenewalAggregateCorrection
+import Caloric.ActualLabelEnergyContraction
+
+#print axioms Caloric.Actual.renewalEnvironmentScalarReport_measurable
+#print axioms Caloric.Actual.renewalFiniteReportTest_measurable
+#print axioms Caloric.Actual.renewalFixedExperimentOutput_integral
+#print axioms Caloric.Actual.renewalFixedExperimentOutput_integral_measurable
+#print axioms Caloric.Actual.renewalFinalReport_group_integral
+#print axioms Caloric.Actual.renewalMixedTerminalReport_group_integral
+#print axioms Caloric.Actual.renewalMixedGroupExperimentOutput_integral_measurable
+#print axioms Caloric.Actual.renewalMixedTerminalReport_global_sum
+#print axioms Caloric.Actual.renewalMixedTerminalReport_global_label_sum
+#print axioms Caloric.Actual.renewalAggregateJointCorrection_le
+#print axioms Caloric.Actual.renewalAggregateJointCorrection_weighted
+#print axioms Caloric.Actual.renewalAggregateJointCorrection_L1
+#print axioms Caloric.Actual.renewalMixedAggregateCorrection_L1
+#print axioms Caloric.Actual.actualPositiveNorm_add
+#print axioms Caloric.Actual.actualPositiveNorm_finset_sum
+#print axioms Caloric.Actual.actualPositiveNorm_of_domination
+#print axioms Caloric.Actual.actual_finite_sum_density
+#print axioms Caloric.Actual.actualPositiveNorm_finite_domination
+#print axioms Caloric.Actual.actualPositiveEnergy_contract
+#print axioms Caloric.Actual.actualGroupTimeEnergy_global_eq
+#print axioms Caloric.Actual.actualLabelEnergy_contraction_of_dominating_outputs

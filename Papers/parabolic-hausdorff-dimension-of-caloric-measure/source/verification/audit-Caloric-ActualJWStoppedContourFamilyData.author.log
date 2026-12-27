@@ -1,0 +1,12 @@
+'Caloric.Actual.JWStoppingState.contourDisk_subtype_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.contourDisk_subtype_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.stoppedContour_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWStoppingState.stoppedContour_outer_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.JWStoppingState.stoppedContour_positive_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.JWStoppingState.stoppedContour_small_gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

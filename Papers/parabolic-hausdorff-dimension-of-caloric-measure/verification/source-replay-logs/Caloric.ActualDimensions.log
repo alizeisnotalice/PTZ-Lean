@@ -1,0 +1,38 @@
+<source>/Caloric/ActualDimensions.lean:23:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.upperMeasureDim_le_carrier`:
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualDimensions.lean:29:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.lowerMeasureDim_le_positive`:
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualDimensions.lean:35:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.le_upperMeasureDim_iff`:
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualDimensions.lean:39:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.le_lowerMeasureDim_iff`:
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualDimensions.lean:68:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.positive_smul_null_iff`:
+  [MetricSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MetricSpace X] [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualDimensions.lean:122:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.dimH_countable_carrier`:
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

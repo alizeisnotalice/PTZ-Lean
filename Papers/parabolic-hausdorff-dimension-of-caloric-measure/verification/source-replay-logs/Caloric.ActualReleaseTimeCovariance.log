@@ -1,0 +1,7 @@
+<source>/Caloric/ActualReleaseTimeCovariance.lean:83:78: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

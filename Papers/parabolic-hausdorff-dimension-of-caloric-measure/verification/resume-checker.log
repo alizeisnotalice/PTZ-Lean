@@ -1,0 +1,4 @@
+STATIC PLAN PASS: 1146 local modules; 6894 direct guards; 6664 unique; 1653 immutable records
+SOURCE REPLAY PASS 1146/1146; 6894 direct standard-only guards
+
+FRESH KERNEL CHECKER PASS

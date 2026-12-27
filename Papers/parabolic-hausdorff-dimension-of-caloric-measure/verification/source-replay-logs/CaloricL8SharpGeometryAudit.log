@@ -1,0 +1,13 @@
+'Caloric.Actual.cantor_first_digit_exact_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.rescaled_piece_exact_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_foreign_parent_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.fillPrefix' does not depend on any axioms
+'Caloric.Actual.fillPrefix_extends' does not depend on any axioms
+'Caloric.Actual.fillPrefix_tail' depends on axioms: [propext, Quot.sound]
+'Caloric.Actual.actual_prefix_right_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_prefix_left_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_rescaled_prefix_right_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_rescaled_prefix_left_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_sibling_representatives_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_distinct_representatives_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_ordered_group_hull_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

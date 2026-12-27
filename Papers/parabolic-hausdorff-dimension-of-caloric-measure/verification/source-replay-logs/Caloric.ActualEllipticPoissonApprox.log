@@ -1,0 +1,10 @@
+<source>/Caloric/ActualEllipticPoissonApprox.lean:98:28: warning: This simp argument is unused:
+  norm_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, Real.norm_of_nonneg hκ.le, hZ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Caloric.Actual.ellipticPoisson_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticPoisson_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticPoisson_uniform_radial' depends on axioms: [propext, Classical.choice, Quot.sound]

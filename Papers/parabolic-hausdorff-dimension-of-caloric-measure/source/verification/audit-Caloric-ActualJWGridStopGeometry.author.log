@@ -1,0 +1,45 @@
+<source>/Caloric/ActualJWGridStopGeometry.lean:31:8: warning: This simp argument is unused:
+  cell
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expanded, center] at hAbs ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridStopGeometry.lean:31:13: warning: This simp argument is unused:
+  expanded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cell, center] at hAbs ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridStopGeometry.lean:32:2: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWGridStopGeometry.lean:70:8: warning: This simp argument is unused:
+  expanded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp at hP
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridStopGeometry.lean:71:8: warning: This simp argument is unused:
+  cell
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expanded] at hQ
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridStopGeometry.lean:71:13: warning: This simp argument is unused:
+  expanded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cell] at hQ
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWGridStopGeometry.lean:72:2: warning: Unused tactic linter: `push_cast at hP hQ` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Caloric.Actual.JWGridSquare.actualDisk_subset_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.separatedBy_reverse_of_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.survivor_fine_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.replacementCells_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

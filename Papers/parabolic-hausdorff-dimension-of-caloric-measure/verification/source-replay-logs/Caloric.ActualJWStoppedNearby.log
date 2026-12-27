@@ -1,0 +1,1 @@
+'Caloric.Actual.JWStoppingState.near_cell_stopped_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

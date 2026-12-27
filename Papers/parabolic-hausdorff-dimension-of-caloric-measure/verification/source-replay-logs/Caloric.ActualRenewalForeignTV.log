@@ -1,0 +1,17 @@
+<source>/Caloric/ActualRenewalForeignTV.lean:63:4: warning: Unused tactic linter: `change _ = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualRenewalForeignTV.lean:94:15: warning: This simp argument is unused:
+  mem_univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [indicator_of_mem, mul_one] at hB
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualRenewalForeignTV.lean:94:24: warning: This simp argument is unused:
+  indicator_of_mem
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_univ, mul_one] at hB
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

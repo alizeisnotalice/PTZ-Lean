@@ -1,0 +1,14 @@
+<source>/Caloric/ActualJWExteriorMean.lean:19:8: warning: `HarmonicOnNhd.circleAverage_eq` has been deprecated: Use `InnerProductSpace.HarmonicOnNhd.circleAverage_eq` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.circleAverage_eq` to `InnerProductSpace.HarmonicOnNhd.circleAverage_eq x`).
+
+Hint: Replace the deprecated name:
+  I̲n̲n̲e̲r̲P̲r̲o̲d̲u̲c̲t̲S̲p̲a̲c̲e̲.̲HarmonicOnNhd.circleAverage_eq
+<source>/Caloric/ActualJWExteriorMean.lean:35:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

@@ -1,0 +1,34 @@
+<source>/Caloric/ActualEllipticMollify.lean:76:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualEllipticMollify.lean:93:25: warning: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualEllipticMollify.lean:123:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualEllipticMollify.lean:161:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Caloric.Actual.ellipticSmooth_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticSmooth_local_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticSmooth_disk_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticSmooth_disk_submean' depends on axioms: [propext, Classical.choice, Quot.sound]

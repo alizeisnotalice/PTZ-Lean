@@ -1,0 +1,25 @@
+<source>/Caloric/ActualJWExteriorChartLimit.lean:60:18: warning: This simp argument is unused:
+  not_false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hz, true_and, false_or, mem_ball, dist_zero_right, hI]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWExteriorChartLimit.lean:60:36: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hz, not_false_eq_true, false_or, mem_ball, dist_zero_right, hI]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualJWExteriorChartLimit.lean:53:59: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWExteriorChartLimit.lean:53:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<source>/Caloric/ActualJWExteriorChartLimit.lean:69:4: warning: `push Not` made no progress at `h✝`
+<source>/Caloric/ActualJWExteriorChartLimit.lean:89:63: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+
+Hint: Replace the deprecated name:
+  s̲diff_subset

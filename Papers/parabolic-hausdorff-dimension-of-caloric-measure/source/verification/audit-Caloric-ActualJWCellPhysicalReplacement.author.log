@@ -1,0 +1,13 @@
+<source>/Caloric/ActualJWCellPhysicalReplacement.lean:119:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWCellPhysicalReplacement.lean:119:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualJWCellPhysicalReplacement.lean:119:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Caloric.Actual.JWGridSquare.cellAffine_hitProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWGridSquare.jw_actual_cell_physical_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

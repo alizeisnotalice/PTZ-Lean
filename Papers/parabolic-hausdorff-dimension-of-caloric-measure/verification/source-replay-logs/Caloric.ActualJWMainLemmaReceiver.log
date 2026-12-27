@@ -1,0 +1,2 @@
+'Caloric.Actual.jw_actual_selected_mass_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_actual_unchanged_mass_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

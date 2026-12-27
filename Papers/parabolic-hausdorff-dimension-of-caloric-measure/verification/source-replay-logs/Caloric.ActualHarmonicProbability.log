@@ -1,0 +1,3 @@
+'Caloric.Actual.jwCoordinatePath_wiener' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonic_exit_finite_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicMeasure_probability_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

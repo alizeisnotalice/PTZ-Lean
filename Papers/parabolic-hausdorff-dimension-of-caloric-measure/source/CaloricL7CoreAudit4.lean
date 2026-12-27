@@ -1,0 +1,74 @@
+import Caloric.ActualContractionBudget
+import Caloric.ActualJointClockAge
+import Caloric.ActualJointListContact
+import Caloric.ActualNormalizedClockList
+import Caloric.ActualPositiveTransportSchur
+import Caloric.ActualNormalizedRowCell
+import Caloric.ActualNormalizedRowGlobal
+import Caloric.ActualStaticColumnEnvelope
+import Caloric.ActualStaticColumnTimeBudget
+import Caloric.ActualStaticPhaseColumn
+import Caloric.ActualNormalizedColumnGlobal
+
+#print axioms Caloric.Actual.actual_contraction_row1_rational
+#print axioms Caloric.Actual.actual_contraction_row2_rational
+#print axioms Caloric.Actual.actual_contraction_row1_dimension_slack
+#print axioms Caloric.Actual.actual_contraction_row2_dimension_slack
+#print axioms Caloric.Actual.actual_contraction_aux_scalars
+#print axioms Caloric.Actual.actual_rpow_two_small_lt_c
+#print axioms Caloric.Actual.actual_fixed_pole_excess_exact
+#print axioms Caloric.Actual.actual_all_pole_excess_exact
+#print axioms Caloric.Actual.jointListOpen_measurableSet
+#print axioms Caloric.Actual.jointListSwitch_measurableSet
+#print axioms Caloric.Actual.jointAgeCandidate_measurable
+#print axioms Caloric.Actual.jointCappedAge_measurable
+#print axioms Caloric.Actual.jointCappedAge_eq_last
+#print axioms Caloric.Actual.jointActualAgeWeight_measurable
+#print axioms Caloric.Actual.jointActualAgeWeight_finite
+#print axioms Caloric.Actual.actualListDomain_open
+#print axioms Caloric.Actual.actualListDomain_joint_open
+#print axioms Caloric.Actual.actual_list_exit_joint_closed_by
+#print axioms Caloric.Actual.actualListExitTime_joint_measurable
+#print axioms Caloric.Actual.actualListContactPoint_joint_measurable
+#print axioms Caloric.Actual.actualListContactPoint_closed
+#print axioms Caloric.Actual.normalizedListScale_ge_one
+#print axioms Caloric.Actual.normalizedListLength_power
+#print axioms Caloric.Actual.normalizedListLength_ge_one
+#print axioms Caloric.Actual.normalizedListLength_newest
+#print axioms Caloric.Actual.normalizedListOnset_continuous
+#print axioms Caloric.Actual.normalizedListOnset_gap
+#print axioms Caloric.Actual.normalizedListOnset_integer_gap
+#print axioms Caloric.Actual.normalizedListOnsetAll_source_gap
+#print axioms Caloric.Actual.normalizedListDomain_eq_source
+#print axioms Caloric.Actual.normalizedList_future_starts
+#print axioms Caloric.Actual.normalizedList_past_ends
+#print axioms Caloric.Actual.normalizedList_newest_open
+#print axioms Caloric.Actual.actual_positive_transport_energy
+#print axioms Caloric.Actual.normalizedNewestOpen_measurable
+#print axioms Caloric.Actual.normalizedNewestOpen_subset
+#print axioms Caloric.Actual.negative_nine_sixteen_half_bound
+#print axioms Caloric.Actual.actual_normalized_unit_row_cell
+#print axioms Caloric.Actual.fullGroupUnitAction_tsum
+#print axioms Caloric.Actual.actual_normalized_unit_row_global
+#print axioms Caloric.Actual.static_group_weighted_sum_bound
+#print axioms Caloric.Actual.actual_ofReal_double_sum
+#print axioms Caloric.Actual.actual_small_static_column
+#print axioms Caloric.Actual.actual_large_static_column
+#print axioms Caloric.Actual.actual_column_short_power_integral
+#print axioms Caloric.Actual.literal_large_delay_tsum
+#print axioms Caloric.Actual.separated_large_delays_tsum
+#print axioms Caloric.Actual.separated_short_delays_tsum
+#print axioms Caloric.Actual.actual_merged_closure_delay_budget
+#print axioms Caloric.Actual.actual_column_budget_arithmetic
+#print axioms Caloric.Actual.earlyPhaseTest_measurable
+#print axioms Caloric.Actual.actual_phase_column_density_inequality
+#print axioms Caloric.Actual.actual_normalized_early_phase_column
+#print axioms Caloric.Actual.actual_future_merged_factor_budget
+#print axioms Caloric.Actual.actual_age_future_early_bound
+#print axioms Caloric.Actual.actual_normalized_full_column
+
+#print axioms Caloric.Actual.totalUnitSurvivorDensity_domain_congr
+#print axioms Caloric.Actual.actual_static_column_commute
+#print axioms Caloric.Actual.killedJointDensity_domain_congr
+#print axioms Caloric.Actual.actual_weighted_column_short_integral
+#print axioms Caloric.Actual.fullGroupHitTest_fixed_measurable

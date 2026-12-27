@@ -1,0 +1,36 @@
+<source>/Caloric/ActualRenewalOldInputJoint.lean:56:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.renewalOldInputRecord_measurable`:
+  [Countable I]
+  [MeasurableSingletonClass I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable I] [MeasurableSingletonClass I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualRenewalOldInputJoint.lean:69:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualRenewalOldInputJoint.lean:65:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.renewalOldInputRecord_map`:
+  [MeasurableSingletonClass I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualRenewalOldInputJoint.lean:87:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.renewalDescendedInput_measurable`:
+  [Countable I]
+  [MeasurableSingletonClass I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable I] [MeasurableSingletonClass I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<source>/Caloric/ActualRenewalOldInputJoint.lean:93:0: warning: automatically included section variable(s) unused in theorem `Caloric.Actual.renewalDescendedInput_eq`:
+  [MeasurableSpace I]
+  [Countable I]
+  [MeasurableSingletonClass I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace I] [Countable I] [MeasurableSingletonClass I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

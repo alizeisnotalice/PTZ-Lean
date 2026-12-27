@@ -1,0 +1,21 @@
+<source>/Caloric/ActualBGPerronResolution.lean:107:13: warning: `BoundedContinuousFunction.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  B̵o̵u̵n̵d̵e̵d̵C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵F̵u̵n̵c̵t̵i̵o̵n̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵n̲e̲g̲_̲a̲p̲p̲l̲y̲
+<source>/Caloric/ActualBGPerronResolution.lean:107:70: warning: This simp argument is unused:
+  I
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [BoundedContinuousFunction.neg_apply, integral_neg, neg_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualBGPerronResolution.lean:122:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

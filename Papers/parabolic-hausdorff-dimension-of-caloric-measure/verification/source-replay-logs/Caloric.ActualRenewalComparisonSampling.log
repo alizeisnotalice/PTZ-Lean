@@ -1,0 +1,12 @@
+<source>/Caloric/ActualRenewalComparisonSampling.lean:80:10: warning: Variable name `hρ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<source>/Caloric/ActualRenewalComparisonSampling.lean:80:18: warning: Variable name `hρ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

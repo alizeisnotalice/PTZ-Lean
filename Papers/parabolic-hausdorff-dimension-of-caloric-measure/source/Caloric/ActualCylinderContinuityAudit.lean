@@ -1,0 +1,40 @@
+import Caloric.ActualBallCylinderBoundary
+import Caloric.ActualInteriorExitContinuity
+import Caloric.ActualCylinderContinuousData
+import Caloric.ActualBoundaryDataSandwich
+
+#print axioms Caloric.Actual.actualBallCylinder
+#print axioms Caloric.Actual.actualBallCylinderParabolicBoundary
+#print axioms Caloric.Actual.actualBallCylinderTopInterior
+#print axioms Caloric.Actual.actualBallCylinder_mem
+#print axioms Caloric.Actual.actualBallCylinder_open
+#print axioms Caloric.Actual.actualBallCylinder_parabolic_mem
+#print axioms Caloric.Actual.actualBallCylinder_top_mem
+#print axioms Caloric.Actual.actualBallCylinder_closure
+#print axioms Caloric.Actual.actualBallCylinder_frontier_partition
+#print axioms Caloric.Actual.actual_ball_lateral_outside_half
+#print axioms Caloric.Actual.actualBallCylinder_lateral_immediate
+#print axioms Caloric.Actual.actualBallCylinder_bottom_immediate
+#print axioms Caloric.Actual.actualBallCylinder_parabolic_immediate
+#print axioms Caloric.Actual.actualBallCylinder_parabolic_test
+#print axioms Caloric.Actual.actualBallCylinder_top_singular
+#print axioms Caloric.Actual.actualBallCylinder_parabolic_normal
+#print axioms Caloric.Actual.actualBallCylinder_essential_eq
+#print axioms Caloric.Actual.actualBallCylinder_exit_parabolic_support
+#print axioms Caloric.Actual.actualPhysicalHitKernel_event_le_one
+#print axioms Caloric.Actual.actualFreeContinuationEvent
+#print axioms Caloric.Actual.actualFreeContinuation_compare
+#print axioms Caloric.Actual.actualInterior_early_uniform
+#print axioms Caloric.Actual.actual_forward_interior_event_liminf
+#print axioms Caloric.Actual.actual_forward_interior_exit_test
+#print axioms Caloric.Actual.actual_backward_interior_event_liminf
+#print axioms Caloric.Actual.actual_backward_interior_exit_test
+#print axioms Caloric.Actual.actualBallCylinderSolution
+#print axioms Caloric.Actual.actualBallCylinderSolution_norm
+#print axioms Caloric.Actual.actualBallCylinderSolution_interior_continuous
+#print axioms Caloric.Actual.actualBallCylinderSolution_parabolic_continuous
+#print axioms Caloric.Actual.actualBallCylinderSolution_continuousOn
+#print axioms Caloric.Actual.actualBallCylinderSolution_measurable
+#print axioms Caloric.Actual.actualBallCylinderParabolicBoundary_compact
+#print axioms Caloric.Actual.actualBallCylinderSolution_uniform_boundary
+#print axioms Caloric.Actual.actual_BCF_subspace_sandwich

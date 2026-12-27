@@ -1,0 +1,17 @@
+<source>/Caloric/ActualEssentialBoundary.lean:42:40: warning: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bgPastSeen, dist_comm, and_comm, and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualEssentialBoundary.lean:50:42: warning: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bgFutureSeen, dist_comm, and_comm, and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualEssentialBoundary.lean:158:4: warning: Unused tactic linter: `change |(t : ℝ)| < δ` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

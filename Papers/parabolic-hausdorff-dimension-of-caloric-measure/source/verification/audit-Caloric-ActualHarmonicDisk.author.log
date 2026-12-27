@@ -1,0 +1,64 @@
+<source>/Caloric/ActualHarmonicDisk.lean:52:4: warning: `push Not` made no progress at `h✝`
+<source>/Caloric/ActualHarmonicDisk.lean:96:44: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<source>/Caloric/ActualHarmonicDisk.lean:115:59: warning: This simp argument is unused:
+  Measure.map_id
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [diskExitComplex, Measure.map_zero,
+    Measure.map_map diskCoordinate.symm.continuous.measurable diskCoordinate.continuous.measurable, Function.comp_def,
+    LinearIsometryEquiv.symm_apply_apply] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualHarmonicDisk.lean:125:10: warning: This simp argument is unused:
+  mem_sphere
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dist_zero_right, diskCoordinate.norm_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualHarmonicDisk.lean:125:21: warning: This simp argument is unused:
+  dist_zero_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mem_sphere, diskCoordinate.norm_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualHarmonicDisk.lean:125:37: warning: This simp argument is unused:
+  diskCoordinate.norm_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mem_sphere, dist_zero_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualHarmonicDisk.lean:161:15: warning: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [diskShortArc, Complex.add_re, Complex.add_im, Complex.mul_re, Complex.mul_im, Complex.ofReal_re,
+    Complex.ofReal_im, Complex.I_re, Complex.I_im, mul_zero, zero_sub, sub_zero, zero_add, add_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualHarmonicDisk.lean:161:24: warning: This simp argument is unused:
+  zero_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [diskShortArc, Complex.add_re, Complex.add_im, Complex.mul_re, Complex.mul_im, Complex.ofReal_re,
+    Complex.ofReal_im, Complex.I_re, Complex.I_im, mul_zero, zero_mul, sub_zero, zero_add, add_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualHarmonicDisk.lean:185:72: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualHarmonicDisk.lean:185:76: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualHarmonicDisk.lean:185:76: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Caloric.Actual.unitBallExit_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.diskExitComplex_dim_lt_one_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.unitDisk_harmonic_upper_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicDimension_two_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]

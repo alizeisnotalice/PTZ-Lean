@@ -1,0 +1,12 @@
+import Caloric.ActualGeometricTransferBudget
+
+#print axioms Caloric.Actual.rpow_interpolate_rewrite
+#print axioms Caloric.Actual.actual_interpolation_error_bound
+#print axioms Caloric.Actual.actual_transfer_ratio_bound
+#print axioms Caloric.Actual.actual_correction_term_budget
+#print axioms Caloric.Actual.actual_correction_sum_budget
+#print axioms Caloric.Actual.actual_total_transfer_budget
+#print axioms Caloric.Actual.actual_fixed_parameter_interpolation
+#print axioms Caloric.Actual.actual_allpole_parameter_interpolation
+#print axioms Caloric.Actual.actual_fixed_row_transfer_budget
+#print axioms Caloric.Actual.actual_allpole_row_transfer_budget

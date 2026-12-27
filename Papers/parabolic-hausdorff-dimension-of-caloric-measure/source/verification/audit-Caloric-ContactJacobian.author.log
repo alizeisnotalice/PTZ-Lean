@@ -1,0 +1,2 @@
+'Caloric.contact_block_jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.contact_jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]

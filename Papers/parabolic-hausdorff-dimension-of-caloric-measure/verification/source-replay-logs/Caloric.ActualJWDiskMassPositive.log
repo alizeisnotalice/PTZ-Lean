@@ -1,0 +1,4 @@
+'Caloric.Actual.jw_closedDisk_positive_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_green_zero_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_green_positive_preconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_equilibrium_separated_disk_mass_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,75 @@
+import Caloric.ActualRestrictedGroupGeometry
+import Caloric.ActualRestrictedSurvivorMixture
+import Caloric.ActualRestrictedUnitSurvivorUpper
+import Caloric.ActualRestrictedStaticPhaseRow
+import Caloric.ActualRestrictedFullPhaseRow
+import Caloric.ActualRestrictedStaticColumnEnvelope
+import Caloric.ActualRestrictedStaticPhaseColumn
+import Caloric.ActualRestrictedNormalizedColumnGlobal
+import Caloric.ActualRestrictedListJointTransport
+import Caloric.ActualRestrictedListJointWeights
+import Caloric.ActualRestrictedListJointColumn
+import Caloric.ActualRestrictedNormalizedRowCell
+import Caloric.ActualRestrictedNormalizedRowGlobal
+import Caloric.ActualRestrictedListJointRow
+import Caloric.ActualRestrictedListLemmaSeven
+import Caloric.ActualRestrictedListSourceScale
+
+#print axioms Caloric.Actual.ActualRestrictedGroups.group_subset_carrier
+#print axioms Caloric.Actual.ActualRestrictedGroups.carrier_subset
+#print axioms Caloric.Actual.ActualRestrictedGroups.carrier_compact
+#print axioms Caloric.Actual.ActualRestrictedGroups.carrier_nonempty
+#print axioms Caloric.Actual.ActualRestrictedGroups.carrier_null
+#print axioms Caloric.Actual.ActualRestrictedGroups.group_disjoint
+#print axioms Caloric.Actual.ActualRestrictedGroups.outputLabel_mem
+#print axioms Caloric.Actual.ActualRestrictedGroups.outputLabel_eq
+#print axioms Caloric.Actual.ActualRestrictedGroups.outputLabel_measurable
+#print axioms Caloric.Actual.ActualRestrictedGroups.selected_parent_sum_bound
+#print axioms Caloric.Actual.ActualRestrictedGroups.selected_sum_bound
+#print axioms Caloric.Actual.ActualRestrictedGroups.selected_sqrt_cover
+#print axioms Caloric.Actual.ActualRestrictedGroups.hitTest_sum_labels
+#print axioms Caloric.Actual.actual_restricted_survivor_mixture_at_delay
+#print axioms Caloric.Actual.actual_restricted_total_unit_survivor_bound
+#print axioms Caloric.Actual.actual_restricted_unit_phase_action_density
+#print axioms Caloric.Actual.actual_restricted_unit_phase_row_bound
+#print axioms Caloric.Actual.actual_restricted_full_to_unit_phase_action
+#print axioms Caloric.Actual.actual_restricted_full_unit_phase_row_bound
+#print axioms Caloric.Actual.actual_restricted_small_static_column
+#print axioms Caloric.Actual.actual_restricted_large_static_column
+#print axioms Caloric.Actual.actual_restricted_phase_column_density_inequality
+#print axioms Caloric.Actual.actual_restricted_normalized_early_phase_column
+#print axioms Caloric.Actual.actual_restricted_normalized_full_column
+#print axioms Caloric.Actual.restrictedSampleInput_measurable
+#print axioms Caloric.Actual.restrictedSampleEnvironment_measurable
+#print axioms Caloric.Actual.restrictedSampleTime_measurable
+#print axioms Caloric.Actual.restrictedSampleState_measurable
+#print axioms Caloric.Actual.restrictedSampleClockPath_measurable
+#print axioms Caloric.Actual.restrictedSampleExit_measurable
+#print axioms Caloric.Actual.restrictedSampleContact_measurable
+#print axioms Caloric.Actual.restrictedSampleLive_measurable
+#print axioms Caloric.Actual.restrictedSampleOutput_measurable
+#print axioms Caloric.Actual.actualRestrictedListJointTransport_integral
+#print axioms Caloric.Actual.restrictedJointAge_measurable
+#print axioms Caloric.Actual.restrictedJointRowMajorant_measurable
+#print axioms Caloric.Actual.restrictedJointRowMajorant_finite
+#print axioms Caloric.Actual.restrictedJointAge_half
+#print axioms Caloric.Actual.restrictedJointRowMajorant_half
+#print axioms Caloric.Actual.actual_restricted_list_joint_column
+#print axioms Caloric.Actual.restrictedTotalUnitSurvivorDensity_domain_congr
+#print axioms Caloric.Actual.actual_restricted_normalized_unit_row_cell
+#print axioms Caloric.Actual.restrictedFullGroupUnitAction_tsum
+#print axioms Caloric.Actual.actual_restricted_normalized_unit_row_global
+#print axioms Caloric.Actual.restrictedListJointRowTest_measurable
+#print axioms Caloric.Actual.restrictedListJointRowTest_fixed_environment
+#print axioms Caloric.Actual.actual_restricted_list_joint_fixed_environment_row
+#print axioms Caloric.Actual.actual_restricted_list_joint_row
+#print axioms Caloric.Actual.actual_restricted_list_lemma_7_positive_subkernel
+#print axioms Caloric.Actual.actual_restricted_list_lemma_7
+#print axioms Caloric.Actual.actual_restricted_list_source_scale_positive
+#print axioms Caloric.Actual.actual_restricted_list_source_scale
+#print axioms Caloric.Actual.actual_list_lemma_7_representatives
+#print axioms Caloric.Actual.actual_list_lemma_7_isolated_sibling_groups
+#print axioms Caloric.Actual.actual_list_lemma_7_isolated_sibling_points
+#print axioms Caloric.Actual.ActualRestrictedGroups.selectedFull
+#print axioms Caloric.Actual.ActualRestrictedGroups.representatives
+#print axioms Caloric.Actual.ActualRestrictedGroups.siblingEmbedding

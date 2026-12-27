@@ -1,0 +1,7 @@
+'Caloric.Actual.JWActualStoppedEntropyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.JWActualStoppedEntropyAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwPaddedGridPiece_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jwPaddedGridPiece_anchor_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_normalized_actual_local_after_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.jw_actual_normalized_dimension_after_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.actual_elliptic_gap_after_stopped_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]

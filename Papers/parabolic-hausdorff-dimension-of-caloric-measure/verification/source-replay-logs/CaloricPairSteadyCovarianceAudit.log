@@ -1,0 +1,7 @@
+'Caloric.Actual.pairEarlierAge_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.pairLabelStage_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.pairLabelSteady_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.physicalComparisonWeight_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.physicalComparisonWeight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.physicalComparisonJ_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.physicalComparisonJ_proxy' depends on axioms: [propext, Classical.choice, Quot.sound]

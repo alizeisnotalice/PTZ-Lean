@@ -1,0 +1,11 @@
+<source>/Caloric/ActualAnchorLiteralDelay.lean:32:8: warning: This simp argument is unused:
+  Fin.sum_univ_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Real.norm_eq_abs, sq_abs, Real.sqrt_sq_eq_abs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualAnchorLiteralDelay.lean:206:22: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲

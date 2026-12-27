@@ -1,0 +1,10 @@
+<source>/Caloric/ActualJWHarmonicMonotone.lean:56:43: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'Caloric.Actual.harmonic_exit_time_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonic_exit_unchanged_of_surviving_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Caloric.Actual.harmonicMeasure_surviving_boundary_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicMeasure_obstacle_deletion_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

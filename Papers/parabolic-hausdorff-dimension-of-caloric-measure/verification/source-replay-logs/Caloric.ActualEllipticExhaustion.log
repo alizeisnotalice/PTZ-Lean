@@ -1,0 +1,3 @@
+'Caloric.Actual.ellipticInner_closure_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticInner_exitTime_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.ellipticInner_exitTest_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

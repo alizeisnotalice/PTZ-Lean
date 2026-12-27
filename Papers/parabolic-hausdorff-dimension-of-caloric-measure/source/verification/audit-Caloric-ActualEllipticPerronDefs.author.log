@@ -1,0 +1,2 @@
+'Caloric.Actual.harmonicPerronLower_neg_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caloric.Actual.harmonicPerronUpper_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+<source>/Caloric/ActualRenewalPastDensity.lean:106:14: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualRenewalPastDensity.lean:106:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<source>/Caloric/ActualRenewalPastDensity.lean:133:92: warning: This simp argument is unused:
+  not_le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [renewalDensityInterval, a, and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

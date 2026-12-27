@@ -1,0 +1,27 @@
+<source>/Caloric/ActualPairPhaseState.lean:18:95: warning: This simp argument is unused:
+  pair_left_neg_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pairPoint, pairPointCoord, physicalPair, symmetricPair, lineSpaceTime_coord, pairLeftPoint,
+    pairRightPoint]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualPairPhaseState.lean:18:145: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualPairPhaseState.lean:18:155: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<source>/Caloric/ActualPairPhaseState.lean:18:145: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<source>/Caloric/ActualPairPhaseState.lean:18:155: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<source>/Caloric/ActualPairPhaseState.lean:90:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```

@@ -1,0 +1,48 @@
+<source>/Caloric/ActualAnchorGaussianCost.lean:58:28: warning: This simp argument is unused:
+  integral_id_gaussianReal
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.pow_apply, zero_pow, ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true, sub_zero, NNReal.coe_mul,
+    NNReal.coe_ofNat] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualAnchorGaussianCost.lean:58:53: warning: This simp argument is unused:
+  zero_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.pow_apply, integral_id_gaussianReal, ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true, sub_zero,
+    NNReal.coe_mul, NNReal.coe_ofNat] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualAnchorGaussianCost.lean:58:62: warning: This simp argument is unused:
+  ne_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.pow_apply, integral_id_gaussianReal, zero_pow, OfNat.ofNat_ne_zero, not_false_eq_true, sub_zero,
+    NNReal.coe_mul, NNReal.coe_ofNat] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualAnchorGaussianCost.lean:58:68: warning: This simp argument is unused:
+  OfNat.ofNat_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.pow_apply, integral_id_gaussianReal, zero_pow, ne_eq, not_false_eq_true, sub_zero,
+    NNReal.coe_mul, NNReal.coe_ofNat] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualAnchorGaussianCost.lean:58:88: warning: This simp argument is unused:
+  not_false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.pow_apply, integral_id_gaussianReal, zero_pow, ne_eq, OfNat.ofNat_ne_zero, sub_zero,
+    NNReal.coe_mul, NNReal.coe_ofNat] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualAnchorGaussianCost.lean:58:106: warning: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.pow_apply, integral_id_gaussianReal, zero_pow, ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true,
+    NNReal.coe_mul, NNReal.coe_ofNat] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

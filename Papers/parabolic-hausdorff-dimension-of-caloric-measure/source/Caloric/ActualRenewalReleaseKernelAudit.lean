@@ -1,0 +1,17 @@
+import Caloric.ActualRenewalReleaseKernel
+#print axioms Caloric.Actual.renewalReleaseLive_measurable
+#print axioms Caloric.Actual.renewalStateResidual_measurable
+#print axioms Caloric.Actual.renewalStateResidual_exact
+#print axioms Caloric.Actual.renewalStateResidual_pos_le_one
+#print axioms Caloric.Actual.renewalStateClosure_measurable
+#print axioms Caloric.Actual.renewalStateShift_measurable
+#print axioms Caloric.Actual.renewalStateStaticReturn_measurable
+#print axioms Caloric.Actual.renewalStateNext_measurable
+#print axioms Caloric.Actual.renewalStateContinue_measurable
+#print axioms Caloric.Actual.renewalStateContinue_next_live
+#print axioms Caloric.Actual.renewalCompactReleaseKernel
+#print axioms Caloric.Actual.renewalCompactReleaseKernel_apply
+#print axioms Caloric.Actual.renewalCompactReleaseKernel_support
+#print axioms Caloric.Actual.renewalCompactReleaseKernel_mass_bound
+#print axioms Caloric.Actual.renewalCompactReleaseCost_measurable
+#print axioms Caloric.Actual.renewalCompactReleaseCost_bound

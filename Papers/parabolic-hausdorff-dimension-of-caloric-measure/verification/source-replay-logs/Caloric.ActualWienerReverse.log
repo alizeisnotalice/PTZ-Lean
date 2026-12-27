@@ -1,0 +1,97 @@
+<source>/Caloric/ActualWienerReverse.lean:68:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualWienerReverse.lean:96:8: warning: This simp argument is unused:
+  min_eq_left (tsub_le_self : T - t ≤ T)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [max_eq_left hs, max_eq_left ht, min_eq_right hRev, min_eq_left (tsub_le_self : T - s ≤ T),
+    min_eq_right (tsub_le_self : T - s ≤ T), min_eq_right (tsub_le_self : T - t ≤ T), min_self, NNReal.coe_sub hs,
+    NNReal.coe_sub ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualWienerReverse.lean:96:43: warning: This simp argument is unused:
+  min_eq_right (tsub_le_self : T - s ≤ T)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [max_eq_left hs, max_eq_left ht, min_eq_right hRev, min_eq_left (tsub_le_self : T - s ≤ T),
+    min_eq_left (tsub_le_self : T - t ≤ T), min_eq_right (tsub_le_self : T - t ≤ T), min_self, NNReal.coe_sub hs,
+    NNReal.coe_sub ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualWienerReverse.lean:102:19: warning: This simp argument is unused:
+  zero_min
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [max_eq_left hs, max_eq_right ht', tsub_eq_zero_of_le ht', min_zero, min_self,
+    min_eq_left (tsub_le_self : T - s ≤ T), min_eq_right (tsub_le_self : T - s ≤ T), min_eq_left ht', min_eq_right ht',
+    min_eq_left ((tsub_le_self : T - s ≤ T).trans ht'), min_eq_right ((tsub_le_self : T - s ≤ T).trans ht'),
+    NNReal.coe_sub hs, NNReal.coe_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualWienerReverse.lean:103:10: warning: This simp argument is unused:
+  min_eq_right (tsub_le_self : T - s ≤ T)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [max_eq_left hs, max_eq_right ht', tsub_eq_zero_of_le ht', min_zero, zero_min, min_self,
+    min_eq_left (tsub_le_self : T - s ≤ T), min_eq_left ht', min_eq_right ht',
+    min_eq_left ((tsub_le_self : T - s ≤ T).trans ht'), min_eq_right ((tsub_le_self : T - s ≤ T).trans ht'),
+    NNReal.coe_sub hs, NNReal.coe_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualWienerReverse.lean:103:62: warning: This simp argument is unused:
+  min_eq_right ht'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [max_eq_left hs, max_eq_right ht', tsub_eq_zero_of_le ht', min_zero, zero_min, min_self,
+    min_eq_left (tsub_le_self : T - s ≤ T), min_eq_right (tsub_le_self : T - s ≤ T), min_eq_left ht',
+    min_eq_left ((tsub_le_self : T - s ≤ T).trans ht'), min_eq_right ((tsub_le_self : T - s ≤ T).trans ht'),
+    NNReal.coe_sub hs, NNReal.coe_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualWienerReverse.lean:104:57: warning: This simp argument is unused:
+  min_eq_right ((tsub_le_self : T - s ≤ T).trans ht')
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [max_eq_left hs, max_eq_right ht', tsub_eq_zero_of_le ht', min_zero, zero_min, min_self,
+    min_eq_left (tsub_le_self : T - s ≤ T), min_eq_right (tsub_le_self : T - s ≤ T), min_eq_left ht', min_eq_right ht',
+    min_eq_left ((tsub_le_self : T - s ≤ T).trans ht'), NNReal.coe_sub hs, NNReal.coe_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualWienerReverse.lean:109:37: warning: This simp argument is unused:
+  min_eq_left hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [max_eq_right hs', max_eq_right ht', tsub_eq_zero_of_le hs', tsub_eq_zero_of_le ht', min_zero,
+    zero_min, min_self, min_eq_right hs', min_eq_left ht', min_eq_right ht', min_eq_left hst, NNReal.coe_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualWienerReverse.lean:110:10: warning: This simp argument is unused:
+  min_eq_right ht'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [max_eq_right hs', max_eq_right ht', tsub_eq_zero_of_le hs', tsub_eq_zero_of_le ht', min_zero,
+    zero_min, min_self, min_eq_left hs', min_eq_right hs', min_eq_left ht', min_eq_left hst, NNReal.coe_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<source>/Caloric/ActualWienerReverse.lean:117:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<source>/Caloric/ActualWienerReverse.lean:119:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

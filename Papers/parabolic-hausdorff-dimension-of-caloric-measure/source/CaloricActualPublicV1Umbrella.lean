@@ -1,0 +1,138 @@
+import Caloric.ActualAllPoleReferenceAndL8AdapterAudit
+import Caloric.ActualBlockEarlyAudit
+import Caloric.ActualCylinderContinuityAudit
+import Caloric.ActualFreeReturnTailAudit
+import Caloric.ActualGeometricSubkernelAudit
+import Caloric.ActualGlobalPoolingAudit
+import Caloric.ActualInteriorRegularityAudit
+import Caloric.ActualJWFinalPaddedStageAudit
+import Caloric.ActualJWGlobalDraftAudit
+import Caloric.ActualJWInfinityTransportAudit
+import Caloric.ActualJWPhysicalGridAudit
+import Caloric.ActualJointCorrectionInterpolationAudit
+import Caloric.ActualLabeledEnergyAudit
+import Caloric.ActualLiteralEllipticCorollary
+import Caloric.ActualLiteralPhysicalStageAudit
+import Caloric.ActualNormalizedLiveTailAudit
+import Caloric.ActualOuterFaceAudit
+import Caloric.ActualPairFamilyNormalizedAudit
+import Caloric.ActualPeriodicGaugeAudit
+import Caloric.ActualPhysicalPairFamilyAudit
+import Caloric.ActualPhysicalTailScaleAudit
+import Caloric.ActualRegularityAudit
+import Caloric.ActualRenewalAcceptedOutputAudit
+import Caloric.ActualRenewalAudit
+import Caloric.ActualRenewalCompactReleaseAudit
+import Caloric.ActualRenewalCountableStandaloneAudit
+import Caloric.ActualRenewalExternalAudit
+import Caloric.ActualRenewalIsolatedFamilyAudit
+import Caloric.ActualRenewalKnownEdgeAudit
+import Caloric.ActualRenewalLiteralLemma9Audit
+import Caloric.ActualRenewalMixedNestedAudit
+import Caloric.ActualRenewalPhysicalCorrectionAndStageAudit
+import Caloric.ActualRenewalPreviousSourceAudit
+import Caloric.ActualRenewalQuantileAudit
+import Caloric.ActualRenewalReleaseBaseAudit
+import Caloric.ActualRenewalReleaseKernelAudit
+import Caloric.ActualRenewalSelectedCausalAudit
+import Caloric.ActualRenewalStageBudgetAudit
+import Caloric.ActualRenewalStaticAndComparisonAudit
+import Caloric.ActualRenewalStaticFrameAudit
+import Caloric.ActualRenewalStoppedAudit
+import Caloric.ActualRenewalTailContactAudit
+import Caloric.ActualSmoothPolarAudit
+import Caloric.ActualStateFutureBindAudit
+import Caloric.AuditBGAdaptive
+import Caloric.AuditBGAnalyticCore
+import Caloric.AuditBGComplete
+import CaloricAnalyticBoundedAudit
+import CaloricAnchorDelayIntervalAudit
+import CaloricAnchorFrameAudit
+import CaloricBoundedExitAudit
+import CaloricCantorLabelGeometryAudit
+import CaloricContactGeometryAudit
+import CaloricContactLemmaAudit
+import CaloricEntropyAnalyticAudit
+import CaloricEntropyAppendixDirectAudit
+import CaloricEntropyCycleAudit
+import CaloricEntropyCycleScalarAudit
+import CaloricEntropyPanelChunk04Audit
+import CaloricEntropyPanelChunk26Audit
+import CaloricEntropyPanelPrefix2Audit
+import CaloricEntropyPanelPrefix3Audit
+import CaloricEntropyPanelPrefix4Audit
+import CaloricEntropyPanelPrefix5Audit
+import CaloricEntropyPanelPrefix6Audit
+import CaloricEntropyPanelPrefix7Audit
+import CaloricEntropyPanelPrefix8Audit
+import CaloricEntropyPanelPrefix9Audit
+import CaloricEntropyPanelPrefixAudit
+import CaloricFoundationAudit
+import CaloricGeometricTransferDirectAudit
+import CaloricJitterExpectationAudit
+import CaloricKernelTVDirectAudit
+import CaloricL7CoreAudit1
+import CaloricL7CoreAudit2
+import CaloricL7CoreAudit3
+import CaloricL7CoreAudit4
+import CaloricL7CoreAudit5
+import CaloricL7RestrictedDirectAudit
+import CaloricL8B2PropTwoAudit
+import CaloricL8CoreDirectAudit
+import CaloricL8ForeignDirectAudit
+import CaloricL8MatchedFoundationAudit
+import CaloricL8MatchedSeriesAudit
+import CaloricL8SharpGeometryAudit
+import CaloricL8StaticLateAudit
+import CaloricL8StaticMarkedCORE6Audit
+import CaloricL8StationaryVisitDirectAudit
+import CaloricLiteralRateAudit
+import CaloricLiteralRemarksAudit
+import CaloricMarkovAudit
+import CaloricPackingLiteralAudit
+import CaloricPairAgeBoundsAudit
+import CaloricPairContactAudit
+import CaloricPairContractionAudit
+import CaloricPairCycleErrorAudit
+import CaloricPairFarAudit
+import CaloricPairOutputAudit
+import CaloricPairPhysicalFlowAudit
+import CaloricPairSteadyAudit
+import CaloricPairSteadyCovarianceAudit
+import CaloricPocketAudit
+import CaloricPotentialAudit
+import CaloricReleaseAudit
+import CaloricRenewalSeriesTailAudit
+import CaloricSelectionFiniteCoreAudit
+import CaloricSelectionHeadlineAudit
+import CaloricSmoothedRateAudit
+import CaloricSteadyJitterAudit
+import CaloricTwoMixtureErrorAudit
+import CaloricUpperRayAudit
+import PackingPrefixAudit
+
+/-! Full actual theorem source closure. Every frozen local module is reachable from this root. Independent kernel checking with --fresh must follow a cold source replay. -/
+
+#print axioms Caloric.Actual.actual_literal_theorem_one
+#print axioms Caloric.Actual.actual_source_theorem_two_analytic
+#print axioms Caloric.Actual.actual_literal_theorem_three
+#print axioms Caloric.Actual.actual_literal_elliptic_gap_corollary
+#print axioms Caloric.Actual.actual_contact_lemma
+#print axioms Caloric.Actual.actual_literal_rate_lemma
+#print axioms Caloric.Actual.actual_literal_contact_cover
+#print axioms Caloric.Actual.actual_literal_contact_loss
+#print axioms Caloric.Actual.actual_literal_integrated_contact
+#print axioms Caloric.Actual.actualLiteralPropTwo_fixed
+#print axioms Caloric.Actual.actualLiteralPropTwo_allpole
+#print axioms Caloric.Actual.actual_literal_anchor_hit
+#print axioms Caloric.Actual.actual_literal_anchor_delay
+#print axioms Caloric.Actual.literal_lemma6_pair
+#print axioms Caloric.Actual.actual_list_lemma_7
+#print axioms Caloric.Actual.actualSourceAveragedTV_proved
+#print axioms Caloric.Actual.renewalActualVisit_L1_bound
+#print axioms Caloric.Actual.renewalActualFinalKernel_L1
+#print axioms Caloric.Actual.actual_selection_literal
+#print axioms Caloric.Actual.actual_source_allpoles_block_gauge
+#print axioms Caloric.Actual.normalized_contact_time_shift_actual_unique
+#print axioms Caloric.Actual.actual_halfspace_density_formula
+#print axioms Caloric.Actual.actual_halfspace_dimension_at_pole
