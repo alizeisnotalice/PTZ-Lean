@@ -52,6 +52,7 @@ def main():
     assert 'version 4.36.0' in version,version
     print(version.strip(),flush=True)
     expected_audit={a for a in re.findall(r'^#print axioms (R157\.\w+)',(ROOT/'R157/AllPublicV2Audit.lean').read_text(),re.M)}
+    delta_audit={a for a in re.findall(r'^#print axioms (R157\.\w+)',(ROOT/'R157/ActualActiveTranslateBound.lean').read_text(),re.M)}
     for j,name in enumerate(order,1):
         if name in when: continue
         src=ROOT/(name.replace('.','/')+'.lean')
@@ -71,10 +72,14 @@ def main():
             hits=re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]",data)
             assert len(hits)==28 and {x[0] for x in hits}==expected_audit
             assert all(set(x[1].split(', '))<={'propext','Classical.choice','Quot.sound'} for x in hits)
+        if name=='R157.ActualActiveTranslateBound':
+            hits=re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]",data)
+            assert len(hits)==12 and {x[0] for x in hits}==delta_audit
+            assert all(set(x[1].split(', '))<={'propext','Classical.choice','Quot.sound'} for x in hits)
         when[name]={'source_sha256':digest(src),'fresh_olean_sha256':digest(obj)}
         temp=progress_path.with_suffix('.tmp')
         temp.write_text(json.dumps(when,indent=2)+'\n')
         temp.replace(progress_path)
-    assert len(when)==191
-    print('FRESH SERIAL PASS: 191/191 actual modules; 28/28 standard-only axioms.',flush=True)
+    assert len(when)==192
+    print('FRESH SERIAL PASS: 192/192 actual modules; 40/40 standard-only axioms.',flush=True)
 if __name__=='__main__': main()

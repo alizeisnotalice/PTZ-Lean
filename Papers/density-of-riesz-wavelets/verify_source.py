@@ -33,11 +33,12 @@ def dependency_order():
                     if name.startswith('R157.'): visit(name)
         active.remove(module); seen.add(module); order.append(module)
     visit('R157.AllPublicV2Audit')
-    assert seen==files and len(order)==191,(len(order),files-seen)
+    visit('R157.ActualActiveTranslateBound')
+    assert seen==files and len(order)==192,(len(order),files-seen)
     return order
 def verify():
     paths=check_manifest('SOURCE-SHA256SUMS')
-    assert len(paths)==194 and all(not x.endswith(('.olean','.ilean','.o','.so','.dylib','.bc','.c')) for x in paths)
+    assert len(paths)==195 and all(not x.endswith(('.olean','.ilean','.o','.so','.dylib','.bc','.c')) for x in paths)
     assert (ROOT/'lean-toolchain').read_text().strip()=='leanprover/lean4:v4.36.0'
     assert next(p for p in json.loads((ROOT/'lake-manifest.json').read_text())['packages'] if p['name']=='mathlib')['rev']=='fc4f59e577feb1a4956671bc04ac18aaaf8cd842'
     order=dependency_order()
@@ -52,7 +53,12 @@ def verify():
     assert len(hits)==28 and all(set(x[1].split(', ')) <= {'propext','Classical.choice','Quot.sound'} for x in hits)
     audit_source=(ROOT/'R157/AllPublicV2Audit.lean').read_text()
     assert {a for a,_ in hits}==set(re.findall(r'^#print axioms (R157\.\w+)',audit_source,re.M))
-    print('STATIC PASS:',len(paths),'source and configuration files;',len(order),'recursive source modules;',len(hits),'recorded standard-only audits')
+    delta=(ROOT/'audit/active-translate-delta-axioms.log').read_text()
+    new_hits=re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]",delta)
+    new_audit=(ROOT/'R157/ActualActiveTranslateBound.lean').read_text()
+    assert len(new_hits)==12 and all(set(x[1].split(', ')) <= {'propext','Classical.choice','Quot.sound'} for x in new_hits)
+    assert {a for a,_ in new_hits}==set(re.findall(r'^#print axioms (R157\.\w+)',new_audit,re.M))
+    print('STATIC PASS:',len(paths),'source and configuration files;',len(order),'recursive source modules;',len(hits)+len(new_hits),'recorded standard-only audits')
     return order
 if __name__=='__main__':
     verify()
